@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "consulta",
+  "es": "La consulta de familia",
+  "en": "The family consultation",
+  "ds": "Escuchar, explorar y decidir sin perder de vista a la persona.",
+  "de": "Listen, examine and decide without losing sight of the person.",
+  "slug_es": "la-consulta",
+  "slug_en": "family-consultation",
+  "img": "general practitioner consultation",
+  "topics": [
+   {
+    "es": "Entrevista clínica",
+    "en": "Clinical interviewing",
+    "ds": "Explorar motivos, expectativas, ideas y preocupaciones antes de acordar el plan.",
+    "de": "Explore reasons, expectations, ideas and concerns before agreeing a plan.",
+    "slug_es": "entrevista-clinica",
+    "slug_en": "clinical-interviewing",
+    "area": "consulta"
+   },
+   {
+    "es": "Síntomas sin diagnóstico cerrado",
+    "en": "Undifferentiated symptoms",
+    "ds": "Trabajar con hipótesis, incertidumbre, seguimiento y criterios de reevaluación.",
+    "de": "Work with hypotheses, uncertainty, follow-up and reassessment criteria.",
+    "slug_es": "sintomas-sin-diagnostico-cerrado",
+    "slug_en": "undifferentiated-symptoms",
+    "area": "consulta"
+   },
+   {
+    "es": "Exploración orientada",
+    "en": "Focused examination",
+    "ds": "Relacionar los hallazgos con la historia y con la pregunta clínica.",
+    "de": "Connect examination findings to the history and clinical question.",
+    "slug_es": "exploracion-orientada",
+    "slug_en": "focused-examination",
+    "area": "consulta"
+   },
+   {
+    "es": "Decisiones compartidas",
+    "en": "Shared decisions",
+    "ds": "Explicar opciones, beneficios y daños e incorporar las preferencias de la persona.",
+    "de": "Explain options, benefits and harms and incorporate the person’s preferences.",
+    "slug_es": "decisiones-compartidas",
+    "slug_en": "shared-decisions",
+    "area": "consulta"
+   },
+   {
+    "es": "Seguimiento y red de seguridad",
+    "en": "Follow-up and safety-netting",
+    "ds": "Acordar qué evolución esperar, cuándo volver y cómo pedir ayuda si algo cambia.",
+    "de": "Agree what course to expect, when to return and how to seek help if things change.",
+    "slug_es": "seguimiento-y-red-de-seguridad",
+    "slug_en": "follow-up-and-safety-netting",
+    "area": "consulta"
+   },
+   {
+    "es": "Consulta presencial y a distancia",
+    "en": "In-person and remote care",
+    "ds": "Elegir el canal según necesidad, accesibilidad, privacidad y límites de la valoración.",
+    "de": "Choose the channel according to need, access, privacy and assessment limitations.",
+    "slug_es": "consulta-presencial-y-a-distancia",
+    "slug_en": "in-person-and-remote-care",
+    "area": "consulta"
+   },
+   {
+    "es": "Comunicar malas noticias",
+    "en": "Breaking bad news",
+    "ds": "Comunicar una noticia difícil con verdad, ritmo y acompañamiento.",
+    "de": "Share difficult news truthfully, at the right pace and with support.",
+    "slug_es": "comunicar-malas-noticias",
+    "slug_en": "breaking-bad-news",
+    "area": "consulta"
+   },
+   {
+    "es": "Consulta con acompañantes y familia",
+    "en": "Consultations with companions and family",
+    "ds": "Integrar a la familia sin desplazar la voz de la persona.",
+    "de": "Include family without displacing the person's own voice.",
+    "slug_es": "consulta-con-acompanantes-y-familia",
+    "slug_en": "consultations-with-companions-and-family",
+    "area": "consulta"
+   }
+  ]
+ },
+ {
+  "id": "enfermeria",
+  "es": "Enfermería familiar y comunitaria",
+  "en": "Family and community nursing",
+  "ds": "Cuidados, seguimiento, educación y promoción de autonomía en el equipo.",
+  "de": "Care, follow-up, education and support for autonomy within the team.",
+  "slug_es": "enfermeria-familiar-y-comunitaria",
+  "slug_en": "community-nursing",
+  "img": "community nurse",
+  "topics": [
+   {
+    "es": "Valoración de necesidades de cuidados",
+    "en": "Assessment of care needs",
+    "ds": "Conocer capacidades, dificultades, preferencias y apoyos de la persona.",
+    "de": "Understand the person’s capabilities, difficulties, preferences and support.",
+    "slug_es": "valoracion-de-necesidades-de-cuidados",
+    "slug_en": "assessment-of-care-needs",
+    "area": "enfermeria"
+   },
+   {
+    "es": "Educación para la salud",
+    "en": "Health education",
+    "ds": "Acordar objetivos comprensibles y comprobar qué información resulta útil.",
+    "de": "Agree understandable goals and check what information is useful.",
+    "slug_es": "educacion-para-la-salud",
+    "slug_en": "health-education",
+    "area": "enfermeria"
+   },
+   {
+    "es": "Curas y heridas",
+    "en": "Wound care",
+    "ds": "Valorar la causa, el entorno y la evolución, y coordinar un plan de cuidados.",
+    "de": "Assess cause, context and progress and coordinate a care plan.",
+    "slug_es": "curas-y-heridas",
+    "slug_en": "wound-care",
+    "area": "enfermeria"
+   },
+   {
+    "es": "Seguimiento enfermero",
+    "en": "Nursing follow-up",
+    "ds": "Apoyar autocuidados y detectar cambios que requieren revisión del equipo.",
+    "de": "Support self-care and identify changes requiring team review.",
+    "slug_es": "seguimiento-enfermero",
+    "slug_en": "nursing-follow-up",
+    "area": "enfermeria"
+   },
+   {
+    "es": "Cuidados comunitarios",
+    "en": "Community nursing",
+    "ds": "Integrar acciones individuales, familiares y de participación comunitaria.",
+    "de": "Integrate individual, family and community participation activities.",
+    "slug_es": "cuidados-comunitarios",
+    "slug_en": "community-nursing",
+    "area": "enfermeria"
+   },
+   {
+    "es": "Continuidad de cuidados",
+    "en": "Continuity of nursing care",
+    "ds": "Compartir el plan y sus objetivos entre consulta, domicilio y otros niveles.",
+    "de": "Share the plan and its goals across consultation, home and other settings.",
+    "slug_es": "continuidad-de-cuidados",
+    "slug_en": "continuity-of-nursing-care",
+    "area": "enfermeria"
+   },
+   {
+    "es": "Consulta de enfermería a demanda",
+    "en": "Nurse-led same-day care",
+    "ds": "Resolver problemas de salud frecuentes desde la consulta enfermera.",
+    "de": "Resolve common health problems in nurse-led consultations.",
+    "slug_es": "consulta-de-enfermeria-a-demanda",
+    "slug_en": "nurse-led-same-day-care",
+    "area": "enfermeria"
+   },
+   {
+    "es": "Enfermería y cronicidad",
+    "en": "Nursing and chronic conditions",
+    "ds": "Acompañar el día a día de las enfermedades crónicas y su autocuidado.",
+    "de": "Support everyday life with chronic conditions and self-care.",
+    "slug_es": "enfermeria-y-cronicidad",
+    "slug_en": "nursing-and-chronic-conditions",
+    "area": "enfermeria"
+   }
+  ]
+ },
+ {
+  "id": "infancia",
+  "es": "Pediatría y salud infantojuvenil",
+  "en": "Child and adolescent health",
+  "ds": "Una atención adaptada al desarrollo, la familia y la organización del sistema.",
+  "de": "Care adapted to development, family and health system organisation.",
+  "slug_es": "pediatria-y-salud-infantojuvenil",
+  "slug_en": "child-health",
+  "img": "pediatrician child examination",
+  "topics": [
+   {
+    "es": "Seguimiento del desarrollo",
+    "en": "Developmental follow-up",
+    "ds": "Relacionar evolución, observaciones familiares y necesidades de apoyo.",
+    "de": "Connect development, family observations and support needs.",
+    "slug_es": "seguimiento-del-desarrollo",
+    "slug_en": "developmental-follow-up",
+    "area": "infancia"
+   },
+   {
+    "es": "Consulta del niño y adolescente",
+    "en": "Child and adolescent consultations",
+    "ds": "Adaptar la comunicación a la edad y favorecer la participación.",
+    "de": "Adapt communication to age and encourage participation.",
+    "slug_es": "consulta-del-nino-y-adolescente",
+    "slug_en": "child-and-adolescent-consultations",
+    "area": "infancia"
+   },
+   {
+    "es": "Prevención en la infancia",
+    "en": "Childhood prevention",
+    "ds": "Consultar programas oficiales según edad, riesgo y territorio.",
+    "de": "Consult official programmes by age, risk and location.",
+    "slug_es": "prevencion-en-la-infancia",
+    "slug_en": "childhood-prevention",
+    "area": "infancia"
+   },
+   {
+    "es": "Salud escolar",
+    "en": "School health",
+    "ds": "Coordinar apoyos con la familia y el entorno educativo cuando proceda.",
+    "de": "Coordinate support with families and schools when appropriate.",
+    "slug_es": "salud-escolar",
+    "slug_en": "school-health",
+    "area": "infancia"
+   },
+   {
+    "es": "Transición a la atención adulta",
+    "en": "Transition to adult care",
+    "ds": "Preparar autonomía, información y continuidad al cambiar de equipo.",
+    "de": "Prepare autonomy, information and continuity when changing teams.",
+    "slug_es": "transicion-a-la-atencion-adulta",
+    "slug_en": "transition-to-adult-care",
+    "area": "infancia"
+   },
+   {
+    "es": "Apoyo a la crianza",
+    "en": "Parenting support",
+    "ds": "Ofrecer escucha y recursos respetuosos con la diversidad familiar.",
+    "de": "Offer listening and resources that respect family diversity.",
+    "slug_es": "apoyo-a-la-crianza",
+    "slug_en": "parenting-support",
+    "area": "infancia"
+   },
+   {
+    "es": "Fiebre en la infancia",
+    "en": "Fever in childhood",
+    "ds": "Entender la fiebre, vigilar al niño y saber cuándo consultar.",
+    "de": "Understand fever, watch the child and know when to seek care.",
+    "slug_es": "fiebre-en-la-infancia",
+    "slug_en": "fever-in-childhood",
+    "area": "infancia"
+   },
+   {
+    "es": "Salud bucodental infantil",
+    "en": "Children's oral health",
+    "ds": "Prevenir la caries desde el primer diente.",
+    "de": "Prevent tooth decay from the first tooth.",
+    "slug_es": "salud-bucodental-infantil",
+    "slug_en": "childrens-oral-health",
+    "area": "infancia"
+   }
+  ]
+ },
+ {
+  "id": "motivos",
+  "es": "Motivos de consulta",
+  "en": "Reasons for consultation",
+  "ds": "Una puerta de entrada por problemas, no solo por órganos.",
+  "de": "An entry point through problems, not only organs.",
+  "slug_es": "motivos-de-consulta",
+  "slug_en": "reasons-for-consultation",
+  "img": "stethoscope doctor patient",
+  "topics": [
+   {
+    "es": "Cansancio y malestar",
+    "en": "Fatigue and feeling unwell",
+    "ds": "Considerar evolución, repercusión, sueño, tratamientos y contexto vital.",
+    "de": "Consider course, impact, sleep, medicines and life context.",
+    "slug_es": "cansancio-y-malestar",
+    "slug_en": "fatigue-and-feeling-unwell",
+    "area": "motivos"
+   },
+   {
+    "es": "Dolor y limitación funcional",
+    "en": "Pain and functional limitation",
+    "ds": "Comprender localización, patrón, función y objetivos de recuperación.",
+    "de": "Understand location, pattern, function and recovery goals.",
+    "slug_es": "dolor-y-limitacion-funcional",
+    "slug_en": "pain-and-functional-limitation",
+    "area": "motivos"
+   },
+   {
+    "es": "Tos y síntomas respiratorios",
+    "en": "Cough and respiratory symptoms",
+    "ds": "Integrar duración, exploración, antecedentes y factores de vulnerabilidad.",
+    "de": "Integrate duration, examination, history and vulnerability.",
+    "slug_es": "tos-y-sintomas-respiratorios",
+    "slug_en": "cough-and-respiratory-symptoms",
+    "area": "motivos"
+   },
+   {
+    "es": "Síntomas digestivos",
+    "en": "Digestive symptoms",
+    "ds": "Explorar patrón, repercusión, evolución y relación con alimentación y fármacos.",
+    "de": "Explore pattern, impact, course and relation to food and medicines.",
+    "slug_es": "sintomas-digestivos",
+    "slug_en": "digestive-symptoms",
+    "area": "motivos"
+   },
+   {
+    "es": "Mareo, cefalea y síntomas neurológicos",
+    "en": "Dizziness, headache and neurological symptoms",
+    "ds": "Describir el síntoma con precisión y orientar la valoración inicial.",
+    "de": "Describe the symptom precisely and guide the initial assessment.",
+    "slug_es": "mareo-cefalea-y-sintomas-neurologicos",
+    "slug_en": "dizziness-headache-and-neurological-symptoms",
+    "area": "motivos"
+   },
+   {
+    "es": "Problemas de piel",
+    "en": "Skin concerns",
+    "ds": "Valorar morfología, distribución, cambios y repercusión, sin diagnosticar solo por una foto.",
+    "de": "Assess morphology, distribution, changes and impact, without diagnosing from a photograph alone.",
+    "slug_es": "problemas-de-piel",
+    "slug_en": "skin-concerns",
+    "area": "motivos"
+   },
+   {
+    "es": "Molestias urinarias",
+    "en": "Urinary symptoms",
+    "ds": "Escozor, urgencia o cambios al orinar: valorar contexto y evitar antibióticos innecesarios.",
+    "de": "Burning, urgency or changes in urination: assess context and avoid unnecessary antibiotics.",
+    "slug_es": "molestias-urinarias",
+    "slug_en": "urinary-symptoms",
+    "area": "motivos"
+   },
+   {
+    "es": "Dolor de espalda",
+    "en": "Back pain",
+    "ds": "La mayoría mejora con movimiento; reconocer las señales que requieren valoración.",
+    "de": "Most improves with movement; recognise signs that need assessment.",
+    "slug_es": "dolor-de-espalda",
+    "slug_en": "back-pain",
+    "area": "motivos"
+   }
+  ]
+ },
+ {
+  "id": "prevencion",
+  "es": "Prevención y promoción",
+  "en": "Prevention and health promotion",
+  "ds": "Priorizar intervenciones con beneficio y adaptarlas al riesgo y al contexto.",
+  "de": "Prioritise beneficial interventions and adapt them to risk and context.",
+  "slug_es": "prevencion-y-promocion",
+  "slug_en": "prevention",
+  "img": "vaccination clinic",
+  "topics": [
+   {
+    "es": "Vacunación a lo largo de la vida",
+    "en": "Vaccination across the life course",
+    "ds": "Revisar antecedentes y recomendaciones oficiales según edad, riesgo y territorio.",
+    "de": "Review history and official recommendations by age, risk and location.",
+    "slug_es": "vacunacion-a-lo-largo-de-la-vida",
+    "slug_en": "vaccination-across-the-life-course",
+    "area": "prevencion"
+   },
+   {
+    "es": "Cribados con criterio",
+    "en": "Informed screening",
+    "ds": "Explicar a quién se ofrece cada programa y sus beneficios, límites y posibles daños.",
+    "de": "Explain eligibility, benefits, limitations and possible harms of each programme.",
+    "slug_es": "cribados-con-criterio",
+    "slug_en": "informed-screening",
+    "area": "prevencion"
+   },
+   {
+    "es": "Tabaco y otras adicciones",
+    "en": "Tobacco and other addictions",
+    "ds": "Acompañar el cambio sin juicio, con objetivos acordados y apoyo continuado.",
+    "de": "Support change without judgement, with agreed goals and continuing support.",
+    "slug_es": "tabaco-y-otras-adicciones",
+    "slug_en": "tobacco-and-other-addictions",
+    "area": "prevencion"
+   },
+   {
+    "es": "Actividad física y alimentación",
+    "en": "Physical activity and nutrition",
+    "ds": "Explorar barreras, recursos y posibilidades reales, evitando recomendaciones descontextualizadas.",
+    "de": "Explore barriers, resources and realistic options, avoiding decontextualised advice.",
+    "slug_es": "actividad-fisica-y-alimentacion",
+    "slug_en": "physical-activity-and-nutrition",
+    "area": "prevencion"
+   },
+   {
+    "es": "Salud sexual y reproductiva",
+    "en": "Sexual and reproductive health",
+    "ds": "Ofrecer una atención confidencial, respetuosa e inclusiva.",
+    "de": "Provide confidential, respectful and inclusive care.",
+    "slug_es": "salud-sexual-y-reproductiva",
+    "slug_en": "sexual-and-reproductive-health",
+    "area": "prevencion"
+   },
+   {
+    "es": "Prevención de la sobremedicalización",
+    "en": "Preventing overmedicalisation",
+    "ds": "Evitar pruebas, etiquetas e intervenciones que no aportan beneficio suficiente.",
+    "de": "Avoid tests, labels and interventions that do not provide sufficient benefit.",
+    "slug_es": "prevencion-de-la-sobremedicalizacion",
+    "slug_en": "preventing-overmedicalisation",
+    "area": "prevencion"
+   },
+   {
+    "es": "Consumo de alcohol",
+    "en": "Alcohol use",
+    "ds": "Preguntar, informar y acompañar cambios sin juicio.",
+    "de": "Ask, inform and support change without judgement.",
+    "slug_es": "consumo-de-alcohol",
+    "slug_en": "alcohol-use",
+    "area": "prevencion"
+   },
+   {
+    "es": "Salud bucodental en adultos",
+    "en": "Adult oral health",
+    "ds": "Boca, encías y salud general: prevención cotidiana.",
+    "de": "Mouth, gums and general health: everyday prevention.",
+    "slug_es": "salud-bucodental-en-adultos",
+    "slug_en": "adult-oral-health",
+    "area": "prevencion"
+   }
+  ]
+ },
+ {
+  "id": "cronicos",
+  "es": "Cronicidad y multimorbilidad",
+  "en": "Chronic conditions and multimorbidity",
+  "ds": "Coordinar problemas, tratamientos y prioridades personales.",
+  "de": "Coordinate conditions, treatments and personal priorities.",
+  "slug_es": "cronicidad-y-multimorbilidad",
+  "slug_en": "chronic-conditions",
+  "img": "blood pressure measurement",
+  "topics": [
+   {
+    "es": "Riesgo cardiovascular",
+    "en": "Cardiovascular risk",
+    "ds": "Integrar factores de riesgo, comorbilidad, preferencias y continuidad del cuidado.",
+    "de": "Integrate risk factors, comorbidity, preferences and continuity of care.",
+    "slug_es": "riesgo-cardiovascular",
+    "slug_en": "cardiovascular-risk",
+    "area": "cronicos"
+   },
+   {
+    "es": "Diabetes y salud metabólica",
+    "en": "Diabetes and metabolic health",
+    "ds": "Relacionar objetivos, autocuidado, complicaciones y carga del tratamiento.",
+    "de": "Connect goals, self-management, complications and treatment burden.",
+    "slug_es": "diabetes-y-salud-metabolica",
+    "slug_en": "diabetes-and-metabolic-health",
+    "area": "cronicos"
+   },
+   {
+    "es": "Enfermedad respiratoria crónica",
+    "en": "Chronic respiratory disease",
+    "ds": "Revisar síntomas, técnica inhalatoria, limitación funcional y plan de seguimiento.",
+    "de": "Review symptoms, inhaler technique, functional limitation and follow-up.",
+    "slug_es": "enfermedad-respiratoria-cronica",
+    "slug_en": "chronic-respiratory-disease",
+    "area": "cronicos"
+   },
+   {
+    "es": "Dolor persistente",
+    "en": "Persistent pain",
+    "ds": "Acordar objetivos funcionales y un abordaje biopsicosocial.",
+    "de": "Agree functional goals and a biopsychosocial approach.",
+    "slug_es": "dolor-persistente",
+    "slug_en": "persistent-pain",
+    "area": "cronicos"
+   },
+   {
+    "es": "Multimorbilidad",
+    "en": "Multimorbidity",
+    "ds": "Priorizar lo que importa a la persona frente a la suma de recomendaciones aisladas.",
+    "de": "Prioritise what matters to the person over a sum of isolated recommendations.",
+    "slug_es": "multimorbilidad",
+    "slug_en": "multimorbidity",
+    "area": "cronicos"
+   },
+   {
+    "es": "Autocuidado acompañado",
+    "en": "Supported self-management",
+    "ds": "Ofrecer información comprensible, recursos y seguimiento realista.",
+    "de": "Offer understandable information, resources and realistic follow-up.",
+    "slug_es": "autocuidado-acompanado",
+    "slug_en": "supported-self-management",
+    "area": "cronicos"
+   },
+   {
+    "es": "Hipertensión arterial",
+    "en": "High blood pressure",
+    "ds": "Medir bien, valorar el riesgo global y acordar un plan sostenible.",
+    "de": "Measure well, assess overall risk and agree a sustainable plan.",
+    "slug_es": "hipertension-arterial",
+    "slug_en": "high-blood-pressure",
+    "area": "cronicos"
+   },
+   {
+    "es": "Enfermedad renal crónica",
+    "en": "Chronic kidney disease",
+    "ds": "Detectar, proteger el riñón y ajustar medicamentos.",
+    "de": "Detect it, protect the kidney and adjust medicines.",
+    "slug_es": "enfermedad-renal-cronica",
+    "slug_en": "chronic-kidney-disease",
+    "area": "cronicos"
+   }
+  ]
+ },
+ {
+  "id": "mental",
+  "es": "Salud mental y contexto",
+  "en": "Mental health and context",
+  "ds": "Atender el sufrimiento emocional en su entorno familiar y social.",
+  "de": "Address emotional distress within family and social contexts.",
+  "slug_es": "salud-mental",
+  "slug_en": "mental-health",
+  "img": "counselling session",
+  "topics": [
+   {
+    "es": "Ansiedad y síntomas emocionales",
+    "en": "Anxiety and emotional symptoms",
+    "ds": "Comprender la experiencia, su duración y su repercusión cotidiana.",
+    "de": "Understand experience, duration and impact on daily life.",
+    "slug_es": "ansiedad-y-sintomas-emocionales",
+    "slug_en": "anxiety-and-emotional-symptoms",
+    "area": "mental"
+   },
+   {
+    "es": "Depresión y seguimiento",
+    "en": "Depression and follow-up",
+    "ds": "Valorar funcionamiento, seguridad, apoyos y continuidad asistencial.",
+    "de": "Assess functioning, safety, support and continuity of care.",
+    "slug_es": "depresion-y-seguimiento",
+    "slug_en": "depression-and-follow-up",
+    "area": "mental"
+   },
+   {
+    "es": "Insomnio",
+    "en": "Insomnia",
+    "ds": "Explorar hábitos, salud física y mental, tratamientos y expectativas.",
+    "de": "Explore habits, physical and mental health, medicines and expectations.",
+    "slug_es": "insomnio",
+    "slug_en": "insomnia",
+    "area": "mental"
+   },
+   {
+    "es": "Duelo y acontecimientos vitales",
+    "en": "Grief and life events",
+    "ds": "Acompañar sin convertir automáticamente una respuesta humana en enfermedad.",
+    "de": "Support people without automatically turning a human response into illness.",
+    "slug_es": "duelo-y-acontecimientos-vitales",
+    "slug_en": "grief-and-life-events",
+    "area": "mental"
+   },
+   {
+    "es": "Soledad y aislamiento",
+    "en": "Loneliness and isolation",
+    "ds": "Identificar redes de apoyo, preferencias y recursos comunitarios.",
+    "de": "Identify support networks, preferences and community resources.",
+    "slug_es": "soledad-y-aislamiento",
+    "slug_en": "loneliness-and-isolation",
+    "area": "mental"
+   },
+   {
+    "es": "Violencias y vulnerabilidad",
+    "en": "Violence and vulnerability",
+    "ds": "Facilitar una escucha segura y aplicar los circuitos profesionales correspondientes.",
+    "de": "Enable safe listening and use the appropriate professional pathways.",
+    "slug_es": "violencias-y-vulnerabilidad",
+    "slug_en": "violence-and-vulnerability",
+    "area": "mental"
+   },
+   {
+    "es": "Riesgo de suicidio: preguntar y acompañar",
+    "en": "Suicide risk: asking and supporting",
+    "ds": "Preguntar no aumenta el riesgo; escuchar y activar apoyos salva vidas.",
+    "de": "Asking does not increase risk; listening and activating support saves lives.",
+    "slug_es": "riesgo-de-suicidio-preguntar-y-acompanar",
+    "slug_en": "suicide-risk-asking-and-supporting",
+    "area": "mental"
+   },
+   {
+    "es": "Malestar de la vida cotidiana",
+    "en": "Everyday distress",
+    "ds": "No todo sufrimiento es un trastorno: acompañar sin medicalizar.",
+    "de": "Not all suffering is a disorder: support without medicalising.",
+    "slug_es": "malestar-de-la-vida-cotidiana",
+    "slug_en": "everyday-distress",
+    "area": "mental"
+   }
+  ]
+ },
+ {
+  "id": "vida",
+  "es": "Etapas de la vida",
+  "en": "Life stages",
+  "ds": "Un vínculo que se adapta a cambios, capacidades y necesidades.",
+  "de": "A relationship adapting to changes, capabilities and needs.",
+  "slug_es": "etapas-de-la-vida",
+  "slug_en": "life-stages",
+  "img": "elderly couple walking",
+  "topics": [
+   {
+    "es": "Infancia y familia",
+    "en": "Children and families",
+    "ds": "Colaborar con pediatría y enfermería según la organización local y acompañar a la familia.",
+    "de": "Collaborate with paediatrics and nursing according to local arrangements and support families.",
+    "slug_es": "infancia-y-familia",
+    "slug_en": "children-and-families",
+    "area": "vida"
+   },
+   {
+    "es": "Adolescencia",
+    "en": "Adolescence",
+    "ds": "Favorecer confianza, autonomía progresiva y confidencialidad según el marco aplicable.",
+    "de": "Support trust, developing autonomy and confidentiality within the applicable framework.",
+    "slug_es": "adolescencia",
+    "slug_en": "adolescence",
+    "area": "vida"
+   },
+   {
+    "es": "Salud de la mujer",
+    "en": "Women’s health",
+    "ds": "Integrar prevención, síntomas, preferencias y etapas reproductivas y no reproductivas.",
+    "de": "Integrate prevention, symptoms, preferences and reproductive and non-reproductive stages.",
+    "slug_es": "salud-de-la-mujer",
+    "slug_en": "womens-health",
+    "area": "vida"
+   },
+   {
+    "es": "Salud del hombre",
+    "en": "Men’s health",
+    "ds": "Abordar prevención, síntomas y barreras para consultar sin estereotipos.",
+    "de": "Address prevention, symptoms and barriers to seeking care without stereotypes.",
+    "slug_es": "salud-del-hombre",
+    "slug_en": "mens-health",
+    "area": "vida"
+   },
+   {
+    "es": "Envejecimiento y fragilidad",
+    "en": "Ageing and frailty",
+    "ds": "Atender capacidad funcional, entorno, objetivos y apoyos.",
+    "de": "Address function, environment, goals and support.",
+    "slug_es": "envejecimiento-y-fragilidad",
+    "slug_en": "ageing-and-frailty",
+    "area": "vida"
+   },
+   {
+    "es": "Cuidados al final de la vida",
+    "en": "End-of-life care",
+    "ds": "Acordar objetivos de confort, anticipación de necesidades y apoyo a allegados.",
+    "de": "Agree comfort goals, anticipate needs and support those close to the person.",
+    "slug_es": "cuidados-al-final-de-la-vida",
+    "slug_en": "end-of-life-care",
+    "area": "vida"
+   },
+   {
+    "es": "Embarazo y atención primaria",
+    "en": "Pregnancy and primary care",
+    "ds": "Seguimiento compartido, hábitos, medicamentos y apoyo.",
+    "de": "Shared follow-up, habits, medicines and support.",
+    "slug_es": "embarazo-y-atencion-primaria",
+    "slug_en": "pregnancy-and-primary-care",
+    "area": "vida"
+   },
+   {
+    "es": "Menopausia",
+    "en": "Menopause",
+    "ds": "Cambios, síntomas y decisiones informadas en una etapa natural.",
+    "de": "Changes, symptoms and informed decisions in a natural stage.",
+    "slug_es": "menopausia",
+    "slug_en": "menopause",
+    "area": "vida"
+   }
+  ]
+ },
+ {
+  "id": "domicilio",
+  "es": "Domicilio y cuidadores",
+  "en": "Home care and carers",
+  "ds": "Comprender la vida diaria donde sucede.",
+  "de": "Understand daily life where it happens.",
+  "slug_es": "domicilio-y-cuidadores",
+  "slug_en": "home-care",
+  "img": "home care nurse elderly",
+  "topics": [
+   {
+    "es": "Visita domiciliaria",
+    "en": "Home visits",
+    "ds": "Valorar necesidades clínicas, funcionales y ambientales de forma integrada.",
+    "de": "Assess clinical, functional and environmental needs together.",
+    "slug_es": "visita-domiciliaria",
+    "slug_en": "home-visits",
+    "area": "domicilio"
+   },
+   {
+    "es": "Dependencia y función",
+    "en": "Dependency and function",
+    "ds": "Explorar actividades cotidianas, apoyos disponibles y autonomía.",
+    "de": "Explore daily activities, available support and autonomy.",
+    "slug_es": "dependencia-y-funcion",
+    "slug_en": "dependency-and-function",
+    "area": "domicilio"
+   },
+   {
+    "es": "Personas cuidadoras",
+    "en": "Carers",
+    "ds": "Reconocer carga, capacidades y necesidades de quien cuida.",
+    "de": "Recognise the burden, capabilities and needs of carers.",
+    "slug_es": "personas-cuidadoras",
+    "slug_en": "carers",
+    "area": "domicilio"
+   },
+   {
+    "es": "Conciliación tras el alta",
+    "en": "Medication reconciliation after discharge",
+    "ds": "Revisar cambios, discrepancias y responsables del seguimiento.",
+    "de": "Review changes, discrepancies and responsibility for follow-up.",
+    "slug_es": "conciliacion-tras-el-alta",
+    "slug_en": "medication-reconciliation-after-discharge",
+    "area": "domicilio"
+   },
+   {
+    "es": "Planificación anticipada",
+    "en": "Advance care planning",
+    "ds": "Conversar sobre valores y preferencias, documentando según la normativa aplicable.",
+    "de": "Discuss values and preferences and document them according to applicable rules.",
+    "slug_es": "planificacion-anticipada",
+    "slug_en": "advance-care-planning",
+    "area": "domicilio"
+   },
+   {
+    "es": "Cuidados paliativos en comunidad",
+    "en": "Community palliative care",
+    "ds": "Coordinar control de síntomas, recursos y respuesta a necesidades cambiantes.",
+    "de": "Coordinate symptom management, resources and responses to changing needs.",
+    "slug_es": "cuidados-paliativos-en-comunidad",
+    "slug_en": "community-palliative-care",
+    "area": "domicilio"
+   },
+   {
+    "es": "Atención en residencias",
+    "en": "Care homes",
+    "ds": "Coordinar la atención sanitaria de las personas que viven en residencias.",
+    "de": "Coordinate healthcare for people living in care homes.",
+    "slug_es": "atencion-en-residencias",
+    "slug_en": "care-homes",
+    "area": "domicilio"
+   },
+   {
+    "es": "Úlceras por presión y cuidados de la piel",
+    "en": "Pressure ulcers and skin care",
+    "ds": "Prevenir lesiones en personas con movilidad reducida.",
+    "de": "Prevent skin damage in people with reduced mobility.",
+    "slug_es": "ulceras-por-presion-y-cuidados-de-la-piel",
+    "slug_en": "pressure-ulcers-and-skin-care",
+    "area": "domicilio"
+   }
+  ]
+ },
+ {
+  "id": "comunidad",
+  "es": "Comunidad y equidad",
+  "en": "Community and equity",
+  "ds": "La salud también depende del barrio, los recursos y las oportunidades.",
+  "de": "Health also depends on neighbourhoods, resources and opportunities.",
+  "slug_es": "comunidad-y-equidad",
+  "slug_en": "community",
+  "img": "community health worker",
+  "topics": [
+   {
+    "es": "Determinantes sociales",
+    "en": "Social determinants",
+    "ds": "Considerar vivienda, empleo, ingresos, educación y redes de apoyo.",
+    "de": "Consider housing, employment, income, education and support networks.",
+    "slug_es": "determinantes-sociales",
+    "slug_en": "social-determinants",
+    "area": "comunidad"
+   },
+   {
+    "es": "Diagnóstico comunitario",
+    "en": "Community assessment",
+    "ds": "Comprender necesidades y activos con participación de la comunidad.",
+    "de": "Understand needs and assets with community participation.",
+    "slug_es": "diagnostico-comunitario",
+    "slug_en": "community-assessment",
+    "area": "comunidad"
+   },
+   {
+    "es": "Activos para la salud",
+    "en": "Health assets",
+    "ds": "Identificar recursos significativos y accesibles para cada persona y comunidad.",
+    "de": "Identify meaningful and accessible resources for each person and community.",
+    "slug_es": "activos-para-la-salud",
+    "slug_en": "health-assets",
+    "area": "comunidad"
+   },
+   {
+    "es": "Participación comunitaria",
+    "en": "Community participation",
+    "ds": "Diseñar actuaciones con las personas, no únicamente para ellas.",
+    "de": "Design action with people, not only for them.",
+    "slug_es": "participacion-comunitaria",
+    "slug_en": "community-participation",
+    "area": "comunidad"
+   },
+   {
+    "es": "Acceso y barreras",
+    "en": "Access and barriers",
+    "ds": "Reconocer obstáculos económicos, lingüísticos, físicos y digitales.",
+    "de": "Recognise financial, language, physical and digital barriers.",
+    "slug_es": "acceso-y-barreras",
+    "slug_en": "access-and-barriers",
+    "area": "comunidad"
+   },
+   {
+    "es": "Salud pública desde la consulta",
+    "en": "Public health in the consultation",
+    "ds": "Conectar prevención, vigilancia y problemas colectivos con la actividad asistencial.",
+    "de": "Connect prevention, surveillance and collective concerns to clinical care.",
+    "slug_es": "salud-publica-desde-la-consulta",
+    "slug_en": "public-health-in-the-consultation",
+    "area": "comunidad"
+   },
+   {
+    "es": "Recomendación de activos para la salud",
+    "en": "Social prescribing",
+    "ds": "Conectar a las personas con recursos comunitarios que generan salud.",
+    "de": "Connect people with community resources that create health.",
+    "slug_es": "recomendacion-de-activos-para-la-salud",
+    "slug_en": "social-prescribing",
+    "area": "comunidad"
+   },
+   {
+    "es": "Vivienda, entorno y salud",
+    "en": "Housing, environment and health",
+    "ds": "Cómo la casa, el barrio y el clima influyen en la salud.",
+    "de": "How home, neighbourhood and climate shape health.",
+    "slug_es": "vivienda-entorno-y-salud",
+    "slug_en": "housing-environment-and-health",
+    "area": "comunidad"
+   }
+  ]
+ },
+ {
+  "id": "rehabilitacion",
+  "es": "Fisioterapia, función y rehabilitación",
+  "en": "Physiotherapy, function and rehabilitation",
+  "ds": "Fisioterapeutas del equipo: movimiento, capacidad funcional, autocuidado y participación.",
+  "de": "Physiotherapists in the team: movement, function, self-management and participation.",
+  "slug_es": "fisioterapia-y-rehabilitacion",
+  "slug_en": "rehabilitation",
+  "img": "physiotherapy exercise",
+  "topics": [
+   {
+    "es": "Actividad funcional",
+    "en": "Functional activity",
+    "ds": "Acordar objetivos relacionados con lo que la persona necesita hacer.",
+    "de": "Agree goals related to what the person needs to do.",
+    "slug_es": "actividad-funcional",
+    "slug_en": "functional-activity",
+    "area": "rehabilitacion"
+   },
+   {
+    "es": "Fisioterapia en atención primaria",
+    "en": "Primary care physiotherapy",
+    "ds": "Conocer su aportación y circuitos según disponibilidad local.",
+    "de": "Understand its contribution and pathways according to local availability.",
+    "slug_es": "fisioterapia-en-atencion-primaria",
+    "slug_en": "primary-care-physiotherapy",
+    "area": "rehabilitacion"
+   },
+   {
+    "es": "Prevención de caídas",
+    "en": "Falls prevention",
+    "ds": "Explorar antecedentes, función, medicación, entorno y apoyos.",
+    "de": "Explore history, function, medicines, environment and support.",
+    "slug_es": "prevencion-de-caidas",
+    "slug_en": "falls-prevention",
+    "area": "rehabilitacion"
+   },
+   {
+    "es": "Recuperación tras enfermedad",
+    "en": "Recovery after illness",
+    "ds": "Coordinar objetivos, recursos y seguimiento entre profesionales.",
+    "de": "Coordinate goals, resources and follow-up among professionals.",
+    "slug_es": "recuperacion-tras-enfermedad",
+    "slug_en": "recovery-after-illness",
+    "area": "rehabilitacion"
+   },
+   {
+    "es": "Autonomía y ayudas",
+    "en": "Autonomy and support aids",
+    "ds": "Identificar apoyos que faciliten actividades y participación.",
+    "de": "Identify support that enables activities and participation.",
+    "slug_es": "autonomia-y-ayudas",
+    "slug_en": "autonomy-and-support-aids",
+    "area": "rehabilitacion"
+   },
+   {
+    "es": "Rehabilitación comunitaria",
+    "en": "Community rehabilitation",
+    "ds": "Conectar atención sanitaria, recursos sociales y entorno.",
+    "de": "Connect health care, social resources and environment.",
+    "slug_es": "rehabilitacion-comunitaria",
+    "slug_en": "community-rehabilitation",
+    "area": "rehabilitacion"
+   },
+   {
+    "es": "Ejercicio terapéutico",
+    "en": "Therapeutic exercise",
+    "ds": "El movimiento como tratamiento, adaptado a cada persona.",
+    "de": "Movement as treatment, adapted to each person.",
+    "slug_es": "ejercicio-terapeutico",
+    "slug_en": "therapeutic-exercise",
+    "area": "rehabilitacion"
+   },
+   {
+    "es": "Grupos de espalda y movimiento",
+    "en": "Back care and movement groups",
+    "ds": "Aprender en grupo a cuidar la espalda y moverse con confianza.",
+    "de": "Learn in groups to care for the back and move with confidence.",
+    "slug_es": "grupos-de-espalda-y-movimiento",
+    "slug_en": "back-care-and-movement-groups",
+    "area": "rehabilitacion"
+   }
+  ]
+ },
+ {
+  "id": "seguridad",
+  "es": "Seguridad y coordinación",
+  "en": "Safety and coordination",
+  "ds": "Un plan compartido entre profesionales y niveles asistenciales.",
+  "de": "A shared plan across professionals and care settings.",
+  "slug_es": "seguridad-y-coordinacion",
+  "slug_en": "safety-and-coordination",
+  "img": "medication pills pharmacy",
+  "topics": [
+   {
+    "es": "Uso prudente de medicamentos",
+    "en": "Prudent prescribing",
+    "ds": "Revisar indicación, beneficio, efectos adversos, interacciones y preferencias.",
+    "de": "Review indication, benefit, adverse effects, interactions and preferences.",
+    "slug_es": "uso-prudente-de-medicamentos",
+    "slug_en": "prudent-prescribing",
+    "area": "seguridad"
+   },
+   {
+    "es": "Polifarmacia y deprescripción",
+    "en": "Polypharmacy and deprescribing",
+    "ds": "Reevaluar tratamientos de forma individualizada y supervisada.",
+    "de": "Reassess medicines individually and under professional supervision.",
+    "slug_es": "polifarmacia-y-deprescripcion",
+    "slug_en": "polypharmacy-and-deprescribing",
+    "area": "seguridad"
+   },
+   {
+    "es": "Pruebas con una pregunta",
+    "en": "Question-driven testing",
+    "ds": "Solicitar e interpretar pruebas según la probabilidad previa y la utilidad esperada.",
+    "de": "Order and interpret tests according to prior probability and expected usefulness.",
+    "slug_es": "pruebas-con-una-pregunta",
+    "slug_en": "question-driven-testing",
+    "area": "seguridad"
+   },
+   {
+    "es": "Derivación y retorno",
+    "en": "Referral and feedback",
+    "ds": "Compartir una pregunta clara, información relevante y responsabilidades.",
+    "de": "Share a clear question, relevant information and responsibilities.",
+    "slug_es": "derivacion-y-retorno",
+    "slug_en": "referral-and-feedback",
+    "area": "seguridad"
+   },
+   {
+    "es": "Trabajo con enfermería y equipo",
+    "en": "Working with nursing and the team",
+    "ds": "Coordinar planes con enfermería, trabajo social, farmacia y otros profesionales.",
+    "de": "Coordinate plans with nursing, social work, pharmacy and other professionals.",
+    "slug_es": "trabajo-con-enfermeria-y-equipo",
+    "slug_en": "working-with-nursing-and-the-team",
+    "area": "seguridad"
+   },
+   {
+    "es": "Transiciones asistenciales",
+    "en": "Transitions of care",
+    "ds": "Evitar pérdidas de información cuando cambia el lugar o el equipo de atención.",
+    "de": "Prevent information loss when the setting or care team changes.",
+    "slug_es": "transiciones-asistenciales",
+    "slug_en": "transitions-of-care",
+    "area": "seguridad"
+   },
+   {
+    "es": "Antibióticos con prudencia",
+    "en": "Antibiotic stewardship",
+    "ds": "Usar antibióticos solo cuando aportan beneficio.",
+    "de": "Use antibiotics only when they add benefit.",
+    "slug_es": "antibioticos-con-prudencia",
+    "slug_en": "antibiotic-stewardship",
+    "area": "seguridad"
+   },
+   {
+    "es": "Conciliación de la medicación",
+    "en": "Medication reconciliation",
+    "ds": "Una lista de medicación única, actualizada y compartida.",
+    "de": "A single, up-to-date, shared medication list.",
+    "slug_es": "conciliacion-de-la-medicacion",
+    "slug_en": "medication-reconciliation",
+    "area": "seguridad"
+   }
+  ]
+ },
+ {
+  "id": "tecnicas",
+  "es": "Pruebas, técnicas y procedimientos",
+  "en": "Tests, techniques and procedures",
+  "ds": "Cada técnica debe responder a una pregunta y ajustarse a las competencias del equipo.",
+  "de": "Each procedure should answer a question and match team competencies.",
+  "slug_es": "pruebas-y-tecnicas",
+  "slug_en": "tests-and-procedures",
+  "img": "electrocardiogram",
+  "topics": [
+   {
+    "es": "Electrocardiograma",
+    "en": "Electrocardiography",
+    "ds": "Integrar registro, calidad técnica y contexto clínico.",
+    "de": "Integrate recording, technical quality and clinical context.",
+    "slug_es": "electrocardiograma",
+    "slug_en": "electrocardiography",
+    "area": "tecnicas"
+   },
+   {
+    "es": "Espirometría",
+    "en": "Spirometry",
+    "ds": "Reconocer indicación, calidad de la maniobra y límites interpretativos.",
+    "de": "Recognise indication, manoeuvre quality and interpretation limits.",
+    "slug_es": "espirometria",
+    "slug_en": "spirometry",
+    "area": "tecnicas"
+   },
+   {
+    "es": "Ecografía clínica",
+    "en": "Point-of-care ultrasound",
+    "ds": "Usarla con formación, indicaciones definidas y control de calidad.",
+    "de": "Use it with training, defined indications and quality assurance.",
+    "slug_es": "ecografia-clinica",
+    "slug_en": "point-of-care-ultrasound",
+    "area": "tecnicas"
+   },
+   {
+    "es": "Monitorización domiciliaria",
+    "en": "Home monitoring",
+    "ds": "Acordar medición, registro y revisión profesional de los resultados.",
+    "de": "Agree measurement, recording and professional review of results.",
+    "slug_es": "monitorizacion-domiciliaria",
+    "slug_en": "home-monitoring",
+    "area": "tecnicas"
+   },
+   {
+    "es": "Cirugía menor",
+    "en": "Minor surgery",
+    "ds": "Definir indicación, consentimiento y seguimiento según recursos y competencias.",
+    "de": "Define indication, consent and follow-up according to resources and competencies.",
+    "slug_es": "cirugia-menor",
+    "slug_en": "minor-surgery",
+    "area": "tecnicas"
+   },
+   {
+    "es": "Muestras y pruebas rápidas",
+    "en": "Samples and point-of-care tests",
+    "ds": "Cuidar la toma, la trazabilidad y la interpretación según probabilidad previa.",
+    "de": "Ensure collection quality, traceability and interpretation according to prior probability.",
+    "slug_es": "muestras-y-pruebas-rapidas",
+    "slug_en": "samples-and-point-of-care-tests",
+    "area": "tecnicas"
+   },
+   {
+    "es": "Retinografía y cribado de retinopatía",
+    "en": "Retinal photography and retinopathy screening",
+    "ds": "Fotografiar la retina para detectar a tiempo la retinopatía diabética.",
+    "de": "Photograph the retina to detect diabetic retinopathy early.",
+    "slug_es": "retinografia-y-cribado-de-retinopatia",
+    "slug_en": "retinal-photography-and-retinopathy-screening",
+    "area": "tecnicas"
+   },
+   {
+    "es": "Índice tobillo-brazo",
+    "en": "Ankle-brachial index",
+    "ds": "Una prueba sencilla para la enfermedad arterial de las piernas.",
+    "de": "A simple test for peripheral artery disease.",
+    "slug_es": "indice-tobillo-brazo",
+    "slug_en": "ankle-brachial-index",
+    "area": "tecnicas"
+   }
+  ]
+ },
+ {
+  "id": "organizacion",
+  "es": "Organización y acceso",
+  "en": "Organisation and access",
+  "ds": "Diseñar servicios accesibles sin perder continuidad ni calidad.",
+  "de": "Design accessible services without losing continuity or quality.",
+  "slug_es": "organizacion-y-acceso",
+  "slug_en": "organisation",
+  "img": "health centre building",
+  "topics": [
+   {
+    "es": "Acceso y demanda",
+    "en": "Access and demand",
+    "ds": "Distinguir necesidades, barreras y capacidad de respuesta del equipo.",
+    "de": "Distinguish needs, barriers and team response capacity.",
+    "slug_es": "acceso-y-demanda",
+    "slug_en": "access-and-demand",
+    "area": "organizacion"
+   },
+   {
+    "es": "Agendas y continuidad",
+    "en": "Scheduling and continuity",
+    "ds": "Equilibrar respuesta a nuevas necesidades y seguimiento con el equipo habitual.",
+    "de": "Balance new needs and follow-up with the usual team.",
+    "slug_es": "agendas-y-continuidad",
+    "slug_en": "scheduling-and-continuity",
+    "area": "organizacion"
+   },
+   {
+    "es": "Administración sanitaria",
+    "en": "Primary care administration",
+    "ds": "Reconocer su papel en accesibilidad, información y orientación.",
+    "de": "Recognise its role in access, information and navigation.",
+    "slug_es": "administracion-sanitaria",
+    "slug_en": "primary-care-administration",
+    "area": "organizacion"
+   },
+   {
+    "es": "Cartera de servicios",
+    "en": "Service portfolio",
+    "ds": "Explicar qué se ofrece, con qué recursos y por qué circuito.",
+    "de": "Explain what is offered, with which resources and through which pathways.",
+    "slug_es": "cartera-de-servicios",
+    "slug_en": "service-portfolio",
+    "area": "organizacion"
+   },
+   {
+    "es": "Coordinación sociosanitaria",
+    "en": "Health and social care coordination",
+    "ds": "Conectar planes, profesionales y apoyos con responsabilidades claras.",
+    "de": "Connect plans, professionals and support with clear responsibilities.",
+    "slug_es": "coordinacion-sociosanitaria",
+    "slug_en": "health-and-social-care-coordination",
+    "area": "organizacion"
+   },
+   {
+    "es": "Gestión de casos",
+    "en": "Case management",
+    "ds": "Coordinar situaciones complejas con objetivos compartidos y seguimiento.",
+    "de": "Coordinate complex situations through shared goals and follow-up.",
+    "slug_es": "gestion-de-casos",
+    "slug_en": "case-management",
+    "area": "organizacion"
+   },
+   {
+    "es": "Atención continuada y urgencias",
+    "en": "Out-of-hours and urgent care",
+    "ds": "Cómo se organiza la atención fuera de horario y las urgencias en AP.",
+    "de": "How out-of-hours and urgent care work in primary care.",
+    "slug_es": "atencion-continuada-y-urgencias",
+    "slug_en": "out-of-hours-and-urgent-care",
+    "area": "organizacion"
+   },
+   {
+    "es": "Trabajo en equipo y liderazgo",
+    "en": "Teamwork and leadership",
+    "ds": "Roles claros, comunicación y liderazgo compartido en el centro de salud.",
+    "de": "Clear roles, communication and shared leadership in the health centre.",
+    "slug_es": "trabajo-en-equipo-y-liderazgo",
+    "slug_en": "teamwork-and-leadership",
+    "area": "organizacion"
+   }
+  ]
+ },
+ {
+  "id": "digital",
+  "es": "Salud digital y documentación",
+  "en": "Digital health and documentation",
+  "ds": "Tecnología al servicio del vínculo, la accesibilidad y la seguridad.",
+  "de": "Technology serving relationships, access and safety.",
+  "slug_es": "salud-digital",
+  "slug_en": "digital-health",
+  "img": "telemedicine",
+  "topics": [
+   {
+    "es": "Historia clínica compartida",
+    "en": "Shared health records",
+    "ds": "Registrar información útil, pertinente y comprensible para la continuidad.",
+    "de": "Record useful, relevant and understandable information for continuity.",
+    "slug_es": "historia-clinica-compartida",
+    "slug_en": "shared-health-records",
+    "area": "digital"
+   },
+   {
+    "es": "Consulta no presencial",
+    "en": "Remote consultations",
+    "ds": "Reconocer qué puede resolverse a distancia y qué requiere presencia.",
+    "de": "Recognise what can be addressed remotely and what requires in-person care.",
+    "slug_es": "consulta-no-presencial",
+    "slug_en": "remote-consultations",
+    "area": "digital"
+   },
+   {
+    "es": "Receta y plan de medicación",
+    "en": "Prescribing and medicine plans",
+    "ds": "Facilitar un plan actualizado y conciliado entre profesionales.",
+    "de": "Support an up-to-date plan reconciled among professionals.",
+    "slug_es": "receta-y-plan-de-medicacion",
+    "slug_en": "prescribing-and-medicine-plans",
+    "area": "digital"
+   },
+   {
+    "es": "Brecha digital",
+    "en": "Digital exclusion",
+    "ds": "Mantener alternativas accesibles para quienes no pueden usar un canal digital.",
+    "de": "Maintain accessible alternatives for those unable to use digital channels.",
+    "slug_es": "brecha-digital",
+    "slug_en": "digital-exclusion",
+    "area": "digital"
+   },
+   {
+    "es": "Privacidad y uso de datos",
+    "en": "Privacy and data use",
+    "ds": "Limitar el acceso y el uso de información a finalidades justificadas.",
+    "de": "Limit access and information use to justified purposes.",
+    "slug_es": "privacidad-y-uso-de-datos",
+    "slug_en": "privacy-and-data-use",
+    "area": "digital"
+   },
+   {
+    "es": "Inteligencia artificial en consulta",
+    "en": "Artificial intelligence in practice",
+    "ds": "Evaluar utilidad, sesgos, supervisión y protección de datos antes de aplicar herramientas.",
+    "de": "Evaluate usefulness, bias, oversight and data protection before using tools.",
+    "slug_es": "inteligencia-artificial-en-consulta",
+    "slug_en": "artificial-intelligence-in-practice",
+    "area": "digital"
+   },
+   {
+    "es": "Telemonitorización",
+    "en": "Telemonitoring",
+    "ds": "Datos de salud desde casa con un propósito clínico claro.",
+    "de": "Health data from home with a clear clinical purpose.",
+    "slug_es": "telemonitorizacion",
+    "slug_en": "telemonitoring",
+    "area": "digital"
+   },
+   {
+    "es": "Información de salud en internet",
+    "en": "Health information online",
+    "ds": "Buscar, valorar y comentar con el equipo lo que se encuentra en la red.",
+    "de": "Find, appraise and discuss online health information with the team.",
+    "slug_es": "informacion-de-salud-en-internet",
+    "slug_en": "health-information-online",
+    "area": "digital"
+   }
+  ]
+ },
+ {
+  "id": "equidad",
+  "es": "Diversidad, vulnerabilidad y derechos",
+  "en": "Diversity, vulnerability and rights",
+  "ds": "Adaptar la atención para que las barreras no determinen la calidad del cuidado.",
+  "de": "Adapt care so barriers do not determine its quality.",
+  "slug_es": "diversidad-y-derechos",
+  "slug_en": "equity-and-rights",
+  "img": "sign language interpreter",
+  "topics": [
+   {
+    "es": "Interculturalidad e interpretación",
+    "en": "Intercultural care and interpreting",
+    "ds": "Facilitar comprensión y comunicación profesional respetuosa.",
+    "de": "Enable understanding and respectful professional communication.",
+    "slug_es": "interculturalidad-e-interpretacion",
+    "slug_en": "intercultural-care-and-interpreting",
+    "area": "equidad"
+   },
+   {
+    "es": "Discapacidad y accesibilidad",
+    "en": "Disability and accessibility",
+    "ds": "Ajustar entornos, información y apoyos a necesidades individuales.",
+    "de": "Adapt settings, information and support to individual needs.",
+    "slug_es": "discapacidad-y-accesibilidad",
+    "slug_en": "disability-and-accessibility",
+    "area": "equidad"
+   },
+   {
+    "es": "Salud y precariedad",
+    "en": "Health and socioeconomic insecurity",
+    "ds": "Considerar cómo empleo, vivienda e ingresos condicionan el plan.",
+    "de": "Consider how employment, housing and income affect the plan.",
+    "slug_es": "salud-y-precariedad",
+    "slug_en": "health-and-socioeconomic-insecurity",
+    "area": "equidad"
+   },
+   {
+    "es": "Diversidad sexual y de género",
+    "en": "Sexual and gender diversity",
+    "ds": "Ofrecer una atención respetuosa, inclusiva y sin supuestos.",
+    "de": "Provide respectful, inclusive care without assumptions.",
+    "slug_es": "diversidad-sexual-y-de-genero",
+    "slug_en": "sexual-and-gender-diversity",
+    "area": "equidad"
+   },
+   {
+    "es": "Consentimiento y autonomía",
+    "en": "Consent and autonomy",
+    "ds": "Facilitar decisiones informadas con los apoyos y garantías adecuados.",
+    "de": "Support informed decisions with appropriate assistance and safeguards.",
+    "slug_es": "consentimiento-y-autonomia",
+    "slug_en": "consent-and-autonomy",
+    "area": "equidad"
+   },
+   {
+    "es": "Alfabetización en salud",
+    "en": "Health literacy",
+    "ds": "Usar lenguaje comprensible y comprobar la comprensión sin culpabilizar.",
+    "de": "Use understandable language and check understanding without blame.",
+    "slug_es": "alfabetizacion-en-salud",
+    "slug_en": "health-literacy",
+    "area": "equidad"
+   },
+   {
+    "es": "Personas migrantes",
+    "en": "Migrants and refugees",
+    "ds": "Acceso, derechos, idioma y necesidades de salud de las personas migrantes.",
+    "de": "Access, rights, language and health needs of migrants.",
+    "slug_es": "personas-migrantes",
+    "slug_en": "migrants-and-refugees",
+    "area": "equidad"
+   },
+   {
+    "es": "Personas sin hogar",
+    "en": "People experiencing homelessness",
+    "ds": "Atención accesible y coordinada para quien no tiene vivienda.",
+    "de": "Accessible, coordinated care for people without a home.",
+    "slug_es": "personas-sin-hogar",
+    "slug_en": "people-experiencing-homelessness",
+    "area": "equidad"
+   }
+  ]
+ },
+ {
+  "id": "calidad",
+  "es": "Calidad, evaluación y sostenibilidad",
+  "en": "Quality, evaluation and sustainability",
+  "ds": "Mejorar con información útil, participación y responsabilidad organizativa.",
+  "de": "Improve through useful information, participation and organisational responsibility.",
+  "slug_es": "calidad-y-sostenibilidad",
+  "slug_en": "quality",
+  "img": "hand hygiene hospital",
+  "topics": [
+   {
+    "es": "Indicadores con contexto",
+    "en": "Indicators in context",
+    "ds": "Definir numerador, denominador y finalidad antes de comparar resultados.",
+    "de": "Define numerator, denominator and purpose before comparing outcomes.",
+    "slug_es": "indicadores-con-contexto",
+    "slug_en": "indicators-in-context",
+    "area": "calidad"
+   },
+   {
+    "es": "Experiencia de las personas",
+    "en": "People’s experience",
+    "ds": "Incorporar escucha, accesibilidad y participación a la evaluación.",
+    "de": "Include listening, access and participation in evaluation.",
+    "slug_es": "experiencia-de-las-personas",
+    "slug_en": "peoples-experience",
+    "area": "calidad"
+   },
+   {
+    "es": "Seguridad del paciente",
+    "en": "Patient safety",
+    "ds": "Aprender de incidentes y reforzar procesos sin reducir el análisis a culpas individuales.",
+    "de": "Learn from incidents and strengthen processes without reducing analysis to individual blame.",
+    "slug_es": "seguridad-del-paciente",
+    "slug_en": "patient-safety",
+    "area": "calidad"
+   },
+   {
+    "es": "Mejora continua",
+    "en": "Continuous improvement",
+    "ds": "Definir un problema, acordar cambios y evaluar su efecto.",
+    "de": "Define a problem, agree changes and evaluate their effects.",
+    "slug_es": "mejora-continua",
+    "slug_en": "continuous-improvement",
+    "area": "calidad"
+   },
+   {
+    "es": "Sostenibilidad ambiental",
+    "en": "Environmental sustainability",
+    "ds": "Valorar uso responsable de recursos y efectos ambientales de la actividad.",
+    "de": "Consider responsible resource use and environmental effects of practice.",
+    "slug_es": "sostenibilidad-ambiental",
+    "slug_en": "environmental-sustainability",
+    "area": "calidad"
+   },
+   {
+    "es": "Participación en la gestión",
+    "en": "Participation in service planning",
+    "ds": "Escuchar a equipos y comunidad al revisar cómo se organiza el servicio.",
+    "de": "Listen to teams and communities when reviewing service organisation.",
+    "slug_es": "participacion-en-la-gestion",
+    "slug_en": "participation-in-service-planning",
+    "area": "calidad"
+   },
+   {
+    "es": "Variabilidad de la práctica",
+    "en": "Practice variation",
+    "ds": "Entender por qué varía la atención entre centros y profesionales.",
+    "de": "Understand why care varies between centres and professionals.",
+    "slug_es": "variabilidad-de-la-practica",
+    "slug_en": "practice-variation",
+    "area": "calidad"
+   },
+   {
+    "es": "Recomendaciones «no hacer»",
+    "en": "Low-value care: do-not-do recommendations",
+    "ds": "Dejar de hacer lo que no aporta valor a las personas.",
+    "de": "Stop doing what adds no value for people.",
+    "slug_es": "recomendaciones-no-hacer",
+    "slug_en": "low-value-care-do-not-do-recommendations",
+    "area": "calidad"
+   }
+  ]
+ },
+ {
+  "id": "profesion",
+  "es": "Profesión, docencia y evidencia",
+  "en": "Professional practice, teaching and evidence",
+  "ds": "Aprender de la consulta y cuidar la calidad del trabajo.",
+  "de": "Learn from consultations and sustain quality in practice.",
+  "slug_es": "profesion-y-evidencia",
+  "slug_en": "profession",
+  "img": "medical students lecture",
+  "topics": [
+   {
+    "es": "La especialidad de medicina de familia",
+    "en": "The family medicine specialty",
+    "ds": "Conocer sus competencias, alcance y relación con la atención primaria.",
+    "de": "Understand its competencies, scope and relationship with primary care.",
+    "slug_es": "la-especialidad-de-medicina-de-familia",
+    "slug_en": "the-family-medicine-specialty",
+    "area": "profesion"
+   },
+   {
+    "es": "Docencia y residencia",
+    "en": "Teaching and residency",
+    "ds": "Aprender con supervisión, reflexión y evaluación formativa.",
+    "de": "Learn through supervision, reflection and formative assessment.",
+    "slug_es": "docencia-y-residencia",
+    "slug_en": "teaching-and-residency",
+    "area": "profesion"
+   },
+   {
+    "es": "Lectura crítica",
+    "en": "Critical appraisal",
+    "ds": "Valorar validez, tamaño del efecto y aplicabilidad a la persona atendida.",
+    "de": "Assess validity, effect size and applicability to the person receiving care.",
+    "slug_es": "lectura-critica",
+    "slug_en": "critical-appraisal",
+    "area": "profesion"
+   },
+   {
+    "es": "Investigación en atención primaria",
+    "en": "Primary care research",
+    "ds": "Formular preguntas relevantes para la práctica y la población.",
+    "de": "Ask questions relevant to practice and populations.",
+    "slug_es": "investigacion-en-atencion-primaria",
+    "slug_en": "primary-care-research",
+    "area": "profesion"
+   },
+   {
+    "es": "Organización y calidad",
+    "en": "Organisation and quality",
+    "ds": "Evaluar accesibilidad, continuidad, coordinación y experiencia de las personas.",
+    "de": "Evaluate access, continuity, coordination and people’s experience.",
+    "slug_es": "organizacion-y-calidad",
+    "slug_en": "organisation-and-quality",
+    "area": "profesion"
+   },
+   {
+    "es": "Bienestar profesional",
+    "en": "Professional wellbeing",
+    "ds": "Reconocer condiciones de trabajo, apoyo del equipo y límites organizativos.",
+    "de": "Recognise working conditions, team support and organisational constraints.",
+    "slug_es": "bienestar-profesional",
+    "slug_en": "professional-wellbeing",
+    "area": "profesion"
+   },
+   {
+    "es": "Ética clínica en atención primaria",
+    "en": "Clinical ethics in primary care",
+    "ds": "Confidencialidad, autonomía y dilemas cotidianos de la consulta.",
+    "de": "Confidentiality, autonomy and everyday dilemmas in practice.",
+    "slug_es": "etica-clinica-en-atencion-primaria",
+    "slug_en": "clinical-ethics-in-primary-care",
+    "area": "profesion"
+   },
+   {
+    "es": "Historia de la medicina de familia",
+    "en": "History of family medicine",
+    "ds": "Del médico de cabecera a la especialidad y al equipo de atención primaria.",
+    "de": "From the general practitioner to the specialty and the primary care team.",
+    "slug_es": "historia-de-la-medicina-de-familia",
+    "slug_en": "history-of-family-medicine",
+    "area": "profesion"
+   }
+  ]
+ },
+ {
+  "id": "nutricion",
+  "es": "Nutrición y dietética",
+  "en": "Nutrition and dietetics",
+  "ds": "Dietistas-nutricionistas: valoración alimentaria, educación y acompañamiento adaptados a la persona y su entorno.",
+  "de": "Dietitians and nutrition professionals: dietary assessment, education and support adapted to the person and their surroundings.",
+  "slug_es": "nutricion-y-dietetica",
+  "slug_en": "nutrition",
+  "img": "vegetables fruit market",
+  "topics": [
+   {
+    "es": "Valoración alimentaria y nutricional",
+    "en": "Dietary and nutritional assessment",
+    "ds": "Explorar hábitos, necesidades, preferencias, recursos y dificultades relacionadas con la alimentación.",
+    "de": "Explore habits, needs, preferences, resources and difficulties related to eating.",
+    "slug_es": "valoracion-alimentaria-y-nutricional",
+    "slug_en": "dietary-and-nutritional-assessment",
+    "area": "nutricion"
+   },
+   {
+    "es": "Educación alimentaria",
+    "en": "Food and nutrition education",
+    "ds": "Acordar cambios comprensibles y realistas, evitando mensajes culpabilizadores y dietas milagro.",
+    "de": "Agree understandable, realistic changes while avoiding blame and miracle diets.",
+    "slug_es": "educacion-alimentaria",
+    "slug_en": "food-and-nutrition-education",
+    "area": "nutricion"
+   },
+   {
+    "es": "Alimentación y enfermedades crónicas",
+    "en": "Nutrition and chronic conditions",
+    "ds": "Coordinar el apoyo nutricional con los objetivos clínicos y de cuidados del equipo.",
+    "de": "Coordinate nutritional support with the team’s clinical and care goals.",
+    "slug_es": "alimentacion-y-enfermedades-cronicas",
+    "slug_en": "nutrition-and-chronic-conditions",
+    "area": "nutricion"
+   },
+   {
+    "es": "Alimentación a lo largo de la vida",
+    "en": "Nutrition across the life course",
+    "ds": "Adaptar la orientación a la etapa vital, las capacidades y las circunstancias individuales.",
+    "de": "Adapt guidance to life stage, capabilities and individual circumstances.",
+    "slug_es": "alimentacion-a-lo-largo-de-la-vida",
+    "slug_en": "nutrition-across-the-life-course",
+    "area": "nutricion"
+   },
+   {
+    "es": "Acceso a una alimentación saludable",
+    "en": "Access to healthy food",
+    "ds": "Considerar presupuesto, entorno, cultura y disponibilidad al construir un plan.",
+    "de": "Consider budget, environment, culture and availability when developing a plan.",
+    "slug_es": "acceso-a-una-alimentacion-saludable",
+    "slug_en": "access-to-healthy-food",
+    "area": "nutricion"
+   },
+   {
+    "es": "Nutrición comunitaria",
+    "en": "Community nutrition",
+    "ds": "Diseñar educación y actividades alimentarias con participación de la comunidad.",
+    "de": "Design food education and activities with community participation.",
+    "slug_es": "nutricion-comunitaria",
+    "slug_en": "community-nutrition",
+    "area": "nutricion"
+   },
+   {
+    "es": "Obesidad sin estigma",
+    "en": "Obesity without stigma",
+    "ds": "Un abordaje respetuoso, centrado en la salud y no en el peso.",
+    "de": "A respectful approach focused on health rather than weight.",
+    "slug_es": "obesidad-sin-estigma",
+    "slug_en": "obesity-without-stigma",
+    "area": "nutricion"
+   },
+   {
+    "es": "Malnutrición en personas mayores",
+    "en": "Malnutrition in older people",
+    "ds": "Detectar a tiempo la pérdida de peso y de músculo.",
+    "de": "Detect weight and muscle loss early.",
+    "slug_es": "malnutricion-en-personas-mayores",
+    "slug_en": "malnutrition-in-older-people",
+    "area": "nutricion"
+   }
+  ]
+ },
+ {
+  "id": "bienestar",
+  "es": "Psicología y bienestar emocional",
+  "en": "Psychology and emotional wellbeing",
+  "ds": "Psicólogos del bienestar emocional: promoción, prevención, apoyo grupal y trabajo comunitario, coordinados con atención clínica cuando procede.",
+  "de": "Psychologists supporting emotional wellbeing: promotion, prevention, group support and community work, coordinated with clinical care when appropriate.",
+  "slug_es": "psicologia-y-bienestar",
+  "slug_en": "wellbeing",
+  "img": "group therapy",
+  "topics": [
+   {
+    "es": "Promoción del bienestar emocional",
+    "en": "Promoting emotional wellbeing",
+    "ds": "Favorecer recursos personales, vínculos y participación social desde una perspectiva comunitaria.",
+    "de": "Support personal resources, relationships and social participation through a community perspective.",
+    "slug_es": "promocion-del-bienestar-emocional",
+    "slug_en": "promoting-emotional-wellbeing",
+    "area": "bienestar"
+   },
+   {
+    "es": "Grupos de apoyo y psicoeducación",
+    "en": "Support and psychoeducation groups",
+    "ds": "Preparar espacios grupales con objetivos claros, participación voluntaria y límites definidos.",
+    "de": "Create group spaces with clear goals, voluntary participation and defined boundaries.",
+    "slug_es": "grupos-de-apoyo-y-psicoeducacion",
+    "slug_en": "support-and-psychoeducation-groups",
+    "area": "bienestar"
+   },
+   {
+    "es": "Estrés y afrontamiento",
+    "en": "Stress and coping",
+    "ds": "Explorar recursos y estrategias de afrontamiento sin desatender las condiciones de vida.",
+    "de": "Explore resources and coping strategies without overlooking living conditions.",
+    "slug_es": "estres-y-afrontamiento",
+    "slug_en": "stress-and-coping",
+    "area": "bienestar"
+   },
+   {
+    "es": "Vínculos y soledad no deseada",
+    "en": "Relationships and unwanted loneliness",
+    "ds": "Conectar apoyos individuales y comunitarios respetando preferencias y autonomía.",
+    "de": "Connect individual and community support while respecting preferences and autonomy.",
+    "slug_es": "vinculos-y-soledad-no-deseada",
+    "slug_en": "relationships-and-unwanted-loneliness",
+    "area": "bienestar"
+   },
+   {
+    "es": "Bienestar emocional en la comunidad",
+    "en": "Community emotional wellbeing",
+    "ds": "Colaborar con entidades, centros educativos y otros recursos según las necesidades del territorio.",
+    "de": "Work with organisations, schools and other resources according to local needs.",
+    "slug_es": "bienestar-emocional-en-la-comunidad",
+    "slug_en": "community-emotional-wellbeing",
+    "area": "bienestar"
+   },
+   {
+    "es": "Coordinación con salud mental",
+    "en": "Coordination with mental health care",
+    "ds": "Distinguir promoción y apoyo emocional de la atención clínica especializada y usar los circuitos adecuados cuando se necesita.",
+    "de": "Distinguish promotion and emotional support from specialist clinical care and use appropriate pathways when needed.",
+    "slug_es": "coordinacion-con-salud-mental",
+    "slug_en": "coordination-with-mental-health-care",
+    "area": "bienestar"
+   },
+   {
+    "es": "Mindfulness y técnicas de relajación",
+    "en": "Mindfulness and relaxation",
+    "ds": "Herramientas sencillas para regular el estrés.",
+    "de": "Simple tools to regulate stress.",
+    "slug_es": "mindfulness-y-tecnicas-de-relajacion",
+    "slug_en": "mindfulness-and-relaxation",
+    "area": "bienestar"
+   },
+   {
+    "es": "Bienestar emocional en adolescentes",
+    "en": "Adolescent emotional wellbeing",
+    "ds": "Escuchar, acompañar y conectar a los jóvenes con apoyos.",
+    "de": "Listen to, support and connect young people with help.",
+    "slug_es": "bienestar-emocional-en-adolescentes",
+    "slug_en": "adolescent-emotional-wellbeing",
+    "area": "bienestar"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1720 @@
+[
+ {
+  "slug_es": "electrocardiograma",
+  "img_query": "electrocardiogram ECG recording",
+  "es": {
+   "titulo": "Electrocardiograma",
+   "resumen": "Qué es el electrocardiograma, cuándo es útil en atención primaria, cómo se hace bien y por qué no sirve como chequeo rutinario en personas sin síntomas.",
+   "lead": "El electrocardiograma (ECG) es una de las pruebas más antiguas y sencillas de la medicina, y también una de las más usadas en el centro de salud. Su valor depende de tres cosas: una buena pregunta clínica, un registro de calidad y una lectura que tenga en cuenta a la persona y no solo el papel.",
+   "claves": [
+    "El ECG registra la actividad eléctrica del corazón en unos minutos, sin dolor ni radiación.",
+    "Es útil ante síntomas como palpitaciones, desmayos o dolor torácico, y en el seguimiento de algunas enfermedades y tratamientos.",
+    "Un registro mal hecho (electrodos mal colocados, temblor, interferencias) puede simular enfermedades que no existen.",
+    "La USPSTF desaconseja el ECG como cribado en adultos sin síntomas y con bajo riesgo cardiovascular.",
+    "Ante dolor en el pecho intenso o que no cede, lo prioritario es llamar al 112, no pedir cita para un ECG."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El electrocardiograma es un registro gráfico de la actividad eléctrica del corazón. Se colocan diez electrodos adhesivos: cuatro en brazos y piernas y seis en el pecho, en posiciones muy concretas. Con ellos se obtienen las doce derivaciones clásicas, que son como doce puntos de vista distintos del mismo latido. La prueba dura pocos minutos, no duele y no emite radiación.",
+      "El trazado permite valorar el ritmo cardiaco (si es regular o no, como ocurre en la fibrilación auricular), la frecuencia, la conducción del impulso eléctrico, signos de sobrecarga de las cavidades o de falta de riego, y algunos efectos de fármacos o de alteraciones de sales como el potasio. Lo que no hace es ver la anatomía del corazón ni predecir con seguridad un infarto futuro: un ECG normal no garantiza que las arterias coronarias estén sanas."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El centro de salud es el primer lugar al que acude la mayoría de las personas con palpitaciones, mareos, sensación de falta de aire o molestias torácicas. Disponer de un ECG en el momento permite orientar la situación, decidir si hay que derivar con urgencia o si puede seguirse en consulta, y evitar desplazamientos innecesarios.",
+      "También tiene un papel en el seguimiento: en la hipertensión arterial, la diabetes o la enfermedad renal crónica puede ayudar a detectar repercusión en el corazón; y antes o durante algunos tratamientos (por ejemplo, fármacos que pueden alargar el intervalo QT) sirve para vigilar su seguridad. La Sociedad Europea de Cardiología recomienda además buscar oportunamente la fibrilación auricular tomando el pulso o haciendo un trazado en personas mayores que acuden por cualquier motivo, porque es una causa importante de ictus prevenible.",
+      "En el otro extremo, hacer ECG «por si acaso» a personas sanas no mejora su salud. El Grupo de Trabajo de Servicios Preventivos de EE. UU. (USPSTF) recomienda no hacer ECG de reposo ni de esfuerzo como cribado en adultos asintomáticos con bajo riesgo cardiovascular, y considera insuficiente la evidencia en riesgo intermedio o alto. Los hallazgos dudosos generan ansiedad, más pruebas y, a veces, intervenciones con riesgos propios."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Habitualmente es el equipo de enfermería quien realiza el registro y el médico o la médica de familia quien lo interpreta junto con la historia y la exploración. Muchos servicios de salud disponen de electrocardiógrafos conectados a la historia clínica electrónica, lo que permite comparar con trazados previos y, en algunos territorios, enviar el registro a cardiología para una segunda opinión (tele-electrocardiografía)."
+     ],
+     "ul": [
+      "Preparación: piel limpia y seca, retirar objetos metálicos del pecho, persona tumbada y relajada, sin hablar ni moverse durante el registro.",
+      "Colocación correcta de los electrodos precordiales: pequeñas desviaciones cambian el aspecto de las ondas y pueden simular un infarto antiguo o una alteración de la conducción.",
+      "Comprobar la calidad: línea de base estable, sin temblor muscular ni interferencias eléctricas, y calibración estándar visible.",
+      "Leer siempre con contexto: edad, síntomas, medicación y trazados previos. La lectura automática de la máquina orienta, pero puede equivocarse y debe revisarse.",
+      "Registrar la conclusión y lo acordado con la persona en la historia clínica."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Llevar a la consulta una lista actualizada de medicamentos, incluidos suplementos y productos de herbolario.",
+      "Si tiene ECG previos o informes de cardiología, aportarlos o recordar dónde se hicieron: la comparación es muy útil.",
+      "Ir con ropa cómoda que permita descubrir el pecho, tobillos y muñecas; evitar cremas corporales ese día.",
+      "Anotar cuándo aparecen las palpitaciones o el mareo, cuánto duran y qué se estaba haciendo; si es posible, tomarse el pulso durante el episodio.",
+      "Preguntar qué significa el resultado y qué se hará después: un trazado no es un diagnóstico por sí mismo."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería garantiza la técnica y detecta en el momento trazados que requieren atención inmediata, avisando sin demora al médico. Medicina de familia integra el resultado en el razonamiento clínico y decide el siguiente paso: seguimiento, otras pruebas (como un Holter de 24 horas o una analítica) o derivación. El personal administrativo facilita que el ECG se programe a tiempo y que los resultados queden accesibles. La formación periódica en lectura de ECG y las sesiones clínicas de casos ayudan a mantener la competencia del equipo."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Llame al 112 si hay dolor u opresión en el pecho que dura más de unos minutos, sobre todo si se acompaña de sudor frío, náuseas, falta de aire o se extiende a brazo, cuello o mandíbula.",
+      "Llame al 112 ante un desmayo con pérdida de conocimiento durante el esfuerzo, palpitaciones con mareo intenso o dificultad para respirar.",
+      "Pida cita en el centro de salud si nota palpitaciones repetidas, pulso irregular, cansancio desproporcionado con el esfuerzo o hinchazón de piernas que va a más.",
+      "Consulte si le han indicado un tratamiento nuevo y le dijeron que debía controlarse con ECG."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: un ECG normal descarta cualquier problema de corazón. Realidad: puede ser normal entre episodios de arritmia o en personas con enfermedad coronaria; la historia clínica sigue siendo clave.",
+      "Mito: conviene hacerse un ECG cada año como chequeo. Realidad: en personas sin síntomas y con bajo riesgo no aporta beneficio y puede generar pruebas innecesarias.",
+      "Mito: la interpretación automática de la máquina es suficiente. Realidad: es una ayuda útil, pero comete errores y siempre debe revisarla un profesional.",
+      "Mito: el ECG puede dar calambre. Realidad: solo registra; no introduce electricidad en el cuerpo."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Duele o tiene algún riesgo?",
+     "a": "No. Solo se colocan pegatinas sobre la piel para registrar la actividad eléctrica. Algunas personas notan una ligera irritación al retirar los electrodos."
+    },
+    {
+     "q": "¿Por qué no me hacen un ECG si me encuentro bien?",
+     "a": "Porque en personas sin síntomas y con bajo riesgo cardiovascular no ha demostrado prevenir infartos ni ictus, y puede dar hallazgos dudosos que llevan a más pruebas. Es más útil valorar el riesgo global (tensión, colesterol, tabaco, diabetes)."
+    },
+    {
+     "q": "¿Qué es un Holter?",
+     "a": "Es un ECG que se lleva puesto durante uno o varios días para captar alteraciones del ritmo que aparecen de forma intermitente y que un registro de pocos minutos podría no recoger."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Electrocardiography",
+   "resumen": "What an ECG is, when it helps in primary care, how to record it well and why it is not a routine check-up test for people without symptoms.",
+   "lead": "The electrocardiogram (ECG) is one of the oldest and simplest tests in medicine, and one of the most used in general practice. Its value depends on three things: a clear clinical question, a good-quality recording and an interpretation that takes the person into account, not just the paper.",
+   "claves": [
+    "An ECG records the heart's electrical activity in a few minutes, painlessly and without radiation.",
+    "It is useful for symptoms such as palpitations, fainting or chest pain, and for monitoring some conditions and treatments.",
+    "A poor recording (misplaced electrodes, tremor, interference) can mimic conditions that are not there.",
+    "The USPSTF recommends against ECG screening in adults without symptoms who are at low cardiovascular risk.",
+    "For severe or persistent chest pain, the priority is to call your local emergency number (112 in Europe), not to book an ECG."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "An electrocardiogram is a graphic recording of the heart's electrical activity. Ten adhesive electrodes are placed: four on the limbs and six on the chest, in precise positions. These produce the classic twelve leads, which are like twelve different viewpoints of the same heartbeat. The test takes a few minutes, is painless and involves no radiation.",
+      "The tracing shows heart rhythm (whether it is regular or not, as in atrial fibrillation), rate, conduction of the electrical impulse, signs of strain on the heart chambers or reduced blood supply, and some effects of medicines or of salt imbalances such as potassium. What it cannot do is show the heart's anatomy or reliably predict a future heart attack: a normal ECG does not guarantee healthy coronary arteries."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The health centre is the first place most people go with palpitations, dizziness, breathlessness or chest discomfort. Having an ECG available on the spot helps to clarify the situation, decide whether urgent referral is needed or whether follow-up in practice is safe, and avoid unnecessary journeys.",
+      "It also plays a role in follow-up: in high blood pressure, diabetes or chronic kidney disease it can help detect effects on the heart; and before or during some treatments (for example, medicines that can prolong the QT interval) it helps monitor safety. The European Society of Cardiology also recommends opportunistic case-finding for atrial fibrillation, by checking the pulse or recording a rhythm strip in older people attending for any reason, because it is an important cause of preventable stroke.",
+      "At the other extreme, doing ECGs just in case in healthy people does not improve their health. The US Preventive Services Task Force (USPSTF) recommends against screening with resting or exercise ECG in asymptomatic adults at low cardiovascular risk, and considers the evidence insufficient at intermediate or high risk. Borderline findings create anxiety, more tests and sometimes interventions with risks of their own."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "The nursing team usually records the ECG and the family doctor interprets it alongside the history and examination. Many health services have electrocardiographs linked to the electronic health record, so tracings can be compared with previous ones and, in some areas, sent to cardiology for a second opinion (tele-electrocardiography)."
+     ],
+     "ul": [
+      "Preparation: clean, dry skin, metal objects removed from the chest, person lying down and relaxed, not talking or moving during the recording.",
+      "Correct chest electrode placement: small deviations change the waveforms and can mimic an old heart attack or a conduction problem.",
+      "Quality check: stable baseline, no muscle tremor or electrical interference, standard calibration visible.",
+      "Always read in context: age, symptoms, medicines and previous tracings. The machine's automatic report is a guide, but it can be wrong and must be reviewed.",
+      "Record the conclusion and what was agreed with the person in the clinical record."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Bring an up-to-date list of medicines, including supplements and herbal products.",
+      "If you have previous ECGs or cardiology reports, bring them or remember where they were done: comparison is very helpful.",
+      "Wear comfortable clothing that allows access to the chest, ankles and wrists; avoid body creams that day.",
+      "Note when palpitations or dizziness occur, how long they last and what you were doing; if possible, check your pulse during an episode.",
+      "Ask what the result means and what happens next: a tracing is not a diagnosis on its own."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Nurses ensure good technique and spot tracings that need immediate attention, alerting the doctor without delay. Family doctors integrate the result into clinical reasoning and decide the next step: follow-up, further tests (such as 24-hour Holter monitoring or blood tests) or referral. Reception and administrative staff help ensure the ECG is scheduled on time and results are accessible. Regular ECG training and case-based clinical sessions help the team maintain competence."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Call your local emergency number (112 in Europe) for chest pain or tightness lasting more than a few minutes, especially with cold sweat, nausea, breathlessness or spreading to the arm, neck or jaw.",
+      "Call your local emergency number for fainting with loss of consciousness during exertion, or palpitations with severe dizziness or difficulty breathing.",
+      "Book an appointment if you have recurrent palpitations, an irregular pulse, tiredness out of proportion to effort or worsening ankle swelling.",
+      "Get in touch if you have started a new medicine and were told it needs ECG monitoring."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a normal ECG rules out any heart problem. Fact: it can be normal between episodes of arrhythmia or in people with coronary disease; the clinical history remains key.",
+      "Myth: everyone should have a yearly ECG check-up. Fact: in people without symptoms and at low risk it brings no benefit and can lead to unnecessary tests.",
+      "Myth: the machine's automatic interpretation is enough. Fact: it is a useful aid but makes mistakes and must always be reviewed by a professional.",
+      "Myth: an ECG can give you an electric shock. Fact: it only records; it does not put electricity into the body."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does it hurt or carry any risk?",
+     "a": "No. Stickers are simply placed on the skin to record electrical activity. Some people notice mild irritation when the electrodes are removed."
+    },
+    {
+     "q": "Why won't they do an ECG if I feel well?",
+     "a": "Because in people without symptoms and at low cardiovascular risk it has not been shown to prevent heart attacks or strokes, and it can produce borderline findings that lead to more tests. Assessing overall risk (blood pressure, cholesterol, smoking, diabetes) is more useful."
+    },
+    {
+     "q": "What is a Holter monitor?",
+     "a": "It is an ECG worn for one or more days to capture rhythm problems that come and go and might be missed by a recording lasting only a few minutes."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Final Recommendation Statement: Screening for Cardiovascular Disease Risk With Electrocardiography",
+    "org": "U.S. Preventive Services Task Force",
+    "year": 2018,
+    "url": "https://www.uspreventiveservicestaskforce.org/uspstf/announcements/final-recommendation-statement-screening-cardiovascular-disease-risk-electrocardiography"
+   },
+   {
+    "t": "Screening for Cardiovascular Disease Risk with Electrocardiography: Recommendation Statement",
+    "org": "American Academy of Family Physicians (American Family Physician)",
+    "year": 2018,
+    "url": "https://www.aafp.org/pubs/afp/issues/2018/0915/od1.html"
+   },
+   {
+    "t": "Cartera de servicios comunes del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2022,
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   }
+  ],
+  "relacionadas": [
+   "riesgo-cardiovascular",
+   "hipertension-arterial",
+   "pruebas-con-una-pregunta",
+   "prevencion-de-la-sobremedicalizacion",
+   "monitorizacion-domiciliaria"
+  ]
+ },
+ {
+  "slug_es": "espirometria",
+  "img_query": "spirometry test",
+  "es": {
+   "titulo": "Espirometría",
+   "resumen": "La espirometría mide cuánto aire mueven los pulmones y a qué velocidad. Claves para indicarla, hacerla bien e interpretarla con prudencia en AP.",
+   "lead": "La espirometría es la prueba básica para estudiar la función pulmonar y la única que permite confirmar una EPOC. Parece sencilla (soplar fuerte en un tubo), pero exige una maniobra bien hecha, equipos calibrados y una interpretación que conozca sus límites.",
+   "claves": [
+    "Mide el volumen de aire que se expulsa tras una inspiración máxima (FVC) y el que sale en el primer segundo (FEV1).",
+    "Es imprescindible para diagnosticar la EPOC y muy útil en el asma y ante tos o falta de aire persistentes.",
+    "La calidad de la maniobra se rige por la normativa técnica ATS/ERS de 2019; una prueba mal hecha puede engañar.",
+    "La interpretación actual (ERS/ATS 2022) usa ecuaciones de referencia y límites inferiores de la normalidad, siempre con criterio clínico.",
+    "Según GOLD 2025, una espirometría sin broncodilatador normal suele permitir descartar una EPOC."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La espirometría registra el aire que una persona es capaz de expulsar de forma rápida y completa después de llenar al máximo los pulmones. Los dos valores principales son la capacidad vital forzada (FVC), que es el volumen total expulsado, y el volumen espiratorio forzado en el primer segundo (FEV1). La relación entre ambos (FEV1/FVC) indica si hay obstrucción al paso del aire, como ocurre en la EPOC o en el asma.",
+      "A menudo se repite la prueba unos minutos después de inhalar un broncodilatador (un medicamento que abre los bronquios). Esta prueba broncodilatadora ayuda a distinguir situaciones y es necesaria para confirmar la EPOC. Los resultados se comparan con lo esperado para una persona de la misma edad, sexo y talla."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La EPOC y el asma son problemas frecuentes que se diagnostican y siguen sobre todo en el centro de salud. Sin embargo, la espirometría sigue infrautilizada: una revisión sobre el informe GOLD 2025 recuerda que en varios países entre el 40 y el 50 % de las personas con diagnóstico de EPOC nunca se habían hecho una. Esto conduce tanto a infradiagnóstico como a etiquetas erróneas y tratamientos inhalados innecesarios.",
+      "La Estrategia GOLD 2025 establece que el diagnóstico de EPOC requiere demostrar obstrucción con un cociente FEV1/FVC posbroncodilatador inferior a 0,7 en una persona con síntomas y exposición de riesgo (tabaco, humos, polvos). Su comité científico propone usar la espirometría prebroncodilatadora para descartar: si es normal, la EPOC suele quedar excluida; si el cociente está entre 0,7 y 0,8, conviene repetirla, y si es menor, confirmar tras broncodilatador."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "En muchos centros la realiza enfermería con formación específica. La normativa técnica de la American Thoracic Society y la European Respiratory Society (actualización de 2019) define cómo calibrar el espirómetro, cómo explicar y animar la maniobra, cuántos intentos hacer y cuándo un intento es aceptable y repetible. La norma de interpretación ERS/ATS de 2022 recomienda comparar con ecuaciones de referencia y límites inferiores de la normalidad en lugar de cifras fijas, y recuerda que cada resultado tiene una variabilidad biológica que hay que considerar."
+     ],
+     "ul": [
+      "Indicaciones habituales: tos o falta de aire persistentes, sospecha de EPOC en personas fumadoras o exfumadoras con síntomas, estudio y seguimiento del asma, valoración de la evolución y de la respuesta al tratamiento.",
+      "Antes de la prueba: revisar posibles contraindicaciones temporales (por ejemplo, cirugía reciente de ojo, tórax o abdomen, o un evento cardiaco reciente) y la medicación inhalada.",
+      "Durante: postura sentada, pinza nasal, inspiración máxima y espiración enérgica y prolongada con estímulo verbal del profesional.",
+      "Calidad: varios intentos hasta lograr al menos tres aceptables y con valores próximos entre sí; registrar observaciones (tos, esfuerzo insuficiente).",
+      "Interpretación: obstrucción, patrón sugestivo de restricción (que suele requerir otras pruebas) o normalidad, siempre unida a la clínica."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar si debe suspender algún inhalador antes de la prueba y durante cuánto tiempo; no hacerlo por su cuenta.",
+      "No fumar en las horas previas, evitar comidas copiosas y ejercicio intenso justo antes, y llevar ropa que no apriete.",
+      "Durante la maniobra, seguir las indicaciones: es normal que se pida repetir varias veces.",
+      "Si fuma, aprovechar el resultado para hablar de dejarlo: es la medida que más protege la función pulmonar.",
+      "Guardar los informes para poder comparar la evolución con el tiempo."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería realiza la técnica, comprueba la calidad y aprovecha la visita para revisar la técnica inhalatoria y el consumo de tabaco. Medicina de familia integra el resultado con los síntomas, la exposición y la exploración, y decide el diagnóstico y el plan. Fisioterapia puede intervenir en programas de rehabilitación respiratoria. La calibración diaria del equipo, la formación acreditada y la revisión de una muestra de pruebas forman parte del control de calidad que recomiendan las normativas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Llame al 112 si tiene dificultad intensa para respirar, labios o dedos azulados, no puede terminar una frase o nota somnolencia o confusión.",
+      "Consulte pronto si una persona con EPOC o asma empeora claramente, necesita su inhalador de rescate mucho más de lo habitual o tiene fiebre con más falta de aire.",
+      "Pida cita si tiene tos que dura más de varias semanas, falta de aire al esfuerzo que va a más o pitos en el pecho, sobre todo si fuma o ha fumado.",
+      "Avise si tras la espirometría nota mareo persistente o dolor en el pecho."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si tengo falta de aire y fumo, ya sé que es EPOC. Realidad: sin espirometría no se puede confirmar, y otras causas (corazón, anemia, asma) requieren un abordaje distinto.",
+      "Mito: la espirometría solo se hace una vez. Realidad: repetirla permite ver la evolución y ajustar el tratamiento.",
+      "Mito: soplar flojo da igual. Realidad: una maniobra con poco esfuerzo puede simular enfermedad; por eso el profesional anima y repite.",
+      "Mito: un valor por debajo de una cifra fija siempre es patológico. Realidad: la interpretación actual compara con lo esperado para cada persona y tiene en cuenta la variabilidad."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿La espirometría es molesta?",
+     "a": "No duele, pero requiere esfuerzo. Puede producir un poco de tos o un ligero mareo pasajero por la respiración forzada."
+    },
+    {
+     "q": "¿Por qué me dan un inhalador durante la prueba?",
+     "a": "Es la prueba broncodilatadora: compara el resultado antes y después de abrir los bronquios. Ayuda a orientar el diagnóstico y es necesaria para confirmar una EPOC."
+    },
+    {
+     "q": "¿Puede hacerse a niños?",
+     "a": "Sí, a partir de la edad en que pueden colaborar con la maniobra, habitualmente en edad escolar. Se interpreta con valores de referencia adaptados."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Spirometry",
+   "resumen": "Spirometry measures how much air the lungs move and how fast. Key points to request it, perform it well and interpret it carefully in primary care.",
+   "lead": "Spirometry is the basic lung function test and the only one that can confirm COPD. It looks simple (blowing hard into a tube), but it requires a well-performed manoeuvre, calibrated equipment and interpretation that recognises its limits.",
+   "claves": [
+    "It measures the volume of air breathed out after a maximal breath in (FVC) and the volume expelled in the first second (FEV1).",
+    "It is essential for diagnosing COPD and very useful in asthma and in persistent cough or breathlessness.",
+    "Manoeuvre quality is governed by the 2019 ATS/ERS technical standard; a poorly performed test can mislead.",
+    "Current interpretation (ERS/ATS 2022) uses reference equations and lower limits of normal, always with clinical judgement.",
+    "According to GOLD 2025, a normal pre-bronchodilator test usually allows COPD to be ruled out."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Spirometry records how much air a person can blow out quickly and completely after filling the lungs to the maximum. The two main values are forced vital capacity (FVC), the total volume blown out, and forced expiratory volume in the first second (FEV1). The ratio between them (FEV1/FVC) shows whether airflow is obstructed, as in COPD or asthma.",
+      "The test is often repeated a few minutes after inhaling a bronchodilator (a medicine that opens the airways). This reversibility test helps distinguish between conditions and is needed to confirm COPD. Results are compared with what is expected for a person of the same age, sex and height."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "COPD and asthma are common conditions diagnosed and followed up mainly in general practice. Yet spirometry is still underused: a review of the GOLD 2025 report notes that in several countries 40 to 50% of people diagnosed with COPD had never had spirometry. This leads both to underdiagnosis and to wrong labels and unnecessary inhaled treatment.",
+      "The GOLD 2025 strategy states that diagnosing COPD requires demonstrating obstruction with a post-bronchodilator FEV1/FVC ratio below 0.7 in a person with symptoms and risk exposure (tobacco, fumes, dusts). Its science committee proposes using pre-bronchodilator spirometry to rule out: if it is normal, COPD can usually be excluded; if the ratio is between 0.7 and 0.8, repeat it; if lower, confirm after bronchodilator."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "In many practices it is performed by specifically trained nurses. The American Thoracic Society and European Respiratory Society technical standard (2019 update) defines how to calibrate the spirometer, how to explain and coach the manoeuvre, how many attempts to make and when an attempt is acceptable and repeatable. The 2022 ERS/ATS interpretation standard recommends comparing results with reference equations and lower limits of normal rather than fixed cut-offs, and reminds us that every result has biological variability that must be taken into account."
+     ],
+     "ul": [
+      "Common indications: persistent cough or breathlessness, suspected COPD in current or former smokers with symptoms, diagnosis and follow-up of asthma, monitoring progress and response to treatment.",
+      "Before the test: check for temporary contraindications (for example, recent eye, chest or abdominal surgery, or a recent cardiac event) and review inhaled medicines.",
+      "During: seated position, nose clip, maximal breath in and forceful, sustained breath out with verbal encouragement from the clinician.",
+      "Quality: several attempts until at least three are acceptable and closely matched; record observations (coughing, submaximal effort).",
+      "Interpretation: obstruction, a pattern suggesting restriction (which usually needs further tests) or normal, always combined with the clinical picture."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask whether to stop any inhaler before the test and for how long; do not do so on your own.",
+      "Avoid smoking in the hours beforehand, heavy meals and intense exercise just before, and wear loose clothing.",
+      "During the manoeuvre, follow instructions: being asked to repeat several times is normal.",
+      "If you smoke, use the result to talk about stopping: it is the single most protective measure for lung function.",
+      "Keep your reports so progress can be compared over time."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Nurses carry out the test, check quality and use the visit to review inhaler technique and smoking. Family doctors combine the result with symptoms, exposure and examination, and decide on diagnosis and plan. Physiotherapists may contribute through pulmonary rehabilitation programmes. Daily equipment calibration, accredited training and review of a sample of tests are part of the quality assurance recommended by the standards."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Call your local emergency number (112 in Europe) for severe breathing difficulty, blue lips or fingers, inability to finish a sentence, or drowsiness or confusion.",
+      "Seek prompt care if someone with COPD or asthma clearly worsens, needs their reliever inhaler much more than usual or has a fever with increasing breathlessness.",
+      "Book an appointment for a cough lasting several weeks, increasing breathlessness on exertion or wheezing, especially if you smoke or have smoked.",
+      "Let the team know if you have persistent dizziness or chest pain after spirometry."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if I am breathless and I smoke, it must be COPD. Fact: it cannot be confirmed without spirometry, and other causes (heart, anaemia, asthma) need a different approach.",
+      "Myth: spirometry is a one-off test. Fact: repeating it shows how things change and helps adjust treatment.",
+      "Myth: it does not matter how hard you blow. Fact: a low-effort manoeuvre can mimic disease; that is why the clinician coaches and repeats.",
+      "Myth: any value below a fixed number is abnormal. Fact: current interpretation compares with what is expected for each person and allows for variability."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is spirometry uncomfortable?",
+     "a": "It does not hurt, but it takes effort. It may cause some coughing or brief light-headedness from the forced breathing."
+    },
+    {
+     "q": "Why am I given an inhaler during the test?",
+     "a": "This is the bronchodilator test: it compares results before and after opening the airways. It helps guide diagnosis and is needed to confirm COPD."
+    },
+    {
+     "q": "Can children have spirometry?",
+     "a": "Yes, from the age at which they can cooperate with the manoeuvre, usually school age. It is interpreted with appropriate reference values."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Standardization of Spirometry 2019 Update. An Official American Thoracic Society and European Respiratory Society Technical Statement",
+    "org": "American Thoracic Society / European Respiratory Society",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31613151/"
+   },
+   {
+    "t": "ERS/ATS technical standard on interpretive strategies for routine lung function tests",
+    "org": "European Respiratory Society / American Thoracic Society",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34949706/"
+   },
+   {
+    "t": "GOLD Science Committee recommendations for the use of pre- and post-bronchodilator spirometry for the diagnosis of COPD",
+    "org": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39638416/"
+   },
+   {
+    "t": "One blow is enough to exclude COPD",
+    "org": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+    "year": 2024,
+    "url": "https://goldcopd.org/wp-content/uploads/2024/11/One-blow-is-enough-to-exclude-COPD.pdf"
+   },
+   {
+    "t": "What's new in the 2025 GOLD report",
+    "org": "PubMed Central (revisión)",
+    "year": 2025,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12097743/"
+   }
+  ],
+  "relacionadas": [
+   "enfermedad-respiratoria-cronica",
+   "tos-y-sintomas-respiratorios",
+   "tabaco-y-otras-adicciones",
+   "pruebas-con-una-pregunta",
+   "electrocardiograma"
+  ]
+ },
+ {
+  "slug_es": "ecografia-clinica",
+  "img_query": "point-of-care ultrasound",
+  "es": {
+   "titulo": "Ecografía clínica",
+   "resumen": "La ecografía clínica en el centro de salud responde preguntas concretas en la consulta. Requiere formación, indicaciones claras y control de calidad.",
+   "lead": "La ecografía clínica, también llamada ecografía a pie de cama o POCUS (point-of-care ultrasound), es la que realiza el propio profesional que atiende a la persona para responder una pregunta concreta en el momento. En atención primaria puede acortar circuitos y evitar desplazamientos, siempre que se use con formación, indicaciones claras y sin sustituir a la ecografía reglada cuando esta es necesaria.",
+   "claves": [
+    "Es una extensión de la exploración física: responde preguntas sencillas y concretas, no hace un estudio completo de un órgano.",
+    "No emite radiación y puede repetirse sin riesgo.",
+    "Su fiabilidad depende mucho de la formación y la experiencia de quien la realiza.",
+    "La EFSUMB ha publicado un currículo básico para atención primaria basado en un nivel 1 de competencia.",
+    "Un hallazgo dudoso o fuera de las indicaciones pactadas debe completarse con una ecografía reglada o derivación."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La ecografía utiliza ultrasonidos que rebotan en los tejidos y forman una imagen en tiempo real. En la ecografía clínica, el mismo médico, médica o profesional que está atendiendo a la persona coloca la sonda y busca una respuesta binaria o muy acotada: ¿hay líquido en el abdomen?, ¿la vejiga está retenida?, ¿hay una trombosis venosa profunda en la pierna?, ¿la vesícula tiene piedras?",
+      "Se diferencia de la ecografía reglada, que hace radiología u otras especialidades, en su objetivo: no pretende describir con detalle todo un órgano, sino integrar un dato de imagen en el razonamiento clínico de esa consulta. Los equipos portátiles, cada vez más asequibles, han facilitado su llegada a los centros de salud."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Muchas decisiones del centro de salud dependen de una pregunta sencilla que hoy requiere una derivación y semanas de espera. Responderla en la consulta puede acelerar el tratamiento, tranquilizar con fundamento o derivar con más precisión. La semFYC impulsa desde hace años formación específica en ecografía para medicina de familia, y varios servicios de salud han dotado de ecógrafos a sus centros.",
+      "Sin embargo, la evidencia en atención primaria es todavía más limitada que en urgencias. Una revisión sistemática de 2019 sobre su uso por médicos generalistas en poblaciones no seleccionadas encontró un uso variable, en general bajo, y pocos estudios de calidad sobre su impacto en resultados de salud. Por eso las sociedades científicas insisten en usarla con indicaciones definidas, registro de hallazgos y control de calidad."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La Federación Europea de Sociedades de Ultrasonidos en Medicina y Biología (EFSUMB) ha publicado recomendaciones de formación y un currículo básico para profesionales de primera línea en atención primaria, elaborado por consenso Delphi y centrado en exploraciones básicas de nivel 1 de competencia, con adaptaciones nacionales. En urgencias, EFSUMB y sociedades de medicina de urgencias han defendido un modelo de gestión responsable (stewardship) que combine formación basada en competencias y garantía de calidad."
+     ],
+     "ul": [
+      "Ejemplos de uso frecuente: retención urinaria, sospecha de trombosis venosa profunda con protocolo simplificado, líquido libre abdominal, valoración básica de vesícula y riñón (dilatación), partes blandas (abscesos, cuerpos extraños), algunas lesiones musculoesqueléticas y apoyo a técnicas como infiltraciones.",
+      "Cada centro debería tener definido qué preguntas se responden con ecografía clínica y cuáles requieren ecografía reglada.",
+      "Registrar en la historia la pregunta, los hallazgos y, si es posible, imágenes guardadas.",
+      "Limpieza y desinfección de sondas entre personas, y mantenimiento del equipo.",
+      "Revisión periódica de casos con profesionales expertos para mantener la competencia."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar qué se busca con la ecografía y qué cambiará según el resultado.",
+      "Entender que una ecografía clínica normal responde a una pregunta concreta, no equivale a un chequeo completo.",
+      "Si le indican ecografía de abdomen o pelvis, preguntar si debe ir en ayunas o con la vejiga llena.",
+      "Aportar ecografías previas o informes para comparar.",
+      "Si los síntomas cambian o empeoran, volver a consultar aunque la ecografía fuera normal."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia y pediatría son quienes más la utilizan, pero también hay experiencias de enfermería en ecografía para accesos venosos o valoración vesical, y de fisioterapia en el ámbito musculoesquelético. Lo importante es que cada profesional actúe dentro de su formación acreditada y de los protocolos del servicio de salud. La coordinación con radiología permite acordar circuitos de derivación y segundas lecturas, y evita duplicar pruebas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Llame al 112 ante dolor abdominal muy intenso y repentino, desmayo, vómitos con sangre o dificultad para respirar.",
+      "Acuda con urgencia si nota una pierna hinchada, caliente y dolorosa y además tiene falta de aire o dolor torácico.",
+      "Consulte en el día si no puede orinar y tiene dolor en la parte baja del vientre.",
+      "Pida cita si tiene un bulto que crece, dolor persistente o síntomas que no mejoran como se esperaba."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si me hacen una ecografía en el centro de salud ya no necesito más pruebas. Realidad: responde una pregunta concreta; a veces hará falta una ecografía reglada u otra prueba.",
+      "Mito: la ecografía lo ve todo. Realidad: el aire y el hueso limitan la imagen, y la calidad depende del equipo y de quien la hace.",
+      "Mito: los ultrasonidos son peligrosos si se repiten. Realidad: no usan radiación ionizante y se consideran seguros con un uso adecuado.",
+      "Mito: cualquier profesional con un ecógrafo puede hacerla. Realidad: requiere formación, práctica supervisada y control de calidad."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿En qué se diferencia de la ecografía del hospital?",
+     "a": "La ecografía clínica la hace el profesional que le atiende para responder una pregunta concreta en ese momento. La ecografía reglada es un estudio completo realizado e informado por especialistas en imagen."
+    },
+    {
+     "q": "¿Tengo que prepararme?",
+     "a": "Depende de lo que se explore. Para la vesícula puede pedirse ayuno; para la pelvis, la vejiga llena. Para muchas preguntas sencillas no hace falta preparación."
+    },
+    {
+     "q": "¿Por qué no todos los centros la tienen?",
+     "a": "Porque requiere inversión en equipos y, sobre todo, tiempo de formación y organización. Su implantación varía entre comunidades autónomas y centros."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Point-of-care ultrasound",
+   "resumen": "Point-of-care ultrasound in general practice answers focused questions at the bedside. It needs training, defined indications and quality assurance.",
+   "lead": "Point-of-care ultrasound (POCUS) is ultrasound performed by the clinician caring for the person to answer a specific question there and then. In primary care it can shorten pathways and save journeys, provided it is used with training and clear indications and does not replace formal ultrasound when that is needed.",
+   "claves": [
+    "It extends the physical examination: it answers simple, focused questions rather than providing a complete study of an organ.",
+    "It involves no radiation and can be repeated safely.",
+    "Its reliability depends heavily on the training and experience of the operator.",
+    "EFSUMB has published a core curriculum for primary care based on competence level 1.",
+    "An uncertain finding, or one outside agreed indications, should be followed by formal ultrasound or referral."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Ultrasound uses sound waves that bounce off tissues to create a real-time image. In point-of-care ultrasound, the same doctor or clinician who is seeing the person places the probe and looks for a yes-or-no or narrowly defined answer: is there fluid in the abdomen? Is the bladder retaining urine? Is there a deep vein thrombosis in the leg? Are there gallstones?",
+      "It differs from formal ultrasound performed by radiology or other specialties in its purpose: it does not aim to describe an entire organ in detail, but to bring an imaging finding into the clinical reasoning of that consultation. Portable, increasingly affordable devices have helped bring it into health centres."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Many decisions in general practice depend on a simple question that currently requires a referral and weeks of waiting. Answering it in the consultation can speed up treatment, provide well-founded reassurance or make referral more precise. In Spain, the Spanish Society of Family and Community Medicine (semFYC) has promoted ultrasound training for family doctors for years, and several health services have equipped their centres.",
+      "However, the evidence in primary care is still more limited than in emergency medicine. A 2019 systematic review of use by generalists in unselected populations found variable, generally low, use and few high-quality studies on its impact on health outcomes. That is why professional bodies stress using it with defined indications, documentation and quality assurance."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "The European Federation of Societies for Ultrasound in Medicine and Biology (EFSUMB) has published training recommendations and a core curriculum for frontline primary care clinicians, developed by Delphi consensus and focused on basic examinations at competence level 1, with national adaptation. In emergency care, EFSUMB and emergency medicine societies have argued for a stewardship model combining competence-based training and quality assurance."
+     ],
+     "ul": [
+      "Common uses: urinary retention, suspected deep vein thrombosis with a simplified protocol, free abdominal fluid, basic gallbladder and kidney assessment (dilatation), soft tissues (abscesses, foreign bodies), some musculoskeletal injuries and guiding procedures such as injections.",
+      "Each practice should define which questions are answered with POCUS and which need formal ultrasound.",
+      "Document the question, findings and, where possible, stored images in the record.",
+      "Clean and disinfect probes between patients and maintain the equipment.",
+      "Regularly review cases with expert colleagues to maintain competence."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask what the scan is looking for and what will change depending on the result.",
+      "Understand that a normal point-of-care scan answers one specific question; it is not a complete check-up.",
+      "If you need an abdominal or pelvic scan, ask whether to fast or come with a full bladder.",
+      "Bring previous scans or reports for comparison.",
+      "If symptoms change or worsen, seek care again even if the scan was normal."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors and paediatricians are the main users, but nurses also use ultrasound for venous access or bladder assessment, and physiotherapists in musculoskeletal care. What matters is that each professional works within their accredited training and the health service's protocols. Coordination with radiology allows agreed referral pathways and second readings, and avoids duplicate tests."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Call your local emergency number (112 in Europe) for very severe, sudden abdominal pain, fainting, vomiting blood or difficulty breathing.",
+      "Seek urgent care if a leg is swollen, warm and painful and you also have breathlessness or chest pain.",
+      "Seek same-day care if you cannot pass urine and have lower abdominal pain.",
+      "Book an appointment for a growing lump, persistent pain or symptoms that are not improving as expected."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if I have a scan at the health centre I won't need any more tests. Fact: it answers one specific question; formal ultrasound or another test is sometimes needed.",
+      "Myth: ultrasound sees everything. Fact: air and bone limit the image, and quality depends on the device and the operator.",
+      "Myth: repeated ultrasound is dangerous. Fact: it uses no ionising radiation and is considered safe when used appropriately.",
+      "Myth: any clinician with a scanner can do it. Fact: it requires training, supervised practice and quality assurance."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How is it different from a hospital scan?",
+     "a": "Point-of-care ultrasound is performed by the clinician caring for you to answer a specific question at that moment. Formal ultrasound is a complete study performed and reported by imaging specialists."
+    },
+    {
+     "q": "Do I need to prepare?",
+     "a": "It depends on what is being examined. Fasting may be needed for the gallbladder and a full bladder for the pelvis. Many simple questions need no preparation."
+    },
+    {
+     "q": "Why don't all health centres offer it?",
+     "a": "It requires investment in equipment and, above all, time for training and organisation. Availability varies between regions and practices."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Point-of-care ultrasound in primary care: a systematic review of generalist performed point-of-care ultrasound in unselected populations",
+    "org": "The Ultrasound Journal (Sorensen B, Hunskaar S)",
+    "year": 2019,
+    "url": "https://theultrasoundjournal.springeropen.com/articles/10.1186/s13089-019-0145-4"
+   },
+   {
+    "t": "Point-of-care ultrasound in primary care: EFSUMB core curriculum",
+    "org": "European Federation of Societies for Ultrasound in Medicine and Biology (EFSUMB), Ultraschall in der Medizin",
+    "year": 2026,
+    "url": "https://thieme-connect.de/products/ejournals/abstract/10.1055/a-2771-2848"
+   },
+   {
+    "t": "Emergency point-of-care ultrasound stewardship: a joint position paper",
+    "org": "EuSEM / EFSUMB, Ultraschall in der Medizin",
+    "year": 2023,
+    "url": "https://thieme-connect.de/products/ejournals/abstract/10.1055/a-2041-3302"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   }
+  ],
+  "relacionadas": [
+   "exploracion-orientada",
+   "pruebas-con-una-pregunta",
+   "derivacion-y-retorno",
+   "cirugia-menor",
+   "muestras-y-pruebas-rapidas"
+  ]
+ },
+ {
+  "slug_es": "monitorizacion-domiciliaria",
+  "img_query": "home blood pressure monitor",
+  "es": {
+   "titulo": "Monitorización domiciliaria",
+   "resumen": "Medir en casa la tensión arterial u otros parámetros ayuda a decidir mejor si se hace con aparatos validados, método acordado y revisión profesional.",
+   "lead": "Tomarse la tensión en casa, registrar la glucosa o anotar el peso a diario son ejemplos de monitorización domiciliaria. Bien hecha, aporta información más fiel que una medida aislada en consulta y favorece el autocuidado; mal planteada, genera ansiedad, cifras poco fiables y decisiones equivocadas.",
+   "claves": [
+    "La medición fuera de la consulta (AMPA en casa o MAPA de 24 horas) se relaciona mejor con el pronóstico que la tensión tomada en la consulta.",
+    "Hay que usar aparatos validados clínicamente y un manguito de la talla adecuada.",
+    "NICE propone confirmar la hipertensión con MAPA o, si no es posible, con AMPA durante 4 a 7 días.",
+    "Más mediciones no significa mejor control: lo importante es un plan acordado sobre cuándo medir y qué hacer con los resultados.",
+    "Las cifras deben revisarse con el equipo; no sirven para cambiar el tratamiento por cuenta propia."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La monitorización domiciliaria es la medición periódica de algún parámetro de salud por parte de la propia persona o de su familia, fuera del centro sanitario. El ejemplo más estudiado es la presión arterial: la automedida en el domicilio (AMPA) consiste en que la persona se mida con un aparato automático siguiendo un protocolo, y la monitorización ambulatoria (MAPA) en llevar un aparato durante 24 horas que mide de forma automática de día y de noche.",
+      "Otros ejemplos son la glucemia capilar o los sensores de glucosa en algunas personas con diabetes, el peso diario en la insuficiencia cardiaca, la saturación de oxígeno en situaciones concretas o el flujo espiratorio máximo en algunas personas con asma. Cuando los datos se transmiten automáticamente al equipo hablamos de telemonitorización."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Una sola cifra en consulta puede engañar: algunas personas tienen la tensión alta solo ante el profesional (efecto bata blanca) y otras la tienen normal en consulta pero elevada en su vida diaria (hipertensión enmascarada). Las guías de la Sociedad Europea de Cardiología de 2024 sobre presión arterial elevada e hipertensión favorecen la medida fuera de la consulta por su mayor relación con el pronóstico y subrayan la necesidad de usar dispositivos validados.",
+      "En el Reino Unido, NICE recomienda ofrecer MAPA para confirmar el diagnóstico cuando la tensión en consulta está entre 140/90 y 180/120 mmHg, y AMPA si la MAPA no es adecuada o no se tolera. Así se evita etiquetar y tratar de por vida a personas que no lo necesitan. Además, implicar a la persona en sus mediciones mejora su comprensión de la enfermedad y su participación en las decisiones."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Enfermería suele ser quien enseña la técnica, comprueba el aparato y acuerda el calendario. Un protocolo habitual de AMPA para diagnóstico, descrito por NICE, consiste en dos lecturas separadas por un minuto, mañana y tarde, durante 4 a 7 días, descartando el primer día y calculando la media del resto. Para la MAPA, NICE pide al menos dos mediciones por hora durante las horas de vigilia y usar la media de al menos 14 lecturas diurnas."
+     ],
+     "ul": [
+      "Elegir un aparato de brazo validado clínicamente; los de muñeca y dedo dan más errores.",
+      "Medir el brazo y usar el manguito adecuado: uno pequeño en un brazo grande da cifras falsamente altas.",
+      "Técnica: cinco minutos de reposo sentado, espalda apoyada, piernas sin cruzar, brazo a la altura del corazón, sin hablar, sin café ni tabaco en los 30 minutos previos.",
+      "Anotar todas las cifras en una hoja o app sin seleccionar las mejores, o traer el aparato con memoria.",
+      "Acordar umbrales: cuándo es esperable una cifra, cuándo conviene adelantar la cita y cuándo es urgente."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Pedir al equipo que revise su aparato en la consulta comparándolo con uno de referencia.",
+      "Medir solo en los momentos pactados; medir muchas veces al día suele generar preocupación sin aportar información útil.",
+      "Llevar el registro completo a la consulta de enfermería o medicina.",
+      "No modificar ni suspender medicamentos por una cifra aislada; comentarlo con el equipo.",
+      "Anotar también síntomas, cambios de medicación o situaciones especiales (dolor, estrés, mala noche)."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería forma en la técnica y revisa los registros; medicina de familia interpreta los datos junto con el riesgo cardiovascular global y ajusta el plan; farmacia comunitaria puede colaborar en la validación del aparato y en el seguimiento. En algunos centros se presta un aparato de MAPA y se coloca en la propia consulta. Es fundamental acordar quién revisa los datos enviados, en qué plazo y cómo se responde, para que la monitorización no se convierta en información que nadie mira."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Llame al 112 si una cifra muy alta se acompaña de dolor en el pecho, falta de aire, pérdida de fuerza o del habla, confusión o dolor de cabeza intenso y repentino.",
+      "Consulte en el día si mide cifras muy elevadas repetidas tras reposo, aunque no tenga síntomas, o cifras bajas con mareo o desmayo.",
+      "Pida cita si la mayoría de las medidas están por encima del objetivo acordado durante varios días.",
+      "En insuficiencia cardiaca, consulte pronto si el peso sube varios kilos en pocos días o aumenta la hinchazón o la falta de aire."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: cuanto más me mido, mejor controlado estoy. Realidad: medir en exceso aumenta la ansiedad; un protocolo pactado es más útil.",
+      "Mito: cualquier tensiómetro sirve. Realidad: solo los validados clínicamente y con el manguito adecuado dan cifras fiables.",
+      "Mito: si en casa tengo la tensión bien, puedo dejar la medicación. Realidad: puede estar bien precisamente gracias al tratamiento; cualquier cambio se decide con el equipo.",
+      "Mito: la cifra de la consulta es la que vale. Realidad: las mediciones fuera de consulta reflejan mejor el riesgo real."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué diferencia hay entre AMPA y MAPA?",
+     "a": "La AMPA la realiza la propia persona en casa con un aparato automático en momentos concretos. La MAPA usa un aparato que se lleva 24 horas y mide automáticamente, también durante el sueño."
+    },
+    {
+     "q": "¿Las cifras de casa son iguales que las de consulta?",
+     "a": "No. Las de casa suelen ser algo más bajas, por eso los umbrales de referencia son distintos. El equipo le explicará qué valores se consideran objetivo en su caso."
+    },
+    {
+     "q": "¿Sirven los relojes inteligentes para medir la tensión?",
+     "a": "Por ahora, la mayoría no están validados para medir la presión arterial con precisión suficiente. Se recomienda un aparato de brazo validado."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Home monitoring",
+   "resumen": "Measuring blood pressure or other readings at home helps decision-making when done with validated devices, an agreed method and professional review.",
+   "lead": "Checking blood pressure at home, recording blood glucose or noting weight each day are examples of home monitoring. Done well, it gives a truer picture than a single clinic reading and supports self-care; done poorly, it causes anxiety, unreliable numbers and wrong decisions.",
+   "claves": [
+    "Out-of-office measurement (home blood pressure monitoring, HBPM, or 24-hour ambulatory monitoring, ABPM) is more closely linked to outcomes than clinic readings.",
+    "Use clinically validated devices and a cuff of the right size.",
+    "NICE recommends confirming hypertension with ABPM or, if that is not suitable, HBPM over 4 to 7 days.",
+    "More readings do not mean better control: what matters is an agreed plan for when to measure and what to do with the results.",
+    "Readings should be reviewed with the team; they are not a basis for changing treatment on your own."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Home monitoring is the regular measurement of a health parameter by the person or their family outside the clinic. The best-studied example is blood pressure: home blood pressure monitoring (HBPM) means the person measures it with an automatic device following a protocol, while ambulatory blood pressure monitoring (ABPM) involves wearing a device for 24 hours that measures automatically day and night.",
+      "Other examples include capillary blood glucose or glucose sensors for some people with diabetes, daily weight in heart failure, oxygen saturation in specific situations, or peak expiratory flow for some people with asthma. When data are transmitted automatically to the team, this is called telemonitoring."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "A single clinic reading can mislead: some people have high blood pressure only in front of a clinician (white-coat effect) and others have normal clinic readings but high pressure in daily life (masked hypertension). The 2024 European Society of Cardiology guidelines on elevated blood pressure and hypertension favour out-of-office measurement because of its stronger link with prognosis and stress the need for validated devices.",
+      "In the UK, NICE recommends offering ABPM to confirm the diagnosis when clinic blood pressure is between 140/90 and 180/120 mmHg, and HBPM if ABPM is unsuitable or not tolerated. This avoids labelling and treating people for life who do not need it. Involving people in their own measurements also improves understanding of their condition and participation in decisions."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "Nurses usually teach the technique, check the device and agree the schedule. A common diagnostic HBPM protocol described by NICE involves two readings one minute apart, morning and evening, for 4 to 7 days, discarding the first day and averaging the rest. For ABPM, NICE asks for at least two measurements per hour during waking hours and using the average of at least 14 daytime readings."
+     ],
+     "ul": [
+      "Choose a clinically validated upper-arm device; wrist and finger devices are more error-prone.",
+      "Measure the arm and use the right cuff: a small cuff on a large arm gives falsely high readings.",
+      "Technique: five minutes seated rest, back supported, legs uncrossed, arm at heart level, no talking, no coffee or smoking in the previous 30 minutes.",
+      "Record every reading on a sheet or app without choosing the best ones, or bring the device with its memory.",
+      "Agree thresholds: what readings are expected, when to bring an appointment forward and when it is urgent."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask the team to check your device in clinic against a reference monitor.",
+      "Measure only at the agreed times; measuring many times a day tends to cause worry without adding useful information.",
+      "Bring the full record to the nurse or doctor appointment.",
+      "Do not change or stop medicines because of a single reading; discuss it with the team.",
+      "Also note symptoms, medication changes or special circumstances (pain, stress, a bad night)."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Nurses train people in the technique and review records; family doctors interpret the data alongside overall cardiovascular risk and adjust the plan; community pharmacists can help validate devices and support follow-up. Some practices lend ABPM devices and fit them on site. It is essential to agree who reviews transmitted data, how quickly and how the team responds, so that monitoring does not become information nobody looks at."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Call your local emergency number (112 in Europe) if a very high reading comes with chest pain, breathlessness, weakness or loss of speech, confusion or a sudden severe headache.",
+      "Seek same-day care for repeated very high readings after resting, even without symptoms, or low readings with dizziness or fainting.",
+      "Book an appointment if most readings are above the agreed target for several days.",
+      "In heart failure, seek prompt care if your weight rises by several kilos in a few days or swelling or breathlessness increase."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: the more I measure, the better controlled I am. Fact: over-measuring increases anxiety; an agreed protocol is more useful.",
+      "Myth: any blood pressure monitor will do. Fact: only clinically validated devices with the right cuff give reliable readings.",
+      "Myth: if my home readings are fine, I can stop my medicine. Fact: they may be fine precisely because of treatment; any change should be decided with the team.",
+      "Myth: the clinic reading is the one that counts. Fact: out-of-office readings better reflect real risk."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the difference between HBPM and ABPM?",
+     "a": "HBPM is done by the person at home with an automatic device at set times. ABPM uses a device worn for 24 hours that measures automatically, including during sleep."
+    },
+    {
+     "q": "Are home readings the same as clinic readings?",
+     "a": "No. Home readings tend to be somewhat lower, so reference thresholds differ. The team will explain which values are your target."
+    },
+    {
+     "q": "Can smartwatches measure blood pressure?",
+     "a": "At present, most are not validated to measure blood pressure accurately enough. A validated upper-arm device is recommended."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "2024 ESC Guidelines for the management of elevated blood pressure and hypertension",
+    "org": "European Society of Cardiology",
+    "year": 2024,
+    "url": "https://repisalud.isciii.es/entities/publication/e0d540af-039c-4cd4-928c-cb559b0bf051"
+   },
+   {
+    "t": "Comments on the 2024 ESC Guidelines for the management of elevated blood pressure and hypertension",
+    "org": "Revista Española de Cardiología",
+    "year": 2025,
+    "url": "https://www.revespcardiol.org/en-comments-on-2024-esc-guidelines-articulo-S1885585725000477"
+   },
+   {
+    "t": "Quality statement 1: Diagnosis – ambulatory blood pressure monitoring (QS28)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2013,
+    "url": "https://www.nice.org.uk/guidance/QS28/chapter/quality-statement-1-diagnosis-ambulatory-blood-pressure-monitoring"
+   }
+  ],
+  "relacionadas": [
+   "hipertension-arterial",
+   "riesgo-cardiovascular",
+   "telemonitorizacion",
+   "autocuidado-acompanado",
+   "seguimiento-enfermero"
+  ]
+ },
+ {
+  "slug_es": "cirugia-menor",
+  "img_query": "minor surgery skin lesion excision",
+  "es": {
+   "titulo": "Cirugía menor",
+   "resumen": "La cirugía menor en el centro de salud resuelve lesiones de piel y uñas cerca de casa, con indicación clara, consentimiento informado y seguimiento.",
+   "lead": "Quitar un quiste sebáceo, tratar una uña encarnada o extirpar una verruga molesta son intervenciones que muchos centros de salud realizan sin necesidad de ir al hospital. La cirugía menor en atención primaria acerca la solución, pero exige seleccionar bien los casos, informar con claridad y garantizar el análisis de las lesiones extirpadas cuando procede.",
+   "claves": [
+    "Son procedimientos breves, con anestesia local, sobre piel y tejido subcutáneo, con bajo riesgo de complicaciones.",
+    "Forman parte de los procedimientos que ofrece la atención primaria dentro de la cartera común del Sistema Nacional de Salud, aunque su disponibilidad varía entre centros.",
+    "La clave es la indicación: no toda lesión debe quitarse, y algunas deben ir directamente a dermatología.",
+    "Toda lesión extirpada con dudas diagnósticas debe enviarse a anatomía patológica y comunicarse el resultado.",
+    "El consentimiento informado y unas instrucciones claras para el cuidado posterior son parte del procedimiento."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Se llama cirugía menor al conjunto de técnicas quirúrgicas sencillas y de corta duración que se realizan sobre la piel y los tejidos inmediatamente por debajo, habitualmente con anestesia local y sin necesidad de ingreso. En atención primaria incluye, entre otras, la extirpación de quistes y lipomas pequeños, el tratamiento de la uña encarnada, el drenaje de abscesos, la extirpación o destrucción de lesiones cutáneas benignas, la sutura de heridas y la crioterapia (congelación) de verrugas y queratosis.",
+      "La cartera de servicios comunes del Sistema Nacional de Salud, regulada por el Real Decreto 1030/2006, incluye en atención primaria procedimientos diagnósticos y terapéuticos entre los que figura la cirugía menor. Cada comunidad autónoma y cada centro concreta qué técnicas ofrece, según sus recursos y la formación de sus profesionales."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Resolver en el centro de salud problemas frecuentes y sencillos evita esperas, desplazamientos y consultas en el hospital, y libera recursos especializados para lo que realmente los necesita. Es una muestra de la capacidad resolutiva de la atención primaria, uno de los ejes del Marco Estratégico de Atención Primaria y Comunitaria y del Plan de Acción de Atención Primaria y Comunitaria 2025-2027 del Ministerio de Sanidad.",
+      "Además, quien realiza la intervención conoce a la persona, su historia y su medicación, lo que facilita valorar riesgos (por ejemplo, el uso de anticoagulantes) y hacer el seguimiento posterior. La continuidad también permite detectar a tiempo una complicación o un resultado anatomopatológico inesperado."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Suele organizarse en una agenda específica, con una sala preparada, material estéril y un circuito acordado con anatomía patológica y dermatología. Muchos servicios de salud disponen de protocolos que definen qué lesiones se tratan en el centro y cuáles se derivan."
+     ],
+     "ul": [
+      "Valoración previa: historia de la lesión, exploración (a menudo con dermatoscopia), antecedentes, alergias y medicación que afecte a la coagulación.",
+      "Criterios de derivación: sospecha de melanoma u otro cáncer de piel con criterios de alarma, lesiones en zonas de riesgo (párpados, nariz, labios, genitales), o lesiones grandes o complejas.",
+      "Consentimiento informado: explicar en qué consiste, alternativas, riesgos (infección, sangrado, cicatriz, recidiva) y resultado estético esperable.",
+      "Técnica aséptica, registro del procedimiento y envío de la muestra a anatomía patológica cuando proceda.",
+      "Instrucciones escritas para el cuidado de la herida, retirada de puntos y signos de alarma."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Informar de toda la medicación, especialmente anticoagulantes, antiagregantes y suplementos.",
+      "Avisar de alergias (a anestésicos locales, apósitos o antisépticos) y de problemas de cicatrización previos.",
+      "Preguntar si debe venir acompañada, si podrá conducir y qué actividades deberá evitar después.",
+      "Seguir las instrucciones de cuidado: mantener la herida limpia y seca el tiempo indicado y acudir a retirar los puntos.",
+      "Preguntar cómo y cuándo recibirá el resultado del análisis de la lesión."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia realiza la indicación y el procedimiento quirúrgico cuando tiene la formación adecuada. Enfermería participa en la preparación, la asistencia durante la técnica, las curas posteriores y la retirada de puntos, y muchas enfermeras realizan técnicas como la crioterapia o el abordaje de la uña encarnada según el protocolo de su servicio de salud. El personal administrativo gestiona la agenda y el circuito de las muestras. La coordinación con dermatología, a menudo mediante teledermatología, ayuda a decidir qué lesiones conviene tratar en el centro."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte en el día si la herida se enrojece, se hincha, duele cada vez más, supura o aparece fiebre.",
+      "Si sangra, presione con una gasa limpia durante 10-15 minutos; si no cede, acuda a urgencias.",
+      "Llame al 112 ante una reacción alérgica grave: dificultad para respirar, hinchazón de cara o lengua o mareo intenso.",
+      "Pida cita si una lesión de la piel cambia de forma, tamaño o color, sangra sin motivo o no cicatriza."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: cualquier lunar se puede quitar en el centro de salud sin más. Realidad: primero se valora; algunos deben ir a dermatología y la mayoría no necesita extirparse.",
+      "Mito: lo que se hace en primaria es de menor calidad. Realidad: con formación y protocolos, los resultados son buenos y la satisfacción alta.",
+      "Mito: si me quitan una lesión, ya no hace falta analizarla. Realidad: cuando hay cualquier duda diagnóstica debe enviarse a anatomía patológica.",
+      "Mito: no quedará ninguna cicatriz. Realidad: toda incisión deja una marca, aunque se intenta que sea lo más discreta posible."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Duele?",
+     "a": "Se usa anestesia local, por lo que solo se nota el pinchazo inicial y algo de presión. Al pasar el efecto puede haber molestias leves que suelen controlarse con analgésicos habituales, según indique el equipo."
+    },
+    {
+     "q": "¿Puedo pedir que me quiten una lesión por motivos estéticos?",
+     "a": "La cartera pública prioriza las lesiones con indicación clínica (molestias, sangrado, dudas diagnósticas, infecciones de repetición). Las intervenciones puramente estéticas no suelen estar incluidas."
+    },
+    {
+     "q": "¿Cuándo me quitarán los puntos?",
+     "a": "Depende de la zona del cuerpo: antes en cara y cuello, más tarde en espalda y piernas. El equipo le indicará el día exacto."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Minor surgery",
+   "resumen": "Minor surgery in the health centre treats skin and nail lesions close to home, with a clear indication, informed consent and follow-up.",
+   "lead": "Removing a sebaceous cyst, treating an ingrown toenail or excising a troublesome wart are procedures many health centres carry out without a hospital visit. Minor surgery in primary care brings care closer, but it requires careful case selection, clear information and histological analysis of removed lesions when appropriate.",
+   "claves": [
+    "These are short procedures under local anaesthetic on the skin and subcutaneous tissue, with a low risk of complications.",
+    "They are among the procedures offered by primary care within the Spanish National Health System common service portfolio, although availability varies between practices.",
+    "The key is the indication: not every lesion should be removed, and some should go straight to dermatology.",
+    "Any excised lesion with diagnostic uncertainty should be sent for histology and the result communicated.",
+    "Informed consent and clear aftercare instructions are part of the procedure."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Minor surgery refers to simple, short surgical techniques on the skin and the tissues just beneath it, usually under local anaesthetic and without hospital admission. In primary care it includes, among others, removal of small cysts and lipomas, treatment of ingrown toenails, draining abscesses, excision or destruction of benign skin lesions, suturing wounds, and cryotherapy (freezing) of warts and keratoses.",
+      "Spain's common service portfolio of the National Health System, regulated by Royal Decree 1030/2006, includes diagnostic and therapeutic procedures in primary care, among them minor surgery. Each region and each practice specifies which techniques it offers, depending on resources and staff training."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Treating common, simple problems at the health centre avoids waiting, travel and hospital appointments, and frees specialist resources for what really needs them. It reflects the problem-solving capacity of primary care, one of the pillars of Spain's Strategic Framework for Primary and Community Care and the Ministry of Health's Primary and Community Care Action Plan 2025-2027.",
+      "In addition, the clinician performing the procedure knows the person, their history and medicines, which makes it easier to assess risks (for example, anticoagulant use) and provide follow-up. Continuity also helps detect a complication or an unexpected histology result in time."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "It is usually organised in a dedicated clinic session, with a prepared room, sterile equipment and an agreed pathway with pathology and dermatology. Many health services have protocols defining which lesions are treated in practice and which are referred."
+     ],
+     "ul": [
+      "Prior assessment: history of the lesion, examination (often with dermatoscopy), past history, allergies and medicines affecting clotting.",
+      "Referral criteria: suspected melanoma or other skin cancer with warning features, lesions in high-risk sites (eyelids, nose, lips, genitals), or large or complex lesions.",
+      "Informed consent: explain the procedure, alternatives, risks (infection, bleeding, scarring, recurrence) and expected cosmetic result.",
+      "Aseptic technique, documentation of the procedure and sending the specimen for histology when appropriate.",
+      "Written instructions on wound care, suture removal and warning signs."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Mention all your medicines, especially anticoagulants, antiplatelets and supplements.",
+      "Report allergies (to local anaesthetics, dressings or antiseptics) and any past healing problems.",
+      "Ask whether you should bring someone, whether you can drive and which activities to avoid afterwards.",
+      "Follow aftercare instructions: keep the wound clean and dry for the stated time and attend for suture removal.",
+      "Ask how and when you will receive the result of the lesion analysis."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors make the indication and carry out the surgical procedure when appropriately trained. Nurses help with preparation, assist during the procedure, provide wound care and remove sutures, and many perform techniques such as cryotherapy or ingrown toenail care according to their health service's protocols. Administrative staff manage the schedule and specimen pathway. Coordination with dermatology, often through teledermatology, helps decide which lesions are best treated in practice."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Seek same-day care if the wound becomes red, swollen, increasingly painful, oozes pus or you develop a fever.",
+      "If it bleeds, press with clean gauze for 10-15 minutes; if it does not stop, go to an urgent care service.",
+      "Call your local emergency number (112 in Europe) for a severe allergic reaction: difficulty breathing, swelling of the face or tongue or severe dizziness.",
+      "Book an appointment if a skin lesion changes shape, size or colour, bleeds for no reason or does not heal."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: any mole can simply be removed at the health centre. Fact: it is assessed first; some need dermatology and most do not need removing.",
+      "Myth: procedures in primary care are lower quality. Fact: with training and protocols, outcomes are good and satisfaction high.",
+      "Myth: once a lesion is removed, it does not need analysing. Fact: whenever there is diagnostic doubt it should be sent for histology.",
+      "Myth: there will be no scar. Fact: every incision leaves a mark, though the aim is to make it as discreet as possible."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does it hurt?",
+     "a": "Local anaesthetic is used, so you only feel the initial needle and some pressure. Once it wears off there may be mild discomfort, usually manageable with common painkillers as advised by the team."
+    },
+    {
+     "q": "Can I ask for a lesion to be removed for cosmetic reasons?",
+     "a": "Public services prioritise lesions with a clinical indication (discomfort, bleeding, diagnostic doubt, recurrent infection). Purely cosmetic procedures are not usually included."
+    },
+    {
+     "q": "When will my stitches come out?",
+     "a": "It depends on the body area: sooner on the face and neck, later on the back and legs. The team will tell you the exact day."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Cartera de servicios comunes del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2022,
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm"
+   },
+   {
+    "t": "Cartera de Servicios Comunes del Sistema Nacional de Salud (publicación)",
+    "org": "Ministerio de Sanidad",
+    "year": 2006,
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/publicaciones/CarteraDeServicios.htm"
+   },
+   {
+    "t": "Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad, Consumo y Bienestar Social",
+    "year": 2019,
+    "url": "https://vsf-iwsold-pro-01.mscbs.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Marco_Estrategico_APS_25Abril_2019.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   }
+  ],
+  "relacionadas": [
+   "problemas-de-piel",
+   "curas-y-heridas",
+   "consentimiento-y-autonomia",
+   "cartera-de-servicios",
+   "ecografia-clinica"
+  ]
+ },
+ {
+  "slug_es": "muestras-y-pruebas-rapidas",
+  "img_query": "point-of-care testing blood sample",
+  "es": {
+   "titulo": "Muestras y pruebas rápidas",
+   "resumen": "Extracciones, muestras y pruebas rápidas en el centro de salud: cómo tomarlas bien, garantizar su trazabilidad e interpretarlas según el contexto clínico.",
+   "lead": "Buena parte de las decisiones del centro de salud se apoyan en análisis: una extracción de sangre, una muestra de orina o un test rápido hecho en la propia consulta. Su utilidad depende de que la muestra se tome bien, llegue identificada y a tiempo, y se interprete teniendo en cuenta la probabilidad de enfermedad antes de la prueba.",
+   "claves": [
+    "Muchos errores de laboratorio se originan antes del análisis: identificación, recogida, conservación o transporte de la muestra.",
+    "Las pruebas en el punto de atención (POCT) dan resultados en minutos, como la proteína C reactiva capilar, la glucemia o los test rápidos de estreptococo o de gripe.",
+    "El mismo resultado significa cosas distintas según la probabilidad previa: un positivo en una persona con poca sospecha puede ser un falso positivo.",
+    "En infecciones respiratorias, la PCR capilar ha mostrado ayudar a reducir antibióticos innecesarios en atención primaria.",
+    "La OMS incluye en su lista de diagnósticos esenciales un apartado específico de pruebas para atención primaria."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "En el centro de salud se recogen muestras que se analizan en un laboratorio central (sangre, orina, heces, exudados, esputo) y se realizan pruebas rápidas en el punto de atención, conocidas por sus siglas en inglés POCT (point-of-care testing). Estas últimas utilizan aparatos pequeños o tiras reactivas y ofrecen el resultado durante la propia visita.",
+      "Ejemplos habituales de POCT son la glucemia capilar, el INR para controlar el tratamiento anticoagulante con antivitamina K, la tira reactiva de orina, la proteína C reactiva (PCR) capilar, el test rápido de estreptococo en faringe o los test de antígenos de virus respiratorios. La Organización Mundial de la Salud publicó en 2018 su primera lista modelo de diagnósticos in vitro esenciales, con una sección dedicada a la atención primaria."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Disponer de un resultado durante la consulta puede cambiar la decisión en el momento: tranquilizar, evitar un antibiótico, ajustar una dosis de anticoagulante o derivar con más información. En atención primaria se ha estudiado especialmente la PCR capilar en infecciones respiratorias: las guías NICE sobre neumonía han propuesto umbrales orientativos para decidir sobre el antibiótico cuando el diagnóstico no está claro tras la valoración clínica, y diversos estudios muestran que su uso se asocia a menos prescripción antibiótica.",
+      "Al mismo tiempo, un ensayo pragmático en consultas inglesas observó que el uso real de la PCR capilar era variable y que la adherencia a las recomendaciones caía en los valores intermedios, lo que subraya que la prueba solo ayuda si se integra en un plan claro. Ninguna prueba sustituye a la historia clínica y la exploración."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Las extracciones y la recogida de muestras suelen organizarse a primera hora en una sala específica, a cargo de enfermería, con transporte programado al laboratorio. Los resultados llegan a la historia clínica electrónica y el equipo debe revisarlos y comunicarlos."
+     ],
+     "ul": [
+      "Identificación inequívoca de la persona y de cada tubo o recipiente antes de tomar la muestra.",
+      "Preparación adecuada: ayuno cuando se pide, primera orina de la mañana o recogida a mitad de micción, según la prueba.",
+      "Conservación y transporte en tiempo y temperatura correctos; una muestra mal conservada puede alterar el resultado (por ejemplo, potasio falsamente alto).",
+      "Para los POCT: aparatos calibrados, controles de calidad periódicos, personal formado y registro del resultado en la historia.",
+      "Interpretación según probabilidad previa: pedir la prueba cuando el resultado vaya a cambiar la decisión.",
+      "Circuito de resultados: quién revisa, en qué plazo y cómo se avisa a la persona si hay un valor crítico."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar para qué es el análisis y qué cambiará según el resultado.",
+      "Seguir las instrucciones de preparación (ayuno, medicación, recogida de orina) y avisar si no ha podido cumplirlas.",
+      "Comprobar que su nombre está bien escrito en las etiquetas.",
+      "Informar de la medicación que toma, incluidos suplementos como la biotina, que pueden interferir con algunos análisis.",
+      "Preguntar cómo y cuándo recibirá los resultados; no dar por hecho que sin noticias todo está bien si se lo dijeron así."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería realiza la mayoría de extracciones, recogidas y pruebas rápidas, y vela por su calidad. Medicina de familia y pediatría deciden qué pruebas pedir y las interpretan. El personal administrativo gestiona citas, etiquetas y envíos, y es clave en la trazabilidad. El laboratorio de referencia aporta control de calidad, valores de referencia y aviso de resultados críticos. Revisar periódicamente qué se pide y por qué ayuda a evitar analíticas repetidas sin pregunta clínica."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Si le llaman por un resultado crítico, siga las indicaciones del equipo sin demora.",
+      "Llame al 112 si tiene fiebre con mal estado general, confusión, manchas en la piel que no desaparecen al presionarlas o dificultad para respirar, sin esperar a un análisis.",
+      "Consulte si tras una extracción aparece un hematoma grande que crece, dolor intenso o el brazo se hincha.",
+      "Pida cita si no ha recibido un resultado en el plazo indicado."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: un análisis completo cada año detecta todo. Realidad: las pruebas sin pregunta clínica generan hallazgos dudosos y más pruebas sin beneficio claro.",
+      "Mito: un test rápido positivo siempre confirma la enfermedad. Realidad: depende de la probabilidad previa y de la calidad del test; a veces hay falsos positivos y falsos negativos.",
+      "Mito: si la PCR sale baja nunca hace falta antibiótico. Realidad: es una ayuda; la decisión se basa en la valoración global.",
+      "Mito: da igual cómo se recoja la orina. Realidad: una recogida inadecuada contamina la muestra y puede llevar a tratamientos innecesarios."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es la PCR capilar?",
+     "a": "Es la medición de la proteína C reactiva, un marcador de inflamación, en una gota de sangre del dedo. Da el resultado en pocos minutos y ayuda a decidir en algunas infecciones respiratorias."
+    },
+    {
+     "q": "¿Por qué tengo que repetir un análisis?",
+     "a": "A veces la muestra no fue válida (coagulada, insuficiente, mal conservada) o un valor dudoso necesita confirmarse. Repetir ayuda a evitar decisiones basadas en un error."
+    },
+    {
+     "q": "¿Los test rápidos de farmacia sirven?",
+     "a": "Algunos están autorizados y son útiles si se usan bien, pero conviene interpretar el resultado con el equipo de salud y consultar si hay síntomas aunque el test sea negativo."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Samples and point-of-care tests",
+   "resumen": "Blood tests, samples and rapid tests in general practice: collecting them well, ensuring traceability and interpreting them in clinical context.",
+   "lead": "Many decisions in general practice rely on tests: a blood sample, a urine specimen or a rapid test done in the consultation itself. Their usefulness depends on correct collection, timely arrival with proper labelling, and interpretation that considers how likely the condition was before testing.",
+   "claves": [
+    "Many laboratory errors arise before analysis: labelling, collection, storage or transport of the sample.",
+    "Point-of-care tests (POCT) give results in minutes, such as finger-prick C-reactive protein, blood glucose or rapid strep or influenza tests.",
+    "The same result means different things depending on prior probability: a positive in someone with low suspicion may be a false positive.",
+    "In respiratory infections, finger-prick CRP has been shown to help reduce unnecessary antibiotics in primary care.",
+    "WHO's essential diagnostics list includes a specific section on tests for primary care."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Health centres collect samples analysed in a central laboratory (blood, urine, stool, swabs, sputum) and carry out rapid tests at the point of care, known as POCT (point-of-care testing). The latter use small devices or reagent strips and give the result during the visit.",
+      "Common examples of POCT include capillary blood glucose, INR to monitor vitamin K antagonist anticoagulation, urine dipsticks, finger-prick C-reactive protein (CRP), rapid throat strep tests and respiratory virus antigen tests. In 2018 the World Health Organization published its first model list of essential in vitro diagnostics, with a section dedicated to primary health care."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Having a result during the consultation can change the decision there and then: reassurance, avoiding an antibiotic, adjusting an anticoagulant dose or referring with better information. Finger-prick CRP in respiratory infections has been studied in particular: NICE guidance on pneumonia has proposed indicative thresholds for antibiotic decisions when the diagnosis remains unclear after clinical assessment, and several studies show its use is associated with less antibiotic prescribing.",
+      "At the same time, a pragmatic trial in English general practices found that real-world use of CRP testing was variable and that adherence to guidance fell for intermediate values, underlining that a test only helps when it is part of a clear plan. No test replaces the clinical history and examination."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "Blood tests and sample collection are usually organised early in the morning in a dedicated room, run by nurses, with scheduled transport to the laboratory. Results arrive in the electronic record and the team must review and communicate them."
+     ],
+     "ul": [
+      "Unambiguous identification of the person and of each tube or container before sampling.",
+      "Proper preparation: fasting when requested, first morning urine or midstream collection, depending on the test.",
+      "Storage and transport at the right time and temperature; a poorly stored sample can distort results (for example, falsely high potassium).",
+      "For POCT: calibrated devices, regular quality controls, trained staff and recording results in the notes.",
+      "Interpretation according to prior probability: request a test when the result will change the decision.",
+      "Results pathway: who reviews, how quickly and how the person is contacted about a critical value."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask what the test is for and what will change depending on the result.",
+      "Follow preparation instructions (fasting, medicines, urine collection) and say if you could not.",
+      "Check that your name is spelled correctly on the labels.",
+      "Mention the medicines you take, including supplements such as biotin, which can interfere with some tests.",
+      "Ask how and when you will receive results; do not assume no news is good news unless you were told so."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Nurses carry out most blood draws, sample collections and rapid tests, and safeguard their quality. Family doctors and paediatricians decide which tests to order and interpret them. Administrative staff manage appointments, labels and dispatch, and are key to traceability. The reference laboratory provides quality control, reference ranges and alerts for critical results. Regularly reviewing what is ordered and why helps avoid repeat tests with no clinical question."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "If you are contacted about a critical result, follow the team's instructions without delay.",
+      "Call your local emergency number (112 in Europe) for fever with feeling very unwell, confusion, a rash that does not fade when pressed or difficulty breathing, without waiting for a test.",
+      "Seek care if after a blood draw a large bruise keeps growing, pain is severe or the arm swells.",
+      "Book an appointment if you have not received a result within the stated time."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a full blood test every year picks up everything. Fact: tests without a clinical question create borderline findings and more tests without clear benefit.",
+      "Myth: a positive rapid test always confirms disease. Fact: it depends on prior probability and test quality; false positives and false negatives happen.",
+      "Myth: if CRP is low, antibiotics are never needed. Fact: it is an aid; the decision rests on overall assessment.",
+      "Myth: it does not matter how urine is collected. Fact: poor collection contaminates the sample and can lead to unnecessary treatment."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is finger-prick CRP?",
+     "a": "It measures C-reactive protein, an inflammation marker, in a drop of blood from the finger. The result is ready in minutes and helps decisions in some respiratory infections."
+    },
+    {
+     "q": "Why do I need to repeat a test?",
+     "a": "Sometimes the sample was not valid (clotted, insufficient, poorly stored) or a borderline value needs confirming. Repeating it avoids decisions based on an error."
+    },
+    {
+     "q": "Are pharmacy rapid tests useful?",
+     "a": "Some are authorised and useful if used correctly, but it is wise to interpret the result with your health team and seek care if you have symptoms even when the test is negative."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "First WHO model list of essential in vitro diagnostics",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2019,
+    "url": "https://www.who.int/publications/i/item/9789241210263"
+   },
+   {
+    "t": "Effects of primary care C-reactive protein point-of-care testing on antibiotic prescribing by general practice staff: pragmatic randomised controlled trial, England, 2016 and 2017",
+    "org": "Eurosurveillance (PubMed Central)",
+    "year": 2020,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7645970/"
+   },
+   {
+    "t": "QuikRead go for C-reactive protein testing in primary care (MIB78)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2016,
+    "url": "https://www.nice.org.uk/advice/mib78/resources"
+   },
+   {
+    "t": "Cartera de servicios comunes del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2022,
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "pruebas-con-una-pregunta",
+   "antibioticos-con-prudencia",
+   "tos-y-sintomas-respiratorios",
+   "molestias-urinarias",
+   "prevencion-de-la-sobremedicalizacion"
+  ]
+ },
+ {
+  "slug_es": "retinografia-y-cribado-de-retinopatia",
+  "img_query": "fundus camera retinal photography",
+  "es": {
+   "titulo": "Retinografía y cribado de retinopatía",
+   "resumen": "La retinografía fotografía el fondo del ojo para detectar a tiempo la retinopatía diabética. Cómo se organiza el cribado desde el centro de salud.",
+   "lead": "La retinopatía diabética puede avanzar durante años sin síntomas y es una causa evitable de pérdida de visión. La retinografía, una fotografía del fondo del ojo que se hace en pocos minutos, permite detectarla cuando todavía se puede tratar, y en muchos territorios se realiza desde el propio centro de salud.",
+   "claves": [
+    "La retinopatía diabética suele no dar síntomas hasta fases avanzadas; por eso se busca de forma activa.",
+    "La retinografía es indolora, rápida y en muchos casos no requiere dilatar la pupila.",
+    "Las imágenes las leen profesionales formados en atención primaria u oftalmología, a menudo mediante telemedicina, y cada vez más con apoyo de algoritmos de inteligencia artificial.",
+    "Los Estándares de la ADA recomiendan revisiones periódicas del fondo de ojo en personas con diabetes, con intervalos que pueden alargarse si no hay retinopatía y buen control.",
+    "Controlar la glucosa, la tensión arterial y no fumar reduce el riesgo de que la retinopatía aparezca o progrese."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La retinografía es una fotografía de la retina, la capa del fondo del ojo que recibe la luz. Se hace con una cámara especial (retinógrafo): la persona apoya la barbilla, mira a un punto fijo y se toma una o varias imágenes de cada ojo con un destello de luz. Los retinógrafos no midriáticos permiten obtener imágenes sin dilatar la pupila en muchas personas, aunque a veces se necesitan gotas para mejorar la calidad.",
+      "En la retina pueden verse pequeñas hemorragias, exudados o vasos anómalos que indican daño por la diabetes. También pueden aparecer hallazgos de otras enfermedades, como la hipertensión arterial o el glaucoma, que requieren su propia valoración."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La mayoría de las personas con diabetes tipo 2 se siguen en atención primaria. Integrar el cribado de retinopatía en ese seguimiento mejora la cobertura, evita desplazamientos al hospital y reserva las consultas de oftalmología para quienes realmente las necesitan. Los Estándares de Atención en Diabetes de la American Diabetes Association (ADA), actualizados cada año, dedican una sección específica a retinopatía, neuropatía y cuidado del pie y destacan la importancia de la vigilancia a largo plazo.",
+      "Detectar la retinopatía a tiempo permite tratamientos eficaces (láser, inyecciones intraoculares) antes de que se pierda visión, y es también una señal de alarma para revisar el control global: glucosa, tensión arterial, lípidos y riñón."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "En España, varios servicios de salud disponen de programas de cribado con retinógrafos en centros de salud o en puntos de referencia del área. La forma de organizarlo varía entre comunidades autónomas, pero suele seguir pasos parecidos."
+     ],
+     "ul": [
+      "Identificación de las personas con diabetes que deben hacerse la prueba y citación activa desde la consulta de enfermería o medicina.",
+      "Toma de imágenes por personal entrenado, con comprobación de que la calidad es suficiente.",
+      "Lectura por profesionales con formación específica (medicina de familia, oftalmología u optometría según el programa), con apoyo creciente de sistemas de inteligencia artificial validados.",
+      "Clasificación del resultado: sin retinopatía, retinopatía leve con nueva revisión programada, o derivación preferente o urgente a oftalmología.",
+      "Registro en la historia y comunicación del resultado a la persona, con la fecha de la próxima revisión."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Acudir a las citas de retinografía aunque vea bien: la retinopatía no avisa.",
+      "Si le dilatan la pupila, ir acompañada o no conducir durante unas horas, y llevar gafas de sol.",
+      "Mantener el mejor control posible de glucosa y tensión arterial acordado con el equipo, y no fumar.",
+      "Avisar si está embarazada o planea estarlo: en el embarazo el seguimiento ocular se intensifica.",
+      "Preguntar por el resultado y por cuándo toca la siguiente revisión."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería suele identificar a quienes tienen la revisión pendiente, realizar la retinografía y reforzar el autocuidado. Medicina de familia lee o recibe la lectura, la integra con el resto del seguimiento y gestiona la derivación cuando procede. Oftalmología valida los casos dudosos, forma a los lectores y trata la retinopatía que lo necesita. Los sistemas de información permiten saber qué porcentaje de la población con diabetes tiene el cribado al día y llamar activamente a quienes faltan, a menudo personas con más barreras de acceso."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Acuda a urgencias de inmediato ante una pérdida brusca de visión, una sombra o cortina que tapa parte del campo visual, o la aparición repentina de muchas manchas flotantes o destellos.",
+      "Llame al 112 si la pérdida de visión se acompaña de debilidad o dificultad para hablar.",
+      "Pida cita si nota visión borrosa persistente, dificultad para leer o líneas rectas que se ven torcidas.",
+      "Consulte si lleva más tiempo del indicado sin hacerse la revisión."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si veo bien, no tengo retinopatía. Realidad: puede estar presente sin síntomas durante años.",
+      "Mito: la retinografía sustituye a la revisión en la óptica para graduar la vista. Realidad: son cosas distintas; la retinografía busca lesiones en la retina.",
+      "Mito: la foto con flash daña el ojo. Realidad: es segura; solo deslumbra unos segundos.",
+      "Mito: si ya tengo retinopatía, no hay nada que hacer. Realidad: hay tratamientos eficaces y el buen control de la diabetes y la tensión frena su progresión."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cada cuánto debo hacerme la retinografía?",
+     "a": "Depende del resultado previo, del tiempo de evolución y del control de la diabetes. Si no hay retinopatía y el control es bueno, los intervalos pueden ser más largos; si hay lesiones, más cortos. Su equipo le indicará la fecha."
+    },
+    {
+     "q": "¿Me tienen que dilatar la pupila?",
+     "a": "No siempre. Muchos retinógrafos obtienen buenas imágenes sin dilatación, pero en algunas personas (pupilas pequeñas, cataratas) se necesitan gotas."
+    },
+    {
+     "q": "¿La inteligencia artificial decide mi diagnóstico?",
+     "a": "Puede ayudar a clasificar imágenes, pero los programas incluyen supervisión profesional y la decisión sobre derivación o seguimiento la toma el equipo."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Retinal photography and retinopathy screening",
+   "resumen": "Retinal photography captures the back of the eye to detect diabetic retinopathy early. How screening is organised from the health centre.",
+   "lead": "Diabetic retinopathy can progress for years without symptoms and is a preventable cause of sight loss. Retinal photography, a picture of the back of the eye taken in a few minutes, can detect it while it is still treatable, and in many areas it is done at the health centre itself.",
+   "claves": [
+    "Diabetic retinopathy usually causes no symptoms until it is advanced, which is why it is actively looked for.",
+    "Retinal photography is painless, quick and often does not require dilating the pupil.",
+    "Images are read by trained professionals in primary care or ophthalmology, often via telemedicine, and increasingly with support from artificial intelligence algorithms.",
+    "The ADA Standards recommend regular eye examinations for people with diabetes, with intervals that may be extended if there is no retinopathy and control is good.",
+    "Controlling glucose and blood pressure and not smoking reduce the risk of retinopathy developing or progressing."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Retinal photography is a picture of the retina, the light-sensitive layer at the back of the eye. It uses a special camera (fundus camera): the person rests their chin, looks at a fixed point and one or more images of each eye are taken with a flash. Non-mydriatic cameras can obtain images without dilating the pupil in many people, although drops are sometimes needed to improve quality.",
+      "The retina may show small haemorrhages, exudates or abnormal vessels indicating damage from diabetes. Findings from other conditions, such as high blood pressure or glaucoma, may also appear and need their own assessment."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most people with type 2 diabetes are followed up in primary care. Building retinopathy screening into that follow-up improves coverage, avoids hospital trips and keeps ophthalmology appointments for those who really need them. The American Diabetes Association (ADA) Standards of Care in Diabetes, updated annually, include a dedicated section on retinopathy, neuropathy and foot care and emphasise long-term surveillance.",
+      "Detecting retinopathy early allows effective treatment (laser, intraocular injections) before sight is lost, and is also a prompt to review overall control: glucose, blood pressure, lipids and kidney function."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "In Spain, several regional health services run screening programmes with fundus cameras in health centres or at reference points in the area. Organisation varies between regions, but the steps are usually similar."
+     ],
+     "ul": [
+      "Identifying people with diabetes who are due for the test and actively inviting them from the nurse or doctor clinic.",
+      "Image capture by trained staff, checking that quality is adequate.",
+      "Reading by professionals with specific training (family medicine, ophthalmology or optometry depending on the programme), increasingly supported by validated artificial intelligence systems.",
+      "Grading the result: no retinopathy, mild retinopathy with a scheduled recall, or soon or urgent referral to ophthalmology.",
+      "Recording in the notes and informing the person of the result and the date of their next check."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Attend retinal screening appointments even if your sight is fine: retinopathy gives no warning.",
+      "If your pupils are dilated, bring someone or avoid driving for a few hours, and bring sunglasses.",
+      "Keep glucose and blood pressure as well controlled as agreed with the team, and do not smoke.",
+      "Say if you are pregnant or planning pregnancy: eye monitoring is stepped up during pregnancy.",
+      "Ask about the result and when your next check is due."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Nurses usually identify those due for screening, take the photographs and reinforce self-care. Family doctors read the images or receive the report, integrate it with the rest of follow-up and arrange referral when needed. Ophthalmologists validate uncertain cases, train readers and treat retinopathy that needs it. Information systems show what proportion of people with diabetes are up to date with screening and allow active recall of those who are not, often people facing more barriers to access."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Go to an emergency department immediately for sudden loss of vision, a shadow or curtain covering part of your vision, or a sudden shower of floaters or flashes.",
+      "Call your local emergency number (112 in Europe) if loss of vision comes with weakness or difficulty speaking.",
+      "Book an appointment for persistent blurred vision, difficulty reading or straight lines looking wavy.",
+      "Get in touch if you are overdue for your screening."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if I can see well, I don't have retinopathy. Fact: it can be present without symptoms for years.",
+      "Myth: retinal photography replaces a sight test at the optician. Fact: they are different; retinal photography looks for damage to the retina.",
+      "Myth: the camera flash damages the eye. Fact: it is safe; it only dazzles for a few seconds.",
+      "Myth: once I have retinopathy, nothing can be done. Fact: effective treatments exist and good diabetes and blood pressure control slow progression."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How often should I have retinal photography?",
+     "a": "It depends on previous results, how long you have had diabetes and how well it is controlled. With no retinopathy and good control intervals may be longer; with changes, shorter. Your team will give you a date."
+    },
+    {
+     "q": "Do my pupils need to be dilated?",
+     "a": "Not always. Many cameras obtain good images without dilation, but some people (small pupils, cataracts) need drops."
+    },
+    {
+     "q": "Does artificial intelligence decide my diagnosis?",
+     "a": "It can help grade images, but programmes include professional oversight and decisions on referral or follow-up are made by the team."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026",
+    "org": "American Diabetes Association (Diabetes Care)",
+    "year": 2026,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690177"
+   },
+   {
+    "t": "12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes-2023",
+    "org": "American Diabetes Association (Diabetes Care)",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36507636/"
+   },
+   {
+    "t": "Cartera de servicios comunes del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2022,
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "diabetes-y-salud-metabolica",
+   "cribados-con-criterio",
+   "inteligencia-artificial-en-consulta",
+   "enfermeria-y-cronicidad",
+   "indice-tobillo-brazo"
+  ]
+ },
+ {
+  "slug_es": "indice-tobillo-brazo",
+  "img_query": "ankle brachial index doppler measurement",
+  "es": {
+   "titulo": "Índice tobillo-brazo",
+   "resumen": "El índice tobillo-brazo compara la tensión en tobillos y brazos para detectar enfermedad arterial de las piernas. Cuándo se usa y cómo se interpreta.",
+   "lead": "El índice tobillo-brazo (ITB) es una prueba sencilla, indolora y barata que compara la presión arterial en los tobillos con la de los brazos. Ayuda a detectar la enfermedad arterial periférica, un estrechamiento de las arterias de las piernas que a menudo pasa inadvertido y que señala un mayor riesgo cardiovascular global.",
+   "claves": [
+    "Un ITB igual o inferior a 0,90 se considera diagnóstico de enfermedad arterial periférica según la guía ESC 2024.",
+    "Un valor igual o superior a 1,40 sugiere arterias rígidas por calcificación (frecuente en diabetes o enfermedad renal) y obliga a usar otras pruebas.",
+    "La ESC recomienda el ITB como primera prueba para el cribado y diagnóstico de la enfermedad arterial periférica en personas con sospecha o alto riesgo.",
+    "La USPSTF considera insuficiente la evidencia para hacerlo de forma sistemática en adultos sin síntomas.",
+    "Más allá de la pierna, un ITB bajo indica riesgo de infarto e ictus y es una oportunidad para reforzar la prevención."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Para calcular el ITB se mide la presión arterial sistólica (la «alta») en ambos brazos y en dos arterias de cada tobillo, habitualmente con un manguito y un pequeño aparato Doppler que permite oír el pulso. Se divide la presión más alta de cada tobillo entre la más alta de los brazos. En una persona sana, la presión en el tobillo es similar o algo mayor que en el brazo, por lo que el índice ronda o supera ligeramente 1.",
+      "Cuando las arterias de las piernas están estrechadas por placas de ateroma, llega menos presión al tobillo y el índice baja. La guía de la Sociedad Europea de Cardiología de 2024 sobre enfermedad arterial periférica y aórtica considera diagnóstico un ITB de 0,90 o menos. Existen también aparatos oscilométricos automáticos que agilizan la medición, aunque su precisión depende del modelo y de la situación clínica."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Muchas personas con enfermedad arterial periférica no tienen síntomas o los atribuyen a la edad. El síntoma típico es la claudicación intermitente: dolor o cansancio en pantorrillas, muslos o nalgas al caminar, que obliga a parar y cede con el reposo. En fases avanzadas puede haber dolor en reposo, heridas que no cicatrizan o cambios de color en el pie.",
+      "El centro de salud es el lugar natural para detectarla en personas con factores de riesgo (tabaco, diabetes, hipertensión, colesterol elevado, enfermedad renal crónica, edad avanzada) o síntomas sugestivos. La guía ESC 2024 recomienda el ITB como primera prueba no invasiva para el cribado y el diagnóstico, y la ecografía Doppler como primera técnica de imagen para confirmar las lesiones cuando hace falta. En cambio, el Grupo de Trabajo de Servicios Preventivos de EE. UU. (USPSTF) concluyó en 2018 que no hay pruebas suficientes para valorar el balance entre beneficios y daños del cribado con ITB en adultos asintomáticos sin selección."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Suele realizarlo enfermería con formación en la técnica, en una consulta tranquila. La prueba dura unos 15-20 minutos."
+     ],
+     "ul": [
+      "Indicaciones habituales: síntomas en las piernas al caminar, pulsos débiles, heridas de mala evolución en pies, y valoración en personas con diabetes u otros factores de alto riesgo según el protocolo del servicio de salud.",
+      "Preparación: la persona tumbada boca arriba y en reposo al menos 5-10 minutos, sin haber fumado justo antes.",
+      "Medición con manguitos del tamaño adecuado y Doppler en arterias del tobillo y del brazo, siguiendo un orden estandarizado.",
+      "Interpretación: 0,90 o menos sugiere enfermedad arterial; 1,40 o más indica arterias poco compresibles y requiere otras pruebas (presión en el dedo del pie o índice dedo-brazo, o análisis de la onda Doppler).",
+      "Integrar el resultado en el riesgo cardiovascular global y acordar el plan."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Dejar de fumar: es la medida más importante para frenar la enfermedad arterial de las piernas.",
+      "Caminar a diario siguiendo el programa acordado; el ejercicio supervisado mejora la distancia que se puede recorrer sin dolor.",
+      "Revisarse los pies con frecuencia, especialmente si tiene diabetes, y consultar ante cualquier herida.",
+      "Seguir el tratamiento pactado para la tensión, el colesterol y la glucosa.",
+      "Contar al equipo si nota dolor al caminar, aunque piense que es por la edad."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería realiza la medición, educa en el cuidado de los pies y acompaña el abandono del tabaco y el programa de marcha. Medicina de familia interpreta el resultado, ajusta el tratamiento preventivo y decide cuándo derivar a cirugía vascular. Fisioterapia puede apoyar el ejercicio terapéutico. En personas con diabetes, el ITB se integra en la exploración periódica del pie junto con la sensibilidad y la inspección de la piel."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Acuda a urgencias o llame al 112 si una pierna o un pie se vuelve de repente frío, pálido, muy doloroso, sin fuerza o con hormigueo: puede ser una obstrucción arterial aguda.",
+      "Consulte pronto si tiene dolor en el pie en reposo, sobre todo por la noche, o una herida en el pie que no mejora en pocos días.",
+      "Pida cita si tiene dolor en las piernas al caminar que cede al parar.",
+      "Consulte si nota cambios de color o temperatura en los pies o pérdida de vello y piel brillante."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: el dolor al caminar es normal con la edad. Realidad: puede ser un síntoma de enfermedad arterial que merece valoración.",
+      "Mito: un ITB normal descarta siempre el problema. Realidad: en diabetes o enfermedad renal las arterias calcificadas pueden dar valores falsamente normales o altos.",
+      "Mito: si tengo claudicación, debo evitar caminar. Realidad: caminar de forma regular y pautada es parte del tratamiento.",
+      "Mito: es un problema solo de las piernas. Realidad: indica afectación de las arterias en general y mayor riesgo de infarto e ictus."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿La prueba duele?",
+     "a": "No. Se notan los manguitos apretando como en una toma de tensión normal y el gel frío del Doppler."
+    },
+    {
+     "q": "¿Por qué me lo hacen si tengo diabetes?",
+     "a": "Porque la diabetes aumenta el riesgo de enfermedad arterial en las piernas y de problemas en los pies. Detectarla ayuda a prevenir úlceras y a reforzar la protección cardiovascular."
+    },
+    {
+     "q": "¿Qué pasa si sale bajo?",
+     "a": "Se revisa el riesgo cardiovascular global, se refuerza el abandono del tabaco y el ejercicio, se ajusta el tratamiento preventivo y, según los síntomas, se valora derivar a cirugía vascular."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Ankle-brachial index",
+   "resumen": "The ankle-brachial index compares blood pressure at the ankles and arms to detect leg artery disease. When it is used and how to read it.",
+   "lead": "The ankle-brachial index (ABI) is a simple, painless and inexpensive test that compares blood pressure at the ankles with that in the arms. It helps detect peripheral artery disease, a narrowing of the leg arteries that often goes unnoticed and signals higher overall cardiovascular risk.",
+   "claves": [
+    "An ABI of 0.90 or less is considered diagnostic of peripheral artery disease according to the 2024 ESC guideline.",
+    "A value of 1.40 or more suggests stiff, calcified arteries (common in diabetes or kidney disease) and requires other tests.",
+    "The ESC recommends ABI as the first test for screening and diagnosing peripheral artery disease in people with suspected disease or high risk.",
+    "The USPSTF considers the evidence insufficient for routine use in adults without symptoms.",
+    "Beyond the leg, a low ABI indicates risk of heart attack and stroke and is an opportunity to strengthen prevention."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "To calculate the ABI, systolic blood pressure (the top number) is measured in both arms and in two arteries at each ankle, usually with a cuff and a small handheld Doppler device that lets you hear the pulse. The highest pressure at each ankle is divided by the highest arm pressure. In a healthy person, ankle pressure is similar to or slightly higher than arm pressure, so the index is around or just above 1.",
+      "When leg arteries are narrowed by atheroma, less pressure reaches the ankle and the index falls. The European Society of Cardiology's 2024 guideline on peripheral arterial and aortic diseases considers an ABI of 0.90 or less diagnostic. Automatic oscillometric devices can speed up measurement, although their accuracy depends on the model and clinical situation."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Many people with peripheral artery disease have no symptoms or put them down to age. The typical symptom is intermittent claudication: pain or tiredness in the calves, thighs or buttocks when walking, which forces you to stop and eases with rest. In advanced stages there may be pain at rest, wounds that do not heal or colour changes in the foot.",
+      "The health centre is the natural place to detect it in people with risk factors (smoking, diabetes, high blood pressure, high cholesterol, chronic kidney disease, older age) or suggestive symptoms. The 2024 ESC guideline recommends ABI as the first non-invasive test for screening and diagnosis, and duplex ultrasound as the first imaging technique to confirm lesions when needed. By contrast, the US Preventive Services Task Force (USPSTF) concluded in 2018 that the evidence is insufficient to assess the balance of benefits and harms of ABI screening in unselected asymptomatic adults."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "It is usually performed by nurses trained in the technique, in a quiet room. The test takes about 15-20 minutes."
+     ],
+     "ul": [
+      "Common indications: leg symptoms on walking, weak pulses, slow-healing foot wounds, and assessment of people with diabetes or other high-risk factors according to the health service protocol.",
+      "Preparation: the person lies on their back and rests for at least 5-10 minutes, without having just smoked.",
+      "Measurement with appropriately sized cuffs and Doppler at ankle and arm arteries, following a standardised sequence.",
+      "Interpretation: 0.90 or less suggests arterial disease; 1.40 or more indicates poorly compressible arteries and needs other tests (toe pressure or toe-brachial index, or Doppler waveform analysis).",
+      "Integrate the result into overall cardiovascular risk and agree a plan."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Stop smoking: it is the most important step to slow leg artery disease.",
+      "Walk daily following the agreed programme; supervised exercise increases pain-free walking distance.",
+      "Check your feet often, especially if you have diabetes, and seek care for any wound.",
+      "Follow the agreed treatment for blood pressure, cholesterol and glucose.",
+      "Tell the team if you have pain when walking, even if you think it is just age."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Nurses perform the measurement, teach foot care and support stopping smoking and the walking programme. Family doctors interpret the result, adjust preventive treatment and decide when to refer to vascular surgery. Physiotherapists can support therapeutic exercise. In people with diabetes, the ABI is part of the regular foot examination together with sensation testing and skin inspection."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Go to an emergency department or call your local emergency number (112 in Europe) if a leg or foot suddenly becomes cold, pale, very painful, weak or numb: it may be an acute arterial blockage.",
+      "Seek prompt care for foot pain at rest, especially at night, or a foot wound that is not improving within a few days.",
+      "Book an appointment if you have leg pain on walking that eases when you stop.",
+      "Get in touch if you notice changes in colour or temperature of your feet, or hair loss and shiny skin."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: pain when walking is normal with age. Fact: it can be a symptom of arterial disease that deserves assessment.",
+      "Myth: a normal ABI always rules out the problem. Fact: in diabetes or kidney disease calcified arteries can give falsely normal or high values.",
+      "Myth: if I have claudication, I should avoid walking. Fact: regular, structured walking is part of treatment.",
+      "Myth: it is only a leg problem. Fact: it reflects disease of the arteries in general and a higher risk of heart attack and stroke."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does the test hurt?",
+     "a": "No. You will feel the cuffs tightening as in a normal blood pressure check and the cool Doppler gel."
+    },
+    {
+     "q": "Why am I having it if I have diabetes?",
+     "a": "Because diabetes increases the risk of leg artery disease and foot problems. Detecting it helps prevent ulcers and strengthen cardiovascular protection."
+    },
+    {
+     "q": "What happens if it is low?",
+     "a": "Overall cardiovascular risk is reviewed, support to stop smoking and exercise is stepped up, preventive treatment is adjusted and, depending on symptoms, referral to vascular surgery is considered."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "2024 ESC Guidelines for the management of peripheral arterial and aortic diseases",
+    "org": "European Society of Cardiology (European Heart Journal)",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39210722/"
+   },
+   {
+    "t": "2024 ESC Clinical Practice Guidelines for the management of peripheral arterial and aortic diseases (nota de prensa)",
+    "org": "European Society of Cardiology",
+    "year": 2024,
+    "url": "https://www.escardio.org/news/news-room/congress-news/2024-esc-clinical-practice-guidelines-for-the-management-of-peripheral-arterial-and-aortic-diseases/"
+   },
+   {
+    "t": "Peripheral Artery Disease and Cardiovascular Disease: Screening and Risk Assessment With the Ankle-Brachial Index",
+    "org": "U.S. Preventive Services Task Force",
+    "year": 2018,
+    "url": "https://uspreventiveservicestaskforce.org/uspstf/recommendation/peripheral-artery-disease-in-adults-screening-with-the-ankle-brachial-index"
+   },
+   {
+    "t": "12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026",
+    "org": "American Diabetes Association (Diabetes Care)",
+    "year": 2026,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690177"
+   }
+  ],
+  "relacionadas": [
+   "riesgo-cardiovascular",
+   "diabetes-y-salud-metabolica",
+   "tabaco-y-otras-adicciones",
+   "ejercicio-terapeutico",
+   "retinografia-y-cribado-de-retinopatia"
+  ]
+ }
+]

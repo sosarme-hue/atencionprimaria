@@ -1,0 +1,286 @@
+{
+"claves": {
+"f-vacunacion-a-lo-largo-de-la-vida": {
+"query": "adult vaccination nurse",
+"topic": "Vaccination across the life course"
+},
+"f-gestion-de-casos": {
+"query": "nurse case manager patient",
+"topic": "Case management"
+},
+"f-prevencion-de-la-sobremedicalizacion": {
+"query": "doctor patient conversation",
+"topic": "Preventing overmedicalisation"
+},
+"f-organizacion-y-calidad": {
+"query": "health centre waiting room",
+"topic": "Organisation and quality"
+},
+"f-historia-de-la-medicina-de-familia": {
+"query": "country doctor history",
+"topic": "History of family medicine"
+},
+"f-fisioterapia-en-atencion-primaria": {
+"query": "physiotherapist primary care patient",
+"topic": "Primary care physiotherapy"
+},
+"f-ejercicio-terapeutico": {
+"query": "therapeutic exercise physiotherapy resistance band",
+"topic": "Therapeutic exercise"
+},
+"f-uso-prudente-de-medicamentos": {
+"query": "doctor patient medication review",
+"topic": "Prudent prescribing"
+},
+"f-polifarmacia-y-deprescripcion": {
+"query": "pill organizer many medications elderly",
+"topic": "Polypharmacy and deprescribing"
+},
+"f-conciliacion-de-la-medicacion": {
+"query": "medication list pharmacist review",
+"topic": "Medication reconciliation"
+},
+"f-trabajo-con-enfermeria-y-equipo": {
+"query": "primary care team meeting nurses doctors",
+"topic": "Working with nursing and the team"
+},
+"f-espirometria": {
+"query": "spirometry test",
+"topic": "Spirometry"
+},
+"f-muestras-y-pruebas-rapidas": {
+"query": "point-of-care testing blood sample",
+"topic": "Samples and point-of-care tests"
+},
+"f-adolescencia": {
+"query": "teenager doctor consultation",
+"topic": "Adolescence"
+},
+"f-salud-de-la-mujer": {
+"query": "women's health consultation",
+"topic": "Women’s health"
+},
+"f-envejecimiento-y-fragilidad": {
+"query": "elderly exercise group",
+"topic": "Ageing and frailty"
+},
+"f-cuidados-al-final-de-la-vida": {
+"query": "palliative care home nurse",
+"topic": "End-of-life care"
+},
+"f-menopausia": {
+"query": "middle-aged woman doctor conversation",
+"topic": "Menopause"
+},
+"b-fragilidad-caidas-personas-mayores-consenso-2026": {
+"query": "older adults exercise class",
+"topic": ""
+},
+"b-plan-de-accion-atencion-primaria-2025-2027-ecuador": {
+"query": "health centre Spain primary care",
+"topic": ""
+},
+"b-prevencion-suicidio-atencion-primaria-024": {
+"query": "support hands helping",
+"topic": ""
+},
+"b-demoras-cita-medico-de-familia-barometro": {
+"query": "waiting room health centre",
+"topic": ""
+},
+"b-vacuna-gripe-infancia-2026": {
+"query": "child nasal spray vaccine",
+"topic": ""
+},
+"b-salud-mental-atencion-primaria-dia-mundial-2026": {
+"query": "doctor listening patient conversation",
+"topic": ""
+},
+"b-cuidados-paliativos-estrategia-2026-2030-atencion-primaria": {
+"query": "palliative care home nurse",
+"topic": ""
+},
+"b-hipertension-guia-esc-2024-presion-arterial-elevada": {
+"query": "blood pressure measurement home",
+"topic": ""
+},
+"b-enfermeria-familiar-cronicidad-estrategia-2025-2028": {
+"query": "community nurse blood pressure",
+"topic": ""
+}
+},
+"ids_usados": [
+"-CDN2nTKfrA",
+"-Xv7k95vOFA",
+"08bOYnH_r_E",
+"0OQMAnA8aLQ",
+"0brH8nlXv0M",
+"0izFVmwJ5pw",
+"0jE8ynV4mis",
+"0lD4hF1fBv0",
+"1-aA2Fadydc",
+"1TL8AoEDj_c",
+"26MJGnCM0Wc",
+"2WlwSXFw7Kk",
+"2Y8ol_OBS1I",
+"2obyM4zYt3Y",
+"3k3l2brxmwQ",
+"3r0Mv2Muvyk",
+"4Wl2YkDqHjU",
+"4nKOEAQaTgA",
+"4o3FFu9jenw",
+"5TFzrNgl9bA",
+"5VkNa1LrS8A",
+"6EnTPvPPL6I",
+"6NMcUDG37Yc",
+"7EekainQr0Y",
+"8BkF0sTC6Uo",
+"8NDGA3RepNg",
+"8WYkI3cEZm8",
+"8cxuRk9N0Ns",
+"96Eiu2AdZG0",
+"9k4Fglw6eFQ",
+"9tBwmOQLlcE",
+"AG2ujwcYHGE",
+"AO3YjzAU4EE",
+"AP7KmJXEVVI",
+"BUNNEclz-yQ",
+"C5zb9PE9Ccc",
+"DK--4VWK1tw",
+"DbCfSrTnflA",
+"DkHva1p24Bk",
+"E0xu1n9yiPk",
+"E0ylfF52C6M",
+"EKHB_4kEYzw",
+"EQlTyDZRx7U",
+"EVX9pt2dD1o",
+"EiL21cqvo58",
+"Ey-IxmbZ5TQ",
+"FQQoUPVb_1c",
+"FVbZZpP58dY",
+"FaiU4fRQzzE",
+"FnA5pAzqhMM",
+"GIJWGUXKEzY",
+"GPrh_GLiWCI",
+"GStFfDrOygo",
+"GrSfB6-OPoY",
+"I0ItPtIsVEE",
+"IDM3n0LfNCY",
+"IdNeUaeZ9XQ",
+"Iukdi0VvNEE",
+"J0benOYAPbw",
+"J5UTvRgse7Q",
+"JH3R3JP2w4c",
+"JkAa68-odiU",
+"Jusy7vxGPLM",
+"JyPAY9-WNE8",
+"KJBTFR6pD7Y",
+"Ks4RTBgQ_64",
+"LQ1t-8Ms5PY",
+"LbUOh89q4Es",
+"LclE8PqL9qw",
+"LhSGnuiHlq0",
+"MDu-53qRVr4",
+"MP9W9DtdoBI",
+"NFvdKIhxYlU",
+"NGdaKKVt4w0",
+"NNpo-liY5aU",
+"Nqak6ZKyOho",
+"NyEcJXFOz6A",
+"PNdOpC-6q-I",
+"PTRzqc_h1r4",
+"Pd4lRfKo16U",
+"Pk-KuizxQv8",
+"QSuou3VAtf4",
+"QxkvMblcaJ0",
+"RYY2heEKJpQ",
+"RcxR1aLw8X0",
+"RqR2pnTpmHA",
+"RsD2s0yWF8M",
+"RtFPJ2HlTYI",
+"SBtNby0IiG0",
+"SaN6XB1DrJk",
+"SktdARcCuys",
+"U3Ptj3jafX8",
+"U4FyCp3-KzY",
+"V0sZeTunIvY",
+"V5nq6u-Ce_U",
+"VD-Vjc8VmRA",
+"W7IiKQwbvQ0",
+"Wxhsx3X10OA",
+"XjpH81N6rDc",
+"Y5VBtBgswLQ",
+"YFzKE1P6l80",
+"YhhrVdYgICc",
+"Ytcp0r7SIE4",
+"Z6sbbTdPJTY",
+"ZSo4axN3ZXI",
+"Zyx1bK9mqmA",
+"_0iV9LmPDn0",
+"_9xRHrMOjeg",
+"_JjYYsQPneE",
+"_cJT-w00-VE",
+"a8PLy4NWLfM",
+"aBYBPVlBl38",
+"aF1NPSnDQLw",
+"bNdiJ1FEbV4",
+"bsT-u4nBe7o",
+"byGTytEGjBo",
+"c8fnD1rKGCk",
+"cHbyGVOQspk",
+"cfGG0niafjc",
+"cixohzDpNIo",
+"craybH44oWU",
+"cw-cj_nFa14",
+"d5NFf1SLguY",
+"dMhB7w99ju8",
+"dlkeCHsagmU",
+"dw6tvK_PuxM",
+"eDcsfNgW38k",
+"eVrm8G3UhYQ",
+"ei9XEwGnk1o",
+"en53Cos2qBA",
+"fDYUqiGKe7g",
+"fgqLiOKNjU8",
+"fx9RJgZYRUE",
+"gO-iULv-qbU",
+"gXURJ0S0jUU",
+"hLxFKjTtv9M",
+"i1iqQRLULlg",
+"iaHZUC69YHA",
+"ibZ2QiKkEsg",
+"inoZpsBQRqk",
+"iyeUwItlIPk",
+"jwWtZrm67VI",
+"kB4FXX1KXhQ",
+"keNxgPcV3t8",
+"kinSYGfBSzc",
+"ljr_ZbBkyQw",
+"ma3DwZ6EOUI",
+"mbND4xtrlVY",
+"nMyM7fxpokE",
+"nR2C9AVzfHY",
+"oLe8HPgySUU",
+"ou-MszyjNew",
+"pOS2YvNNeUI",
+"pV_ixbLn4QU",
+"pbUWW-CBoqY",
+"qEmgnTkQY1c",
+"qo6_mo9dsYg",
+"qvzjG2pF4bE",
+"rQJ3xo-0WYE",
+"rqdWlkRzerg",
+"ryBnRg4c3L0",
+"tIEsUnmLaKY",
+"tl447mekwuQ",
+"uN8TV9Pw2ik",
+"uZyE3w7khzw",
+"vN5s_G5SPkY",
+"vpVE1Xk1eR4",
+"xM_1ZYHOc9E",
+"xcgh5_-QIXc",
+"yibiS8PnRh0",
+"yo01Z-9HQAw",
+"z8BIWPwV3zo"
+]
+}

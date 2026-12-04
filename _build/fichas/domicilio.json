@@ -1,0 +1,1784 @@
+[
+ {
+  "slug_es": "visita-domiciliaria",
+  "img_query": "home visit nurse elderly patient",
+  "es": {
+   "titulo": "Visita domiciliaria",
+   "resumen": "Qué es la atención en el domicilio, a quién se ofrece, cómo se prepara una visita y qué puede aportar la persona y su familia.",
+   "lead": "Hay personas que no pueden acudir al centro de salud, y entonces es el equipo el que va a su casa. La visita domiciliaria permite ver lo que en la consulta no se ve: cómo se vive, cómo se cuida y qué apoyos existen de verdad.",
+   "claves": [
+    "La atención domiciliaria forma parte de la cartera de servicios de atención primaria del Sistema Nacional de Salud.",
+    "Se dirige sobre todo a personas que no pueden desplazarse por enfermedad, dependencia, fragilidad o final de vida.",
+    "En casa se valoran a la vez la salud, la función, la medicación real, el entorno y a quien cuida.",
+    "Medicina y enfermería trabajan juntas, con apoyo de trabajo social, fisioterapia y otros recursos.",
+    "Preparar la visita (lista de dudas, medicación, informes) multiplica su utilidad."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La visita domiciliaria es la atención sanitaria que el equipo de atención primaria presta en el lugar donde vive la persona. Puede ser programada, dentro de un seguimiento acordado, o a demanda, cuando surge un problema que no permite el desplazamiento.",
+      "No es solo «una consulta en otro sitio». En casa se observan detalles que cambian decisiones: escaleras sin ascensor, alfombras que favorecen caídas, una nevera vacía, cajas de medicamentos duplicadas o una persona cuidadora agotada. Por eso la atención domiciliaria combina valoración clínica, funcional, social y ambiental."
+     ],
+     "ul": [
+      "Visita programada: seguimiento de enfermedades crónicas, curas, control de síntomas, revisión del plan de cuidados.",
+      "Visita a demanda: un problema agudo en alguien que no puede acudir al centro.",
+      "Visita tras el alta hospitalaria: revisar la medicación, la recuperación y los apoyos.",
+      "Visita en cuidados paliativos: control de síntomas y acompañamiento a la familia."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El Marco Estratégico para la Atención Primaria y Comunitaria (2019) y el Plan de Acción de Atención Primaria y Comunitaria 2025-2027 sitúan la atención integrada, la continuidad y la accesibilidad entre sus líneas de trabajo. La atención en domicilio es una de las formas más claras de llevarlas a la práctica: acerca el sistema a quien más le cuesta llegar.",
+      "Las personas atendidas en casa suelen tener varias enfermedades, muchos fármacos y una autonomía limitada. Sin un seguimiento cercano aumentan las descompensaciones, las caídas, los errores de medicación y los ingresos evitables. Conocer el domicilio permite anticiparse."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Normalmente la enfermera o enfermero de familia coordina el seguimiento domiciliario y el médico o médica de familia participa en la valoración clínica y en las decisiones terapéuticas. La organización concreta varía entre comunidades autónomas.",
+      "En la primera visita suele hacerse una valoración integral, apoyada en escalas validadas cuando aportan información útil:"
+     ],
+     "ul": [
+      "Actividades básicas de la vida diaria (índice de Barthel) e instrumentales (escala de Lawton y Brody).",
+      "Estado cognitivo y emocional, con pruebas breves adaptadas a la persona.",
+      "Riesgo de lesiones por presión (escalas como Braden o Norton) y estado de la piel.",
+      "Riesgo de caídas y barreras arquitectónicas en la vivienda.",
+      "Revisión de toda la medicación que hay en casa, no solo de la que figura en la receta.",
+      "Situación de la persona cuidadora, por ejemplo con la escala de sobrecarga de Zarit.",
+      "Necesidades sociales: apoyos, recursos de dependencia, teleasistencia, ayuda a domicilio."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona y su familia",
+     "ul": [
+      "Tener a mano los informes recientes y una lista de dudas apuntadas antes de la visita.",
+      "Reunir todas las cajas de medicamentos, incluidas pomadas, gotas, inhaladores y productos sin receta.",
+      "Contar cómo es un día normal: qué se puede hacer sin ayuda y qué no.",
+      "Decir con franqueza cómo está quien cuida: cansancio, sueño, dudas, miedo.",
+      "Acordar con el equipo cómo contactar si algo cambia y quién responde fuera del horario del centro.",
+      "Facilitar el acceso a la vivienda (llaves, portero, perro sujeto) para ganar tiempo."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La atención domiciliaria funciona cuando hay un plan compartido: objetivos claros, frecuencia de visitas, responsables y señales de alarma. Trabajo social valora recursos como la ley de dependencia o la ayuda a domicilio; fisioterapia puede orientar ejercicios y adaptaciones; farmacia ayuda en la revisión de tratamientos complejos.",
+      "La coordinación con el hospital, con los equipos de soporte de cuidados paliativos y con los servicios sociales municipales evita duplicidades y huecos. La historia clínica compartida facilita que todos vean el mismo plan."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pide valoración en domicilio si la persona deja de poder salir de casa, empeora su movilidad o aparece una herida que no cura.",
+      "Avisa al centro de salud si hay confusión nueva, deja de comer o beber, o aparecen caídas repetidas.",
+      "Llama al 112 si hay dificultad para respirar intensa, dolor en el pecho, pérdida de conciencia, signos de ictus (boca torcida, debilidad de un lado, dificultad para hablar) o una caída con dolor intenso o imposibilidad de levantarse.",
+      "En cuidados paliativos, sigue el plan acordado con el equipo para las crisis de síntomas y usa el teléfono de referencia que os hayan dado."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la visita a domicilio es solo para personas que se están muriendo. Realidad: también se ofrece para seguimiento de enfermedades crónicas, curas, recuperación tras el alta o dependencia.",
+      "Mito: en casa no se puede hacer casi nada. Realidad: se pueden hacer exploración, curas, analíticas, electrocardiogramas en muchos centros, ajustes de tratamiento y educación para el autocuidado.",
+      "Mito: pedir que vengan a casa es abusar del sistema. Realidad: cuando la persona no puede desplazarse, la atención domiciliaria es un derecho incluido en la cartera de servicios."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Quién puede recibir atención en su domicilio?",
+     "a": "Personas que, por su estado de salud, dependencia o situación de final de vida, no pueden acudir al centro de salud. El equipo valora cada caso y acuerda con la persona y la familia la frecuencia y el tipo de visitas."
+    },
+    {
+     "q": "¿Cómo se solicita una visita a domicilio?",
+     "a": "Llamando al centro de salud o mediante los canales que tenga habilitados tu comunidad autónoma. Explica brevemente el motivo para que el equipo pueda priorizar. Si es una urgencia vital, llama directamente al 112."
+    },
+    {
+     "q": "¿Qué pasa si se necesita ayuda fuera del horario del centro?",
+     "a": "Existen servicios de atención continuada y urgencias de atención primaria, además del 112. Pregunta al equipo qué teléfono usar en tu zona y anótalo en un lugar visible."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Home visits",
+   "resumen": "What home-based primary care is, who it is for, how a visit is prepared and what the person and their family can contribute.",
+   "lead": "Some people cannot get to the health centre, so the team goes to them. A home visit shows what a consulting room cannot: how people really live, how care is provided and what support actually exists.",
+   "claves": [
+    "Home care is part of the primary care service portfolio of the Spanish National Health System.",
+    "It is mainly for people who cannot travel because of illness, dependency, frailty or end of life.",
+    "At home, health, function, the medicines actually taken, the environment and the carer are assessed together.",
+    "Doctors and nurses work together, supported by social work, physiotherapy and other services.",
+    "Preparing for the visit (questions, medicines, reports) makes it far more useful."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A home visit is care provided by the primary care team where the person lives. It can be planned, as part of agreed follow-up, or on request, when a problem arises that makes travelling impossible.",
+      "It is not simply ‘a consultation somewhere else’. At home, details emerge that change decisions: stairs without a lift, rugs that cause falls, an empty fridge, duplicated boxes of medicines or an exhausted carer. Home care therefore combines clinical, functional, social and environmental assessment."
+     ],
+     "ul": [
+      "Planned visit: follow-up of long-term conditions, wound care, symptom control, care plan review.",
+      "Visit on request: an acute problem in someone who cannot attend.",
+      "Post-discharge visit: checking medicines, recovery and support.",
+      "Palliative care visit: symptom control and support for the family."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Spain’s Strategic Framework for Primary and Community Care (2019) and the Primary and Community Care Action Plan 2025-2027 make integrated care, continuity and accessibility core lines of work. Home care is one of the clearest ways of putting them into practice: it brings the system closer to those who find it hardest to reach.",
+      "People cared for at home often have several conditions, many medicines and limited independence. Without close follow-up, flare-ups, falls, medication errors and avoidable admissions become more likely. Knowing the home allows the team to anticipate."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Usually the family nurse coordinates home follow-up and the family doctor contributes clinical assessment and treatment decisions. Arrangements vary between Spanish regions and between countries.",
+      "The first visit usually includes a comprehensive assessment, supported by validated scales when they add useful information:"
+     ],
+     "ul": [
+      "Basic activities of daily living (Barthel index) and instrumental activities (Lawton and Brody scale).",
+      "Cognitive and emotional state, using brief tests adapted to the person.",
+      "Pressure ulcer risk (scales such as Braden or Norton) and skin condition.",
+      "Falls risk and physical barriers in the home.",
+      "A review of every medicine in the house, not only those on the prescription record.",
+      "The carer’s situation, for example with the Zarit burden interview.",
+      "Social needs: support, dependency benefits, telecare, home help."
+     ]
+    },
+    {
+     "h": "What the person and family can do",
+     "ul": [
+      "Keep recent reports handy and write down questions before the visit.",
+      "Gather all medicine boxes, including creams, drops, inhalers and over-the-counter products.",
+      "Describe a normal day: what can be done without help and what cannot.",
+      "Be honest about how the carer is doing: tiredness, sleep, doubts, fears.",
+      "Agree with the team how to make contact if things change and who responds out of hours.",
+      "Make access easy (keys, entry phone, pets secured) to save time."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Home care works when there is a shared plan: clear goals, visit frequency, named responsibilities and warning signs. Social work assesses resources such as dependency benefits or home help; physiotherapy can advise on exercises and adaptations; pharmacy helps review complex treatment.",
+      "Coordination with hospitals, specialist palliative care teams and local social services avoids duplication and gaps. A shared health record helps everyone see the same plan."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Ask for a home assessment if the person can no longer leave home, their mobility worsens or a wound does not heal.",
+      "Contact the health centre if there is new confusion, they stop eating or drinking, or they fall repeatedly.",
+      "Call your local emergency number (112 in Europe) for severe breathing difficulty, chest pain, loss of consciousness, signs of stroke (drooping face, weakness on one side, speech difficulty) or a fall with severe pain or inability to get up.",
+      "In palliative care, follow the plan agreed with the team for symptom crises and use the contact number you have been given."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: home visits are only for people who are dying. Fact: they are also offered for long-term condition follow-up, wound care, recovery after discharge or dependency.",
+      "Myth: not much can be done at home. Fact: examination, wound care, blood tests, ECGs in many services, treatment adjustments and self-care education are all possible.",
+      "Myth: asking for a home visit is abusing the system. Fact: when someone cannot travel, home care is an entitlement included in the service portfolio."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who can receive care at home?",
+     "a": "People who, because of their health, dependency or end-of-life situation, cannot attend the health centre. The team assesses each case and agrees the frequency and type of visits with the person and family."
+    },
+    {
+     "q": "How do I request a home visit?",
+     "a": "Call the health centre or use the channels available in your area. Briefly explain the reason so the team can prioritise. For a life-threatening emergency, call your local emergency number (112 in Europe)."
+    },
+    {
+     "q": "What if help is needed outside surgery hours?",
+     "a": "There are out-of-hours primary care and urgent care services, as well as the emergency number. Ask the team which number to use locally and keep it somewhere visible."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2006,
+    "url": "https://www.boe.es/eli/es/l/2006/12/14/39"
+   },
+   {
+    "t": "End of life care for adults: service delivery (NG142)",
+    "org": "NICE",
+    "year": 2019,
+    "url": "https://www.nice.org.uk/guidance/ng142"
+   },
+   {
+    "t": "Supporting adult carers (NG150)",
+    "org": "NICE",
+    "year": 2020,
+    "url": "https://nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869"
+   }
+  ],
+  "relacionadas": [
+   "dependencia-y-funcion",
+   "personas-cuidadoras",
+   "conciliacion-tras-el-alta",
+   "envejecimiento-y-fragilidad",
+   "coordinacion-sociosanitaria"
+  ]
+ },
+ {
+  "slug_es": "dependencia-y-funcion",
+  "img_query": "elderly person walker daily activities",
+  "es": {
+   "titulo": "Dependencia y función",
+   "resumen": "Cómo se valora la capacidad para las actividades cotidianas, qué es la situación de dependencia y qué apoyos existen en España.",
+   "lead": "Lo que más importa a muchas personas no es una cifra de un análisis, sino poder vestirse, ducharse, cocinar o salir a la calle. Valorar la función ayuda a entender qué apoyos hacen falta y a proteger la autonomía el mayor tiempo posible.",
+   "claves": [
+    "La función es la capacidad de realizar las actividades de la vida diaria; se valora con preguntas, observación y escalas validadas.",
+    "En España, la Ley 39/2006 reconoce el derecho a la promoción de la autonomía personal y la atención a la dependencia.",
+    "La dependencia se clasifica en tres grados: moderada (I), severa (II) y gran dependencia (III).",
+    "Detectar a tiempo la pérdida de función permite intervenir: ejercicio, revisión de fármacos, adaptaciones del hogar.",
+    "El objetivo no es solo compensar lo que falta, sino mantener lo que la persona aún puede hacer."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablamos de función para referirnos a lo que una persona puede hacer en su vida cotidiana. Se distinguen las actividades básicas (comer, asearse, vestirse, usar el baño, moverse, controlar esfínteres) y las instrumentales, que requieren más organización (usar el teléfono, comprar, cocinar, manejar el dinero, tomar la medicación, usar el transporte).",
+      "La Ley 39/2006, de 14 de diciembre, define la dependencia como un estado permanente en el que, por razones de edad, enfermedad o discapacidad, una persona necesita ayuda de otras para las actividades básicas de la vida diaria. La ley creó el Sistema para la Autonomía y Atención a la Dependencia (SAAD) y reconoce tres grados: dependencia moderada (grado I), severa (grado II) y gran dependencia (grado III). La valoración oficial la realizan los servicios sociales de cada comunidad autónoma con un baremo aprobado por real decreto."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La pérdida de función suele ser progresiva y avisar antes de convertirse en dependencia: dejar de salir, comer peor, caerse, olvidarse de las pastillas. El equipo de atención primaria, que conoce a la persona a lo largo del tiempo, está en buena posición para notarlo.",
+      "La función también orienta decisiones clínicas. En personas mayores o con varias enfermedades, el estado funcional predice mejor que el diagnóstico aislado cómo tolerarán un tratamiento o una intervención, y ayuda a priorizar lo que de verdad importa."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La valoración combina la conversación con la persona y su entorno, la observación (cómo se levanta, cómo camina) y escalas que permiten seguir la evolución en el tiempo:"
+     ],
+     "ul": [
+      "Índice de Barthel para actividades básicas de la vida diaria.",
+      "Escala de Lawton y Brody para actividades instrumentales.",
+      "Pruebas de ejecución física, como la velocidad de la marcha o el test de levantarse y caminar, para detectar fragilidad.",
+      "Cribado de deterioro cognitivo y de estado de ánimo cuando hay sospecha.",
+      "Valoración de la vivienda, de los apoyos familiares y de la situación económica.",
+      "Revisión de fármacos que pueden empeorar la función (sedantes, fármacos que causan mareo o hipotensión).",
+      "Si procede, informe de salud para la solicitud de valoración de dependencia y coordinación con trabajo social."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Mantenerse activa: caminar a diario y hacer ejercicios de fuerza y equilibrio adaptados.",
+      "Pedir ayuda para lo que cuesta, pero seguir haciendo lo que se puede, aunque lleve más tiempo.",
+      "Adaptar la casa: barras en el baño, buena iluminación, retirar alfombras sueltas, ducha en lugar de bañera.",
+      "Comentar en consulta cualquier pérdida reciente de capacidad, aunque parezca «cosa de la edad».",
+      "Informarse sobre la solicitud de valoración de dependencia en los servicios sociales del ayuntamiento.",
+      "Valorar productos de apoyo (andador, elevador de inodoro, teleasistencia) con asesoramiento profesional."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería suele liderar la valoración funcional y el plan de cuidados; medicina revisa causas tratables de deterioro (anemia, dolor, depresión, efectos de fármacos); fisioterapia diseña ejercicio y entrenamiento en transferencias; trabajo social orienta sobre el SAAD, la ayuda a domicilio, los centros de día y la teleasistencia.",
+      "La coordinación sociosanitaria es clave: las prestaciones de dependencia dependen de servicios sociales, pero la información clínica del equipo de atención primaria es necesaria para que la valoración sea justa y rápida."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta si notas una pérdida de autonomía en semanas o meses: más caídas, dificultad para asearse o vestirse, abandono de la cocina o de las compras.",
+      "Consulta si aparecen olvidos que interfieren con la vida diaria o con la toma de medicación.",
+      "Pide valoración rápida si la pérdida de función es brusca (en días): puede deberse a una infección, a un fármaco o a otra causa tratable.",
+      "Llama al 112 ante debilidad súbita de un lado del cuerpo, dificultad repentina para hablar, confusión aguda intensa o una caída con imposibilidad de levantarse o dolor fuerte."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: perder capacidades es inevitable al envejecer. Realidad: buena parte del deterioro tiene causas modificables y el ejercicio mejora la función incluso a edades avanzadas.",
+      "Mito: si te ayudan en todo, estarás mejor cuidado. Realidad: ayudar de más puede acelerar la pérdida de autonomía; el apoyo debe ajustarse a lo que la persona necesita.",
+      "Mito: la valoración de dependencia la hace el médico de familia. Realidad: la realizan los servicios sociales autonómicos; el equipo sanitario aporta el informe de salud y coordina los cuidados."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Dónde se solicita la valoración de dependencia?",
+     "a": "En los servicios sociales del ayuntamiento o de la comunidad autónoma. Suele pedirse un informe de salud, que elabora el equipo de atención primaria."
+    },
+    {
+     "q": "¿Qué diferencia hay entre discapacidad y dependencia?",
+     "a": "La discapacidad describe limitaciones en la interacción con el entorno y se reconoce con un grado porcentual; la dependencia se refiere a la necesidad de ayuda de otra persona para las actividades básicas. Son valoraciones distintas, aunque pueden coincidir."
+    },
+    {
+     "q": "¿Se puede recuperar la función perdida?",
+     "a": "Con frecuencia sí, sobre todo si la pérdida es reciente y tiene una causa tratable. El ejercicio adaptado, la rehabilitación, la revisión de fármacos y la nutrición adecuada pueden mejorarla."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Dependency and function",
+   "resumen": "How the ability to manage daily activities is assessed, what dependency means and what support exists in Spain.",
+   "lead": "What matters most to many people is not a test result but being able to dress, shower, cook or go out. Assessing function helps clarify what support is needed and protects independence for as long as possible.",
+   "claves": [
+    "Function is the ability to carry out daily activities; it is assessed through questions, observation and validated scales.",
+    "In Spain, Law 39/2006 recognises the right to promotion of personal autonomy and care for dependency.",
+    "Dependency is classified in three grades: moderate (I), severe (II) and high dependency (III).",
+    "Early detection of functional decline allows action: exercise, medicines review, home adaptations.",
+    "The aim is not only to compensate for what is lost but to preserve what the person can still do."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Function refers to what a person can do in daily life. Basic activities (eating, washing, dressing, using the toilet, moving, continence) are distinguished from instrumental activities, which need more organisation (using the phone, shopping, cooking, handling money, taking medicines, using transport).",
+      "Spain’s Law 39/2006 of 14 December defines dependency as a permanent state in which, because of age, illness or disability, a person needs help from others with basic activities of daily living. The law created the System for Autonomy and Care for Dependency (SAAD) and recognises three grades: moderate (grade I), severe (grade II) and high dependency (grade III). The official assessment is carried out by each region’s social services using a scale set by royal decree."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Loss of function is usually gradual and gives warning before it becomes dependency: going out less, eating worse, falling, forgetting tablets. The primary care team, which knows the person over time, is well placed to notice.",
+      "Function also guides clinical decisions. In older people or those with several conditions, functional status predicts how they will tolerate a treatment better than an isolated diagnosis does, and it helps prioritise what really matters."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Assessment combines conversation with the person and those around them, observation (how they stand up, how they walk) and scales that allow change to be tracked over time:"
+     ],
+     "ul": [
+      "Barthel index for basic activities of daily living.",
+      "Lawton and Brody scale for instrumental activities.",
+      "Physical performance tests, such as gait speed or the timed up-and-go test, to detect frailty.",
+      "Screening for cognitive impairment and low mood when suspected.",
+      "Assessment of housing, family support and financial situation.",
+      "Review of medicines that can worsen function (sedatives, drugs causing dizziness or low blood pressure).",
+      "Where appropriate, a health report for the dependency assessment application and coordination with social work."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Stay active: walk every day and do adapted strength and balance exercises.",
+      "Ask for help with what is hard, but keep doing what you can, even if it takes longer.",
+      "Adapt the home: grab rails in the bathroom, good lighting, no loose rugs, a shower instead of a bath.",
+      "Mention any recent loss of ability in the consultation, even if it seems ‘just age’.",
+      "Find out about applying for a dependency assessment at local social services.",
+      "Consider assistive products (walking frame, raised toilet seat, telecare) with professional advice."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Nursing often leads the functional assessment and care plan; the doctor looks for treatable causes of decline (anaemia, pain, depression, medicine side effects); physiotherapy designs exercise and transfer training; social work advises on dependency benefits, home help, day centres and telecare.",
+      "Health and social care coordination is key: dependency benefits sit with social services, but clinical information from primary care is needed for a fair and timely assessment."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you notice loss of independence over weeks or months: more falls, difficulty washing or dressing, giving up cooking or shopping.",
+      "Seek advice if forgetfulness interferes with daily life or with taking medicines.",
+      "Ask for a prompt assessment if function drops suddenly (over days): infection, a medicine or another treatable cause may be responsible.",
+      "Call your local emergency number (112 in Europe) for sudden weakness on one side, sudden difficulty speaking, severe acute confusion or a fall with inability to get up or severe pain."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: losing abilities is inevitable with age. Fact: much decline has modifiable causes, and exercise improves function even in very old age.",
+      "Myth: if others do everything for you, you will be better cared for. Fact: too much help can speed up loss of independence; support should match what the person needs.",
+      "Myth: the family doctor carries out the dependency assessment. Fact: regional social services do; the health team provides the health report and coordinates care."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where do you apply for a dependency assessment in Spain?",
+     "a": "At local or regional social services. A health report is usually required, which the primary care team prepares."
+    },
+    {
+     "q": "What is the difference between disability and dependency?",
+     "a": "Disability describes limitations in interacting with the environment and is recognised as a percentage; dependency refers to needing another person’s help with basic activities. They are separate assessments, although they may overlap."
+    },
+    {
+     "q": "Can lost function be regained?",
+     "a": "Often yes, especially when the loss is recent and has a treatable cause. Adapted exercise, rehabilitation, medicines review and adequate nutrition can improve it."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2006,
+    "url": "https://www.boe.es/eli/es/l/2006/12/14/39"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Supporting adult carers (NG150)",
+    "org": "NICE",
+    "year": 2020,
+    "url": "https://nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869"
+   }
+  ],
+  "relacionadas": [
+   "visita-domiciliaria",
+   "envejecimiento-y-fragilidad",
+   "autonomia-y-ayudas",
+   "prevencion-de-caidas",
+   "coordinacion-sociosanitaria"
+  ]
+ },
+ {
+  "slug_es": "personas-cuidadoras",
+  "img_query": "family caregiver elderly mother",
+  "es": {
+   "titulo": "Personas cuidadoras",
+   "resumen": "Quien cuida también necesita cuidados: cómo reconocer la sobrecarga, qué apoyos ofrece la atención primaria y cuándo pedir ayuda.",
+   "lead": "Detrás de casi toda persona dependiente hay alguien que cuida, a menudo una mujer de la familia y sin remuneración. Reconocer su trabajo, su desgaste y sus necesidades es parte de la atención, no un añadido.",
+   "claves": [
+    "El cuidado familiar no profesional sostiene buena parte de la atención a la dependencia en España.",
+    "Cuidar puede afectar a la salud física, emocional, económica y laboral de quien cuida.",
+    "La sobrecarga se puede detectar con preguntas sencillas y escalas como la de Zarit.",
+    "Las guías recomiendan identificar activamente a las personas cuidadoras y ofrecerles valoración, información, formación y respiro.",
+    "Pedir ayuda no es abandonar: es una forma de sostener el cuidado en el tiempo."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Persona cuidadora es quien presta apoyo de forma continuada a alguien con una enfermedad crónica, discapacidad, dependencia o al final de la vida, normalmente sin ser un profesional ni cobrar por ello. Puede ser la pareja, una hija, un hijo, un vecino o un amigo.",
+      "La Ley 39/2006 de dependencia reconoce los cuidados en el entorno familiar como una de sus prestaciones, junto a servicios como la ayuda a domicilio, los centros de día o la teleasistencia. La guía NICE NG150 (2020) sobre apoyo a personas cuidadoras adultas pide a los servicios identificarlas, implicarlas en la planificación, valorar sus propias necesidades y ofrecer apoyo práctico, emocional y de formación."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La persona cuidadora suele ser también paciente del mismo centro de salud. Su cansancio, su insomnio, su ansiedad o su dolor de espalda pueden estar directamente relacionados con el cuidado, y a la vez su bienestar condiciona la calidad de la atención que recibe la persona dependiente.",
+      "Cuando quien cuida se agota, aumentan los ingresos hospitalarios y las institucionalizaciones no deseadas. Por eso el Plan de Acción de Atención Primaria y Comunitaria 2025-2027 incluye la atención integrada y la coordinación con servicios sociales entre sus líneas de trabajo."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El primer paso es preguntar: «¿Quién le ayuda en casa?» y, a quien cuida, «¿Y usted cómo está?». A partir de ahí se puede hacer una valoración más estructurada:"
+     ],
+     "ul": [
+      "Identificar a la persona cuidadora principal y registrarla en la historia clínica.",
+      "Valorar la sobrecarga con la entrevista de Zarit (en versión completa o abreviada) y explorar ánimo, sueño y dolor.",
+      "Revisar su propia salud: enfermedades crónicas, vacunas, cribados pendientes.",
+      "Ofrecer formación práctica: movilizaciones, higiene, prevención de lesiones por presión, manejo de la medicación.",
+      "Informar sobre recursos: prestaciones de dependencia, ayuda a domicilio, centros de día, estancias de respiro, asociaciones.",
+      "Proponer grupos de apoyo a personas cuidadoras, muy extendidos en atención primaria.",
+      "Acordar un plan si la situación empeora y quién sustituiría a la persona cuidadora en una emergencia."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona cuidadora",
+     "ul": [
+      "Decir en consulta que cuida a alguien y cuántas horas dedica.",
+      "Reservar algo de tiempo propio cada semana, aunque sea corto, para descansar o ver a otras personas.",
+      "Repartir tareas con otros familiares y aceptar ayuda concreta (hacer la compra, acompañar una tarde).",
+      "Aprender técnicas que ahorran esfuerzo y evitan lesiones, como las movilizaciones con ayudas técnicas.",
+      "Cuidar el propio sueño, la alimentación y la actividad física.",
+      "Buscar asociaciones de familiares de la enfermedad concreta (demencias, ictus, ELA, salud mental).",
+      "Tener preparado un plan B: a quién avisar si tú enfermas."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería familiar y comunitaria suele ser la referencia para la persona cuidadora: forma, acompaña y detecta cambios. Medicina atiende sus problemas de salud y valora el impacto emocional. Trabajo social orienta sobre prestaciones y recursos de respiro. En cuidados paliativos, el equipo atiende también el duelo anticipado y posterior.",
+      "Un buen equipo reconoce que la persona cuidadora es experta en la persona a la que cuida, y la incorpora a las decisiones sin cargarla con responsabilidades que no le corresponden."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta si duermes mal de forma continuada, estás irritable, lloras con facilidad o has dejado de hacer cosas que te gustaban.",
+      "Consulta si aparecen dolores por las movilizaciones o problemas de salud que estás aplazando.",
+      "Pide ayuda inmediata si sientes que no puedes más, si tienes pensamientos de hacerte daño o si temes perder el control con la persona cuidada. En España puedes llamar al 024 (línea de atención a la conducta suicida).",
+      "Llama al 112 ante una emergencia médica, tuya o de la persona a la que cuidas."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: una buena cuidadora no necesita ayuda. Realidad: el cuidado prolongado desgasta a cualquiera; buscar apoyo protege a ambos.",
+      "Mito: cuidar es cosa de mujeres. Realidad: aunque la carga recae mayoritariamente en mujeres, el cuidado es una responsabilidad compartida de la familia y de la sociedad.",
+      "Mito: si pido respiro, estoy abandonando a mi familiar. Realidad: los descansos permiten cuidar mejor y durante más tiempo."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es la escala de Zarit?",
+     "a": "Es un cuestionario validado que mide cómo percibe la persona cuidadora la carga del cuidado. Ayuda a detectar la sobrecarga y a seguir su evolución, pero siempre se completa con una conversación."
+    },
+    {
+     "q": "¿Existen ayudas económicas para quien cuida?",
+     "a": "La ley de dependencia contempla una prestación económica para cuidados en el entorno familiar, además de servicios. Las condiciones dependen de la valoración y de la comunidad autónoma; trabajo social puede orientarte."
+    },
+    {
+     "q": "¿Dónde encuentro un grupo de apoyo?",
+     "a": "Pregunta en tu centro de salud, en los servicios sociales del ayuntamiento o en asociaciones de familiares. Muchos centros organizan talleres para personas cuidadoras."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Carers",
+   "resumen": "Carers need care too: how to recognise carer strain, what support primary care offers and when to ask for help.",
+   "lead": "Behind almost every dependent person there is someone providing care, often a female relative and unpaid. Recognising their work, their strain and their needs is part of care, not an optional extra.",
+   "claves": [
+    "Unpaid family care sustains much of dependency care in Spain and elsewhere.",
+    "Caring can affect a carer’s physical, emotional, financial and working life.",
+    "Carer strain can be detected with simple questions and scales such as the Zarit burden interview.",
+    "Guidelines recommend actively identifying carers and offering assessment, information, training and respite.",
+    "Asking for help is not abandoning someone: it is a way of sustaining care over time."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A carer is someone who provides ongoing support to a person with a long-term illness, disability, dependency or at the end of life, usually without being a professional or being paid. It may be a partner, daughter, son, neighbour or friend.",
+      "Spain’s dependency law (Law 39/2006) recognises care in the family setting as one of its benefits, alongside services such as home help, day centres and telecare. NICE guideline NG150 (2020), Supporting adult carers, asks services to identify carers, involve them in planning, assess their own needs and offer practical, emotional and training support."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The carer is often a patient at the same practice. Their tiredness, insomnia, anxiety or back pain may be directly linked to caring, and their wellbeing in turn shapes the quality of care the dependent person receives.",
+      "When carers become exhausted, hospital admissions and unwanted moves into care increase. That is why Spain’s Primary and Community Care Action Plan 2025-2027 includes integrated care and coordination with social services among its lines of work."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "The first step is to ask: ‘Who helps you at home?’ and, to the carer, ‘And how are you?’. A more structured assessment can follow:"
+     ],
+     "ul": [
+      "Identify the main carer and record them in the health record.",
+      "Assess strain with the Zarit burden interview (full or short form) and explore mood, sleep and pain.",
+      "Review the carer’s own health: long-term conditions, vaccines, pending screening.",
+      "Offer practical training: moving and handling, hygiene, pressure ulcer prevention, managing medicines.",
+      "Provide information on resources: dependency benefits, home help, day centres, respite stays, support organisations.",
+      "Suggest carer support groups, which are widely run in primary care.",
+      "Agree a plan if things get worse and who would step in for the carer in an emergency."
+     ]
+    },
+    {
+     "h": "What the carer can do",
+     "ul": [
+      "Tell the practice that you care for someone and how many hours it takes.",
+      "Set aside some time for yourself each week, even briefly, to rest or see other people.",
+      "Share tasks with other relatives and accept specific offers of help (shopping, sitting for an afternoon).",
+      "Learn techniques that save effort and prevent injury, such as moving and handling with equipment.",
+      "Look after your own sleep, eating and physical activity.",
+      "Look for family associations for the specific condition (dementia, stroke, MND, mental health).",
+      "Have a plan B ready: who to call if you fall ill."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "The family and community nurse is often the carer’s main point of contact: training, supporting and spotting changes. The doctor looks after the carer’s health problems and the emotional impact. Social work advises on benefits and respite. In palliative care, the team also supports anticipatory grief and bereavement.",
+      "A good team recognises that the carer is an expert on the person they care for and involves them in decisions without loading them with responsibilities that are not theirs."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you have been sleeping badly for a long time, feel irritable, cry easily or have stopped doing things you enjoyed.",
+      "Seek advice if you develop pain from lifting or are putting off your own health problems.",
+      "Get help straight away if you feel you cannot go on, have thoughts of harming yourself or fear losing control with the person you care for. In Spain you can call 024 (suicide prevention line); elsewhere, use your local crisis line.",
+      "Call your local emergency number (112 in Europe) in a medical emergency, yours or that of the person you care for."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a good carer does not need help. Fact: long-term caring wears anyone down; seeking support protects both people.",
+      "Myth: caring is women’s work. Fact: although the burden falls mostly on women, care is a shared responsibility of families and society.",
+      "Myth: asking for respite means abandoning my relative. Fact: breaks make it possible to care better and for longer."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the Zarit scale?",
+     "a": "A validated questionnaire measuring how carers perceive the burden of caring. It helps detect strain and track it over time, but it is always combined with a conversation."
+    },
+    {
+     "q": "Is there financial support for carers?",
+     "a": "In Spain, the dependency law includes a cash benefit for care in the family setting as well as services. Conditions depend on the assessment and the region; social work can advise. Other countries have their own carer allowances."
+    },
+    {
+     "q": "Where can I find a support group?",
+     "a": "Ask at your health centre, local social services or condition-specific family associations. Many practices run workshops for carers."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Supporting adult carers (NG150)",
+    "org": "NICE",
+    "year": 2020,
+    "url": "https://nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869"
+   },
+   {
+    "t": "Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2006,
+    "url": "https://www.boe.es/eli/es/l/2006/12/14/39"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "End of life care for adults: service delivery (NG142)",
+    "org": "NICE",
+    "year": 2019,
+    "url": "https://www.nice.org.uk/guidance/ng142"
+   }
+  ],
+  "relacionadas": [
+   "visita-domiciliaria",
+   "dependencia-y-funcion",
+   "cuidados-paliativos-en-comunidad",
+   "grupos-de-apoyo-y-psicoeducacion",
+   "estres-y-afrontamiento"
+  ]
+ },
+ {
+  "slug_es": "conciliacion-tras-el-alta",
+  "img_query": "medication review pill organizer",
+  "es": {
+   "titulo": "Conciliación tras el alta",
+   "resumen": "Tras un ingreso, revisar qué medicamentos se inician, se cambian o se suspenden evita errores. Así se hace en atención primaria.",
+   "lead": "Al salir del hospital es frecuente llevar un informe con cambios de medicación, a veces poco claros. La conciliación es el proceso de comparar lo que se tomaba antes con lo que se indica ahora para que el tratamiento en casa sea correcto y seguro.",
+   "claves": [
+    "Las transiciones entre hospital y domicilio son un momento de riesgo para los errores de medicación.",
+    "Conciliar es elaborar una lista completa y actualizada de todos los medicamentos y resolver las discrepancias.",
+    "La lista debe incluir fármacos con receta, sin receta, plantas medicinales y suplementos.",
+    "NICE recomienda que, tras un alta, la lista conciliada esté en la historia de atención primaria antes de emitir nuevas recetas.",
+    "La persona y su familia son una pieza clave: saben qué se toma realmente en casa."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La conciliación de la medicación es un proceso formal para obtener una lista completa y exacta de los medicamentos que una persona toma, compararla con las nuevas indicaciones y aclarar cualquier diferencia: un fármaco que se ha retirado sin explicación, una dosis cambiada, un medicamento duplicado con otro nombre comercial o uno que se ha olvidado.",
+      "La guía NICE NG5 sobre optimización de medicamentos (2015) subraya la importancia de disponer de una lista actualizada en cada transición: al ingresar, al cambiar de unidad y al recibir el alta. El estándar de calidad NICE QS120 concreta que, tras el alta, la lista conciliada debe constar en la historia de atención primaria en el plazo de una semana desde que el centro recibe la información, y antes de emitir una nueva receta."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Tras un ingreso confluyen varios riesgos: tratamientos nuevos, suspensiones temporales que deberían retomarse, sustituciones por el formulario del hospital y recetas antiguas que siguen activas. Si nadie revisa el conjunto, la persona puede acabar tomando dos fármacos iguales o dejando uno imprescindible.",
+      "Las personas mayores con muchos medicamentos son las más vulnerables. El equipo de atención primaria es quien tiene la visión longitudinal y quien emite las recetas a largo plazo, por lo que la conciliación tras el alta forma parte de su trabajo cotidiano."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Muchos centros de salud contactan con la persona en los días siguientes al alta, por teléfono o con una visita, especialmente si es frágil o vive sola. El proceso suele incluir:"
+     ],
+     "ul": [
+      "Leer el informe de alta y compararlo con el plan de medicación previo y con la receta electrónica.",
+      "Revisar con la persona o la familia las cajas que hay en casa (la «revisión de bolsa marrón»).",
+      "Identificar discrepancias: omisiones, duplicidades, cambios de dosis, interacciones y fármacos de duración limitada.",
+      "Contactar con el hospital si un cambio no está justificado o no se entiende.",
+      "Actualizar la receta electrónica y retirar tratamientos que ya no proceden.",
+      "Entregar un plan de medicación por escrito, claro y con horarios.",
+      "Aprovechar para valorar si algún medicamento podría retirarse (deprescripción)."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Pedir en el hospital que te expliquen qué cambia y por qué antes de irte.",
+      "Guardar el informe de alta y llevarlo (o enseñarlo) al centro de salud en los primeros días.",
+      "Juntar todos los medicamentos de casa, incluidos los que se toman «a veces», y apartar los que ya no se usan.",
+      "No retomar por tu cuenta un fármaco suspendido ni dejar uno nuevo sin consultarlo.",
+      "Usar un pastillero o un calendario si hay muchos cambios, y preguntar a la farmacia comunitaria si tienes dudas.",
+      "Avisar de cualquier efecto nuevo: mareo, somnolencia, caídas, cambios en la orina o en las deposiciones."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia revisa la indicación clínica y actualiza la receta; enfermería suele hacer el contacto posalta, revisa la adherencia y enseña el manejo; los servicios de farmacia de atención primaria apoyan en casos complejos; la farmacia comunitaria detecta incoherencias al dispensar. La coordinación con el hospital (enfermería de enlace, informes electrónicos compartidos) facilita que nada se pierda.",
+      "Un buen proceso de conciliación deja claro quién es responsable de cada cambio y cuándo se revisará."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta en los primeros días tras el alta si el informe no coincide con lo que tomabas o no entiendes algún cambio.",
+      "Consulta si se acaba un medicamento nuevo y no sabes si hay que continuarlo.",
+      "Pide valoración rápida si aparece mareo intenso, somnolencia excesiva, sangrado, confusión o caídas tras los cambios.",
+      "Llama al 112 si hay dificultad para respirar, dolor en el pecho, pérdida de conciencia, sangrado abundante o sospecha de intoxicación por medicamentos. En España también puedes consultar al Servicio de Información Toxicológica."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si el hospital ha cambiado la medicación, el centro de salud ya lo sabe. Realidad: la información no siempre se integra sola; revisar y actualizar la receta es un paso necesario.",
+      "Mito: los medicamentos sin receta y las plantas no cuentan. Realidad: pueden interactuar y deben figurar en la lista.",
+      "Mito: un fármaco suspendido en el hospital es para siempre. Realidad: a veces es una pausa temporal; hay que confirmar cuándo y si se retoma."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es la «revisión de bolsa marrón»?",
+     "a": "Consiste en reunir en una bolsa todos los medicamentos que hay en casa y revisarlos con un profesional. Permite descubrir duplicidades, caducados y fármacos que ya no deberían tomarse."
+    },
+    {
+     "q": "¿Quién decide si un cambio del hospital se mantiene?",
+     "a": "El equipo de atención primaria valora el cambio con la información del informe y, si hay dudas, contacta con el hospital. La decisión se comparte con la persona."
+    },
+    {
+     "q": "¿Tengo que pedir cita tras un alta?",
+     "a": "Es recomendable contactar con el centro de salud en los primeros días, sobre todo si ha habido cambios de medicación. En algunos territorios el propio centro te llamará."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Medication reconciliation after discharge",
+   "resumen": "After a hospital stay, checking which medicines were started, changed or stopped prevents errors. Here is how primary care does it.",
+   "lead": "People often leave hospital with a report listing medication changes that are not always clear. Reconciliation means comparing what was taken before with what is now advised, so that treatment at home is correct and safe.",
+   "claves": [
+    "Transitions between hospital and home are a high-risk time for medication errors.",
+    "Reconciliation means building a complete, up-to-date list of all medicines and resolving discrepancies.",
+    "The list should include prescribed and over-the-counter medicines, herbal remedies and supplements.",
+    "NICE says that after discharge the reconciled list should be in the GP record before new prescriptions are issued.",
+    "The person and family are key: they know what is really taken at home."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Medicines reconciliation is a formal process for obtaining a complete and accurate list of the medicines a person takes, comparing it with new instructions and clarifying any difference: a drug stopped without explanation, a changed dose, a duplicate under another brand name, or one that has been forgotten.",
+      "NICE guideline NG5 on medicines optimisation (2015) stresses the importance of an up-to-date list at each transition: admission, transfer between wards and discharge. NICE quality standard QS120 specifies that after discharge the reconciled list should be in the GP record within one week of the practice receiving the information, and before a new prescription is issued."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Several risks come together after an admission: new treatments, temporary suspensions that should be restarted, hospital formulary substitutions and old prescriptions that are still active. If nobody reviews the whole picture, a person may end up taking two equivalent drugs or missing an essential one.",
+      "Older people taking many medicines are the most vulnerable. The primary care team holds the long-term view and issues repeat prescriptions, so reconciliation after discharge is part of its everyday work."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Many practices contact the person in the days after discharge, by phone or visit, especially if they are frail or live alone. The process usually includes:"
+     ],
+     "ul": [
+      "Reading the discharge summary and comparing it with the previous medication plan and electronic prescription record.",
+      "Reviewing with the person or family the boxes at home (the ‘brown bag review’).",
+      "Identifying discrepancies: omissions, duplicates, dose changes, interactions and time-limited drugs.",
+      "Contacting the hospital if a change is unexplained or unclear.",
+      "Updating the electronic prescription record and removing treatments no longer needed.",
+      "Providing a clear written medication plan with times.",
+      "Considering whether any medicine could be stopped (deprescribing)."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask hospital staff to explain what is changing and why before you leave.",
+      "Keep the discharge summary and bring (or show) it to the practice in the first few days.",
+      "Gather all medicines at home, including those taken ‘now and then’, and set aside those no longer used.",
+      "Do not restart a stopped medicine or stop a new one without checking.",
+      "Use a pill organiser or chart if there are many changes, and ask your community pharmacist if unsure.",
+      "Report any new effect: dizziness, drowsiness, falls, changes in urine or bowel habits."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "The family doctor reviews the clinical indication and updates prescriptions; nursing often makes the post-discharge contact, checks adherence and teaches self-management; primary care pharmacists support complex cases; community pharmacies spot inconsistencies when dispensing. Coordination with the hospital (liaison nurses, shared electronic summaries) helps ensure nothing is lost.",
+      "A good reconciliation process makes clear who is responsible for each change and when it will be reviewed."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Contact the practice in the first days after discharge if the summary does not match what you were taking or you do not understand a change.",
+      "Ask if a new medicine runs out and you do not know whether to continue it.",
+      "Seek prompt review for severe dizziness, excessive drowsiness, bleeding, confusion or falls after changes.",
+      "Call your local emergency number (112 in Europe) for breathing difficulty, chest pain, loss of consciousness, heavy bleeding or suspected medicine poisoning."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if the hospital changed my medicines, my practice already knows. Fact: information is not always integrated automatically; reviewing and updating prescriptions is a necessary step.",
+      "Myth: over-the-counter and herbal products do not count. Fact: they can interact and should be on the list.",
+      "Myth: a medicine stopped in hospital is stopped for good. Fact: sometimes it is a temporary pause; check whether and when to restart it."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is a ‘brown bag review’?",
+     "a": "Putting all the medicines at home into a bag and going through them with a professional. It reveals duplicates, expired items and drugs that should no longer be taken."
+    },
+    {
+     "q": "Who decides whether a hospital change continues?",
+     "a": "The primary care team assesses the change using the discharge information and contacts the hospital if in doubt. The decision is shared with the person."
+    },
+    {
+     "q": "Should I book an appointment after discharge?",
+     "a": "It is advisable to contact your practice in the first few days, especially if medicines have changed. In some areas the practice will call you."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes (NG5)",
+    "org": "NICE",
+    "year": 2015,
+    "url": "https://nice.org.uk/guidance/ng5/resources/medicines-optimisation-the-safe-and-effective-use-of-medicines-to-enable-the-best-possible-outcomes-51041805253"
+   },
+   {
+    "t": "Medicines optimisation. Quality standard (QS120)",
+    "org": "NICE",
+    "year": 2016,
+    "url": "https://www.nice.org.uk/guidance/qs120/resources/medicines-optimisation-pdf-75545351857861"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   }
+  ],
+  "relacionadas": [
+   "conciliacion-de-la-medicacion",
+   "polifarmacia-y-deprescripcion",
+   "transiciones-asistenciales",
+   "receta-y-plan-de-medicacion",
+   "visita-domiciliaria"
+  ]
+ },
+ {
+  "slug_es": "planificacion-anticipada",
+  "img_query": "advance care planning conversation",
+  "es": {
+   "titulo": "Planificación anticipada",
+   "resumen": "Hablar de valores y preferencias sobre cuidados futuros y dejarlos por escrito: instrucciones previas, representante y papel del centro de salud.",
+   "lead": "La planificación anticipada de decisiones es una conversación, no solo un documento. Sirve para que, si un día no puedes expresar lo que quieres, las personas que te cuidan sepan qué es importante para ti.",
+   "claves": [
+    "La planificación anticipada es un proceso continuo de diálogo sobre valores, objetivos y preferencias de cuidados.",
+    "En España, el documento de instrucciones previas (o voluntades anticipadas) tiene respaldo legal y se inscribe en registros autonómicos conectados con el Registro Nacional.",
+    "Se puede designar a una persona representante para que actúe como interlocutora con el equipo sanitario.",
+    "Las preferencias pueden cambiar: el documento se puede modificar o revocar en cualquier momento.",
+    "Atención primaria, por su continuidad, es un lugar idóneo para iniciar y revisar estas conversaciones."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La planificación anticipada de decisiones (en inglés, advance care planning) es un proceso en el que una persona, con su equipo sanitario y sus allegados, reflexiona sobre lo que valora, sobre su situación de salud y sobre cómo le gustaría ser cuidada si en el futuro pierde la capacidad de decidir. Incluye conversaciones, registro en la historia clínica y, si la persona quiere, un documento formal.",
+      "En España, el documento de instrucciones previas está regulado con carácter básico por la Ley 41/2002 de autonomía del paciente y por la normativa de cada comunidad autónoma, donde recibe nombres como voluntades anticipadas o voluntades vitales. Los registros autonómicos comunican sus inscripciones al Registro Nacional de Instrucciones Previas del Ministerio de Sanidad, creado por el Real Decreto 124/2007 y modificado por el Real Decreto 415/2022, para que el documento sea accesible en todo el país."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Las decisiones difíciles (ingresar o no en el hospital, iniciar o retirar un tratamiento de soporte, dónde se prefiere morir) suelen plantearse en momentos de crisis, cuando la persona ya no puede expresarse. Si nadie conoce sus deseos, la familia carga con la decisión y el riesgo de tratamientos no deseados aumenta.",
+      "La guía NICE NG142 (2019) sobre atención al final de la vida recomienda ofrecer la planificación anticipada a las personas que probablemente se acercan al final de la vida, revisarla cuando cambie su situación y compartirla entre servicios. El médico o la enfermera de familia, que conocen a la persona desde hace años, pueden abrir la conversación en un momento tranquilo."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "No hay un guion único, pero suele seguir pasos parecidos:"
+     ],
+     "ul": [
+      "Explorar si la persona quiere hablar del tema y a qué ritmo; nunca se impone.",
+      "Conocer qué entiende de su enfermedad y cómo cree que puede evolucionar.",
+      "Preguntar por valores: qué da sentido a su vida, qué le preocupa, qué situaciones consideraría inaceptables.",
+      "Hablar de decisiones concretas cuando sea pertinente: hospitalización, reanimación cardiopulmonar, alimentación artificial, lugar de cuidados.",
+      "Identificar a la persona representante y animar a que participe en la conversación.",
+      "Registrar lo hablado en la historia clínica, de forma accesible para otros profesionales.",
+      "Informar sobre cómo formalizar el documento de instrucciones previas en su comunidad autónoma (ante notario, ante testigos o ante el personal del registro, según la normativa)."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Pensar qué es importante para ti y comentarlo con tu familia antes de que haya una urgencia.",
+      "Elegir a una persona representante de confianza y explicarle tus deseos.",
+      "Preguntar en tu centro de salud por el procedimiento de instrucciones previas en tu comunidad.",
+      "Guardar una copia del documento y decir a tus allegados dónde está.",
+      "Revisar el documento cuando cambie tu salud o tu forma de ver las cosas.",
+      "Recordar que siempre prevalece lo que digas mientras puedas expresarte."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería de familia suelen compartir estas conversaciones; trabajo social puede ayudar con los trámites y con situaciones familiares complejas; los equipos de cuidados paliativos intervienen en casos de mayor complejidad. Es importante que el plan esté disponible para los servicios de urgencias y para el hospital, de modo que se respete en cualquier lugar.",
+      "Los profesionales tienen la obligación de consultar el registro cuando una persona no puede expresarse y existe la posibilidad de que haya otorgado instrucciones previas. Las instrucciones no pueden ser contrarias al ordenamiento jurídico ni a la buena práctica clínica."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pide una cita para hablar de planificación tras un diagnóstico grave, al empeorar una enfermedad crónica o al cumplir años y querer dejar las cosas claras.",
+      "Consulta si tu familia no se pone de acuerdo sobre cuidados futuros o si dudas sobre cómo hacer el documento.",
+      "En una emergencia, llama al 112 y, si existe, muestra el documento o informa de que está inscrito.",
+      "Si se acerca el final de la vida, el plan acordado indicará a quién llamar en cada situación."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: hacer instrucciones previas es solo para personas mayores o muy enfermas. Realidad: cualquier persona mayor de edad y capaz puede hacerlas, a cualquier edad.",
+      "Mito: si firmo un documento, ya no me tratarán. Realidad: el documento recoge tus preferencias; solo se aplica cuando no puedes expresarte y no limita los cuidados de confort.",
+      "Mito: hablar de esto quita la esperanza. Realidad: muchas personas sienten alivio al saber que sus deseos serán conocidos y respetados."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué diferencia hay entre planificación anticipada e instrucciones previas?",
+     "a": "La planificación es el proceso de diálogo continuo; las instrucciones previas son un documento formal con validez legal que puede formar parte de ese proceso."
+    },
+    {
+     "q": "¿Puedo cambiar mis instrucciones previas?",
+     "a": "Sí. Pueden modificarse o revocarse en cualquier momento siguiendo el mismo procedimiento formal; siempre se tiene en cuenta el documento más reciente."
+    },
+    {
+     "q": "¿Mis instrucciones valen en otra comunidad autónoma?",
+     "a": "Sí. Las inscripciones de los registros autonómicos se comunican al Registro Nacional de Instrucciones Previas para que sean accesibles en todo el territorio."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Advance care planning",
+   "resumen": "Talking about values and preferences for future care and recording them: advance directives, a representative and the role of primary care.",
+   "lead": "Advance care planning is a conversation, not just a document. It means that if one day you cannot say what you want, the people caring for you will know what matters to you.",
+   "claves": [
+    "Advance care planning is an ongoing dialogue about values, goals and care preferences.",
+    "In Spain, the advance directive document (instrucciones previas or voluntades anticipadas) has legal standing and is recorded in regional registries linked to a national registry.",
+    "You can appoint a representative to speak with the health team on your behalf.",
+    "Preferences can change: the document can be amended or revoked at any time.",
+    "Primary care, with its continuity, is an ideal place to start and revisit these conversations."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Advance care planning is a process in which a person, with their health team and those close to them, reflects on what they value, their health situation and how they would like to be cared for if they lose the ability to decide. It includes conversations, entries in the health record and, if the person wishes, a formal document.",
+      "In Spain, advance directives are regulated at national level by Law 41/2002 on patient autonomy and by each region’s legislation, where they are called voluntades anticipadas or voluntades vitales. Regional registries send their entries to the Ministry of Health’s National Registry of Advance Directives, created by Royal Decree 124/2007 and amended by Royal Decree 415/2022, so that documents can be accessed nationwide."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Difficult decisions (whether to go to hospital, starting or stopping life-sustaining treatment, preferred place of death) often arise in a crisis, when the person can no longer express themselves. If nobody knows their wishes, the family carries the decision and the risk of unwanted treatment increases.",
+      "NICE guideline NG142 (2019) on end of life care recommends offering advance care planning to people likely to be approaching the end of life, reviewing it when their situation changes and sharing it across services. A family doctor or nurse who has known the person for years can open the conversation at a calm moment."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "There is no single script, but the steps are usually similar:"
+     ],
+     "ul": [
+      "Explore whether the person wants to talk about it and at what pace; it is never imposed.",
+      "Understand what they know about their illness and how they think it may progress.",
+      "Ask about values: what gives life meaning, what worries them, what situations they would find unacceptable.",
+      "Discuss specific decisions when relevant: hospital admission, cardiopulmonary resuscitation, artificial nutrition, place of care.",
+      "Identify the representative and encourage them to join the conversation.",
+      "Record what was discussed in the health record so other professionals can see it.",
+      "Explain how to formalise an advance directive in the person’s region (before a notary, witnesses or registry staff, depending on local rules)."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Think about what matters to you and discuss it with your family before an emergency.",
+      "Choose a trusted representative and explain your wishes to them.",
+      "Ask your practice about the advance directive procedure where you live.",
+      "Keep a copy of the document and tell those close to you where it is.",
+      "Review it when your health or outlook changes.",
+      "Remember that what you say while you can express yourself always takes priority."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family doctors and nurses usually share these conversations; social work can help with paperwork and complex family situations; specialist palliative care teams step in for more complex cases. The plan should be available to emergency services and hospitals so it is respected wherever care happens.",
+      "In Spain, professionals must check the registry when a person cannot express themselves and may have made an advance directive. Instructions cannot go against the law or good clinical practice."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book a conversation after a serious diagnosis, when a long-term condition worsens, or simply when you want to put things in order.",
+      "Seek advice if your family disagrees about future care or you are unsure how to complete the document.",
+      "In an emergency, call your local emergency number (112 in Europe) and, if one exists, show the document or say that it is registered.",
+      "If the end of life is near, the agreed plan should say who to call in each situation."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: advance directives are only for older or very ill people. Fact: any adult with capacity can make one, at any age.",
+      "Myth: if I sign a document, I will not be treated. Fact: it records your preferences, applies only when you cannot express yourself and never limits comfort care.",
+      "Myth: talking about this takes away hope. Fact: many people feel relief knowing their wishes will be known and respected."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the difference between advance care planning and an advance directive?",
+     "a": "Planning is the ongoing conversation; an advance directive is a formal, legally valid document that may form part of that process."
+    },
+    {
+     "q": "Can I change my advance directive?",
+     "a": "Yes. It can be amended or revoked at any time using the same formal procedure; the most recent document always applies."
+    },
+    {
+     "q": "Is my directive valid in another Spanish region?",
+     "a": "Yes. Regional registries send entries to the National Registry of Advance Directives so they can be accessed throughout Spain."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Registro Nacional de Instrucciones Previas",
+    "org": "Ministerio de Sanidad",
+    "year": 2022,
+    "url": "https://www.sanidad.gob.es/areas/profesionesSanitarias/rnip/home.htm"
+   },
+   {
+    "t": "Real Decreto 415/2022, por el que se modifica el Real Decreto 124/2007, que regula el Registro nacional de instrucciones previas",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2022,
+    "url": "https://boe.es/boe/dias/2022/06/01/pdfs/BOE-A-2022-8908.pdf"
+   },
+   {
+    "t": "End of life care for adults: service delivery (NG142)",
+    "org": "NICE",
+    "year": 2019,
+    "url": "https://www.nice.org.uk/guidance/ng142"
+   },
+   {
+    "t": "Estrategia en Cuidados Paliativos del SNS. Documento 2026-2030 para el desarrollo (preedición)",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/cuidadosPaliativos/docs/Documento_desarrollo_2026_2030_Estrategia_Cuidados_Paliativos_SNS_1.pdf"
+   }
+  ],
+  "relacionadas": [
+   "cuidados-paliativos-en-comunidad",
+   "cuidados-al-final-de-la-vida",
+   "consentimiento-y-autonomia",
+   "decisiones-compartidas",
+   "etica-clinica-en-atencion-primaria"
+  ]
+ },
+ {
+  "slug_es": "cuidados-paliativos-en-comunidad",
+  "img_query": "palliative care home nurse",
+  "es": {
+   "titulo": "Cuidados paliativos en comunidad",
+   "resumen": "Cuidados paliativos en casa y en la comunidad: qué son, quién los necesita, cómo se coordinan atención primaria y equipos de soporte.",
+   "lead": "Los cuidados paliativos no son solo para los últimos días ni solo para el cáncer. Buscan aliviar el sufrimiento y mejorar la calidad de vida de personas con enfermedades avanzadas, y buena parte de ellos se presta en casa, de la mano del equipo de atención primaria.",
+   "claves": [
+    "Los cuidados paliativos atienden necesidades físicas, emocionales, sociales y espirituales de la persona y su familia.",
+    "Están indicados en enfermedades avanzadas oncológicas y no oncológicas: insuficiencia cardiaca, EPOC, demencia, enfermedades neurológicas, renales o hepáticas.",
+    "Atención primaria atiende la mayoría de las situaciones; los equipos de soporte intervienen en la complejidad.",
+    "Identificar pronto a quien puede beneficiarse permite anticipar necesidades y respetar preferencias.",
+    "En España, el Consejo Interterritorial aprobó en abril de 2026 un nuevo documento de desarrollo de la Estrategia en Cuidados Paliativos para 2026-2030."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Los cuidados paliativos son una forma de atención centrada en aliviar síntomas (dolor, falta de aire, náuseas, ansiedad, insomnio), acompañar las decisiones y apoyar a la familia, cuando una enfermedad está avanzada y la prioridad es la calidad de vida. Pueden convivir con tratamientos dirigidos a la enfermedad.",
+      "En el Sistema Nacional de Salud se organizan según la Estrategia en Cuidados Paliativos, aprobada en 2007 y actualizada para 2010-2014. El 9 de abril de 2026 el Consejo Interterritorial aprobó el Documento 2026-2030 para su desarrollo, publicado por el Ministerio de Sanidad en preedición. Se distingue la atención paliativa básica, que presta cualquier profesional (sobre todo atención primaria), y la específica, a cargo de equipos especializados para situaciones complejas."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Muchas personas prefieren ser cuidadas y, si es posible, morir en su casa. Hacerlo posible requiere un equipo cercano, accesible y que conozca a la familia. Atención primaria ofrece continuidad, visitas a domicilio y coordinación con los recursos sociales.",
+      "La guía NICE NG142 (2019) insiste en identificar de forma sistemática a las personas que probablemente se acercan al final de la vida, citando herramientas como el Gold Standards Framework o el SPICT. En España se usa también el instrumento NECPAL. La identificación temprana permite planificar en lugar de reaccionar a las crisis."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Identificación de personas con necesidades paliativas mediante la pregunta sorpresa («¿me sorprendería que esta persona falleciera en los próximos 12 meses?») y herramientas como NECPAL o SPICT.",
+      "Valoración integral: síntomas, funcionalidad (por ejemplo, con la escala PPS), estado emocional, necesidades espirituales, situación de la persona cuidadora.",
+      "Planificación anticipada: objetivos de cuidado, lugar preferido de atención, actuación ante crisis previsibles.",
+      "Plan de control de síntomas, con medicación disponible en casa para situaciones previsibles cuando el equipo lo considera indicado.",
+      "Formación a la familia: cuidados de la boca y la piel, cambios posturales, administración de medicación por vía subcutánea si procede.",
+      "Coordinación con el equipo de soporte de cuidados paliativos domiciliario, con el hospital y con los servicios de urgencias.",
+      "Acompañamiento en la agonía y seguimiento del duelo."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona y su familia",
+     "ul": [
+      "Contar al equipo qué es lo más importante ahora: estar en casa, controlar el dolor, cerrar asuntos pendientes, estar con alguien.",
+      "Llevar un registro sencillo de síntomas y de la medicación de rescate utilizada.",
+      "Tener a mano el teléfono de contacto del equipo y el plan acordado para las crisis.",
+      "Pedir apoyo emocional o espiritual si lo necesitáis; también forma parte de los cuidados paliativos.",
+      "Repartir el cuidado y aceptar ayudas: voluntariado, servicios sociales, respiro.",
+      "Hablar con los niños de la familia con palabras adaptadas a su edad."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería de familia forman el núcleo: visitas programadas, ajuste de tratamientos, curas, educación a la familia. Trabajo social gestiona recursos y ayudas; psicología y los equipos de soporte intervienen en el sufrimiento complejo. Los equipos específicos de cuidados paliativos asesoran o asumen casos de alta complejidad, sin romper el vínculo con el equipo de cabecera.",
+      "La información debe estar disponible para los servicios que atienden fuera de horario, para que una llamada nocturna no termine en un traslado no deseado."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Contacta con el equipo si los síntomas no se controlan con el plan pactado o aparecen síntomas nuevos.",
+      "Contacta si la persona cuidadora está agotada o si cambian las preferencias de cuidado.",
+      "Fuera de horario, usa el teléfono de referencia acordado (atención continuada o equipo de soporte).",
+      "Llama al 112 ante una situación que no estaba prevista en el plan o si no consigues contactar con el equipo; informa de que la persona recibe cuidados paliativos y de si existe un documento de instrucciones previas."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: paliativos significa que ya no hay nada que hacer. Realidad: hay mucho que hacer para aliviar síntomas, acompañar y mejorar la calidad de vida.",
+      "Mito: solo son para el cáncer. Realidad: también se indican en insuficiencia de órganos, demencias y enfermedades neurológicas avanzadas.",
+      "Mito: la morfina acorta la vida. Realidad: usados correctamente por profesionales, los opioides alivian el dolor y la falta de aire sin acelerar la muerte."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Se pueden recibir cuidados paliativos en casa?",
+     "a": "Sí. Buena parte de la atención paliativa se presta en el domicilio, coordinada por el equipo de atención primaria y, cuando la situación es compleja, con el apoyo de equipos especializados."
+    },
+    {
+     "q": "¿Hay que dejar otros tratamientos para recibir cuidados paliativos?",
+     "a": "No necesariamente. Los cuidados paliativos pueden acompañar a tratamientos dirigidos a la enfermedad; los objetivos se revisan con la persona a medida que la situación cambia."
+    },
+    {
+     "q": "¿Qué apoyo recibe la familia después del fallecimiento?",
+     "a": "El equipo suele ofrecer seguimiento del duelo y detectar situaciones de duelo complicado que requieran más ayuda."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Community palliative care",
+   "resumen": "Palliative care at home and in the community: what it is, who needs it, and how primary care and specialist teams work together.",
+   "lead": "Palliative care is not only for the last days, nor only for cancer. It aims to relieve suffering and improve quality of life for people with advanced illness, and much of it is provided at home by the primary care team.",
+   "claves": [
+    "Palliative care addresses the physical, emotional, social and spiritual needs of the person and their family.",
+    "It is relevant in advanced cancer and in non-cancer conditions: heart failure, COPD, dementia, neurological, kidney or liver disease.",
+    "Primary care handles most situations; specialist teams step in for complexity.",
+    "Identifying early who may benefit allows needs to be anticipated and preferences respected.",
+    "In Spain, a new development document for the National Palliative Care Strategy 2026-2030 was approved in April 2026."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Palliative care focuses on relieving symptoms (pain, breathlessness, nausea, anxiety, insomnia), supporting decisions and helping the family when illness is advanced and quality of life is the priority. It can run alongside treatments aimed at the illness.",
+      "In Spain’s National Health System it is organised under the Palliative Care Strategy, approved in 2007 and updated for 2010-2014. On 9 April 2026 the Interterritorial Council approved the 2026-2030 development document, released by the Ministry of Health in pre-publication form. A distinction is made between general palliative care, provided by any professional (especially primary care), and specialist palliative care for complex situations."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Many people prefer to be cared for, and if possible to die, at home. Making that possible needs a nearby, accessible team that knows the family. Primary care offers continuity, home visits and coordination with social services.",
+      "NICE guideline NG142 (2019) stresses systematically identifying people likely to be approaching the end of life, citing tools such as the Gold Standards Framework and SPICT. In Spain the NECPAL tool is also used. Early identification allows planning rather than reacting to crises."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "ul": [
+      "Identifying people with palliative needs using the surprise question (‘Would I be surprised if this person died in the next 12 months?’) and tools such as NECPAL or SPICT.",
+      "Holistic assessment: symptoms, function (for example with the PPS scale), emotional state, spiritual needs, the carer’s situation.",
+      "Advance care planning: goals of care, preferred place of care, response to foreseeable crises.",
+      "A symptom control plan, with medicines available at home for anticipated situations when the team considers it appropriate.",
+      "Training for the family: mouth and skin care, repositioning, subcutaneous medicines where relevant.",
+      "Coordination with the community specialist palliative care team, hospital and urgent care services.",
+      "Support in the last days of life and bereavement follow-up."
+     ]
+    },
+    {
+     "h": "What the person and family can do",
+     "ul": [
+      "Tell the team what matters most now: being at home, controlling pain, settling unfinished business, having company.",
+      "Keep a simple record of symptoms and any ‘as needed’ medicine used.",
+      "Keep the team’s contact number and the agreed crisis plan to hand.",
+      "Ask for emotional or spiritual support if you need it; it is part of palliative care too.",
+      "Share the caring and accept help: volunteers, social services, respite.",
+      "Talk to children in the family using words suited to their age."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family doctors and nurses form the core: planned visits, treatment adjustments, wound care, family education. Social work manages resources and benefits; psychology and specialist teams address complex suffering. Specialist palliative care teams advise on or take over highly complex cases without breaking the link with the usual team.",
+      "Information should be available to out-of-hours services so that a night-time call does not end in an unwanted transfer."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Contact the team if symptoms are not controlled by the agreed plan or new symptoms appear.",
+      "Contact them if the carer is exhausted or care preferences change.",
+      "Out of hours, use the agreed contact number (out-of-hours service or specialist team).",
+      "Call your local emergency number (112 in Europe) if something happens that the plan did not foresee or you cannot reach the team; say the person is receiving palliative care and whether there is an advance directive."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: palliative means nothing more can be done. Fact: there is a great deal to do to relieve symptoms, support people and improve quality of life.",
+      "Myth: it is only for cancer. Fact: it is also for organ failure, dementia and advanced neurological disease.",
+      "Myth: morphine shortens life. Fact: used correctly by professionals, opioids relieve pain and breathlessness without hastening death."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can palliative care be provided at home?",
+     "a": "Yes. Much palliative care takes place at home, coordinated by the primary care team and, in complex situations, supported by specialist teams."
+    },
+    {
+     "q": "Do other treatments have to stop?",
+     "a": "Not necessarily. Palliative care can accompany treatments aimed at the illness; goals are reviewed with the person as things change."
+    },
+    {
+     "q": "What support does the family receive after a death?",
+     "a": "The team usually offers bereavement follow-up and looks out for complicated grief that may need further help."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Estrategia en Cuidados Paliativos del SNS. Documento 2026-2030 para el desarrollo (preedición)",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/cuidadosPaliativos/docs/Documento_desarrollo_2026_2030_Estrategia_Cuidados_Paliativos_SNS_1.pdf"
+   },
+   {
+    "t": "Estrategia en Cuidados Paliativos del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2014,
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/cuidadosPaliativos.htm"
+   },
+   {
+    "t": "End of life care for adults: service delivery (NG142)",
+    "org": "NICE",
+    "year": 2019,
+    "url": "https://www.nice.org.uk/guidance/ng142"
+   },
+   {
+    "t": "Supporting adult carers (NG150)",
+    "org": "NICE",
+    "year": 2020,
+    "url": "https://nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869"
+   }
+  ],
+  "relacionadas": [
+   "planificacion-anticipada",
+   "cuidados-al-final-de-la-vida",
+   "personas-cuidadoras",
+   "visita-domiciliaria",
+   "duelo-y-acontecimientos-vitales"
+  ]
+ },
+ {
+  "slug_es": "atencion-en-residencias",
+  "img_query": "nursing home residents care",
+  "es": {
+   "titulo": "Atención en residencias",
+   "resumen": "Cómo se coordina la atención sanitaria de quienes viven en residencias: papel del centro de salud, medicación, prevención y final de vida.",
+   "lead": "Una residencia es, ante todo, el hogar de quienes viven en ella. Sus residentes tienen derecho a la misma atención sanitaria que cualquier persona, adaptada a necesidades a menudo complejas y coordinada entre el centro de salud, la residencia y el hospital.",
+   "claves": [
+    "Las personas que viven en residencias suelen tener multimorbilidad, polifarmacia, deterioro cognitivo y alta dependencia.",
+    "La atención sanitaria se reparte entre el personal de la residencia y el equipo de atención primaria, según el modelo de cada territorio.",
+    "La revisión periódica de la medicación y la prevención de caídas, úlceras y desnutrición son prioridades.",
+    "Planificar anticipadamente las decisiones evita traslados hospitalarios no deseados.",
+    "La comunicación fluida entre residencia, familia y centro de salud es la base de una buena atención."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Las residencias forman parte de los servicios de atención a la dependencia reconocidos por la Ley 39/2006 (servicio de atención residencial). Son, por tanto, un recurso social, pero sus residentes siguen siendo usuarios del Sistema Nacional de Salud y conservan su derecho a la atención primaria, especializada, de urgencias y paliativa.",
+      "La forma de organizar la atención sanitaria varía: algunas residencias tienen personal médico y de enfermería propio; en otras, el equipo de atención primaria de la zona asume la atención con visitas periódicas; muchas comunidades autónomas han creado figuras de enlace o equipos específicos para residencias."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Quienes viven en residencias concentran necesidades complejas: varias enfermedades crónicas, muchos fármacos, deterioro cognitivo, riesgo de caídas, de úlceras por presión y de desnutrición. Pequeños cambios (una infección urinaria, un fármaco nuevo) pueden provocar confusión o caídas.",
+      "El Plan de Acción de Atención Primaria y Comunitaria 2025-2027 incluye la atención integrada y la coordinación sociosanitaria entre sus líneas. En residencias, esa coordinación se traduce en protocolos comunes, historia clínica accesible, circuitos claros para urgencias y planes de cuidados compartidos."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Valoración geriátrica integral al ingreso: diagnósticos, función, cognición, nutrición, piel, riesgo de caídas, preferencias.",
+      "Revisión periódica de la medicación con criterios de adecuación y deprescripción, prestando atención a psicofármacos y fármacos anticolinérgicos.",
+      "Programas de prevención: caídas, úlceras por presión, desnutrición y deshidratación, vacunación de residentes y personal.",
+      "Control de infecciones y uso prudente de antibióticos, evitando tratar bacteriurias sin síntomas.",
+      "Planificación anticipada de decisiones con la persona y su representante, registrada y accesible a urgencias.",
+      "Atención paliativa en la propia residencia cuando sea el deseo de la persona.",
+      "Conciliación de la medicación tras cada alta hospitalaria."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona y su familia",
+     "ul": [
+      "Compartir con el equipo la historia de vida, gustos y rutinas de la persona: ayudan a cuidar mejor, sobre todo si hay demencia.",
+      "Conocer quién es el médico y la enfermera de referencia y cómo contactar con ellos.",
+      "Participar en las reuniones del plan de cuidados y en la planificación anticipada.",
+      "Avisar de cambios que notes en las visitas: está más apagado, come menos, se cae, está más confuso.",
+      "Preguntar por la medicación y pedir que se revise si te preocupa la cantidad de fármacos.",
+      "Respetar las decisiones de la persona sobre su vida diaria, en la medida de su capacidad."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "El equipo de atención primaria aporta continuidad, conocimiento previo de la persona y acceso al resto del sistema sanitario. El personal de la residencia (gerocultoras, enfermería, fisioterapia, terapia ocupacional, trabajo social) conoce el día a día. La colaboración entre ambos, junto con la geriatría hospitalaria y los equipos de cuidados paliativos, permite resolver muchos problemas sin traslado.",
+      "Las guías de NICE sobre lesiones por presión (CG179) y sobre optimización de medicamentos (NG5) incluyen recomendaciones específicas para centros residenciales, como la valoración del riesgo cutáneo al ingreso y la conciliación de la medicación en cada transición."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "El personal de la residencia debe contactar con el equipo sanitario ante fiebre, decaimiento, menor ingesta, caídas o confusión nueva.",
+      "La familia puede pedir una revisión si percibe pérdida de peso, más somnolencia o heridas en la piel.",
+      "Llama al 112 ante dificultad respiratoria grave, dolor torácico, pérdida de conciencia, signos de ictus o una caída con sospecha de fractura, salvo que el plan anticipado acordado indique otra actuación.",
+      "Si existe un plan de cuidados al final de la vida, seguir las indicaciones pactadas y avisar al equipo de referencia."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: en la residencia ya está todo cubierto y el centro de salud no interviene. Realidad: los residentes conservan su derecho a la atención primaria y su equipo debe estar implicado.",
+      "Mito: ante cualquier problema, lo más seguro es ir al hospital. Realidad: muchos problemas se resuelven mejor en la residencia; los traslados pueden causar confusión y complicaciones.",
+      "Mito: con la edad es normal tomar muchas pastillas. Realidad: revisar y retirar fármacos innecesarios mejora la seguridad y la calidad de vida."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Quién es el médico de mi familiar en la residencia?",
+     "a": "Depende del modelo de tu comunidad y del centro: puede ser un profesional de la residencia, el médico de familia del centro de salud de la zona o ambos. Pregunta en la residencia quién es el responsable."
+    },
+    {
+     "q": "¿Puede mi familiar morir en la residencia si así lo desea?",
+     "a": "Sí. Con planificación anticipada y apoyo de atención primaria y, si hace falta, de cuidados paliativos, es posible ofrecer cuidados de confort en la residencia."
+    },
+    {
+     "q": "¿Cómo se evita la sobremedicación en residencias?",
+     "a": "Con revisiones periódicas del tratamiento, criterios de adecuación de fármacos y deprescripción de los que ya no aportan beneficio, compartiendo las decisiones con la persona y su familia."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Care homes",
+   "resumen": "How healthcare is coordinated for people living in care homes: the practice’s role, medicines, prevention and end of life.",
+   "lead": "A care home is, first of all, the home of those who live there. Residents are entitled to the same healthcare as anyone else, adapted to often complex needs and coordinated between the practice, the care home and the hospital.",
+   "claves": [
+    "Care home residents often have multimorbidity, polypharmacy, cognitive impairment and high dependency.",
+    "Healthcare is shared between care home staff and the primary care team, depending on the local model.",
+    "Regular medicines review and prevention of falls, pressure ulcers and malnutrition are priorities.",
+    "Advance care planning avoids unwanted hospital transfers.",
+    "Good communication between home, family and practice is the foundation of good care."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "In Spain, residential care is one of the dependency services recognised by Law 39/2006. It is therefore a social care resource, but residents remain users of the National Health System and keep their right to primary, specialist, urgent and palliative care.",
+      "Arrangements vary: some care homes have their own doctors and nurses; in others, the local primary care team provides care through regular visits; many regions have created liaison roles or dedicated care home teams."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Care home residents have complex needs: several long-term conditions, many medicines, cognitive impairment, and risk of falls, pressure ulcers and malnutrition. Small changes (a urinary infection, a new drug) can trigger confusion or falls.",
+      "Spain’s Primary and Community Care Action Plan 2025-2027 includes integrated care and health and social care coordination among its lines of work. In care homes this means shared protocols, accessible records, clear urgent care pathways and joint care plans."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "ul": [
+      "Comprehensive geriatric assessment on admission: diagnoses, function, cognition, nutrition, skin, falls risk, preferences.",
+      "Regular medicines review using appropriateness and deprescribing criteria, with attention to psychotropic and anticholinergic drugs.",
+      "Prevention programmes: falls, pressure ulcers, malnutrition and dehydration, vaccination of residents and staff.",
+      "Infection control and prudent antibiotic use, avoiding treatment of bacteria in urine without symptoms.",
+      "Advance care planning with the person and their representative, recorded and available to urgent care.",
+      "Palliative care in the home itself when that is the person’s wish.",
+      "Medicines reconciliation after every hospital discharge."
+     ]
+    },
+    {
+     "h": "What the person and family can do",
+     "ul": [
+      "Share the person’s life story, likes and routines with staff: this helps them care better, especially in dementia.",
+      "Know who the responsible doctor and nurse are and how to contact them.",
+      "Take part in care plan meetings and advance care planning.",
+      "Report changes you notice when visiting: more withdrawn, eating less, falling, more confused.",
+      "Ask about medicines and request a review if you are worried about how many there are.",
+      "Respect the person’s choices about daily life, as far as their capacity allows."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "The primary care team brings continuity, prior knowledge of the person and access to the wider health system. Care home staff (care assistants, nurses, physiotherapists, occupational therapists, social workers) know day-to-day life. Working together, with hospital geriatrics and palliative care teams, many problems can be resolved without a transfer.",
+      "NICE guidance on pressure ulcers (CG179) and medicines optimisation (NG5) includes recommendations relevant to care homes, such as skin risk assessment on admission and reconciliation at every transition."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Care home staff should contact the health team for fever, lethargy, reduced intake, falls or new confusion.",
+      "Families can ask for a review if they notice weight loss, increased drowsiness or skin wounds.",
+      "Call your local emergency number (112 in Europe) for severe breathing difficulty, chest pain, loss of consciousness, signs of stroke or a fall with suspected fracture, unless the agreed advance care plan says otherwise.",
+      "If there is an end-of-life care plan, follow what was agreed and contact the named team."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: the care home covers everything and the practice is not involved. Fact: residents keep their right to primary care and their team should be involved.",
+      "Myth: for any problem, hospital is safest. Fact: many problems are better managed in the home; transfers can cause confusion and complications.",
+      "Myth: taking many tablets is normal in old age. Fact: reviewing and stopping unnecessary drugs improves safety and quality of life."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who is my relative’s doctor in the care home?",
+     "a": "It depends on the local model and the home: a care home doctor, the family doctor from the local practice, or both. Ask the home who is responsible."
+    },
+    {
+     "q": "Can my relative die in the care home if they wish?",
+     "a": "Yes. With advance care planning and support from primary care and, if needed, palliative care, comfort care can be provided in the home."
+    },
+    {
+     "q": "How is overmedication avoided in care homes?",
+     "a": "Through regular treatment reviews, appropriateness criteria and deprescribing of drugs that no longer help, sharing decisions with the person and family."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2006,
+    "url": "https://www.boe.es/eli/es/l/2006/12/14/39"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Pressure ulcers: prevention and management (CG179)",
+    "org": "NICE",
+    "year": 2014,
+    "url": "https://www.nice.org.uk/Guidance/CG179"
+   },
+   {
+    "t": "Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes (NG5)",
+    "org": "NICE",
+    "year": 2015,
+    "url": "https://nice.org.uk/guidance/ng5/resources/medicines-optimisation-the-safe-and-effective-use-of-medicines-to-enable-the-best-possible-outcomes-51041805253"
+   },
+   {
+    "t": "End of life care for adults: service delivery (NG142)",
+    "org": "NICE",
+    "year": 2019,
+    "url": "https://www.nice.org.uk/guidance/ng142"
+   }
+  ],
+  "relacionadas": [
+   "polifarmacia-y-deprescripcion",
+   "coordinacion-sociosanitaria",
+   "planificacion-anticipada",
+   "malnutricion-en-personas-mayores",
+   "ulceras-por-presion-y-cuidados-de-la-piel"
+  ]
+ },
+ {
+  "slug_es": "ulceras-por-presion-y-cuidados-de-la-piel",
+  "img_query": "pressure ulcer prevention repositioning",
+  "es": {
+   "titulo": "Úlceras por presión y cuidados de la piel",
+   "resumen": "Cómo prevenir las úlceras por presión en personas con movilidad reducida: valorar el riesgo, cuidar la piel, cambiar de postura y nutrirse bien.",
+   "lead": "Las úlceras por presión (también llamadas lesiones por presión) aparecen cuando la piel y los tejidos soportan presión o fricción durante demasiado tiempo. La mayoría se pueden prevenir con medidas sencillas, constantes y bien coordinadas entre la familia y el equipo.",
+   "claves": [
+    "Las úlceras por presión afectan sobre todo a personas encamadas o en silla de ruedas, con desnutrición o incontinencia.",
+    "Aparecen con más frecuencia sobre prominencias óseas: sacro, talones, caderas, codos y nuca.",
+    "Valorar el riesgo con escalas validadas (Braden, Norton, EMINA) ayuda a decidir medidas preventivas.",
+    "Los cambios posturales, las superficies de apoyo, la piel limpia y seca y una buena nutrición son la base de la prevención.",
+    "Una zona enrojecida que no blanquea al presionar es una señal de alarma temprana."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Una úlcera o lesión por presión es un daño localizado de la piel y del tejido que hay debajo, causado por la presión mantenida, a veces combinada con cizalla (cuando la piel se queda fija y el cuerpo se desliza). Se clasifican por categorías según su profundidad, desde el enrojecimiento que no desaparece al presionar (categoría 1) hasta la pérdida total de tejido con exposición de músculo o hueso.",
+      "La guía internacional de EPUAP, NPIAP y PPPIA (3.ª edición, 2019) y la guía NICE CG179 (2014, revisada en 2018 sin cambios en sus recomendaciones) son las principales referencias. En España, el Grupo Nacional para el Estudio y Asesoramiento en Úlceras por Presión y Heridas Crónicas (GNEAUPP) difunde recomendaciones y materiales para profesionales y familias."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Muchas personas con movilidad reducida viven en su domicilio o en residencias y son atendidas por atención primaria. Una úlcera por presión causa dolor, riesgo de infección, pérdida de autonomía y una carga importante de cuidados. Además, suele indicar que algo en el plan de cuidados no funciona: falta de apoyos, desnutrición, superficies inadecuadas o cuidadores sin formación.",
+      "La prevención es mucho más eficaz y menos costosa que el tratamiento. Por eso la valoración del riesgo forma parte de la visita domiciliaria y del ingreso en residencias."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Valoración del riesgo con escalas validadas (Braden, Norton o EMINA) al inicio del seguimiento y cuando cambia la situación.",
+      "Inspección de la piel en zonas de riesgo, incluidos talones y zonas bajo dispositivos (sondas, gafas nasales, férulas).",
+      "Plan de cambios posturales adaptado a la persona y a la superficie que utiliza.",
+      "Indicación de superficies especiales de manejo de la presión (colchones y cojines) según el riesgo.",
+      "Manejo de la humedad: incontinencia, sudor o exudado, con productos barrera y cuidados de higiene suaves.",
+      "Valoración nutricional e hidratación; derivación a nutrición si hay desnutrición.",
+      "Si ya existe una lesión: valoración, cura según su categoría, control del dolor, vigilancia de la infección y registro de la evolución.",
+      "Formación a la persona cuidadora y revisión periódica del plan."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona y su familia",
+     "ul": [
+      "Cambiar de postura con regularidad según el plan acordado con enfermería; en silla, aliviar la presión cada poco tiempo si es posible.",
+      "Mantener la piel limpia y seca, con jabones suaves e hidratación, sin frotar con fuerza.",
+      "No dar masajes sobre zonas enrojecidas ni sobre prominencias óseas.",
+      "Usar almohadas para que los talones queden sin apoyo y para separar rodillas y tobillos.",
+      "Evitar arrastrar a la persona en la cama: levantar con ayuda de una sábana o dispositivos de transferencia.",
+      "Cuidar la alimentación y la hidratación, y comentar si la persona come poco o pierde peso.",
+      "Revisar la piel a diario, sobre todo sacro, caderas y talones."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La enfermería familiar y comunitaria lidera la prevención y el tratamiento: valora, planifica, cura y forma. Medicina revisa enfermedades y fármacos que influyen en la cicatrización, y el dolor. Fisioterapia y terapia ocupacional ayudan con movilizaciones, posturas y productos de apoyo; trabajo social, con la obtención de camas articuladas y otros recursos. En lesiones complejas puede intervenir una unidad de heridas.",
+      "La continuidad entre domicilio, residencia y hospital, con un registro compartido del estado de la piel, evita que una lesión pase desapercibida en una transición."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Avisa a enfermería si ves una zona enrojecida que no blanquea al presionar, una ampolla o una herida, aunque sea pequeña.",
+      "Consulta si una úlcera huele mal, aumenta el exudado, crece o se vuelve más dolorosa.",
+      "Pide valoración rápida si aparece enrojecimiento que se extiende, calor e hinchazón alrededor de la herida o fiebre.",
+      "Llama al 112 si la persona presenta fiebre alta con confusión, decaimiento intenso, dificultad para respirar o tensión muy baja, que pueden indicar una infección grave."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: las úlceras por presión son inevitables en personas encamadas. Realidad: la gran mayoría se pueden prevenir con medidas adecuadas.",
+      "Mito: dar masajes con alcohol o colonia protege la piel. Realidad: el alcohol reseca la piel y el masaje sobre zonas de riesgo puede dañarla.",
+      "Mito: con un buen colchón ya no hace falta cambiar de postura. Realidad: las superficies especiales ayudan, pero no sustituyen los cambios posturales."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cada cuánto hay que cambiar de postura?",
+     "a": "Depende del riesgo de la persona, de su estado y de la superficie que use. El equipo de enfermería acordará un plan individual y lo revisará periódicamente."
+    },
+    {
+     "q": "¿Cómo consigo un colchón antiescaras?",
+     "a": "Consulta con enfermería y trabajo social de tu centro de salud. Según tu comunidad, puede facilitarse a través del sistema sanitario, de servicios sociales o de bancos de productos de apoyo."
+    },
+    {
+     "q": "¿Influye la alimentación en las úlceras?",
+     "a": "Sí. La desnutrición y la deshidratación aumentan el riesgo y retrasan la curación. Una valoración nutricional forma parte del plan de cuidados."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Pressure ulcers and skin care",
+   "resumen": "How to prevent pressure ulcers in people with reduced mobility: assessing risk, caring for skin, repositioning and eating well.",
+   "lead": "Pressure ulcers (also called pressure injuries) develop when skin and underlying tissue are under pressure or friction for too long. Most can be prevented with simple, consistent measures coordinated between the family and the team.",
+   "claves": [
+    "Pressure ulcers mainly affect people who are bedbound or use wheelchairs, are malnourished or incontinent.",
+    "They occur most often over bony areas: sacrum, heels, hips, elbows and back of the head.",
+    "Assessing risk with validated scales (Braden, Norton, EMINA) helps decide on preventive measures.",
+    "Repositioning, pressure-redistributing surfaces, clean dry skin and good nutrition are the basis of prevention.",
+    "A red area that does not blanch when pressed is an early warning sign."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A pressure ulcer or injury is localised damage to the skin and underlying tissue caused by sustained pressure, sometimes combined with shear (when the skin stays fixed while the body slides). They are classified by category according to depth, from redness that does not fade when pressed (category 1) to full-thickness tissue loss exposing muscle or bone.",
+      "The international guideline from EPUAP, NPIAP and PPPIA (3rd edition, 2019) and NICE guideline CG179 (2014, reviewed in 2018 with no change to its recommendations) are the main references. In Spain, the national pressure ulcer and chronic wound advisory group (GNEAUPP) provides recommendations and materials for professionals and families."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Many people with reduced mobility live at home or in care homes and are looked after by primary care. A pressure ulcer causes pain, risk of infection, loss of independence and a heavy care burden. It often signals that something in the care plan is not working: lack of support, malnutrition, unsuitable surfaces or untrained carers.",
+      "Prevention is far more effective and less costly than treatment, which is why risk assessment is part of home visits and care home admission."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "ul": [
+      "Risk assessment with validated scales (Braden, Norton or EMINA) at the start of follow-up and whenever the situation changes.",
+      "Skin inspection of at-risk areas, including heels and areas under devices (tubes, nasal cannulae, splints).",
+      "A repositioning plan adapted to the person and the surface they use.",
+      "Pressure-redistributing mattresses and cushions according to risk.",
+      "Moisture management: incontinence, sweat or exudate, with barrier products and gentle hygiene.",
+      "Nutrition and hydration assessment; referral to a dietitian if malnourished.",
+      "If an ulcer is present: assessment, dressing according to category, pain control, monitoring for infection and recording progress.",
+      "Training for carers and regular plan review."
+     ]
+    },
+    {
+     "h": "What the person and family can do",
+     "ul": [
+      "Change position regularly following the plan agreed with the nurse; when seated, relieve pressure frequently if possible.",
+      "Keep skin clean and dry, using mild soap and moisturiser, without rubbing hard.",
+      "Do not massage red areas or bony prominences.",
+      "Use pillows to keep heels off the bed and to separate knees and ankles.",
+      "Avoid dragging the person in bed: lift with a draw sheet or transfer aids.",
+      "Look after food and fluid intake, and mention if the person eats little or loses weight.",
+      "Check the skin daily, especially sacrum, hips and heels."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family and community nurses lead prevention and treatment: assessing, planning, dressing and training. Doctors review conditions and medicines that affect healing, and pain. Physiotherapists and occupational therapists help with moving, positioning and equipment; social workers with obtaining profiling beds and other resources. Complex wounds may involve a specialist wound clinic.",
+      "Continuity between home, care home and hospital, with a shared record of skin condition, prevents a wound being missed at a transition."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Tell the nurse if you see a red area that does not blanch when pressed, a blister or a wound, however small.",
+      "Seek advice if an ulcer smells, produces more fluid, grows or becomes more painful.",
+      "Seek prompt review for spreading redness, warmth and swelling around the wound, or fever.",
+      "Call your local emergency number (112 in Europe) if the person has a high fever with confusion, marked drowsiness, breathing difficulty or very low blood pressure, which may indicate serious infection."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: pressure ulcers are inevitable in bedbound people. Fact: most can be prevented with the right measures.",
+      "Myth: rubbing the skin with alcohol or cologne protects it. Fact: alcohol dries the skin and massaging at-risk areas can damage it.",
+      "Myth: with a good mattress there is no need to reposition. Fact: special surfaces help but do not replace repositioning."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How often should someone be repositioned?",
+     "a": "It depends on the person’s risk, condition and the surface they use. The nursing team will agree an individual plan and review it regularly."
+    },
+    {
+     "q": "How can I get a pressure-relieving mattress?",
+     "a": "Ask the nurse and social worker at your practice. Depending on where you live, it may be provided by health services, social services or equipment loan schemes."
+    },
+    {
+     "q": "Does nutrition affect pressure ulcers?",
+     "a": "Yes. Malnutrition and dehydration increase risk and slow healing. Nutritional assessment is part of the care plan."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Prevention and Treatment of Pressure Ulcers/Injuries: Clinical Practice Guideline. The International Guideline (3rd ed.)",
+    "org": "EPUAP, NPIAP y PPPIA",
+    "year": 2019,
+    "url": "https://www.internationalguideline.com/s/CPG2019edition-digital-Nov2023version.pdf"
+   },
+   {
+    "t": "Pressure ulcers: prevention and management (CG179)",
+    "org": "NICE",
+    "year": 2014,
+    "url": "https://www.nice.org.uk/Guidance/CG179"
+   },
+   {
+    "t": "Pressure ulcer prevention, treatment and care: information for the public",
+    "org": "NICE",
+    "year": 2014,
+    "url": "https://www.nice.org.uk/guidance/cg179/resources/information-for-the-public-pressure-ulcer-prevention-treatment-and-care-pdf"
+   },
+   {
+    "t": "Supporting adult carers (NG150)",
+    "org": "NICE",
+    "year": 2020,
+    "url": "https://nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869"
+   }
+  ],
+  "relacionadas": [
+   "curas-y-heridas",
+   "visita-domiciliaria",
+   "atencion-en-residencias",
+   "malnutricion-en-personas-mayores",
+   "personas-cuidadoras"
+  ]
+ }
+]

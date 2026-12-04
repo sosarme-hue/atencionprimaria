@@ -1,0 +1,708 @@
+{
+ "faq": [
+  {
+   "es": {
+    "q": "¿Qué es la atención primaria de salud?",
+    "a": "Es el primer nivel de contacto con el sistema sanitario y el que acompaña a las personas a lo largo de la vida. Incluye la atención de problemas de salud, la prevención, los cuidados, la rehabilitación y la acción con la comunidad sobre las condiciones que influyen en la salud."
+   },
+   "en": {
+    "q": "What is primary health care?",
+    "a": "It is the first level of contact with the health system and the one that stays with people throughout life. It includes care for health problems, prevention, nursing care, rehabilitation and work with the community on the conditions that shape health."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Es lo mismo atención primaria que medicina de familia?",
+    "a": "No. La medicina de familia es una especialidad médica; la atención primaria es un trabajo compartido por muchas profesiones: enfermería, pediatría, matronas, trabajo social, fisioterapia, administración, farmacia y otras, junto con la comunidad."
+   },
+   "en": {
+    "q": "Is primary care the same as family medicine?",
+    "a": "No. Family medicine is a medical specialty; primary care is shared work across many professions: nursing, paediatrics, midwifery, social work, physiotherapy, administration, pharmacy and others, together with the community."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Cuándo debo ir al centro de salud y cuándo a urgencias o llamar al 112?",
+    "a": "El centro de salud es el lugar para la mayoría de los problemas de salud, incluidos muchos urgentes pero no graves. Llama al 112 ante una emergencia: dolor en el pecho intenso, dificultad grave para respirar, pérdida brusca de fuerza o del habla, pérdida de conciencia, convulsiones, hemorragia importante o un accidente grave."
+   },
+   "en": {
+    "q": "When should I go to my health centre, and when to emergency care or call 112?",
+    "a": "The health centre is the place for most health problems, including many urgent but not serious ones. Call your local emergency number (112 in Europe) in an emergency: severe chest pain, severe difficulty breathing, sudden weakness or loss of speech, loss of consciousness, seizures, heavy bleeding or a serious accident."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Puedo elegir a mi médica o enfermera de familia?",
+    "a": "En el sistema público español puedes solicitar el cambio de profesional dentro de las opciones disponibles en tu zona, según la normativa de cada comunidad autónoma. Pregunta en la unidad de atención a la ciudadanía de tu centro."
+   },
+   "en": {
+    "q": "Can I choose my family doctor or nurse?",
+    "a": "In Spain’s public system you can request a change of clinician among those available in your area, according to each region’s rules. Ask at your health centre’s patient services desk."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Qué puede resolver la consulta de enfermería?",
+    "a": "Mucho más de lo que se suele pensar: seguimiento de enfermedades crónicas, curas, vacunas, educación para el autocuidado, apoyo a personas cuidadoras, atención en domicilio y, en muchos centros, la atención de problemas leves frecuentes mediante protocolos."
+   },
+   "en": {
+    "q": "What can the nurse clinic deal with?",
+    "a": "Much more than people often think: follow-up of long-term conditions, wound care, vaccines, self-management education, support for carers, home care and, in many practices, common minor problems through protocols."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Es segura una consulta telefónica o por vídeo?",
+    "a": "Es útil y segura para muchos motivos, como revisar resultados o hacer seguimientos. Tiene límites: cuando hace falta explorar, cuando la comunicación es difícil o no hay privacidad, lo adecuado es una cita presencial. Puedes pedir que te vean en persona si lo necesitas."
+   },
+   "en": {
+    "q": "Is a phone or video consultation safe?",
+    "a": "It is useful and safe for many concerns, such as reviewing results or follow-up. It has limits: when an examination is needed, when communication is difficult or there is no privacy, a face-to-face appointment is more appropriate. You can ask to be seen in person if you need to."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Por qué no me piden un análisis «completo» cada año?",
+    "a": "Porque las pruebas sin una pregunta clínica concreta pueden dar hallazgos sin importancia que generan preocupación y más pruebas. Las actividades preventivas recomendadas se basan en la evidencia y en tu edad, sexo y factores de riesgo."
+   },
+   "en": {
+    "q": "Why don’t I get a ‘full blood test’ every year?",
+    "a": "Because tests without a specific clinical question can produce trivial findings that cause worry and further tests. Recommended preventive activities are based on evidence and on your age, sex and risk factors."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Qué cribados de cáncer ofrece el sistema público en España?",
+    "a": "La cartera común incluye cribados poblacionales de cáncer de mama, de cuello uterino y colorrectal, para los grupos de edad establecidos. Si recibes una invitación, consulta tus dudas con tu equipo."
+   },
+   "en": {
+    "q": "Which cancer screening programmes does Spain’s public system offer?",
+    "a": "The common portfolio includes population screening for breast, cervical and colorectal cancer for set age groups. If you receive an invitation, discuss any questions with your team."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Necesito antibióticos para un catarro o una gripe?",
+    "a": "Normalmente no. Los catarros y la gripe están causados por virus y los antibióticos no actúan sobre ellos. Usarlos sin necesidad provoca efectos adversos y favorece las resistencias. Consulta si tienes dificultad para respirar, fiebre alta que no cede o empeoras tras mejorar."
+   },
+   "en": {
+    "q": "Do I need antibiotics for a cold or flu?",
+    "a": "Usually not. Colds and flu are caused by viruses and antibiotics do not work against them. Unnecessary use causes side effects and drives resistance. Seek advice if you have difficulty breathing, a high fever that does not settle or you get worse after improving."
+   }
+  },
+  {
+   "es": {
+    "q": "Tomo muchos medicamentos, ¿puedo pedir que los revisen?",
+    "a": "Sí, y es recomendable. Lleva todos tus medicamentos, incluidos los que compras sin receta y los productos de herbolario, y pide una revisión. Nunca dejes un medicamento por tu cuenta sin consultarlo."
+   },
+   "en": {
+    "q": "I take a lot of medicines, can I ask for a review?",
+    "a": "Yes, and it is a good idea. Bring all your medicines, including over-the-counter and herbal products, and ask for a review. Never stop a medicine on your own without checking first."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Qué hace el trabajo social sanitario en el centro de salud?",
+    "a": "Valora cómo influyen tus condiciones de vida en tu salud y te orienta sobre apoyos: dependencia, ayuda a domicilio, recursos para personas cuidadoras, situaciones de violencia o vulnerabilidad. Puedes pedir cita a través de tu profesional o en el mostrador."
+   },
+   "en": {
+    "q": "What does health social work do at the health centre?",
+    "a": "It assesses how your living conditions affect your health and advises on support: dependency, home help, resources for carers, situations of violence or vulnerability. You can book through your clinician or at reception."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Me pueden atender en casa?",
+    "a": "Sí, cuando una persona no puede desplazarse al centro por su situación de salud, el equipo puede atenderla en su domicilio, de forma programada o a demanda. Infórmate en tu centro sobre cómo solicitarlo."
+   },
+   "en": {
+    "q": "Can I be seen at home?",
+    "a": "Yes, when a person cannot travel to the practice because of their health, the team can see them at home, either planned or on request. Ask at your practice how to arrange it."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Cómo puedo prepararme para la consulta?",
+    "a": "Piensa en lo que más te preocupa, desde cuándo ocurre y cómo te afecta; lleva tu lista de medicamentos y anota tus preguntas. Al final, comprueba que entiendes el plan y qué hacer si empeoras. En esta web tienes una lista para preparar la visita."
+   },
+   "en": {
+    "q": "How can I prepare for my appointment?",
+    "a": "Think about what worries you most, when it started and how it affects you; bring your medication list and write down your questions. At the end, check you understand the plan and what to do if you get worse. This site has a checklist to help you prepare."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Puedo ir acompañado a la consulta?",
+    "a": "Sí, puedes ir con alguien de tu confianza. El equipo puede pedir unos minutos a solas contigo para hablar de temas privados. Tu opinión y tus decisiones siguen siendo las que cuentan."
+   },
+   "en": {
+    "q": "Can I bring someone with me?",
+    "a": "Yes, you can bring someone you trust. The team may ask for a few minutes alone with you to discuss private matters. Your views and decisions are still what count."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Qué pasa con mis datos de salud?",
+    "a": "Están protegidos por el deber de confidencialidad y por la normativa de protección de datos. Solo deben acceder los profesionales que te atienden y para tu atención. Tienes derecho a acceder a tu historia clínica."
+   },
+   "en": {
+    "q": "What happens to my health data?",
+    "a": "It is protected by the duty of confidentiality and by data protection law. Only professionals caring for you should access it, and only for your care. You have the right to access your health record."
+   }
+  },
+  {
+   "es": {
+    "q": "Soy adolescente, ¿puedo ir sola o solo a la consulta?",
+    "a": "Sí. El equipo te escuchará con respeto y te explicará qué parte de lo que cuentes es confidencial y en qué situaciones de riesgo tendría que compartir información para protegerte."
+   },
+   "en": {
+    "q": "I’m a teenager, can I go to an appointment on my own?",
+    "a": "Yes. The team will listen respectfully and explain which parts of what you share are confidential and in which risk situations information would need to be shared to protect you."
+   }
+  },
+  {
+   "es": {
+    "q": "No hablo bien español, ¿cómo me pueden atender?",
+    "a": "Pide en el centro un servicio de interpretación o mediación intercultural; muchos servicios de salud disponen de interpretación telefónica. Es mejor no usar a menores como intérpretes."
+   },
+   "en": {
+    "q": "I don’t speak Spanish well, how can I be seen?",
+    "a": "Ask the practice for an interpreting or intercultural mediation service; many health services offer telephone interpreting. It is best not to use children as interpreters."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Qué hago si tengo pensamientos de hacerme daño?",
+    "a": "Busca ayuda hoy mismo. En España puedes llamar al 024, línea gratuita y confidencial disponible las 24 horas, o pedir cita urgente en tu centro de salud. Si estás en peligro inmediato, llama al 112."
+   },
+   "en": {
+    "q": "What should I do if I have thoughts of harming myself?",
+    "a": "Seek help today. In Spain you can call 024, a free, confidential line available 24 hours a day, or ask for an urgent appointment at your health centre. If you are in immediate danger, call your local emergency number (112 in Europe)."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Qué son las instrucciones previas?",
+    "a": "Es un documento en el que expresas, de forma anticipada, tus deseos sobre cuidados y tratamientos para cuando no puedas manifestarlos. Tu equipo puede ayudarte a reflexionar y a registrarlo según el procedimiento de tu comunidad autónoma."
+   },
+   "en": {
+    "q": "What is an advance directive?",
+    "a": "A document in which you state in advance your wishes about care and treatment for when you cannot express them. Your team can help you think it through and register it according to your region’s procedure."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Cómo presento una sugerencia o una reclamación?",
+    "a": "En la unidad de atención a la ciudadanía de tu centro o por los canales electrónicos de tu servicio de salud. Las sugerencias ayudan a mejorar la organización y la atención."
+   },
+   "en": {
+    "q": "How do I make a suggestion or complaint?",
+    "a": "At your practice’s patient services desk or through your health service’s online channels. Suggestions help improve organisation and care."
+   }
+  },
+  {
+   "es": {
+    "q": "¿Esta web sustituye a la consulta con un profesional?",
+    "a": "No. AtencionPrimaria.org es un portal educativo independiente. No ofrece consultas, diagnósticos ni recomendaciones individuales. Ante cualquier problema de salud, consulta con tu equipo de atención primaria."
+   },
+   "en": {
+    "q": "Does this website replace seeing a professional?",
+    "a": "No. AtencionPrimaria.org is an independent educational portal. It does not provide consultations, diagnoses or individual recommendations. For any health problem, contact your primary care team."
+   }
+  },
+  {
+   "es": {
+    "q": "¿De dónde procede la información de este portal?",
+    "a": "De fuentes de alta fiabilidad comprobadas, como la OMS, el Ministerio de Sanidad, el Boletín Oficial del Estado, sociedades científicas y guías clínicas actuales. Cada ficha indica sus fuentes y la fecha de revisión."
+   },
+   "en": {
+    "q": "Where does the information on this portal come from?",
+    "a": "From verified, high-quality sources such as WHO, Spain’s Ministry of Health, the Official State Gazette, professional societies and current clinical guidelines. Each article lists its sources and review date."
+   }
+  }
+ ],
+ "preparar": {
+  "antes": [
+   {
+    "es": "He identificado el asunto que más me preocupa.",
+    "en": "I have identified the concern that matters most to me."
+   },
+   {
+    "es": "Puedo explicar desde cuándo ocurre, cómo ha evolucionado y cómo me afecta.",
+    "en": "I can explain when it started, how it has changed and how it affects me."
+   },
+   {
+    "es": "Tengo una lista actualizada de medicamentos, incluidos los que compro sin receta y los productos naturales.",
+    "en": "I have an up-to-date list of medicines, including over-the-counter and herbal products."
+   },
+   {
+    "es": "He anotado las preguntas que quiero hacer, empezando por la más importante.",
+    "en": "I have written down the questions I want to ask, starting with the most important."
+   },
+   {
+    "es": "Puedo comentar qué dificultades tengo para seguir un plan o un tratamiento.",
+    "en": "I can describe any difficulties I have following a plan or treatment."
+   },
+   {
+    "es": "He elegido el tipo de cita adecuado (presencial, telefónica o domicilio) según lo que necesito.",
+    "en": "I have chosen the right type of appointment (in person, phone or home visit) for what I need."
+   },
+   {
+    "es": "Llevo informes, resultados o pruebas recientes de otros centros, si los tengo.",
+    "en": "I am bringing recent reports, results or tests from other services, if I have them."
+   },
+   {
+    "es": "He anotado síntomas, mediciones (tensión, glucosa) o un diario si me lo pidieron.",
+    "en": "I have noted symptoms, readings (blood pressure, glucose) or a diary if I was asked to."
+   },
+   {
+    "es": "He pensado si quiero ir acompañado y por quién.",
+    "en": "I have thought about whether I want someone with me, and who."
+   },
+   {
+    "es": "Si necesito intérprete o alguna adaptación por discapacidad, lo he pedido al reservar.",
+    "en": "If I need an interpreter or a disability adjustment, I asked for it when booking."
+   },
+   {
+    "es": "Tengo a mano mi tarjeta sanitaria y, si uso gafas o audífonos, los llevo.",
+    "en": "I have my health card ready and, if I use glasses or hearing aids, I am bringing them."
+   },
+   {
+    "es": "Sé qué espero de la consulta: información, una prueba, un tratamiento o simplemente quedarme tranquilo.",
+    "en": "I know what I hope to get from the visit: information, a test, a treatment or simply reassurance."
+   }
+  ],
+  "durante": [
+   {
+    "es": "Empiezo por lo que más me preocupa, aunque me dé apuro.",
+    "en": "I start with what worries me most, even if it feels awkward."
+   },
+   {
+    "es": "Cuento también lo que pienso que puede ser y lo que temo.",
+    "en": "I also say what I think it might be and what I fear."
+   },
+   {
+    "es": "Pido que me expliquen con otras palabras lo que no entiendo.",
+    "en": "I ask for things I do not understand to be explained in other words."
+   },
+   {
+    "es": "Pregunto por las opciones, sus beneficios y riesgos, y qué pasa si no hago nada.",
+    "en": "I ask about the options, their benefits and risks, and what happens if I do nothing."
+   },
+   {
+    "es": "Digo lo que es importante para mí y lo que puedo asumir en mi vida diaria.",
+    "en": "I say what matters to me and what I can manage in daily life."
+   },
+   {
+    "es": "Repito con mis palabras el plan para comprobar que lo he entendido.",
+    "en": "I repeat the plan in my own words to check I have understood."
+   },
+   {
+    "es": "Pregunto qué signos de alarma debo vigilar y cuándo volver o llamar al 112.",
+    "en": "I ask which warning signs to watch for and when to come back or call 112."
+   },
+   {
+    "es": "Pido por escrito los cambios de medicación o las instrucciones importantes.",
+    "en": "I ask for medication changes or important instructions in writing."
+   }
+  ],
+  "despues": [
+   {
+    "es": "Reviso las notas o la información escrita que me han dado.",
+    "en": "I review my notes or the written information I was given."
+   },
+   {
+    "es": "Actualizo mi lista de medicamentos con los cambios acordados.",
+    "en": "I update my medication list with the agreed changes."
+   },
+   {
+    "es": "Pido las citas, pruebas o derivaciones pendientes y anoto las fechas.",
+    "en": "I book any pending appointments, tests or referrals and note the dates."
+   },
+   {
+    "es": "Sé cómo y cuándo recibiré los resultados de las pruebas.",
+    "en": "I know how and when I will get my test results."
+   },
+   {
+    "es": "Si surgen dudas, sé a quién llamar y por qué canal.",
+    "en": "If questions come up, I know who to contact and how."
+   },
+   {
+    "es": "Vigilo los signos de alarma acordados y actúo si aparecen.",
+    "en": "I watch for the agreed warning signs and act if they appear."
+   },
+   {
+    "es": "Comparto el plan con mi familia o persona cuidadora, si lo deseo.",
+    "en": "I share the plan with my family or carer, if I wish."
+   },
+   {
+    "es": "Si algo no ha funcionado bien en la atención, lo comunico como sugerencia.",
+    "en": "If something did not work well in my care, I share it as feedback."
+   }
+  ]
+ },
+ "mejora": [
+  {
+   "es": {
+    "t": "Acceso y barreras",
+    "problema": "Algunas personas tienen dificultades para obtener atención: canales saturados, horarios incompatibles, brecha digital, idioma o discapacidad. Conviene comprender quién se queda fuera.",
+    "acciones": [
+     "Escuchar experiencias de personas usuarias y del personal de administración.",
+     "Describir los canales disponibles, la población y los periodos de mayor demanda.",
+     "Revisar un circuito de acceso con administración, profesionales y personas usuarias.",
+     "Garantizar alternativas no digitales y apoyos para quienes las necesiten."
+    ],
+    "medir": [
+     "Proporción de solicitudes atendidas en el plazo definido por el equipo, por canal y por grupos relevantes.",
+     "Número de quejas relacionadas con el acceso y sus motivos.",
+     "Experiencia de acceso referida por las personas en una encuesta breve."
+    ]
+   },
+   "en": {
+    "t": "Access and barriers",
+    "problema": "Some people struggle to get care: overloaded channels, incompatible hours, digital divide, language or disability. It is worth understanding who is left out.",
+    "acciones": [
+     "Listen to the experiences of service users and administrative staff.",
+     "Describe available channels, population and peak demand periods.",
+     "Review an access pathway with administrative staff, clinicians and service users.",
+     "Ensure non-digital alternatives and support for those who need them."
+    ],
+    "medir": [
+     "Proportion of requests handled within the team-defined timeframe, by channel and relevant groups.",
+     "Number of access-related complaints and their reasons.",
+     "Access experience reported by people in a short survey."
+    ]
+   }
+  },
+  {
+   "es": {
+    "t": "Continuidad asistencial",
+    "problema": "La fragmentación del seguimiento, con muchos profesionales distintos, dificulta conocer la trayectoria de las personas que más necesitan una relación estable.",
+    "acciones": [
+     "Definir qué contactos cuentan y cómo se identifica al profesional o equipo de referencia.",
+     "Probar ajustes de agenda que reserven huecos para el propio cupo.",
+     "Asignar responsables de seguimiento para grupos prioritarios (multimorbilidad, domicilio).",
+     "Revisar los resultados junto con los de acceso y experiencia."
+    ],
+    "medir": [
+     "Proporción de contactos con el profesional o equipo de referencia en un periodo.",
+     "Índices de continuidad aplicados a grupos definidos.",
+     "Experiencia de las personas sobre conocer y ser conocidas por su equipo."
+    ]
+   },
+   "en": {
+    "t": "Continuity of care",
+    "problema": "Fragmented follow-up across many different clinicians makes it hard to understand the journey of people who most need a stable relationship.",
+    "acciones": [
+     "Define which contacts count and how the usual clinician or team is identified.",
+     "Test scheduling changes that reserve slots for the clinician’s own list.",
+     "Assign follow-up leads for priority groups (multimorbidity, housebound).",
+     "Review results together with access and experience data."
+    ],
+    "medir": [
+     "Proportion of contacts with the usual clinician or team in a period.",
+     "Continuity indices applied to defined groups.",
+     "People’s experience of knowing and being known by their team."
+    ]
+   }
+  },
+  {
+   "es": {
+    "t": "Seguridad de la medicación",
+    "problema": "Las transiciones asistenciales y la polimedicación generan discrepancias y errores de medicación que pueden causar daño.",
+    "acciones": [
+     "Acordar quién revisa y documenta los cambios tras el alta y en qué plazo.",
+     "Implantar la conciliación sistemática en un grupo definido (por ejemplo, mayores de 75 años tras un ingreso).",
+     "Revisar el circuito con medicina, enfermería, farmacia de atención primaria y hospital.",
+     "Ofrecer a las personas un plan de medicación escrito y actualizado."
+    ],
+    "medir": [
+     "Proporción de altas del grupo definido con conciliación documentada en el plazo acordado.",
+     "Número de discrepancias detectadas y resueltas.",
+     "Incidentes relacionados con la medicación notificados y aprendizajes compartidos."
+    ]
+   },
+   "en": {
+    "t": "Medication safety",
+    "problema": "Care transitions and polypharmacy create medication discrepancies and errors that can cause harm.",
+    "acciones": [
+     "Agree who reviews and documents changes after discharge and within what timeframe.",
+     "Introduce systematic reconciliation for a defined group (for example, people over 75 after admission).",
+     "Review the pathway with medicine, nursing, primary care pharmacy and hospital.",
+     "Give people a written, up-to-date medication plan."
+    ],
+    "medir": [
+     "Proportion of discharges in the defined group with documented reconciliation within the agreed timeframe.",
+     "Number of discrepancies detected and resolved.",
+     "Medication-related incidents reported and lessons shared."
+    ]
+   }
+  },
+  {
+   "es": {
+    "t": "Participación comunitaria",
+    "problema": "Las actividades diseñadas solo desde el centro de salud pueden no responder a las necesidades reales del territorio ni llegar a quien más lo necesita.",
+    "acciones": [
+     "Identificar actores, necesidades y activos del barrio con la comunidad.",
+     "Evitar que participen solo los grupos más accesibles.",
+     "Codiseñar una actividad pequeña y revisar su utilidad con las personas participantes.",
+     "Facilitar la recomendación de activos desde las consultas."
+    ],
+    "medir": [
+     "Participación y diversidad de las personas implicadas.",
+     "Cumplimiento de los objetivos acordados con la comunidad.",
+     "Utilidad percibida por las personas participantes."
+    ]
+   },
+   "en": {
+    "t": "Community participation",
+    "problema": "Activities designed only from the health centre may not meet the area’s real needs or reach those who need them most.",
+    "acciones": [
+     "Identify local stakeholders, needs and assets with the community.",
+     "Avoid involving only the easiest-to-reach groups.",
+     "Co-design a small activity and review its usefulness with participants.",
+     "Make it easy to recommend community assets from consultations."
+    ],
+    "medir": [
+     "Participation and diversity of those involved.",
+     "Achievement of goals agreed with the community.",
+     "Usefulness perceived by participants."
+    ]
+   }
+  },
+  {
+   "es": {
+    "t": "Uso prudente de antibióticos",
+    "problema": "Una parte de las prescripciones de antibióticos en atención primaria se realiza en infecciones víricas o con duraciones mayores de lo necesario, lo que favorece las resistencias.",
+    "acciones": [
+     "Revisar los datos de prescripción del equipo con apoyo de farmacia de atención primaria.",
+     "Consensuar guías locales y duraciones cortas basadas en la evidencia.",
+     "Usar pruebas rápidas cuando estén indicadas (por ejemplo, para el estreptococo en faringitis).",
+     "Ofrecer información escrita sobre el curso esperado de las infecciones y la red de seguridad."
+    ],
+    "medir": [
+     "Prescripción de antibióticos por cada 1.000 habitantes y día, interpretada con contexto.",
+     "Proporción de antibióticos de primera elección en infecciones seleccionadas.",
+     "Uso de pruebas rápidas en los procesos acordados."
+    ]
+   },
+   "en": {
+    "t": "Prudent antibiotic use",
+    "problema": "Some antibiotic prescriptions in primary care are for viral infections or last longer than necessary, which drives resistance.",
+    "acciones": [
+     "Review team prescribing data with support from primary care pharmacy.",
+     "Agree local guidance and evidence-based short courses.",
+     "Use rapid tests where indicated (for example, for streptococcus in sore throat).",
+     "Give written information on the expected course of infections and safety-netting."
+    ],
+    "medir": [
+     "Antibiotic prescribing per 1,000 inhabitants per day, interpreted in context.",
+     "Proportion of first-choice antibiotics in selected infections.",
+     "Use of rapid tests in agreed conditions."
+    ]
+   }
+  },
+  {
+   "es": {
+    "t": "Atención a personas cuidadoras",
+    "problema": "Muchas personas cuidadoras no están identificadas en la historia clínica y su sobrecarga pasa desapercibida hasta que enferman.",
+    "acciones": [
+     "Registrar de forma sistemática a la persona cuidadora principal en la historia de la persona dependiente.",
+     "Ofrecer valoración de su salud y de la sobrecarga (por ejemplo, escala de Zarit).",
+     "Coordinar con trabajo social recursos de apoyo y respiro.",
+     "Organizar grupos de apoyo y formación en cuidados."
+    ],
+    "medir": [
+     "Proporción de personas con dependencia con persona cuidadora registrada.",
+     "Proporción de personas cuidadoras con valoración de sobrecarga en el último año.",
+     "Participación en actividades de apoyo y experiencia referida."
+    ]
+   },
+   "en": {
+    "t": "Supporting carers",
+    "problema": "Many carers are not identified in health records, and their strain goes unnoticed until they become ill.",
+    "acciones": [
+     "Systematically record the main carer in the dependent person’s record.",
+     "Offer an assessment of their health and burden (for example, the Zarit scale).",
+     "Coordinate support and respite resources with social work.",
+     "Run support groups and care skills training."
+    ],
+    "medir": [
+     "Proportion of dependent people with a recorded carer.",
+     "Proportion of carers with a burden assessment in the past year.",
+     "Participation in support activities and reported experience."
+    ]
+   }
+  },
+  {
+   "es": {
+    "t": "Seguridad del paciente y cultura de aprendizaje",
+    "problema": "Los incidentes que no se notifican no generan aprendizaje; el miedo a la culpa dificulta hablar de errores.",
+    "acciones": [
+     "Promover la notificación de incidentes con sistemas confidenciales como SiNASP.",
+     "Analizar incidentes en sesiones breves centradas en el sistema, no en culpables.",
+     "Compartir aprendizajes y cambios realizados con todo el equipo.",
+     "Incluir a administración y a todas las profesiones en el proceso."
+    ],
+    "medir": [
+     "Número de incidentes notificados y diversidad de profesiones que notifican.",
+     "Proporción de incidentes analizados con acciones de mejora.",
+     "Percepción de la cultura de seguridad en una encuesta al equipo."
+    ]
+   },
+   "en": {
+    "t": "Patient safety and learning culture",
+    "problema": "Unreported incidents produce no learning; fear of blame makes it hard to talk about errors.",
+    "acciones": [
+     "Encourage incident reporting through confidential systems such as SiNASP.",
+     "Analyse incidents in short sessions focused on the system, not on blame.",
+     "Share lessons and changes made with the whole team.",
+     "Include administrative staff and all professions in the process."
+    ],
+    "medir": [
+     "Number of incidents reported and range of professions reporting.",
+     "Proportion of incidents analysed with improvement actions.",
+     "Perceived safety culture in a team survey."
+    ]
+   }
+  },
+  {
+   "es": {
+    "t": "Atención a la cronicidad y la multimorbilidad",
+    "problema": "Las personas con varias enfermedades crónicas reciben a menudo citas, pruebas y planes descoordinados que no responden a sus prioridades.",
+    "acciones": [
+     "Identificar a las personas con multimorbilidad y alta complejidad.",
+     "Agrupar revisiones en una visita integrada cuando sea posible.",
+     "Elaborar un plan compartido que recoja los objetivos de la persona.",
+     "Revisar la medicación de forma global con criterios de deprescripción."
+    ],
+    "medir": [
+     "Proporción de personas del grupo con plan individual registrado.",
+     "Número de visitas y pruebas por persona en un periodo.",
+     "Experiencia de las personas sobre coordinación y carga del tratamiento."
+    ]
+   },
+   "en": {
+    "t": "Long-term conditions and multimorbidity",
+    "problema": "People with several long-term conditions often receive uncoordinated appointments, tests and plans that do not reflect their priorities.",
+    "acciones": [
+     "Identify people with multimorbidity and high complexity.",
+     "Combine reviews into a single integrated visit where possible.",
+     "Develop a shared plan that records the person’s goals.",
+     "Review medicines as a whole using deprescribing criteria."
+    ],
+    "medir": [
+     "Proportion of people in the group with a recorded individual plan.",
+     "Number of visits and tests per person in a period.",
+     "People’s experience of coordination and treatment burden."
+    ]
+   }
+  },
+  {
+   "es": {
+    "t": "Experiencia de las personas",
+    "problema": "Lo que las personas viven en el centro (trato, información, esperas, comodidad) influye en su confianza y en los resultados de salud, pero rara vez se mide de forma sistemática.",
+    "acciones": [
+     "Recoger la experiencia con encuestas breves y grupos de conversación.",
+     "Incluir a personas usuarias en el análisis de resultados.",
+     "Elegir uno o dos aspectos concretos a mejorar cada año.",
+     "Devolver a las personas los cambios realizados."
+    ],
+    "medir": [
+     "Puntuaciones de experiencia en dimensiones como trato, información y participación en decisiones.",
+     "Proporción de sugerencias que generan acciones.",
+     "Evolución de las quejas por motivos de trato o información."
+    ]
+   },
+   "en": {
+    "t": "People’s experience",
+    "problema": "What people experience at the practice (respect, information, waiting, comfort) shapes their trust and health outcomes, yet it is rarely measured systematically.",
+    "acciones": [
+     "Gather experience through short surveys and discussion groups.",
+     "Involve service users in analysing results.",
+     "Choose one or two specific aspects to improve each year.",
+     "Report back the changes made."
+    ],
+    "medir": [
+     "Experience scores in dimensions such as respect, information and involvement in decisions.",
+     "Proportion of suggestions that lead to action.",
+     "Trends in complaints about respect or information."
+    ]
+   }
+  },
+  {
+   "es": {
+    "t": "Sostenibilidad ambiental",
+    "problema": "La actividad sanitaria genera emisiones y residuos; algunas decisiones clínicas y organizativas pueden reducirlos sin perder calidad.",
+    "acciones": [
+     "Revisar la prescripción de inhaladores con alto impacto climático cuando existan alternativas adecuadas para la persona.",
+     "Reducir pruebas y desplazamientos innecesarios, por ejemplo con consultas no presenciales cuando sean apropiadas.",
+     "Mejorar la gestión de residuos y el consumo energético del centro.",
+     "Promover la movilidad activa y los entornos saludables con la comunidad."
+    ],
+    "medir": [
+     "Proporción de inhaladores de bajo impacto ambiental sobre el total, interpretada clínicamente.",
+     "Consumo energético y volumen de residuos del centro.",
+     "Número de pruebas de bajo valor evitadas en procesos seleccionados."
+    ]
+   },
+   "en": {
+    "t": "Environmental sustainability",
+    "problema": "Health care generates emissions and waste; some clinical and organisational decisions can reduce them without compromising quality.",
+    "acciones": [
+     "Review prescribing of inhalers with a high climate impact where suitable alternatives exist for the person.",
+     "Reduce unnecessary tests and journeys, for example with remote consultations where appropriate.",
+     "Improve waste management and energy use at the practice.",
+     "Promote active travel and healthy environments with the community."
+    ],
+    "medir": [
+     "Proportion of low-environmental-impact inhalers among all inhalers, interpreted clinically.",
+     "Practice energy consumption and waste volume.",
+     "Number of low-value tests avoided in selected pathways."
+    ]
+   }
+  }
+ ],
+ "derechos": [
+  {
+   "es": "Recibir una atención respetuosa con tu dignidad, tu intimidad y tus creencias, sin discriminación.",
+   "en": "To receive care that respects your dignity, privacy and beliefs, without discrimination."
+  },
+  {
+   "es": "Recibir información comprensible sobre tu salud, las opciones disponibles, sus beneficios y riesgos.",
+   "en": "To receive understandable information about your health, the options available and their benefits and risks."
+  },
+  {
+   "es": "Decidir libremente sobre tu salud tras recibir información, y aceptar o rechazar un tratamiento (consentimiento informado).",
+   "en": "To decide freely about your health after being informed, and to accept or refuse treatment (informed consent)."
+  },
+  {
+   "es": "Que se respete la confidencialidad de tus datos de salud.",
+   "en": "To have the confidentiality of your health data respected."
+  },
+  {
+   "es": "Acceder a tu historia clínica y obtener informes de tu atención.",
+   "en": "To access your health record and obtain reports on your care."
+  },
+  {
+   "es": "Expresar por anticipado tus deseos sobre cuidados futuros mediante el documento de instrucciones previas.",
+   "en": "To state your wishes about future care in advance through an advance directive."
+  },
+  {
+   "es": "Elegir profesional de medicina, enfermería o pediatría entre las opciones disponibles, según la normativa de tu comunidad.",
+   "en": "To choose your doctor, nurse or paediatrician among available options, according to your region’s rules."
+  },
+  {
+   "es": "Recibir la información de forma que puedas entenderla, con apoyo de interpretación o mediación cuando el servicio de salud disponga de ellos, y con las adaptaciones que requiera una discapacidad.",
+   "en": "To receive information in a way you can understand, with interpreting or mediation support where the health service provides it, and with any adjustments a disability requires."
+  },
+  {
+   "es": "Ir acompañado por una persona de tu confianza y que se respete tu voz en las decisiones.",
+   "en": "To be accompanied by someone you trust and to have your own voice respected in decisions."
+  },
+  {
+   "es": "Presentar sugerencias y reclamaciones y recibir respuesta.",
+   "en": "To make suggestions and complaints and receive a response."
+  }
+ ]
+}

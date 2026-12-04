@@ -1,0 +1,1760 @@
+[
+ {
+  "slug_es": "valoracion-de-necesidades-de-cuidados",
+  "img_query": "nurse home visit elderly",
+  "es": {
+   "titulo": "Valoración de necesidades de cuidados",
+   "resumen": "La valoración enfermera mira capacidades, dificultades, preferencias y apoyos de la persona para construir con ella un plan de cuidados realista.",
+   "lead": "Antes de cuidar hay que conocer. La valoración de necesidades de cuidados es el punto de partida del trabajo de la enfermera familiar y comunitaria: una mirada amplia a cómo vive la persona, qué puede hacer por sí misma, qué le cuesta, qué quiere y con quién cuenta.",
+   "claves": [
+    "La valoración enfermera es integral: cuerpo, mente, entorno, relaciones y valores.",
+    "Se apoya en modelos y escalas validadas, pero sobre todo en la conversación.",
+    "Identifica fortalezas y apoyos, no solo problemas.",
+    "Sirve para acordar objetivos y un plan de cuidados compartido.",
+    "Se repite cuando cambian la salud, el entorno o los apoyos."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La valoración de necesidades de cuidados es un proceso sistemático en el que la enfermera recoge y analiza información sobre la salud y la vida cotidiana de una persona para identificar qué cuidados necesita. Es la primera fase del proceso enfermero, que continúa con el diagnóstico de cuidados, la planificación, la intervención y la evaluación.",
+      "En España se utilizan con frecuencia los patrones funcionales de salud de Marjory Gordon o las necesidades básicas de Virginia Henderson como guía para no dejar áreas sin explorar: alimentación, eliminación, actividad, sueño, cognición, percepción de uno mismo, relaciones, sexualidad, afrontamiento del estrés y valores."
+     ],
+     "ul": [
+      "Actividades básicas de la vida diaria (comer, asearse, vestirse, moverse): escala de Barthel.",
+      "Actividades instrumentales (compras, medicación, teléfono, finanzas): escala de Lawton y Brody.",
+      "Riesgo de úlceras por presión: escala de Braden o Norton.",
+      "Estado nutricional: herramientas de cribado como MNA.",
+      "Sobrecarga de la persona cuidadora: escala de Zarit."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Dos personas con el mismo diagnóstico pueden tener necesidades muy distintas según su autonomía, su entorno y su red de apoyo. La valoración enfermera permite adaptar los cuidados a la realidad de cada una y anticipar problemas como caídas, desnutrición, aislamiento o claudicación familiar.",
+      "El Marco Estratégico para la Atención Primaria y Comunitaria y el Plan de Acción 2025-2027 refuerzan el papel de la enfermería familiar y comunitaria en la atención a la cronicidad, la dependencia y la atención domiciliaria, y la Estrategia de Abordaje de la Cronicidad del SNS sitúa la valoración integral como base para estratificar y planificar la atención."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La valoración se hace en la consulta de enfermería o en el domicilio, que aporta información única: barreras arquitectónicas, iluminación, organización de la medicación, alimentos disponibles o relaciones en el hogar. Se combina la entrevista, la observación, la exploración y las escalas, y se registra en la historia clínica con un lenguaje común para todo el equipo."
+     ],
+     "ul": [
+      "Conversación abierta sobre cómo es un día normal.",
+      "Exploración física básica: constantes, piel, peso, movilidad.",
+      "Escalas validadas según la situación.",
+      "Identificación de la persona cuidadora principal y de sus propias necesidades.",
+      "Acuerdo de objetivos y plan de cuidados con fechas de revisión."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Contar con sinceridad qué le cuesta hacer, aunque le dé apuro.",
+      "Explicar qué es lo más importante para usted: seguir en casa, salir a pasear, cuidar a alguien...",
+      "Mostrar cómo organiza su medicación y su alimentación.",
+      "Informar de los apoyos con los que cuenta y de los que le faltan.",
+      "Avisar cuando algo cambie: una caída, un ingreso, la pérdida de un apoyo familiar."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La valoración enfermera se integra con la del médico o la médica de familia, trabajo social, fisioterapia y otros profesionales. En personas con necesidades complejas, la enfermera gestora de casos o de enlace coordina recursos sanitarios y sociales. Compartir la valoración evita duplicidades y da coherencia al plan."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida una valoración de enfermería si nota que cada vez le cuesta más valerse por sí mismo, ha perdido peso o ha sufrido caídas.",
+      "Consulte si cuida a alguien y la situación le está desbordando.",
+      "Llame al 112 si una persona no responde, tiene dificultad grave para respirar, dolor torácico o una caída con traumatismo importante."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la valoración enfermera es rellenar cuestionarios. Realidad: las escalas son herramientas; lo central es entender a la persona y acordar con ella.",
+      "Mito: solo es para personas mayores o dependientes. Realidad: se valora a cualquier persona con necesidades de cuidados, a cualquier edad.",
+      "Mito: si se hizo una vez, ya está. Realidad: las necesidades cambian y la valoración se actualiza."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo pedir que la enfermera venga a casa?",
+     "a": "Si no puede desplazarse al centro por su estado de salud, el equipo puede organizar una visita domiciliaria. Consulte con su centro."
+    },
+    {
+     "q": "¿Para qué sirven las escalas?",
+     "a": "Permiten medir de forma comparable la autonomía, el riesgo o la sobrecarga y ver cómo cambian con el tiempo."
+    },
+    {
+     "q": "¿La valoración da acceso a ayudas?",
+     "a": "La valoración sanitaria puede apoyar la solicitud, pero el grado de dependencia lo reconocen los servicios sociales de su comunidad autónoma."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Assessment of care needs",
+   "resumen": "Nursing assessment looks at the person’s abilities, difficulties, preferences and support to build a realistic care plan with them.",
+   "lead": "Caring starts with understanding. Assessing care needs is the starting point of the family and community nurse’s work: a broad look at how the person lives, what they can do for themselves, what they find hard, what they want and who they can rely on.",
+   "claves": [
+    "Nursing assessment is holistic: body, mind, environment, relationships and values.",
+    "It draws on models and validated scales, but above all on conversation.",
+    "It identifies strengths and support, not just problems.",
+    "It is used to agree goals and a shared care plan.",
+    "It is repeated when health, surroundings or support change."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Assessing care needs is a systematic process in which the nurse gathers and analyses information about a person’s health and daily life to identify the care they need. It is the first stage of the nursing process, followed by nursing diagnosis, planning, intervention and evaluation.",
+      "In Spain, Marjory Gordon’s functional health patterns or Virginia Henderson’s basic needs are often used as a guide so that no area is missed: nutrition, elimination, activity, sleep, cognition, self-perception, relationships, sexuality, coping with stress and values."
+     ],
+     "ul": [
+      "Basic activities of daily living (eating, washing, dressing, moving): Barthel index.",
+      "Instrumental activities (shopping, medicines, phone, finances): Lawton and Brody scale.",
+      "Pressure ulcer risk: Braden or Norton scale.",
+      "Nutritional status: screening tools such as the MNA.",
+      "Carer strain: Zarit burden interview."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Two people with the same diagnosis can have very different needs depending on their independence, surroundings and support network. Nursing assessment allows care to be adapted to each person’s reality and anticipates problems such as falls, malnutrition, isolation or carer breakdown.",
+      "Spain’s Strategic Framework for Primary and Community Care and the 2025-2027 Action Plan strengthen the role of family and community nursing in long-term conditions, dependency and home care, and the national Strategy for Chronic Conditions places comprehensive assessment at the base of risk stratification and care planning."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Assessment takes place in the nursing clinic or at home, which provides unique information: physical barriers, lighting, how medicines are organised, food available, relationships in the household. Interview, observation, examination and scales are combined, and recorded in the clinical record in a language shared by the whole team."
+     ],
+     "ul": [
+      "An open conversation about what a normal day looks like.",
+      "Basic physical examination: vital signs, skin, weight, mobility.",
+      "Validated scales according to the situation.",
+      "Identifying the main carer and their own needs.",
+      "Agreeing goals and a care plan with review dates."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Be honest about what you find hard, even if it feels awkward.",
+      "Explain what matters most to you: staying at home, going for walks, caring for someone...",
+      "Show how you organise your medicines and meals.",
+      "Describe the support you have and what is missing.",
+      "Let the team know when something changes: a fall, a hospital stay, losing family support."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Nursing assessment is integrated with that of the family doctor, social worker, physiotherapist and others. For people with complex needs, a case manager or liaison nurse coordinates health and social resources. Sharing the assessment avoids duplication and gives the plan coherence."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Ask for a nursing assessment if you find it increasingly hard to manage on your own, have lost weight or have had falls.",
+      "Seek help if you care for someone and the situation is overwhelming you.",
+      "Call your local emergency number (112 in Europe) if someone is unresponsive, has serious breathing difficulty, chest pain or a fall with a significant injury."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: nursing assessment is filling in questionnaires. Fact: scales are tools; the core is understanding the person and agreeing with them.",
+      "Myth: it is only for older or dependent people. Fact: anyone with care needs is assessed, at any age.",
+      "Myth: once done, it is finished. Fact: needs change and the assessment is updated."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I ask for the nurse to visit me at home?",
+     "a": "If your health prevents you from getting to the centre, the team can arrange a home visit. Ask at your practice."
+    },
+    {
+     "q": "What are the scales for?",
+     "a": "They measure independence, risk or carer strain in a comparable way and show how these change over time."
+    },
+    {
+     "q": "Does the assessment give access to benefits?",
+     "a": "A health assessment can support an application, but in Spain the level of dependency is officially recognised by the regional social services."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad (Boletín Oficial del Estado)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Estrategia de Abordaje a la Cronicidad en el SNS: informe de evaluación y líneas prioritarias de actuación",
+    "org": "Ministerio de Sanidad",
+    "year": 2021,
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/abordajeCronicidad/docs/Estrategia_de_Abordaje_a_la_Cronicidad_en_el_SNS_2021.pdf"
+   },
+   {
+    "t": "Estrategia de Abordaje de la Cronicidad: documento de desarrollo 2025-2028",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/fr/areas/calidadAsistencial/estrategias/abordajeCronicidad/docs/20250704_EAC_DOCUMENTO-DESARROLLO_2025-2028_Final.pdf"
+   },
+   {
+    "t": "State of the world's nursing report 2025",
+    "org": "World Health Organization (WHO)",
+    "year": 2025,
+    "url": "https://who.int/publications/i/item/9789240110236"
+   }
+  ],
+  "relacionadas": [
+   "dependencia-y-funcion",
+   "personas-cuidadoras",
+   "visita-domiciliaria",
+   "gestion-de-casos",
+   "malnutricion-en-personas-mayores"
+  ]
+ },
+ {
+  "slug_es": "educacion-para-la-salud",
+  "img_query": "nurse health education group",
+  "es": {
+   "titulo": "Educación para la salud",
+   "resumen": "Educar para la salud no es dar charlas: es acordar objetivos comprensibles, comprobar qué información sirve y apoyar decisiones sobre la propia salud.",
+   "lead": "La educación para la salud busca que las personas comprendan su situación, desarrollen habilidades y tomen decisiones informadas sobre su salud. En atención primaria la realiza todo el equipo, y la enfermería familiar y comunitaria tiene en ella un papel central, tanto en la consulta individual como en grupos y en la comunidad.",
+   "claves": [
+    "La información sola rara vez cambia conductas; hacen falta habilidades, motivación y un entorno que acompañe.",
+    "Se parte de lo que la persona ya sabe, cree y quiere conseguir.",
+    "Los mensajes deben ser pocos, claros y prácticos.",
+    "Comprobar lo entendido (pedir que lo explique con sus palabras) es parte de la técnica.",
+    "Los grupos de educación aprovechan la experiencia compartida entre iguales."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La educación para la salud es un proceso de comunicación y aprendizaje que ayuda a las personas y a los grupos a aumentar el control sobre su salud. Incluye información, desarrollo de habilidades (por ejemplo, usar un inhalador, interpretar una glucemia, preparar menús), trabajo con creencias y emociones, y apoyo para sostener los cambios en el tiempo.",
+      "Se practica en tres niveles: individual, en la consulta; grupal, con talleres o grupos de personas con necesidades parecidas (diabetes, cuidado de bebés, deshabituación tabáquica, dolor de espalda); y comunitario, junto a escuelas, asociaciones y ayuntamientos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Una gran parte del cuidado de las enfermedades crónicas ocurre fuera del centro de salud, en las decisiones diarias de las personas. La Estrategia para el Abordaje de la Cronicidad del SNS, aprobada en 2012 con 20 objetivos y 101 recomendaciones, incluye la promoción de la salud y el autocuidado entre sus líneas principales.",
+      "Además, comprender la información sanitaria no siempre es fácil. Adaptar el lenguaje, usar materiales sencillos y comprobar la comprensión ayuda a reducir desigualdades: quien tiene menos alfabetización en salud es quien más se beneficia de una educación bien hecha. La guía de NICE sobre experiencia del paciente (CG138) insiste en dar información adaptada a cada persona y en formatos accesibles."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La enfermera empieza explorando qué sabe la persona, qué le preocupa y qué quiere conseguir. A partir de ahí se acuerda un objetivo concreto y alcanzable, se entrena la habilidad necesaria y se programa un seguimiento para valorar cómo va."
+     ],
+     "ul": [
+      "Preguntar antes de informar: «¿Qué sabe ya sobre...?».",
+      "Pocos mensajes clave, con ejemplos de la vida real.",
+      "Demostración práctica y que la persona lo repita (técnica de inhaladores, autoanálisis, cuidado de pies).",
+      "Técnica de «enseñar y devolver»: «Para asegurarme de que lo he explicado bien, ¿me cuenta cómo lo hará en casa?».",
+      "Materiales escritos sencillos o vídeos de fuentes fiables.",
+      "Entrevista motivacional cuando el objetivo es un cambio de hábito."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Decir qué le interesa aprender y qué dudas tiene.",
+      "Pedir que le enseñen en la práctica, no solo de palabra.",
+      "Proponer un objetivo pequeño y concreto para empezar.",
+      "Contar qué le ha funcionado y qué no desde la última visita.",
+      "Preguntar por talleres o grupos en su centro de salud o en su barrio."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Todo el equipo educa: medicina, enfermería, matronas, fisioterapia, trabajo social, farmacia y, cada vez más, profesionales de nutrición y psicología. Coordinar los mensajes evita contradicciones. Las intervenciones grupales y comunitarias suelen organizarse con otros sectores, como educación, servicios sociales o asociaciones de pacientes, en línea con la orientación comunitaria que recoge el Marco Estratégico para la Atención Primaria y Comunitaria."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita con enfermería si le han diagnosticado una enfermedad crónica y no sabe bien cómo cuidarse.",
+      "Consulte si tiene dudas sobre el uso de un dispositivo (inhalador, glucómetro, insulina) o sobre cómo tomar la medicación.",
+      "Llame al 112 ante síntomas graves como dificultad respiratoria intensa, pérdida de conciencia o dolor torácico, aunque haya aprendido a manejar su enfermedad."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si la gente supiera lo que es bueno, lo haría. Realidad: el conocimiento es necesario pero no suficiente; influyen hábitos, emociones, recursos y entorno.",
+      "Mito: cuanta más información, mejor. Realidad: demasiados mensajes a la vez se olvidan; mejor pocos y prácticos.",
+      "Mito: la educación para la salud es una charla. Realidad: es un proceso con objetivos, práctica y seguimiento."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Hay talleres en mi centro de salud?",
+     "a": "Muchos centros organizan grupos sobre diabetes, tabaco, crianza, cuidadores o ejercicio. Pregunte en admisión o a su enfermera."
+    },
+    {
+     "q": "¿Puedo fiarme de lo que leo en internet?",
+     "a": "Busque webs de organismos oficiales y sociedades científicas, y comente lo que lea con su equipo antes de cambiar tratamientos."
+    },
+    {
+     "q": "¿Puede venir mi familiar a aprender?",
+     "a": "Sí, sobre todo si le ayuda en los cuidados. Aprender juntos facilita el día a día."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Health education",
+   "resumen": "Health education is not about giving talks: it means agreeing understandable goals, checking what information helps and supporting health decisions.",
+   "lead": "Health education aims to help people understand their situation, build skills and make informed decisions about their health. In primary care the whole team does it, and family and community nurses play a central role, in individual consultations, in groups and in the community.",
+   "claves": [
+    "Information alone rarely changes behaviour; skills, motivation and a supportive environment are needed.",
+    "It starts from what the person already knows, believes and wants to achieve.",
+    "Messages should be few, clear and practical.",
+    "Checking understanding (asking the person to explain in their own words) is part of the technique.",
+    "Education groups build on shared peer experience."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Health education is a process of communication and learning that helps people and groups increase control over their health. It includes information, skills development (for example, using an inhaler, interpreting a blood glucose reading, planning meals), working with beliefs and emotions, and support to sustain change over time.",
+      "It takes place at three levels: individual, in the consultation; group, with workshops or groups of people with similar needs (diabetes, baby care, stopping smoking, back pain); and community, alongside schools, associations and local councils."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Much of the care of long-term conditions happens outside the health centre, in people’s daily decisions. Spain’s Strategy for Chronic Conditions, approved in 2012 with 20 objectives and 101 recommendations, includes health promotion and self-care among its main lines.",
+      "Understanding health information is not always easy. Adapting language, using simple materials and checking understanding help reduce inequalities: people with lower health literacy benefit most from well-delivered education. NICE’s patient experience guideline (CG138) stresses information tailored to each person and in accessible formats."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "The nurse begins by exploring what the person knows, what worries them and what they want to achieve. From there a specific, achievable goal is agreed, the necessary skill is practised and follow-up is arranged to see how it is going."
+     ],
+     "ul": [
+      "Ask before telling: “What do you already know about...?”.",
+      "A few key messages, with real-life examples.",
+      "Practical demonstration with the person repeating it (inhaler technique, self-testing, foot care).",
+      "Teach-back: “To check I have explained it well, could you tell me how you will do it at home?”.",
+      "Simple written materials or videos from reliable sources.",
+      "Motivational interviewing when the goal is a change in habits."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Say what you want to learn and what questions you have.",
+      "Ask to be shown in practice, not just told.",
+      "Suggest a small, specific goal to start with.",
+      "Share what has and has not worked since the last visit.",
+      "Ask about workshops or groups at your health centre or in your neighbourhood."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "The whole team educates: doctors, nurses, midwives, physiotherapists, social workers, pharmacists and, increasingly, dietitians and psychologists. Coordinating messages avoids contradictions. Group and community activities are usually organised with other sectors such as education, social services or patient associations, in line with the community orientation set out in Spain’s Strategic Framework for Primary and Community Care."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Book with the nurse if you have been diagnosed with a long-term condition and are unsure how to look after yourself.",
+      "Seek advice if you have questions about using a device (inhaler, glucose meter, insulin) or taking your medicines.",
+      "Call your local emergency number (112 in Europe) for serious symptoms such as severe breathlessness, loss of consciousness or chest pain, even if you have learned to manage your condition."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if people knew what was good for them, they would do it. Fact: knowledge is necessary but not sufficient; habits, emotions, resources and environment all play a part.",
+      "Myth: the more information, the better. Fact: too many messages at once are forgotten; a few practical ones work better.",
+      "Myth: health education is a lecture. Fact: it is a process with goals, practice and follow-up."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Are there workshops at my health centre?",
+     "a": "Many centres run groups on diabetes, smoking, parenting, carers or exercise. Ask at reception or your nurse."
+    },
+    {
+     "q": "Can I trust what I read online?",
+     "a": "Look for websites of official bodies and scientific societies, and discuss what you read with your team before changing treatment."
+    },
+    {
+     "q": "Can a relative come along to learn?",
+     "a": "Yes, especially if they help with your care. Learning together makes daily life easier."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "La Estrategia de Abordaje de la Cronicidad mejorará la calidad de vida del 45,6% de la población (nota de prensa)",
+    "org": "Ministerio de Sanidad",
+    "year": 2012,
+    "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=2592"
+   },
+   {
+    "t": "Patient experience in adult NHS services: improving the experience of care for people using adult NHS services (CG138)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad (Boletín Oficial del Estado)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   },
+   {
+    "t": "Shared decision making (NICE guideline NG197)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/NG197/chapter/finding-more-information-and-committee-details"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   }
+  ],
+  "relacionadas": [
+   "alfabetizacion-en-salud",
+   "autocuidado-acompanado",
+   "grupos-de-apoyo-y-psicoeducacion",
+   "educacion-alimentaria",
+   "enfermeria-y-cronicidad"
+  ]
+ },
+ {
+  "slug_es": "curas-y-heridas",
+  "img_query": "nurse wound dressing",
+  "es": {
+   "titulo": "Curas y heridas",
+   "resumen": "Una herida que no cura tiene una causa. Así valora la enfermería de atención primaria la herida, la persona y su entorno para elegir el plan de cuidados.",
+   "lead": "Cortes, quemaduras leves, heridas quirúrgicas, úlceras de pierna, lesiones por presión o heridas del pie diabético: las curas son una de las actividades más frecuentes de la enfermería en atención primaria. Curar bien no es solo elegir un apósito; es entender por qué existe la herida y qué impide que cicatrice.",
+   "claves": [
+    "Antes de tratar una herida crónica hay que conocer su causa: venosa, arterial, por presión, diabética u otra.",
+    "La cicatrización depende de la persona: circulación, nutrición, diabetes, movilidad y medicación.",
+    "Una herida limpia y bien protegida no siempre necesita curas diarias.",
+    "La mayoría de las heridas no necesita antibióticos; solo si hay signos de infección.",
+    "El seguimiento con fotos, medidas y registro común permite ver si el plan funciona."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablamos de heridas agudas cuando siguen un proceso de cicatrización ordenado y predecible, como un corte o una herida quirúrgica, y de heridas crónicas cuando ese proceso se detiene o se alarga más de lo esperado. Entre estas últimas están las úlceras venosas y arteriales de las piernas, las lesiones por presión, las úlceras del pie diabético y algunas heridas oncológicas.",
+      "En España, el Grupo Nacional para el Estudio y Asesoramiento en Úlceras por Presión y Heridas Crónicas (GNEAUPP) y las sociedades de enfermería elaboran documentos técnicos y recomendaciones que muchos servicios de salud integran en sus protocolos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Las heridas crónicas afectan sobre todo a personas mayores, con diabetes, problemas circulatorios o movilidad reducida, y suelen requerir cuidados durante semanas o meses, muchas veces en el domicilio. Producen dolor, limitan la vida diaria, pueden aislar socialmente y consumen muchos recursos.",
+      "La enfermería de atención primaria es la referencia para su seguimiento. El Real Decreto 954/2015 regula la indicación y autorización de dispensación por enfermeras de medicamentos y productos sanitarios, lo que incluye muchos de los materiales de cura. La Estrategia de Abordaje de la Cronicidad del SNS y el Marco Estratégico de Atención Primaria apoyan el papel de la enfermería en la atención domiciliaria y en las personas con necesidades complejas."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La valoración incluye la herida (localización, tamaño, lecho, exudado, bordes, piel de alrededor, dolor, signos de infección) y la persona (enfermedades, nutrición, movilidad, tratamientos, apoyos). En las úlceras de pierna se valora la circulación, a menudo con el índice tobillo-brazo, antes de indicar vendajes de compresión. Muchos equipos usan el esquema TIME: tejido, infección o inflamación, humedad y bordes."
+     ],
+     "ul": [
+      "Limpieza adecuada y retirada del tejido no viable cuando está indicado.",
+      "Elección del apósito según exudado y lecho, no por costumbre.",
+      "Tratamiento de la causa: compresión en úlceras venosas, descarga en el pie diabético, cambios posturales y superficies especiales en lesiones por presión.",
+      "Control del dolor durante y entre curas.",
+      "Registro con medidas o fotografía, con consentimiento, para valorar la evolución.",
+      "Derivación a unidades de heridas, cirugía vascular o pie diabético cuando no hay progreso."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Mantener el apósito limpio y seco y no retirarlo sin indicación.",
+      "Cuidar la alimentación, con suficientes proteínas y líquidos, según le indique el equipo.",
+      "Si tiene diabetes, revisar los pies cada día y no caminar descalzo.",
+      "Moverse según su capacidad y, si pasa mucho tiempo en cama o sillón, cambiar de postura con frecuencia.",
+      "Usar la compresión prescrita y elevar las piernas cuando se indique.",
+      "No aplicar remedios caseros ni pomadas sin consultarlo."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La enfermera lidera el plan de curas y coordina con medicina de familia, que valora enfermedades de base y tratamientos, y con especialistas cuando es necesario. Las personas cuidadoras reciben formación para cambios posturales, cuidado de la piel y detección de señales de alarma. Compartir el plan en la historia permite la continuidad entre consulta, domicilio, hospital y residencias."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si una herida no mejora en unas semanas, aumenta de tamaño o vuelve a abrirse.",
+      "Consulte con rapidez si aparece enrojecimiento que se extiende, calor, más dolor, mal olor, pus o fiebre.",
+      "En personas con diabetes, cualquier herida en el pie debe valorarse pronto.",
+      "Llame al 112 ante un sangrado que no se controla con presión, una herida profunda con afectación de estructuras, o fiebre alta con confusión o mal estado general."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: las heridas curan mejor al aire. Realidad: un ambiente húmedo controlado favorece la cicatrización en la mayoría de los casos.",
+      "Mito: hay que curarla todos los días. Realidad: muchos apósitos actuales permiten espaciar las curas, lo que protege el lecho y reduce el dolor.",
+      "Mito: si supura, necesita antibiótico. Realidad: el exudado es normal en muchas heridas; los antibióticos se reservan para infecciones confirmadas clínicamente."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo ducharme con la herida?",
+     "a": "Depende del tipo de herida y del apósito. Pregunte a su enfermera; muchos apósitos permiten la ducha con precauciones."
+    },
+    {
+     "q": "¿Por qué me hacen una prueba en los tobillos si la herida está en la pierna?",
+     "a": "El índice tobillo-brazo mide la circulación arterial. Ayuda a saber si se puede usar compresión con seguridad y a orientar la causa de la úlcera."
+    },
+    {
+     "q": "¿Quién me cura si no puedo ir al centro?",
+     "a": "Si su situación le impide desplazarse, la enfermería de su centro de salud puede organizar las curas en su domicilio."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Wound care",
+   "resumen": "A wound that will not heal has a cause. How primary care nurses assess the wound, the person and their surroundings to plan care.",
+   "lead": "Cuts, minor burns, surgical wounds, leg ulcers, pressure ulcers or diabetic foot wounds: dressings are among the most frequent activities of primary care nurses. Good wound care is not just choosing a dressing; it means understanding why the wound exists and what is stopping it from healing.",
+   "claves": [
+    "Before treating a chronic wound, its cause must be known: venous, arterial, pressure, diabetic or other.",
+    "Healing depends on the person: circulation, nutrition, diabetes, mobility and medicines.",
+    "A clean, well-protected wound does not always need daily dressing changes.",
+    "Most wounds do not need antibiotics; only when there are signs of infection.",
+    "Follow-up with photos, measurements and a shared record shows whether the plan is working."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Acute wounds follow an orderly, predictable healing process, such as a cut or a surgical wound; chronic wounds are those where healing stalls or takes longer than expected. These include venous and arterial leg ulcers, pressure ulcers, diabetic foot ulcers and some cancer-related wounds.",
+      "In Spain, the National Group for the Study of and Advice on Pressure Ulcers and Chronic Wounds (GNEAUPP) and nursing societies produce technical documents and recommendations that many regional health services build into their protocols."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Chronic wounds mainly affect older people and those with diabetes, circulation problems or reduced mobility, and they often need care for weeks or months, frequently at home. They cause pain, limit daily life, can lead to social isolation and use considerable resources.",
+      "Primary care nursing leads their follow-up. Spain’s Royal Decree 954/2015 regulates nurses’ authority to indicate and authorise dispensing of medicines and medical devices, which covers many wound care products. The national Strategy for Chronic Conditions and the Strategic Framework for Primary Care support nurses’ role in home care and in people with complex needs."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Assessment covers the wound (site, size, wound bed, exudate, edges, surrounding skin, pain, signs of infection) and the person (conditions, nutrition, mobility, treatments, support). For leg ulcers, circulation is assessed, often with the ankle-brachial pressure index, before compression bandaging is applied. Many teams use the TIME framework: tissue, infection or inflammation, moisture and edges."
+     ],
+     "ul": [
+      "Appropriate cleansing and removal of non-viable tissue when indicated.",
+      "Choosing the dressing according to exudate and wound bed, not habit.",
+      "Treating the cause: compression for venous ulcers, offloading for diabetic foot, repositioning and pressure-relieving surfaces for pressure ulcers.",
+      "Pain control during and between dressing changes.",
+      "Recording with measurements or photographs, with consent, to track progress.",
+      "Referral to wound clinics, vascular surgery or diabetic foot services when there is no progress."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Keep the dressing clean and dry and do not remove it unless advised.",
+      "Eat well, with enough protein and fluids, as advised by the team.",
+      "If you have diabetes, check your feet every day and do not walk barefoot.",
+      "Move as much as you can and, if you spend a lot of time in bed or a chair, change position often.",
+      "Wear prescribed compression and raise your legs when advised.",
+      "Do not apply home remedies or creams without checking first."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "The nurse leads the wound care plan and coordinates with the family doctor, who reviews underlying conditions and treatments, and with specialists when needed. Carers receive training in repositioning, skin care and spotting warning signs. Sharing the plan in the record enables continuity across clinic, home, hospital and care homes."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Seek advice if a wound does not improve within a few weeks, grows or reopens.",
+      "Seek prompt care if spreading redness, warmth, increasing pain, bad smell, pus or fever appear.",
+      "In people with diabetes, any foot wound should be assessed early.",
+      "Call your local emergency number (112 in Europe) for bleeding that does not stop with pressure, a deep wound involving underlying structures, or high fever with confusion or feeling very unwell."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: wounds heal better in the open air. Fact: a controlled moist environment promotes healing in most cases.",
+      "Myth: wounds must be dressed every day. Fact: many modern dressings allow longer intervals, protecting the wound bed and reducing pain.",
+      "Myth: if it oozes, it needs antibiotics. Fact: exudate is normal in many wounds; antibiotics are reserved for clinically confirmed infection."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I shower with the wound?",
+     "a": "It depends on the wound and the dressing. Ask your nurse; many dressings allow showering with precautions."
+    },
+    {
+     "q": "Why are my ankles being tested when the wound is on my leg?",
+     "a": "The ankle-brachial index measures arterial circulation. It shows whether compression can be used safely and helps identify the cause of the ulcer."
+    },
+    {
+     "q": "Who will dress my wound if I cannot get to the centre?",
+     "a": "If your condition prevents you from travelling, nurses from your health centre can arrange dressings at home."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Real Decreto 954/2015, de 23 de octubre, por el que se regula la indicación, uso y autorización de dispensación de medicamentos y productos sanitarios de uso humano por parte de los enfermeros (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2018,
+    "url": "https://www.boe.es/eli/es/rd/2015/10/23/954/con"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad (Boletín Oficial del Estado)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   },
+   {
+    "t": "Estrategia de Abordaje de la Cronicidad: documento de desarrollo 2025-2028",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/fr/areas/calidadAsistencial/estrategias/abordajeCronicidad/docs/20250704_EAC_DOCUMENTO-DESARROLLO_2025-2028_Final.pdf"
+   },
+   {
+    "t": "Nurses as substitutes for doctors in primary care",
+    "org": "Cochrane Database of Systematic Reviews",
+    "year": 2018,
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001271.pub3/information"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   }
+  ],
+  "relacionadas": [
+   "ulceras-por-presion-y-cuidados-de-la-piel",
+   "indice-tobillo-brazo",
+   "diabetes-y-salud-metabolica",
+   "antibioticos-con-prudencia",
+   "visita-domiciliaria"
+  ]
+ },
+ {
+  "slug_es": "seguimiento-enfermero",
+  "img_query": "nurse blood pressure check clinic",
+  "es": {
+   "titulo": "Seguimiento enfermero",
+   "resumen": "El seguimiento de enfermería apoya el autocuidado, revisa cómo van los objetivos y detecta a tiempo los cambios que necesitan valoración del equipo.",
+   "lead": "Muchas personas visitan a su enfermera del centro de salud con más frecuencia que a cualquier otro profesional: para controlar la tensión, revisar la diabetes, ajustar cuidados o simplemente comprobar cómo van. Ese seguimiento continuado es una de las grandes fortalezas de la atención primaria.",
+   "claves": [
+    "El seguimiento enfermero se centra en los objetivos acordados con la persona, no solo en cifras.",
+    "Combina controles clínicos, revisión del autocuidado y apoyo emocional.",
+    "Permite detectar pronto cambios que requieren revisión médica o de otro profesional.",
+    "Puede ser presencial, telefónico o en el domicilio, según las necesidades.",
+    "La evidencia muestra que la atención enfermera en primaria logra resultados similares o mejores en muchos procesos."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El seguimiento enfermero es la atención programada y continuada que la enfermera familiar y comunitaria ofrece a personas con problemas de salud crónicos, factores de riesgo, procesos de recuperación o necesidades de cuidados. Su objetivo es acompañar la evolución, reforzar el autocuidado y ajustar el plan de cuidados.",
+      "Incluye medidas objetivas (tensión arterial, peso, glucemia, pies en la diabetes, técnica inhalatoria, estado de la piel) y aspectos subjetivos: cómo se siente la persona, qué le cuesta, qué ha cambiado en su vida y qué apoyo necesita."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La revisión Cochrane de 2018 sobre enfermeras en atención primaria, que incluyó 18 ensayos, concluyó que la atención prestada por enfermeras en lugar de médicos probablemente produce resultados de salud similares o mejores y mayor satisfacción, con consultas algo más largas. Esto respalda el papel de la enfermería en el seguimiento de procesos frecuentes.",
+      "En España, la Estrategia de Abordaje de la Cronicidad del SNS y el Plan de Acción de Atención Primaria y Comunitaria 2025-2027 apuestan por la capacidad de resolución del primer nivel y por el trabajo en equipo, donde la enfermería tiene un papel protagonista en el control y el apoyo a las personas con enfermedades crónicas."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La periodicidad se ajusta a la situación de cada persona: más frecuente al inicio de un diagnóstico, tras un ingreso o cuando hay cambios de tratamiento, y más espaciada cuando la situación es estable. El seguimiento telefónico es útil para comprobar evolución y resolver dudas; las organizaciones de enfermería, como el Royal College of Nursing, recuerdan que debe mantener los mismos estándares de seguridad que el presencial."
+     ],
+     "ul": [
+      "Revisión de objetivos acordados en la visita anterior.",
+      "Mediciones relevantes y comparación con registros previos.",
+      "Revisión de la medicación: cómo la toma, efectos adversos, dificultades.",
+      "Refuerzo de habilidades de autocuidado.",
+      "Valoración del estado de ánimo, el sueño y el apoyo social.",
+      "Coordinación con medicina de familia si hay cambios significativos."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Traer los registros que haga en casa (tensión, glucosa, peso) y la medicación.",
+      "Contar lo que le ha resultado difícil desde la última visita, sin miedo a ser juzgado.",
+      "Proponer objetivos realistas para la próxima revisión.",
+      "Avisar si no puede acudir para que se reprograme la cita.",
+      "Preguntar qué señales justificarían consultar antes de la próxima cita."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La enfermera trabaja en pareja con el médico o la médica de familia que atiende al mismo cupo de población, compartiendo pacientes, información y planes. Cuando detecta un cambio, por ejemplo cifras de tensión persistentemente altas, una herida que empeora o señales de deterioro, lo comunica y se ajusta el plan. También deriva a trabajo social, fisioterapia o salud mental cuando hace falta."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Adelante la cita si sus cifras habituales cambian mucho, aparecen síntomas nuevos o le cuesta seguir el tratamiento.",
+      "Consulte si tras un ingreso hospitalario necesita ayuda para organizar la medicación o los cuidados.",
+      "Llame al 112 ante dolor torácico, dificultad respiratoria grave, pérdida de fuerza o del habla, o una bajada de azúcar con confusión que no mejora."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la consulta de enfermería es solo para tomar la tensión. Realidad: es una consulta de seguimiento integral, con valoración, educación y ajuste de cuidados.",
+      "Mito: si estoy bien no hace falta ir. Realidad: los controles periódicos detectan cambios antes de que den síntomas, aunque la frecuencia se adapta.",
+      "Mito: lo que cuento a la enfermera no llega al médico. Realidad: ambos comparten la historia clínica y trabajan de forma coordinada."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cada cuánto debo ir a revisión?",
+     "a": "Depende de su situación. Se acuerda con su enfermera según la estabilidad de su salud y sus objetivos."
+    },
+    {
+     "q": "¿Me puede cambiar la enfermera la medicación?",
+     "a": "En España las enfermeras pueden indicar algunos medicamentos y productos sanitarios según protocolos y guías aprobadas; otros cambios se coordinan con el médico."
+    },
+    {
+     "q": "¿Pueden hacerme el seguimiento por teléfono?",
+     "a": "Sí, cuando la situación lo permite. Si hace falta medir o explorar algo, se cita en persona."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Nursing follow-up",
+   "resumen": "Nursing follow-up supports self-care, reviews progress towards goals and spots early changes that need review by the wider team.",
+   "lead": "Many people see their practice nurse more often than any other professional: to check blood pressure, review diabetes, adjust care or simply see how things are going. That continuous follow-up is one of the great strengths of primary care.",
+   "claves": [
+    "Nursing follow-up focuses on goals agreed with the person, not just numbers.",
+    "It combines clinical checks, review of self-care and emotional support.",
+    "It allows early detection of changes needing medical or other professional review.",
+    "It can take place in person, by phone or at home, depending on needs.",
+    "Evidence shows nurse-led primary care achieves similar or better outcomes for many conditions."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Nursing follow-up is the planned, continuous care that family and community nurses provide to people with long-term conditions, risk factors, recovery processes or care needs. Its aim is to monitor progress, strengthen self-care and adjust the care plan.",
+      "It includes objective measures (blood pressure, weight, glucose, foot checks in diabetes, inhaler technique, skin condition) and subjective aspects: how the person feels, what they find hard, what has changed in their life and what support they need."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The 2018 Cochrane review of nurses in primary care, which included 18 trials, concluded that care delivered by nurses instead of doctors probably leads to similar or better health outcomes and higher satisfaction, with somewhat longer consultations. This supports the role of nurses in following up common conditions.",
+      "In Spain, the national Strategy for Chronic Conditions and the Primary and Community Care Action Plan 2025-2027 prioritise the problem-solving capacity of primary care and teamwork, in which nurses play a leading role in monitoring and supporting people with long-term conditions."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Frequency is tailored to each person: more often after a new diagnosis, a hospital stay or a change in treatment, and less often when things are stable. Telephone follow-up is useful for checking progress and answering questions; nursing bodies such as the Royal College of Nursing stress that it must meet the same safety standards as face-to-face care."
+     ],
+     "ul": [
+      "Review of goals agreed at the previous visit.",
+      "Relevant measurements compared with earlier records.",
+      "Medication review: how it is taken, side effects, difficulties.",
+      "Reinforcing self-care skills.",
+      "Assessing mood, sleep and social support.",
+      "Coordinating with the family doctor if there are significant changes."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Bring your home readings (blood pressure, glucose, weight) and your medicines.",
+      "Share what has been difficult since the last visit, without fear of being judged.",
+      "Suggest realistic goals for the next review.",
+      "Let the practice know if you cannot attend so the appointment can be rearranged.",
+      "Ask which signs would justify getting in touch before the next appointment."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "In Spain the nurse works in partnership with the family doctor who looks after the same list of patients, sharing people, information and plans. When a change is detected, for example persistently high blood pressure, a worsening wound or signs of decline, it is passed on and the plan is adjusted. The nurse also refers to social work, physiotherapy or mental health services when needed."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Bring your appointment forward if your usual readings change a lot, new symptoms appear or you are struggling with treatment.",
+      "Seek help if after a hospital stay you need support organising medicines or care.",
+      "Call your local emergency number (112 in Europe) for chest pain, serious breathing difficulty, sudden weakness or loss of speech, or a low blood sugar with confusion that does not improve."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: the nurse clinic is just for blood pressure checks. Fact: it is a comprehensive follow-up consultation with assessment, education and care adjustment.",
+      "Myth: if I feel fine there is no need to go. Fact: regular checks pick up changes before symptoms appear, although frequency is adapted.",
+      "Myth: what I tell the nurse does not reach the doctor. Fact: both share the clinical record and work in a coordinated way."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How often should I have a review?",
+     "a": "It depends on your situation. It is agreed with your nurse according to how stable your health is and your goals."
+    },
+    {
+     "q": "Can the nurse change my medication?",
+     "a": "In Spain, nurses can indicate some medicines and medical devices under approved protocols and guidelines; other changes are coordinated with the doctor."
+    },
+    {
+     "q": "Can follow-up be done by phone?",
+     "a": "Yes, when the situation allows. If something needs measuring or examining, an in-person appointment is arranged."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Nurses as substitutes for doctors in primary care",
+    "org": "Cochrane Database of Systematic Reviews",
+    "year": 2018,
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001271.pub3/information"
+   },
+   {
+    "t": "Remote Consultations Guidance",
+    "org": "Royal College of Nursing (RCN)",
+    "year": 2020,
+    "url": "https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2020/April/009-256.pdf"
+   },
+   {
+    "t": "Estrategia de Abordaje a la Cronicidad en el SNS: informe de evaluación y líneas prioritarias de actuación",
+    "org": "Ministerio de Sanidad",
+    "year": 2021,
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/abordajeCronicidad/docs/Estrategia_de_Abordaje_a_la_Cronicidad_en_el_SNS_2021.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Real Decreto 954/2015, de 23 de octubre, por el que se regula la indicación, uso y autorización de dispensación de medicamentos y productos sanitarios de uso humano por parte de los enfermeros (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2018,
+    "url": "https://www.boe.es/eli/es/rd/2015/10/23/954/con"
+   }
+  ],
+  "relacionadas": [
+   "enfermeria-y-cronicidad",
+   "autocuidado-acompanado",
+   "hipertension-arterial",
+   "diabetes-y-salud-metabolica",
+   "trabajo-con-enfermeria-y-equipo"
+  ]
+ },
+ {
+  "slug_es": "cuidados-comunitarios",
+  "img_query": "community health workshop neighbourhood",
+  "es": {
+   "titulo": "Cuidados comunitarios",
+   "resumen": "La enfermería comunitaria une la atención individual y familiar con la acción en el barrio: activos para la salud, grupos y participación vecinal.",
+   "lead": "La salud no se construye solo en la consulta. Depende del barrio, la vivienda, el trabajo, las redes de apoyo y los espacios donde la gente se encuentra. Los cuidados comunitarios conectan lo que pasa en el centro de salud con la vida de la comunidad, y la enfermería familiar y comunitaria es uno de sus motores.",
+   "claves": [
+    "La orientación comunitaria es una de las señas de identidad de la atención primaria.",
+    "Se trabaja con la comunidad, no solo para ella: la participación es central.",
+    "Los activos para la salud son recursos del entorno que ayudan a vivir mejor: parques, asociaciones, grupos de caminar, bibliotecas.",
+    "La recomendación de activos conecta a las personas con esos recursos desde la consulta.",
+    "Las acciones comunitarias ayudan a reducir desigualdades en salud."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Los cuidados comunitarios integran tres niveles de actuación: la atención individual con mirada al contexto, el trabajo con familias y la acción comunitaria con colectivos, asociaciones y otras instituciones del territorio. Incluyen desde la educación para la salud en grupos hasta la elaboración de mapas de activos o la participación en mesas de salud de barrio.",
+      "El Marco Estratégico para la Atención Primaria y Comunitaria de 2019 incluye de forma explícita el refuerzo de la orientación comunitaria, la promoción de la salud y la prevención, y el Plan de Acción 2025-2027 mantiene la salud comunitaria como una de sus nueve líneas de actuación."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Muchos problemas que llegan a consulta, como la soledad, el sedentarismo, el malestar emocional o la mala alimentación, tienen raíces sociales que la consulta individual no puede resolver sola. Trabajar con la comunidad permite actuar sobre esos determinantes y aprovechar los recursos que ya existen.",
+      "A nivel internacional, el informe de la OMS sobre la situación de la enfermería en el mundo 2025 subraya el papel de las enfermeras en la atención primaria y en la cobertura sanitaria universal, y la necesidad de invertir en su formación y en su despliegue en el ámbito comunitario."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La acción comunitaria suele seguir un ciclo: conocer la comunidad (diagnóstico de salud y mapa de activos), priorizar con la participación de la población, actuar de forma coordinada y evaluar. La enfermera comunitaria participa en todo el ciclo junto a otros profesionales del centro y agentes del territorio."
+     ],
+     "ul": [
+      "Mapas de activos para la salud del barrio, elaborados con vecinos y entidades.",
+      "Grupos de educación para la salud y de apoyo mutuo (personas cuidadoras, duelo, crianza).",
+      "Paseos saludables o grupos de actividad física en colaboración con ayuntamientos.",
+      "Programas en escuelas, institutos y centros de mayores.",
+      "Recomendación de activos desde la consulta: «En su barrio hay un grupo que...».",
+      "Participación en consejos de salud de zona y mesas intersectoriales."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar en su centro de salud qué actividades comunitarias hay en su zona.",
+      "Participar en grupos o asociaciones que le interesen; también es salud.",
+      "Proponer necesidades o ideas al consejo de salud o a las asociaciones vecinales.",
+      "Compartir con otras personas los recursos que le han ayudado.",
+      "Si se siente solo o sola, comentarlo: existen recursos para crear vínculos."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La acción comunitaria es tarea de todo el equipo de atención primaria, con trabajo social y enfermería como figuras clave, y requiere colaboración con salud pública, servicios sociales, educación, ayuntamientos y tejido asociativo. En muchos centros hay profesionales de referencia en salud comunitaria que coordinan estas iniciativas y facilitan que el resto del equipo las conozca y las recomiende."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si se siente aislado, sin apoyos o con dificultades para cuidarse por su situación social.",
+      "Pida orientación si cuida a otra persona y necesita recursos de apoyo en su zona.",
+      "Llame al 112 ante cualquier urgencia vital; los recursos comunitarios no sustituyen a la atención urgente."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la salud comunitaria son charlas en el centro cívico. Realidad: es un proceso participativo para identificar necesidades y movilizar recursos con la comunidad.",
+      "Mito: es un añadido, lo importante es la consulta. Realidad: muchos problemas de salud tienen causas sociales que solo se abordan bien en comunidad.",
+      "Mito: solo interesa a barrios desfavorecidos. Realidad: toda comunidad tiene activos y necesidades; la acción comunitaria es útil en cualquier entorno."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es un activo para la salud?",
+     "a": "Cualquier recurso que ayuda a las personas a mantener o mejorar su salud y bienestar: un parque, un grupo de vecinos, una biblioteca, un club deportivo o una persona que dinamiza el barrio."
+    },
+    {
+     "q": "¿Mi enfermera puede recomendarme actividades del barrio?",
+     "a": "Sí. La recomendación de activos es una práctica cada vez más extendida en atención primaria."
+    },
+    {
+     "q": "¿Cómo puedo participar en la salud de mi barrio?",
+     "a": "Pregunte en su centro de salud por el consejo de salud de zona o por iniciativas comunitarias en marcha."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Community nursing",
+   "resumen": "Community nursing links individual and family care with action in the neighbourhood: health assets, groups and local participation.",
+   "lead": "Health is not built only in the consulting room. It depends on the neighbourhood, housing, work, support networks and the places where people meet. Community care connects what happens in the health centre with the life of the community, and family and community nurses are one of its driving forces.",
+   "claves": [
+    "Community orientation is a defining feature of primary care.",
+    "The work is done with the community, not just for it: participation is central.",
+    "Health assets are local resources that help people live better: parks, associations, walking groups, libraries.",
+    "Social prescribing (asset recommendation) connects people with those resources from the consultation.",
+    "Community action helps reduce health inequalities."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Community care brings together three levels of action: individual care that takes context into account, work with families, and community action with groups, associations and other local institutions. It ranges from group health education to asset mapping and taking part in neighbourhood health forums.",
+      "Spain’s 2019 Strategic Framework for Primary and Community Care explicitly includes strengthening community orientation, health promotion and prevention, and the 2025-2027 Action Plan keeps community health as one of its nine lines of action."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Many problems seen in consultations, such as loneliness, inactivity, emotional distress or poor diet, have social roots that individual consultations cannot resolve alone. Working with the community allows action on those determinants and makes use of resources that already exist.",
+      "Internationally, WHO’s State of the World’s Nursing 2025 report highlights nurses’ role in primary care and universal health coverage, and the need to invest in their education and deployment in community settings."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Community action usually follows a cycle: getting to know the community (health needs assessment and asset map), setting priorities with local people, acting in a coordinated way and evaluating. Community nurses take part in the whole cycle alongside other health centre staff and local partners."
+     ],
+     "ul": [
+      "Neighbourhood health asset maps, created with residents and organisations.",
+      "Health education and mutual support groups (carers, bereavement, parenting).",
+      "Health walks or physical activity groups with local councils.",
+      "Programmes in schools, colleges and older people’s centres.",
+      "Asset recommendation from the consultation: “There is a group in your area that...”.",
+      "Taking part in local health councils and cross-sector forums."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask your health centre what community activities exist in your area.",
+      "Join groups or associations that interest you; that is health too.",
+      "Raise needs or ideas with the local health council or residents’ associations.",
+      "Share resources that have helped you with others.",
+      "If you feel lonely, mention it: there are resources to help build connections."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Community action is a task for the whole primary care team, with social workers and nurses as key figures, and it requires collaboration with public health, social services, education, local councils and voluntary organisations. Many centres have community health leads who coordinate these initiatives and help the rest of the team know about and recommend them."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Seek help if you feel isolated, unsupported or find it hard to look after yourself because of your social situation.",
+      "Ask for guidance if you care for someone and need local support resources.",
+      "Call your local emergency number (112 in Europe) for any life-threatening emergency; community resources do not replace urgent care."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: community health means talks at the civic centre. Fact: it is a participatory process to identify needs and mobilise resources with the community.",
+      "Myth: it is an add-on; the consultation is what matters. Fact: many health problems have social causes that are best addressed in the community.",
+      "Myth: it is only relevant to deprived areas. Fact: every community has assets and needs; community action is useful anywhere."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is a health asset?",
+     "a": "Any resource that helps people maintain or improve their health and wellbeing: a park, a residents’ group, a library, a sports club or a person who brings the neighbourhood together."
+    },
+    {
+     "q": "Can my nurse recommend local activities?",
+     "a": "Yes. Recommending community assets is an increasingly common practice in primary care."
+    },
+    {
+     "q": "How can I get involved in my neighbourhood’s health?",
+     "a": "Ask at your health centre about the local health council or community initiatives under way."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad (Boletín Oficial del Estado)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "State of the world's nursing report 2025",
+    "org": "World Health Organization (WHO)",
+    "year": 2025,
+    "url": "https://who.int/publications/i/item/9789240110236"
+   },
+   {
+    "t": "La Estrategia de Abordaje de la Cronicidad mejorará la calidad de vida del 45,6% de la población (nota de prensa)",
+    "org": "Ministerio de Sanidad",
+    "year": 2012,
+    "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=2592"
+   }
+  ],
+  "relacionadas": [
+   "activos-para-la-salud",
+   "recomendacion-de-activos-para-la-salud",
+   "participacion-comunitaria",
+   "diagnostico-comunitario",
+   "soledad-y-aislamiento"
+  ]
+ },
+ {
+  "slug_es": "continuidad-de-cuidados",
+  "img_query": "nurse hospital discharge planning",
+  "es": {
+   "titulo": "Continuidad de cuidados",
+   "resumen": "Que el plan de cuidados no se rompa al pasar de la consulta al domicilio, al hospital o a una residencia: así se trabaja la continuidad enfermera.",
+   "lead": "Una persona con una enfermedad crónica puede pasar en pocas semanas por su centro de salud, urgencias, una planta del hospital, un centro sociosanitario y su casa. En cada cambio hay riesgo de que se pierda información, se dupliquen tratamientos o se interrumpan cuidados. La continuidad de cuidados busca que el plan acompañe a la persona allá donde vaya.",
+   "claves": [
+    "Las transiciones entre niveles son momentos de riesgo para la seguridad del paciente.",
+    "El informe de continuidad de cuidados de enfermería transmite el plan, no solo el diagnóstico.",
+    "La llamada o visita tras el alta ayuda a detectar problemas tempranos.",
+    "La historia clínica compartida y la conciliación de la medicación son herramientas clave.",
+    "La persona y su familia deben conocer el plan y saber a quién acudir."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La continuidad de cuidados es la coordinación de la atención enfermera entre distintos ámbitos y profesionales, de forma que la persona reciba cuidados coherentes y sin interrupciones. Tiene tres dimensiones: continuidad de información (que los datos relevantes viajen), continuidad de gestión (que los servicios se coordinen) y continuidad de relación (un profesional de referencia conocido).",
+      "En muchos servicios de salud españoles existen figuras como la enfermera gestora de casos o de enlace, que coordina altas complejas, y documentos como el informe de continuidad de cuidados de enfermería, que acompaña al alta hospitalaria."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El equipo de atención primaria es quien acompaña a la persona antes y después de cada episodio hospitalario. La Estrategia para el Abordaje de la Cronicidad del SNS incluye la continuidad asistencial entre sus líneas estratégicas, y su informe de evaluación de 2021 actualiza las líneas prioritarias de actuación. El Plan de Acción de Atención Primaria y Comunitaria 2025-2027 recoge la atención integrada como una de sus líneas.",
+      "La guía de NICE sobre experiencia del paciente (CG138) dedica un apartado a la continuidad y las relaciones, y recomienda que la persona sepa quién es responsable de su atención en cada momento y que la información se comparta entre servicios."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Tras un alta, la enfermera de atención primaria recibe el informe, contacta con la persona en los días siguientes y revisa necesidades. La Ley 41/2002 regula la historia clínica y su uso para garantizar una asistencia adecuada, lo que da soporte al intercambio de información entre profesionales que intervienen en la atención."
+     ],
+     "ul": [
+      "Recepción del informe de continuidad de cuidados al alta.",
+      "Llamada o visita domiciliaria precoz tras el alta, sobre todo en personas frágiles.",
+      "Conciliación de la medicación: comparar lo que tomaba antes, lo prescrito al alta y lo que toma realmente.",
+      "Revisión de dispositivos, heridas, alimentación, movilidad y apoyo familiar.",
+      "Actualización del plan de cuidados y comunicación con el equipo.",
+      "Coordinación con servicios sociales, residencias o cuidados paliativos si procede."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Pedir el informe de alta y llevarlo a su centro de salud, o comprobar que se ha enviado.",
+      "Llevar toda la medicación (antigua y nueva) a la primera visita tras el alta.",
+      "Preguntar antes de salir del hospital: ¿qué cambia?, ¿qué vigilo?, ¿a quién llamo?",
+      "Informar al centro de salud si ha ingresado o ha estado en urgencias.",
+      "Designar a una persona de confianza que conozca el plan."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La continuidad es un trabajo de red: enfermería hospitalaria y de atención primaria, medicina de familia, farmacia, trabajo social y, cada vez más, profesionales de residencias y servicios sociales. Las enfermeras gestoras de casos intervienen cuando la complejidad lo requiere. La historia clínica digital compartida entre niveles facilita este trabajo, aunque su grado de integración varía entre comunidades autónomas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Contacte con su centro de salud en los primeros días tras el alta si tiene dudas sobre la medicación o los cuidados.",
+      "Consulte si aparecen fiebre, dolor que aumenta, empeoramiento de una herida o hinchazón nueva en las piernas.",
+      "Llame al 112 ante dificultad respiratoria grave, dolor torácico, confusión súbita o pérdida de conocimiento."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: con el informe de alta del médico basta. Realidad: el plan de cuidados (movilidad, piel, alimentación, apoyos) también debe transmitirse.",
+      "Mito: después del alta, el hospital sigue siendo responsable de todo. Realidad: su equipo de atención primaria es su referencia continuada.",
+      "Mito: si no me llaman es que todo va bien. Realidad: si tiene dudas o problemas, contacte usted; no espere."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Me llamará la enfermera después del alta?",
+     "a": "En muchos servicios de salud se hace seguimiento tras el alta, sobre todo en personas con necesidades complejas. Si no recibe noticias, llame a su centro."
+    },
+    {
+     "q": "¿Qué es una enfermera gestora de casos?",
+     "a": "Es una enfermera que coordina los recursos sanitarios y sociales de personas con necesidades complejas, especialmente en las transiciones."
+    },
+    {
+     "q": "¿Por qué tengo que llevar todas mis medicinas?",
+     "a": "Para comprobar qué toma realmente y evitar duplicidades, omisiones o interacciones tras los cambios del ingreso."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Continuity of nursing care",
+   "resumen": "Keeping the care plan intact when moving between clinic, home, hospital or care home: how nurses work on continuity.",
+   "lead": "Within a few weeks, a person with a long-term condition may pass through their health centre, an emergency department, a hospital ward, an intermediate care facility and their home. Every transition risks lost information, duplicated treatments or interrupted care. Continuity of care aims to ensure the plan follows the person wherever they go.",
+   "claves": [
+    "Transitions between settings are high-risk moments for patient safety.",
+    "The nursing continuity of care report conveys the care plan, not just the diagnosis.",
+    "A call or visit after discharge helps spot problems early.",
+    "A shared clinical record and medicines reconciliation are key tools.",
+    "The person and their family should know the plan and whom to contact."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Continuity of care is the coordination of nursing care across settings and professionals so that the person receives coherent, uninterrupted care. It has three dimensions: informational continuity (relevant data travels), management continuity (services are coordinated) and relational continuity (a known, named professional).",
+      "Many Spanish regional health services have roles such as case manager or liaison nurses, who coordinate complex discharges, and documents such as the nursing continuity of care report that accompanies hospital discharge."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The primary care team supports the person before and after each hospital episode. Spain’s Strategy for Chronic Conditions includes continuity of care among its strategic lines, and its 2021 evaluation report updates the priority lines of action. The Primary and Community Care Action Plan 2025-2027 includes integrated care among its lines of action.",
+      "NICE’s patient experience guideline (CG138) has a section on continuity and relationships, recommending that people know who is responsible for their care at each point and that information is shared between services."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "After discharge, the primary care nurse receives the report, contacts the person in the following days and reviews needs. Spanish Law 41/2002 governs the clinical record and its use to ensure appropriate care, supporting information sharing among the professionals involved."
+     ],
+     "ul": [
+      "Receiving the nursing continuity of care report at discharge.",
+      "Early phone call or home visit after discharge, especially for frail people.",
+      "Medicines reconciliation: comparing what was taken before, what was prescribed at discharge and what is actually being taken.",
+      "Reviewing devices, wounds, nutrition, mobility and family support.",
+      "Updating the care plan and communicating with the team.",
+      "Coordinating with social services, care homes or palliative care if needed."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask for your discharge report and bring it to your health centre, or check that it has been sent.",
+      "Bring all your medicines (old and new) to the first visit after discharge.",
+      "Ask before leaving hospital: what has changed? what should I watch for? whom do I call?",
+      "Let your health centre know if you have been admitted or attended an emergency department.",
+      "Name a trusted person who knows the plan."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Continuity is network work: hospital and primary care nurses, family doctors, pharmacists, social workers and, increasingly, care home and social care staff. Case manager nurses step in when complexity requires it. A digital record shared between settings makes this easier, although the degree of integration varies between Spanish regions."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Contact your health centre in the first few days after discharge if you have questions about medicines or care.",
+      "Seek advice if fever, increasing pain, a worsening wound or new leg swelling appear.",
+      "Call your local emergency number (112 in Europe) for serious breathing difficulty, chest pain, sudden confusion or loss of consciousness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: the doctor’s discharge letter is enough. Fact: the care plan (mobility, skin, nutrition, support) must also be handed over.",
+      "Myth: after discharge, the hospital remains responsible for everything. Fact: your primary care team is your ongoing point of reference.",
+      "Myth: if nobody calls, all is well. Fact: if you have questions or problems, get in touch; do not wait."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Will the nurse call me after discharge?",
+     "a": "Many health services follow people up after discharge, especially those with complex needs. If you hear nothing, call your practice."
+    },
+    {
+     "q": "What is a case manager nurse?",
+     "a": "A nurse who coordinates health and social resources for people with complex needs, particularly during transitions."
+    },
+    {
+     "q": "Why do I need to bring all my medicines?",
+     "a": "To check what you are actually taking and avoid duplications, omissions or interactions after changes made in hospital."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Patient experience in adult NHS services: improving the experience of care for people using adult NHS services (CG138)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429"
+   },
+   {
+    "t": "Estrategia de Abordaje a la Cronicidad en el SNS: informe de evaluación y líneas prioritarias de actuación",
+    "org": "Ministerio de Sanidad",
+    "year": 2021,
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/abordajeCronicidad/docs/Estrategia_de_Abordaje_a_la_Cronicidad_en_el_SNS_2021.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2023,
+    "url": "https://boe.gob.es/buscar/pdf/2002/BOE-A-2002-22188-consolidado.pdf"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad (Boletín Oficial del Estado)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   }
+  ],
+  "relacionadas": [
+   "conciliacion-tras-el-alta",
+   "transiciones-asistenciales",
+   "gestion-de-casos",
+   "conciliacion-de-la-medicacion",
+   "historia-clinica-compartida"
+  ]
+ },
+ {
+  "slug_es": "consulta-de-enfermeria-a-demanda",
+  "img_query": "practice nurse consultation",
+  "es": {
+   "titulo": "Consulta de enfermería a demanda",
+   "resumen": "Muchos problemas de salud frecuentes se resuelven en la consulta de enfermería el mismo día, con protocolos compartidos y derivación cuando hace falta.",
+   "lead": "Una quemadura leve, una herida, un resfriado, una duda sobre la medicación o un pico de tensión: no todo lo que surge en el día necesita una cita con el médico. En muchos centros de salud, la enfermería atiende la demanda del día y resuelve buena parte de estos motivos con protocolos consensuados por el equipo.",
+   "claves": [
+    "La consulta enfermera a demanda atiende problemas de salud agudos y leves del mismo día.",
+    "Funciona con protocolos de actuación compartidos y criterios claros de derivación.",
+    "En España, las enfermeras pueden indicar medicamentos y productos sanitarios según el Real Decreto 954/2015.",
+    "La evidencia muestra resultados similares o mejores y alta satisfacción con la atención enfermera.",
+    "Mejora la accesibilidad y libera tiempo médico para problemas más complejos."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La gestión enfermera de la demanda es un modelo organizativo en el que las personas que solicitan atención en el día para un problema agudo pueden ser atendidas directamente por una enfermera. Esta valora el problema, lo resuelve si está dentro de sus competencias y del protocolo, o lo deriva al médico o a otro recurso con el nivel de prioridad adecuado.",
+      "Los motivos habituales incluyen heridas y quemaduras leves, picaduras, síntomas catarrales, odinofagia, molestias urinarias en mujeres sin complicaciones, diarrea, cifras de tensión elevadas, anticoncepción de urgencia, dudas sobre medicación o cuidados tras procedimientos. Cada servicio de salud define su propio catálogo de motivos y protocolos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La presión asistencial en las consultas médicas de atención primaria es uno de los principales retos del sistema. El Plan de Acción de Atención Primaria y Comunitaria 2025-2027 incluye la capacidad de resolución y la gestión de la demanda entre sus nueve líneas de actuación, y la gestión enfermera de la demanda es una de las herramientas para avanzar en ellas.",
+      "La revisión Cochrane de 2018 sobre enfermeras como sustitutas de médicos en atención primaria, con 18 ensayos, concluye que la atención enfermera probablemente logra resultados de salud similares o mejores y mayor satisfacción, con consultas algo más largas y con poca o ninguna diferencia en el número de prescripciones y pruebas solicitadas."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El Real Decreto 954/2015, modificado en 2018, regula la indicación, uso y autorización de dispensación de medicamentos y productos sanitarios por enfermeras: los no sujetos a prescripción médica de forma autónoma, y los sujetos a prescripción según protocolos y guías de práctica clínica validados, con la correspondiente acreditación."
+     ],
+     "ul": [
+      "Recepción del motivo y orientación por el personal administrativo según criterios acordados.",
+      "Valoración enfermera: síntomas, constantes, factores de riesgo y señales de alarma.",
+      "Resolución con consejo, cuidados o indicación de productos y medicamentos según protocolo.",
+      "Derivación al médico o a urgencias si hay criterios de gravedad o fuera de protocolo.",
+      "Red de seguridad: qué esperar y cuándo volver.",
+      "Registro en la historia clínica compartida."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Explicar con claridad el motivo al pedir cita para que le orienten al profesional adecuado.",
+      "Aceptar la valoración enfermera como primer paso: si hace falta, le verá el médico el mismo día.",
+      "Llevar la lista de medicación y alergias.",
+      "Seguir los consejos de autocuidado y volver si no mejora en el plazo indicado.",
+      "Preguntar qué señales deben hacerle consultar de nuevo."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La gestión enfermera de la demanda solo funciona si todo el equipo la construye: medicina y enfermería consensúan protocolos, el personal administrativo orienta con criterios claros y se revisan periódicamente los casos para mejorar. No sustituye a la consulta médica, sino que la complementa y redistribuye tareas según competencias."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita en el día para problemas leves que no pueden esperar: heridas, quemaduras pequeñas, fiebre en adultos sin signos de gravedad, molestias urinarias.",
+      "Si le atiende enfermería y no mejora, o aparecen síntomas nuevos, vuelva a consultar.",
+      "Llame al 112 ante dolor torácico, dificultad respiratoria grave, pérdida de fuerza o del habla, reacción alérgica con hinchazón de cara o dificultad para respirar, o pérdida de conocimiento."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si me ve la enfermera, me están dando una atención de menor calidad. Realidad: la evidencia indica resultados similares o mejores en los problemas atendidos según protocolo.",
+      "Mito: la enfermera no puede darme ningún medicamento. Realidad: en España puede indicar medicamentos no sujetos a prescripción y, con protocolos validados, otros medicamentos.",
+      "Mito: tendré que repetir la consulta con el médico. Realidad: solo si es necesario; en ese caso, la información ya está en la historia."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué problemas puede resolver la enfermera en el día?",
+     "a": "Depende de los protocolos de su servicio de salud, pero suelen incluir heridas, quemaduras leves, catarros, molestias urinarias no complicadas y dudas de medicación."
+    },
+    {
+     "q": "¿Puede la enfermera hacerme una receta?",
+     "a": "Puede indicar y autorizar la dispensación de algunos medicamentos y productos sanitarios según la normativa y los protocolos vigentes."
+    },
+    {
+     "q": "¿Y si mi problema es más complejo?",
+     "a": "La enfermera lo valorará y le derivará al médico o a urgencias con la prioridad adecuada."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Nurse-led same-day care",
+   "resumen": "Many common health problems are resolved in the nurse’s clinic on the same day, using shared protocols and referral when needed.",
+   "lead": "A minor burn, a wound, a cold, a question about medicines or a spike in blood pressure: not everything that comes up during the day needs a doctor’s appointment. In many health centres, nurses handle same-day demand and resolve many of these problems using protocols agreed by the team.",
+   "claves": [
+    "Nurse-led same-day care deals with minor acute problems on the day.",
+    "It relies on shared protocols and clear referral criteria.",
+    "In Spain, nurses can indicate medicines and medical devices under Royal Decree 954/2015.",
+    "Evidence shows similar or better outcomes and high satisfaction with nurse-led care.",
+    "It improves access and frees doctors’ time for more complex problems."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Nurse-led demand management is an organisational model in which people seeking same-day care for an acute problem can be seen directly by a nurse. The nurse assesses the problem, resolves it if it falls within their competence and the protocol, or refers to a doctor or another service with the appropriate priority.",
+      "Common reasons include minor wounds and burns, bites and stings, cold symptoms, sore throat, uncomplicated urinary symptoms in women, diarrhoea, raised blood pressure readings, emergency contraception, medication queries or care after procedures. Each regional health service defines its own list of reasons and protocols."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Pressure on doctors’ appointments in primary care is one of the main challenges facing the system. Spain’s Primary and Community Care Action Plan 2025-2027 includes problem-solving capacity and demand management among its nine lines of action, and nurse-led demand management is one of the tools for progress.",
+      "The 2018 Cochrane review of nurses as substitutes for doctors in primary care, covering 18 trials, concluded that nurse-led care probably achieves similar or better health outcomes and higher satisfaction, with somewhat longer consultations and little or no difference in the number of prescriptions and tests ordered."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Royal Decree 954/2015, amended in 2018, regulates nurses’ indication, use and authorisation of dispensing of medicines and medical devices: those not subject to prescription autonomously, and prescription-only medicines under validated protocols and clinical guidelines, with the corresponding accreditation."
+     ],
+     "ul": [
+      "Reception staff take the request and direct it according to agreed criteria.",
+      "Nursing assessment: symptoms, vital signs, risk factors and red flags.",
+      "Resolution with advice, care or indication of products and medicines per protocol.",
+      "Referral to a doctor or emergency services if there are signs of severity or the case is outside protocol.",
+      "Safety-netting: what to expect and when to come back.",
+      "Recording in the shared clinical record."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Explain the reason clearly when booking so you are directed to the right professional.",
+      "Accept the nursing assessment as a first step: if needed, the doctor will see you the same day.",
+      "Bring your list of medicines and allergies.",
+      "Follow the self-care advice and come back if you do not improve within the stated time.",
+      "Ask which signs should make you seek help again."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Nurse-led demand management only works if the whole team builds it: doctors and nurses agree protocols, reception staff direct requests using clear criteria, and cases are reviewed regularly to improve. It does not replace the doctor’s consultation but complements it and redistributes tasks according to competence."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Book a same-day appointment for minor problems that cannot wait: wounds, small burns, fever in adults without signs of severity, urinary symptoms.",
+      "If you were seen by a nurse and do not improve, or new symptoms appear, seek help again.",
+      "Call your local emergency number (112 in Europe) for chest pain, serious breathing difficulty, sudden weakness or loss of speech, an allergic reaction with facial swelling or breathing difficulty, or loss of consciousness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: being seen by a nurse means lower-quality care. Fact: evidence shows similar or better outcomes for problems managed under protocol.",
+      "Myth: the nurse cannot give me any medicine. Fact: in Spain nurses can indicate non-prescription medicines and, under validated protocols, other medicines.",
+      "Myth: I will have to repeat the visit with the doctor. Fact: only if needed, and the information will already be in the record."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which problems can the nurse resolve on the day?",
+     "a": "It depends on your health service’s protocols, but they usually include wounds, minor burns, colds, uncomplicated urinary symptoms and medication queries."
+    },
+    {
+     "q": "Can the nurse prescribe for me?",
+     "a": "In Spain nurses can indicate and authorise dispensing of some medicines and medical devices under current regulations and protocols."
+    },
+    {
+     "q": "What if my problem is more complex?",
+     "a": "The nurse will assess it and refer you to a doctor or emergency services with the appropriate priority."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Real Decreto 954/2015, de 23 de octubre, por el que se regula la indicación, uso y autorización de dispensación de medicamentos y productos sanitarios de uso humano por parte de los enfermeros (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2018,
+    "url": "https://www.boe.es/eli/es/rd/2015/10/23/954/con"
+   },
+   {
+    "t": "Nurses as substitutes for doctors in primary care",
+    "org": "Cochrane Database of Systematic Reviews",
+    "year": 2018,
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001271.pub3/information"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Remote Consultations Guidance",
+    "org": "Royal College of Nursing (RCN)",
+    "year": 2020,
+    "url": "https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2020/April/009-256.pdf"
+   }
+  ],
+  "relacionadas": [
+   "acceso-y-demanda",
+   "trabajo-con-enfermeria-y-equipo",
+   "molestias-urinarias",
+   "cartera-de-servicios",
+   "seguimiento-y-red-de-seguridad"
+  ]
+ },
+ {
+  "slug_es": "enfermeria-y-cronicidad",
+  "img_query": "nurse diabetes patient education",
+  "es": {
+   "titulo": "Enfermería y cronicidad",
+   "resumen": "La enfermería acompaña el día a día de las enfermedades crónicas: autocuidado, seguimiento, educación y coordinación para vivir mejor con ellas.",
+   "lead": "Diabetes, hipertensión, EPOC, insuficiencia cardiaca, artrosis o depresión: las enfermedades crónicas forman parte de la vida de buena parte de la población, y muchas personas conviven con varias a la vez. La enfermería familiar y comunitaria es una aliada clave para entenderlas, manejarlas y mantener la mejor calidad de vida posible.",
+   "claves": [
+    "La mayor parte del manejo de una enfermedad crónica lo hace la propia persona en su vida diaria.",
+    "La enfermería apoya el autocuidado con educación, seguimiento y entrenamiento de habilidades.",
+    "Los objetivos se pactan según lo que importa a la persona, no solo según cifras.",
+    "La estratificación del riesgo permite dar más atención a quien más la necesita.",
+    "La coordinación con medicina, farmacia, trabajo social y hospital evita cuidados fragmentados."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La atención enfermera a la cronicidad es el conjunto de cuidados que la enfermera ofrece a personas con enfermedades de larga duración: valoración de necesidades, educación para el autocuidado, seguimiento clínico, detección precoz de descompensaciones, apoyo emocional y coordinación con otros recursos.",
+      "Se adapta al nivel de complejidad. Las personas con una enfermedad estable reciben sobre todo apoyo al autocuidado; las que tienen varias enfermedades o necesidades complejas, un seguimiento más estrecho y, a menudo, gestión de casos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La Estrategia para el Abordaje de la Cronicidad del SNS se aprobó en 2012 con el objetivo de reorientar el sistema hacia la atención de las personas con enfermedades crónicas, a las que el Ministerio estimaba entonces en un 45,6% de la población. Su documento de desarrollo 2025-2028 actualiza las líneas de trabajo para los próximos años.",
+      "La revisión Cochrane de 2018 sobre la atención enfermera en primaria, con 18 ensayos, indica resultados similares o mejores en salud y satisfacción, incluyendo estudios de seguimiento de enfermedades crónicas. A nivel global, el informe de la OMS sobre la enfermería en el mundo 2025 incorpora indicadores sobre práctica avanzada enfermera, formación y retribución."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Muchos servicios de salud usan herramientas de estratificación (como los grupos de morbilidad ajustados) para identificar a las personas con más riesgo y ajustar la intensidad de la atención. A partir de ahí, la enfermera acuerda un plan con la persona."
+     ],
+     "ul": [
+      "Valoración integral y plan de cuidados con objetivos compartidos.",
+      "Educación para el autocuidado: dieta, actividad física, medicación, técnica inhalatoria, autoanálisis, cuidado de pies.",
+      "Revisión periódica de constantes, síntomas y signos de alarma.",
+      "Planes de acción por escrito ante descompensaciones (por ejemplo, en EPOC o insuficiencia cardiaca).",
+      "Vacunación y prevención de complicaciones.",
+      "Atención a la persona cuidadora y a la carga del tratamiento."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Conocer su enfermedad: qué la mejora, qué la empeora y qué señales vigilar.",
+      "Llevar un registro sencillo de síntomas o mediciones si se le ha indicado.",
+      "Tomar la medicación como se ha acordado y contar si le cuesta o tiene efectos adversos.",
+      "Mantenerse activo y participar en actividades de su comunidad.",
+      "Participar en programas como Paciente Activo o escuelas de pacientes, si existen en su comunidad.",
+      "Decir qué es lo más importante para usted para adaptar los objetivos."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La enfermera trabaja coordinada con el médico o la médica de familia, con farmacia para la revisión de la medicación, con trabajo social para los recursos de apoyo, con fisioterapia para la función física y con los especialistas hospitalarios cuando la enfermedad lo requiere. Las enfermeras gestoras de casos y las de práctica avanzada en algunos servicios de salud se ocupan de las situaciones más complejas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Adelante la cita si sus síntomas habituales empeoran durante varios días, si aumenta la fatiga o la falta de aire, o si gana peso rápidamente con hinchazón de piernas.",
+      "Consulte si tiene dificultades para seguir el tratamiento o se siente desbordado por la enfermedad.",
+      "Llame al 112 ante falta de aire grave en reposo, dolor torácico, confusión, pérdida de fuerza o del habla, o glucosa muy baja con pérdida de conciencia."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: con una enfermedad crónica, lo importante son las pastillas. Realidad: el autocuidado diario, la actividad física y el apoyo social tienen un peso enorme.",
+      "Mito: hay que alcanzar las mismas cifras en todas las personas. Realidad: los objetivos se individualizan según edad, otras enfermedades y preferencias.",
+      "Mito: si me encuentro bien, puedo dejar los controles. Realidad: los controles detectan cambios antes de que den síntomas; su frecuencia se ajusta a cada caso."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es un plan de acción?",
+     "a": "Un documento acordado con su equipo que indica qué hacer si sus síntomas empeoran: cuándo ajustar algo, cuándo llamar al centro y cuándo acudir a urgencias."
+    },
+    {
+     "q": "¿Hay programas para aprender a manejar mi enfermedad?",
+     "a": "Muchas comunidades autónomas tienen escuelas de pacientes o programas de paciente activo. Pregunte a su enfermera."
+    },
+    {
+     "q": "Tengo varias enfermedades: ¿quién coordina todo?",
+     "a": "Su equipo de atención primaria es el coordinador natural. En situaciones complejas puede intervenir una enfermera gestora de casos."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Nursing and chronic conditions",
+   "resumen": "Nurses support daily life with long-term conditions: self-management, follow-up, education and coordination to live better with them.",
+   "lead": "Diabetes, high blood pressure, COPD, heart failure, osteoarthritis or depression: long-term conditions are part of life for a large share of the population, and many people live with several at once. Family and community nurses are key allies in understanding them, managing them and keeping the best possible quality of life.",
+   "claves": [
+    "Most of the management of a long-term condition is done by the person in daily life.",
+    "Nurses support self-management with education, follow-up and skills training.",
+    "Goals are agreed according to what matters to the person, not just numbers.",
+    "Risk stratification allows more attention for those who need it most.",
+    "Coordination with doctors, pharmacists, social workers and hospitals prevents fragmented care."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Nursing care for long-term conditions is the set of care that nurses provide to people with lasting illnesses: needs assessment, self-management education, clinical follow-up, early detection of exacerbations, emotional support and coordination with other services.",
+      "It is matched to the level of complexity. People with a single stable condition mainly receive self-management support; those with several conditions or complex needs receive closer follow-up and, often, case management."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Spain’s Strategy for Chronic Conditions was approved in 2012 to reorient the health system towards caring for people with long-term conditions, who the Ministry then estimated at 45.6% of the population. Its 2025-2028 development document updates the lines of work for the coming years.",
+      "The 2018 Cochrane review of nurse-led primary care, with 18 trials, indicates similar or better health outcomes and satisfaction, including studies on following up long-term conditions. Globally, WHO’s State of the World’s Nursing 2025 report adds indicators on advanced practice nursing, education capacity and pay."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Many Spanish health services use stratification tools (such as adjusted morbidity groups) to identify people at higher risk and adjust the intensity of care. From there, the nurse agrees a plan with the person."
+     ],
+     "ul": [
+      "Comprehensive assessment and a care plan with shared goals.",
+      "Self-management education: diet, physical activity, medicines, inhaler technique, self-testing, foot care.",
+      "Regular review of vital signs, symptoms and warning signs.",
+      "Written action plans for exacerbations (for example, in COPD or heart failure).",
+      "Vaccination and prevention of complications.",
+      "Attention to the carer and to treatment burden."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Understand your condition: what helps, what makes it worse and which signs to watch for.",
+      "Keep a simple record of symptoms or readings if advised.",
+      "Take your medicines as agreed and say if you struggle or have side effects.",
+      "Stay active and take part in community activities.",
+      "Join expert patient programmes or patient schools if available in your area.",
+      "Say what matters most to you so goals can be adapted."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "The nurse works alongside the family doctor, with pharmacists for medication review, social workers for support resources, physiotherapists for physical function and hospital specialists when the condition requires it. Case manager nurses and, in some health services, advanced practice nurses take on the most complex situations."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Bring your appointment forward if your usual symptoms worsen over several days, tiredness or breathlessness increases, or you gain weight quickly with swollen legs.",
+      "Seek help if you find it hard to keep up with treatment or feel overwhelmed by your condition.",
+      "Call your local emergency number (112 in Europe) for severe breathlessness at rest, chest pain, confusion, sudden weakness or loss of speech, or very low blood sugar with loss of consciousness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: with a long-term condition, tablets are what matter. Fact: daily self-care, physical activity and social support carry enormous weight.",
+      "Myth: everyone should reach the same targets. Fact: goals are individualised according to age, other conditions and preferences.",
+      "Myth: if I feel well, I can skip check-ups. Fact: check-ups pick up changes before symptoms appear; their frequency is tailored to each case."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is an action plan?",
+     "a": "A document agreed with your team setting out what to do if your symptoms worsen: when to adjust something, when to call the practice and when to go to emergency services."
+    },
+    {
+     "q": "Are there programmes to help me manage my condition?",
+     "a": "Many Spanish regions run patient schools or expert patient programmes. Ask your nurse."
+    },
+    {
+     "q": "I have several conditions: who coordinates everything?",
+     "a": "Your primary care team is the natural coordinator. In complex situations a case manager nurse may be involved."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "La Estrategia de Abordaje de la Cronicidad mejorará la calidad de vida del 45,6% de la población (nota de prensa)",
+    "org": "Ministerio de Sanidad",
+    "year": 2012,
+    "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=2592"
+   },
+   {
+    "t": "Estrategia de Abordaje de la Cronicidad: documento de desarrollo 2025-2028",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/fr/areas/calidadAsistencial/estrategias/abordajeCronicidad/docs/20250704_EAC_DOCUMENTO-DESARROLLO_2025-2028_Final.pdf"
+   },
+   {
+    "t": "Nurses as substitutes for doctors in primary care",
+    "org": "Cochrane Database of Systematic Reviews",
+    "year": 2018,
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001271.pub3/information"
+   },
+   {
+    "t": "State of the world's nursing report 2025",
+    "org": "World Health Organization (WHO)",
+    "year": 2025,
+    "url": "https://who.int/publications/i/item/9789240110236"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad (Boletín Oficial del Estado)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   }
+  ],
+  "relacionadas": [
+   "multimorbilidad",
+   "autocuidado-acompanado",
+   "seguimiento-enfermero",
+   "gestion-de-casos",
+   "enfermedad-respiratoria-cronica"
+  ]
+ }
+]

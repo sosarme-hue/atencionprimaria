@@ -1,0 +1,834 @@
+[
+ {
+  "slug_es": "medicina-de-familia",
+  "slug_en": "family-medicine",
+  "img_query": "family doctor consultation",
+  "es": {
+   "titulo": "Medicina de familia",
+   "resumen": "Especialistas en la persona en su conjunto: atienden problemas de salud de cualquier tipo, a lo largo de la vida y en su contexto familiar y comunitario.",
+   "que_hace": [
+    "Atiende el primer contacto por cualquier problema de salud, sin distinción de edad, sexo u órgano afectado, y decide qué es urgente, qué puede esperar y qué necesita otro nivel asistencial.",
+    "Hace el seguimiento de enfermedades crónicas y de personas con varias enfermedades a la vez (multimorbilidad), integrando sus prioridades.",
+    "Realiza actividades preventivas con criterio: vacunación, cribados con beneficio demostrado, consejo sobre tabaco, alcohol, actividad física y alimentación.",
+    "Revisa la medicación de forma global y evita pruebas y tratamientos innecesarios.",
+    "Atiende en el centro de salud, en el domicilio y por canales no presenciales, y participa en la atención continuada y urgente.",
+    "Coordina con hospital, salud mental, servicios sociales y comunidad, y acompaña al final de la vida."
+   ],
+   "cuando_acudir": [
+    "Ante cualquier síntoma o preocupación de salud nueva, aunque no sepas a quién corresponde.",
+    "Para el seguimiento de enfermedades crónicas y la revisión de tu medicación.",
+    "Para decisiones sobre pruebas, cribados o tratamientos en las que quieras una opinión de confianza.",
+    "Cuando un problema emocional, familiar o social afecta a tu salud.",
+    "En una emergencia (dolor torácico intenso, dificultad grave para respirar, pérdida de fuerza o del habla, pérdida de conciencia) no esperes a la cita: llama al 112."
+   ],
+   "formacion": "Tras el grado en Medicina (seis años), se accede por examen MIR a la especialidad de Medicina Familiar y Comunitaria, que se forma por el sistema de residencia durante cuatro años en unidades docentes multiprofesionales, con estancias en centro de salud, hospital y comunidad. El programa vigente se aprobó por la Orden PJC/798/2024. El Real Decreto 610/2024 establece además dos años de formación común con la nueva especialidad de Medicina de Urgencias y Emergencias.",
+   "colaboracion": "Trabaja en pareja con la enfermera familiar y comunitaria con una población asignada, y comparte decisiones con pediatría, trabajo social, fisioterapia, farmacia, psicología, matronas y administración. La continuidad de la relación con la misma profesional se asocia a mejor atención y más confianza.",
+   "datos": "Según el Plan de Acción de Atención Primaria y Comunitaria 2025-2027 (Ministerio de Sanidad, diciembre de 2024), en los equipos de atención primaria del SNS trabajan 30.899 profesionales de Medicina Familiar y Comunitaria, de un total de 96.016 profesionales."
+  },
+  "en": {
+   "titulo": "Family medicine",
+   "resumen": "Specialists in the whole person: they care for any kind of health problem, throughout life and in the context of family and community.",
+   "que_hace": [
+    "Provides first-contact care for any health problem, regardless of age, sex or organ system, and decides what is urgent, what can wait and what needs another level of care.",
+    "Follows up long-term conditions and people living with several conditions at once (multimorbidity), integrating their priorities.",
+    "Delivers prevention with judgement: vaccination, screening with proven benefit, advice on tobacco, alcohol, physical activity and diet.",
+    "Reviews medicines as a whole and avoids unnecessary tests and treatments.",
+    "Sees people at the health centre, at home and remotely, and takes part in out-of-hours and urgent care.",
+    "Coordinates with hospitals, mental health, social services and the community, and provides end-of-life care."
+   ],
+   "cuando_acudir": [
+    "For any new symptom or health concern, even if you are not sure who should deal with it.",
+    "For follow-up of long-term conditions and medication reviews.",
+    "For decisions about tests, screening or treatments where you want a trusted opinion.",
+    "When an emotional, family or social problem is affecting your health.",
+    "In an emergency (severe chest pain, severe difficulty breathing, sudden weakness or loss of speech, loss of consciousness), do not wait for an appointment: call your local emergency number (112 in Europe)."
+   ],
+   "formacion": "After a six-year medical degree, doctors sit the national MIR exam to enter Family and Community Medicine, a four-year residency in multiprofessional teaching units with placements in health centres, hospitals and the community. The current programme was approved by Order PJC/798/2024. Royal Decree 610/2024 also establishes two years of common training with the new specialty of Emergency Medicine.",
+   "colaboracion": "Works in partnership with the family and community nurse for a registered population and shares decisions with paediatrics, social work, physiotherapy, pharmacy, psychology, midwives and administrative staff. Continuity with the same clinician is associated with better care and greater trust.",
+   "datos": "According to the Primary and Community Care Action Plan 2025–2027 (Spanish Ministry of Health, December 2024), 30,899 family physicians work in Spain’s national health system primary care teams, out of 96,016 professionals in total."
+  },
+  "fuentes": [
+   {
+    "t": "Orden PJC/798/2024, de 26 de julio, por la que se aprueba y publica el programa formativo de la especialidad de Medicina Familiar y Comunitaria",
+    "org": "Boletín Oficial del Estado",
+    "year": 2024,
+    "url": "https://www.boe.es/eli/es/o/2024/07/26/pjc798"
+   },
+   {
+    "t": "Real Decreto 610/2024, de 2 de julio (Medicina de Urgencias y Emergencias y formación en Medicina Familiar y Comunitaria)",
+    "org": "Boletín Oficial del Estado",
+    "year": 2024,
+    "url": "https://www.boe.es/eli/es/rd/2024/07/02/610"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Primary health care",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2023,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/primary-health-care"
+   }
+  ],
+  "relacionadas": [
+   "la-especialidad-de-medicina-de-familia",
+   "entrevista-clinica",
+   "multimorbilidad",
+   "docencia-y-residencia",
+   "historia-de-la-medicina-de-familia"
+  ]
+ },
+ {
+  "slug_es": "enfermeria-familiar-y-comunitaria",
+  "slug_en": "family-and-community-nursing",
+  "img_query": "community nurse home visit",
+  "es": {
+   "titulo": "Enfermería familiar y comunitaria",
+   "resumen": "Enfermeras y enfermeros que valoran necesidades de cuidados, acompañan el autocuidado y conectan a personas, familias y comunidad.",
+   "que_hace": [
+    "Valora las necesidades de cuidados de la persona y la familia y elabora planes de cuidados con objetivos compartidos.",
+    "Hace el seguimiento de enfermedades crónicas como diabetes, hipertensión o EPOC, con educación para el autocuidado.",
+    "Realiza curas, técnicas, vacunaciones y extracciones, y atiende la demanda aguda según los protocolos del centro.",
+    "Atiende en el domicilio a personas con dependencia, al final de la vida y a sus personas cuidadoras.",
+    "Puede actuar como enfermera gestora de casos en situaciones de alta complejidad.",
+    "Impulsa la educación para la salud grupal y la salud comunitaria con el barrio."
+   ],
+   "cuando_acudir": [
+    "Para curas, heridas, vacunas, inyectables o control de constantes.",
+    "Para aprender a manejar una enfermedad crónica, un dispositivo o un tratamiento.",
+    "Si cuidas de alguien y necesitas orientación o apoyo.",
+    "Para consultas de salud por problemas leves que el centro tenga protocolizados en la consulta de enfermería a demanda.",
+    "Ante una herida con fiebre, enrojecimiento que se extiende o mal estado general, consulta el mismo día; en una emergencia, llama al 112."
+   ],
+   "formacion": "Tras el grado en Enfermería (cuatro años), se puede acceder por examen EIR a la especialidad de Enfermería Familiar y Comunitaria, que se forma por residencia durante dos años según la Orden SAS/1729/2010. En los centros de salud trabajan tanto enfermeras especialistas como enfermeras generalistas con experiencia y formación en atención primaria.",
+   "colaboracion": "Forma unidad básica con medicina de familia y comparte la atención domiciliaria y comunitaria con trabajo social, fisioterapia y farmacia. Mantiene la continuidad de cuidados con enfermería hospitalaria mediante informes de continuidad tras el alta.",
+   "datos": "Según el Plan de Acción de Atención Primaria y Comunitaria 2025-2027 (Ministerio de Sanidad, diciembre de 2024), en los equipos de atención primaria del SNS trabajan 34.875 profesionales de enfermería, el grupo profesional más numeroso de los equipos."
+  },
+  "en": {
+   "titulo": "Family and community nursing",
+   "resumen": "Nurses who assess care needs, support self-management and connect people, families and communities.",
+   "que_hace": [
+    "Assesses the care needs of the person and family and develops care plans with shared goals.",
+    "Follows up long-term conditions such as diabetes, hypertension or COPD, with self-management education.",
+    "Performs wound care, procedures, vaccinations and blood tests, and handles acute requests according to local protocols.",
+    "Provides home care for people with dependency, at the end of life, and for their carers.",
+    "May act as case manager nurse in highly complex situations.",
+    "Leads group health education and community health activities with the neighbourhood."
+   ],
+   "cuando_acudir": [
+    "For wound care, vaccines, injections or vital sign checks.",
+    "To learn how to manage a long-term condition, a device or a treatment.",
+    "If you care for someone and need advice or support.",
+    "For minor health problems covered by nurse-led same-day protocols at your practice.",
+    "If a wound comes with fever, spreading redness or feeling very unwell, seek care the same day; in an emergency, call your local emergency number (112 in Europe)."
+   ],
+   "formacion": "After a four-year nursing degree, nurses can sit the national EIR exam to enter the Family and Community Nursing specialty, a two-year residency regulated by Order SAS/1729/2010. Health centres employ both specialist nurses and general nurses with primary care experience and training.",
+   "colaboracion": "Forms the core unit with family medicine and shares home and community care with social work, physiotherapy and pharmacy. Ensures continuity with hospital nursing through post-discharge care reports.",
+   "datos": "According to the Primary and Community Care Action Plan 2025–2027 (Spanish Ministry of Health, December 2024), 34,875 nurses work in Spain’s national health system primary care teams, the largest professional group in those teams."
+  },
+  "fuentes": [
+   {
+    "t": "Orden SAS/1729/2010, de 17 de junio, programa formativo de la especialidad de Enfermería Familiar y Comunitaria",
+    "org": "Boletín Oficial del Estado",
+    "year": 2010,
+    "url": "https://www.boe.es/eli/es/o/2010/06/17/sas1729"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Primary health care",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2023,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/primary-health-care"
+   }
+  ],
+  "relacionadas": [
+   "valoracion-de-necesidades-de-cuidados",
+   "educacion-para-la-salud",
+   "curas-y-heridas",
+   "enfermeria-y-cronicidad",
+   "gestion-de-casos"
+  ]
+ },
+ {
+  "slug_es": "pediatria-de-atencion-primaria",
+  "slug_en": "primary-care-paediatrics",
+  "img_query": "paediatrician examining child",
+  "es": {
+   "titulo": "Pediatría de atención primaria",
+   "resumen": "Pediatras y enfermería pediátrica que acompañan el crecimiento y la salud de la infancia y la adolescencia, junto a sus familias.",
+   "que_hace": [
+    "Realiza el programa de salud infantil: revisiones del niño sano, crecimiento, desarrollo psicomotor y detección precoz de problemas.",
+    "Atiende enfermedades agudas frecuentes de la infancia y el seguimiento de enfermedades crónicas como asma, alergias o diabetes infantil.",
+    "Coordina el calendario de vacunación infantil junto con enfermería.",
+    "Apoya la crianza, la lactancia y la alimentación, y detecta situaciones de riesgo social o maltrato.",
+    "Colabora con escuelas, servicios sociales y atención temprana.",
+    "Prepara la transición a la atención adulta en la adolescencia."
+   ],
+   "cuando_acudir": [
+    "Para las revisiones periódicas del programa de salud infantil y las vacunas.",
+    "Ante fiebre, tos, vómitos o diarrea que preocupan o no mejoran.",
+    "Si tienes dudas sobre el desarrollo, el sueño, la alimentación o el comportamiento de tu hijo o hija.",
+    "Llama al 112 si un niño tiene dificultad grave para respirar, convulsiones, manchas en la piel que no desaparecen al presionar o está muy decaído y cuesta despertarlo."
+   ],
+   "formacion": "Tras el grado en Medicina, se accede por examen MIR a la especialidad de Pediatría y sus Áreas Específicas, de cuatro años de residencia (Orden SCO/3148/2006). El programa incluye una rotación obligatoria de tres meses en atención primaria, en centros de salud acreditados.",
+   "colaboracion": "Trabaja con enfermería pediátrica, matronas en el seguimiento del recién nacido, medicina de familia en la transición a la edad adulta, trabajo social, salud bucodental, centros educativos y atención temprana. Donde no hay pediatra, la medicina de familia atiende a la población infantil.",
+   "datos": "Según el Plan de Acción de Atención Primaria y Comunitaria 2025-2027 (Ministerio de Sanidad, diciembre de 2024), en los equipos de atención primaria del SNS trabajan 6.699 profesionales de pediatría."
+  },
+  "en": {
+   "titulo": "Primary care paediatrics",
+   "resumen": "Paediatricians and paediatric nurses who support the growth and health of children and adolescents, together with their families.",
+   "que_hace": [
+    "Runs the child health programme: well-child checks, growth, development and early detection of problems.",
+    "Treats common acute childhood illnesses and follows up long-term conditions such as asthma, allergies or childhood diabetes.",
+    "Coordinates the childhood vaccination schedule together with nursing.",
+    "Supports parenting, breastfeeding and feeding, and identifies social risk or child maltreatment.",
+    "Works with schools, social services and early intervention services.",
+    "Prepares adolescents for the transition to adult care."
+   ],
+   "cuando_acudir": [
+    "For routine child health checks and vaccines.",
+    "For fever, cough, vomiting or diarrhoea that worries you or does not improve.",
+    "If you have questions about your child’s development, sleep, feeding or behaviour.",
+    "Call your local emergency number (112 in Europe) if a child has severe breathing difficulty, seizures, a rash that does not fade under pressure, or is very floppy and hard to wake."
+   ],
+   "formacion": "After a medical degree, doctors sit the MIR exam to enter Paediatrics, a four-year residency (Order SCO/3148/2006). The programme includes a mandatory three-month placement in primary care at accredited health centres.",
+   "colaboracion": "Works with paediatric nurses, midwives for newborn follow-up, family medicine for the transition to adulthood, social work, oral health, schools and early intervention services. Where there is no paediatrician, family physicians care for children.",
+   "datos": "According to the Primary and Community Care Action Plan 2025–2027 (Spanish Ministry of Health, December 2024), 6,699 paediatricians work in Spain’s national health system primary care teams."
+  },
+  "fuentes": [
+   {
+    "t": "Orden SCO/3148/2006, de 20 de septiembre, programa formativo de la especialidad de Pediatría y sus Áreas Específicas",
+    "org": "Boletín Oficial del Estado",
+    "year": 2006,
+    "url": "https://www.boe.es/eli/es/o/2006/09/20/sco3148"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Primary health care",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2023,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/primary-health-care"
+   }
+  ],
+  "relacionadas": [
+   "seguimiento-del-desarrollo",
+   "prevencion-en-la-infancia",
+   "fiebre-en-la-infancia",
+   "apoyo-a-la-crianza",
+   "transicion-a-la-atencion-adulta"
+  ]
+ },
+ {
+  "slug_es": "matrona",
+  "slug_en": "midwife",
+  "img_query": "midwife prenatal consultation",
+  "es": {
+   "titulo": "Matrona",
+   "resumen": "Especialistas en la salud sexual y reproductiva de las mujeres a lo largo de la vida: embarazo, parto, posparto, anticoncepción y climaterio.",
+   "que_hace": [
+    "Acompaña el seguimiento del embarazo de bajo riesgo junto con medicina de familia y obstetricia.",
+    "Imparte la educación maternal y la preparación al nacimiento y la crianza.",
+    "Atiende el posparto, apoya la lactancia y la recuperación del suelo pélvico.",
+    "Ofrece consejo sobre anticoncepción, salud sexual e infecciones de transmisión sexual.",
+    "Participa en el cribado de cáncer de cuello uterino según la organización de cada comunidad autónoma.",
+    "Acompaña la etapa de la menopausia y detecta situaciones de violencia de género."
+   ],
+   "cuando_acudir": [
+    "Al saber que estás embarazada, para iniciar el seguimiento.",
+    "Para preparar el parto y la crianza y en las semanas posteriores al nacimiento.",
+    "Para dudas sobre anticoncepción, salud sexual o suelo pélvico.",
+    "Durante el embarazo, acude a urgencias o llama al 112 ante sangrado abundante, dolor intenso, pérdida de líquido, dolor de cabeza intenso con alteraciones visuales o si notas que el bebé se mueve mucho menos."
+   ],
+   "formacion": "Tras el grado en Enfermería, se accede por examen EIR a la especialidad de Enfermería Obstétrico-Ginecológica (Matrona), que se forma por residencia durante dos años, con actividad en hospital y en atención primaria (Orden SAS/1349/2009).",
+   "colaboracion": "Trabaja con medicina de familia, enfermería, pediatría, obstetricia hospitalaria, trabajo social y salud mental perinatal. Comparte con pediatría y enfermería el seguimiento del recién nacido y la lactancia.",
+   "datos": "El programa formativo de la especialidad (Orden SAS/1349/2009, BOE de 28 de mayo de 2009) establece una formación de dos años a tiempo completo que combina actividad asistencial en hospitales y en atención primaria."
+  },
+  "en": {
+   "titulo": "Midwife",
+   "resumen": "Specialists in women’s sexual and reproductive health across life: pregnancy, birth, the postnatal period, contraception and menopause.",
+   "que_hace": [
+    "Provides low-risk antenatal care together with family medicine and obstetrics.",
+    "Runs antenatal education and preparation for birth and parenting.",
+    "Provides postnatal care, supports breastfeeding and pelvic floor recovery.",
+    "Advises on contraception, sexual health and sexually transmitted infections.",
+    "Takes part in cervical cancer screening depending on regional arrangements.",
+    "Supports women through menopause and identifies gender-based violence."
+   ],
+   "cuando_acudir": [
+    "As soon as you know you are pregnant, to start antenatal care.",
+    "To prepare for birth and parenting, and in the weeks after the birth.",
+    "For questions about contraception, sexual health or the pelvic floor.",
+    "During pregnancy, seek emergency care or call your local emergency number (112 in Europe) for heavy bleeding, severe pain, leaking fluid, severe headache with visual disturbance, or if your baby is moving much less."
+   ],
+   "formacion": "After a nursing degree, nurses sit the EIR exam to enter the Obstetric-Gynaecological Nursing (Midwife) specialty, a two-year residency with placements in hospital and primary care (Order SAS/1349/2009).",
+   "colaboracion": "Works with family medicine, nursing, paediatrics, hospital obstetrics, social work and perinatal mental health. Shares newborn follow-up and breastfeeding support with paediatrics and nursing.",
+   "datos": "The specialty training programme (Order SAS/1349/2009, Official State Gazette, 28 May 2009) sets two years of full-time training combining clinical practice in hospitals and primary care."
+  },
+  "fuentes": [
+   {
+    "t": "Orden SAS/1349/2009, de 6 de mayo, programa formativo de la especialidad de Enfermería Obstétrico-Ginecológica (Matrona)",
+    "org": "Boletín Oficial del Estado",
+    "year": 2009,
+    "url": "https://www.boe.es/eli/es/o/2009/05/06/sas1349"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Primary health care",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2023,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/primary-health-care"
+   }
+  ],
+  "relacionadas": [
+   "embarazo-y-atencion-primaria",
+   "salud-sexual-y-reproductiva",
+   "salud-de-la-mujer",
+   "menopausia",
+   "apoyo-a-la-crianza"
+  ]
+ },
+ {
+  "slug_es": "trabajo-social-sanitario",
+  "slug_en": "health-social-work",
+  "img_query": "social worker meeting family",
+  "es": {
+   "titulo": "Trabajo social sanitario",
+   "resumen": "Profesionales que valoran cómo las condiciones sociales afectan a la salud y conectan a las personas con apoyos y recursos.",
+   "que_hace": [
+    "Realiza la valoración social: vivienda, ingresos, red de apoyo, situación laboral y barreras de acceso.",
+    "Orienta y tramita recursos como la valoración de la dependencia, la ayuda a domicilio, los centros de día o el respiro familiar.",
+    "Acompaña a personas en situación de vulnerabilidad: soledad, violencia, precariedad, personas sin hogar o migrantes.",
+    "Apoya a las personas cuidadoras y a las familias en situaciones de crisis.",
+    "Coordina con servicios sociales municipales, entidades del tercer sector y recursos comunitarios.",
+    "Participa en el diagnóstico comunitario y en proyectos de salud comunitaria."
+   ],
+   "cuando_acudir": [
+    "Si cuidas de una persona dependiente y necesitas apoyos o información sobre recursos.",
+    "Si tus condiciones de vida (vivienda, ingresos, soledad) están afectando a tu salud o a tu tratamiento.",
+    "Si vives una situación de violencia o conoces a alguien que la vive (en peligro inmediato, llama al 112; en España, el 016 atiende a víctimas de violencia de género).",
+    "Tras un alta hospitalaria si la vuelta a casa no es segura sin ayuda."
+   ],
+   "formacion": "Se accede con el grado universitario en Trabajo Social (cuatro años, 240 créditos ECTS). No existe una especialidad sanitaria reglada; la formación en trabajo social sanitario se adquiere mediante másteres, formación continuada y experiencia en el sistema de salud.",
+   "colaboracion": "Trabaja con medicina de familia, enfermería y pediatría en casos de riesgo social, con enfermería gestora de casos en la atención domiciliaria compleja y con los servicios sociales del ayuntamiento. Es una figura clave en la coordinación sociosanitaria.",
+   "datos": "El Plan de Acción de Atención Primaria y Comunitaria 2025-2027, aprobado el 16 de diciembre de 2024, incluye a los trabajadores sociales entre los profesionales cuya incorporación a los equipos de atención primaria contempla para reforzar la atención integral."
+  },
+  "en": {
+   "titulo": "Health social work",
+   "resumen": "Professionals who assess how social conditions affect health and connect people with support and resources.",
+   "que_hace": [
+    "Carries out social assessment: housing, income, support network, employment and access barriers.",
+    "Advises on and processes resources such as dependency assessment, home help, day centres or respite care.",
+    "Supports people in vulnerable situations: loneliness, violence, insecurity, homelessness or migration.",
+    "Supports carers and families in crisis situations.",
+    "Coordinates with municipal social services, voluntary organisations and community resources.",
+    "Takes part in community health assessment and community projects."
+   ],
+   "cuando_acudir": [
+    "If you care for a dependent person and need support or information on resources.",
+    "If your living conditions (housing, income, loneliness) are affecting your health or treatment.",
+    "If you are experiencing violence or know someone who is (in immediate danger, call 112; in Spain, 016 supports victims of gender-based violence).",
+    "After a hospital discharge if returning home is not safe without help."
+   ],
+   "formacion": "Entry is through a four-year university degree in Social Work (240 ECTS credits). There is no regulated health specialty; health social work expertise is gained through master’s degrees, continuing education and experience in the health system.",
+   "colaboracion": "Works with family medicine, nursing and paediatrics in cases of social risk, with case manager nurses in complex home care and with council social services. A key role in health and social care coordination.",
+   "datos": "Spain’s Primary and Community Care Action Plan 2025–2027, approved on 16 December 2024, lists social workers among the professionals it plans to bring into primary care teams to strengthen comprehensive care."
+  },
+  "fuentes": [
+   {
+    "t": "El CISNS aprueba el Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6591"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Primary health care",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2023,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/primary-health-care"
+   }
+  ],
+  "relacionadas": [
+   "determinantes-sociales",
+   "coordinacion-sociosanitaria",
+   "personas-cuidadoras",
+   "salud-y-precariedad",
+   "violencias-y-vulnerabilidad"
+  ]
+ },
+ {
+  "slug_es": "administracion-y-atencion-a-la-ciudadania",
+  "slug_en": "administration-and-patient-services",
+  "img_query": "health centre reception desk",
+  "es": {
+   "titulo": "Administración y unidad de atención a la ciudadanía",
+   "resumen": "El primer rostro del centro de salud: gestiona el acceso, orienta en los circuitos y hace posible que la atención funcione.",
+   "que_hace": [
+    "Recibe y orienta a las personas, gestiona citas presenciales, telefónicas y digitales y canaliza la demanda al profesional adecuado.",
+    "Tramita la tarjeta sanitaria, el cambio de profesional, los documentos y los procedimientos administrativos.",
+    "Gestiona citas con otros niveles asistenciales y pruebas, y comunica resultados administrativos.",
+    "Recoge sugerencias, quejas y reclamaciones y ayuda a mejorar los circuitos.",
+    "Apoya a personas con dificultades de acceso: brecha digital, idioma, discapacidad.",
+    "Colabora en la gestión de agendas para favorecer la continuidad y la accesibilidad."
+   ],
+   "cuando_acudir": [
+    "Para pedir cita, cambiar de profesional o resolver trámites de tarjeta sanitaria.",
+    "Si no sabes a quién dirigirte dentro del centro.",
+    "Si tienes dificultades para usar la cita por internet o la aplicación.",
+    "Para presentar una sugerencia o reclamación.",
+    "Si tienes síntomas graves en el mostrador o al teléfono, dilo enseguida: el personal está formado para avisar de inmediato a un profesional sanitario o al 112."
+   ],
+   "formacion": "La formación es diversa: ciclos de formación profesional, como el de Técnico Superior en Documentación y Administración Sanitarias, y formación específica en atención a la ciudadanía, protección de datos y comunicación. El Plan de Acción 2025-2027 impulsa la figura del «administrativo en salud» con más competencias de gestión.",
+   "colaboracion": "Trabaja con todas las profesiones del equipo: aplica protocolos de gestión de la demanda, detecta personas que necesitan atención preferente y comparte información sobre problemas de acceso para mejorar la organización.",
+   "datos": "El Plan de Acción de Atención Primaria y Comunitaria 2025-2027 introduce la figura del «administrativo en salud», una medida que, según el Ministerio de Sanidad, responde a la demanda de comunidades autónomas y sociedades científicas y permitirá descargar a los profesionales sanitarios de tareas administrativas."
+  },
+  "en": {
+   "titulo": "Administration and patient services",
+   "resumen": "The first face of the health centre: managing access, guiding people through pathways and making care work.",
+   "que_hace": [
+    "Welcomes and guides people, manages in-person, phone and online appointments and directs requests to the right professional.",
+    "Processes health cards, changes of clinician, documents and administrative procedures.",
+    "Manages referrals and test appointments and communicates administrative results.",
+    "Collects suggestions, complaints and claims and helps improve pathways.",
+    "Supports people facing access barriers: digital divide, language, disability.",
+    "Helps manage schedules to support continuity and access."
+   ],
+   "cuando_acudir": [
+    "To book appointments, change clinician or sort out health card paperwork.",
+    "If you do not know who to approach in the practice.",
+    "If you have trouble using online booking or the app.",
+    "To make a suggestion or complaint.",
+    "If you have serious symptoms at the desk or on the phone, say so straight away: staff are trained to alert a clinician or your local emergency number (112 in Europe) immediately."
+   ],
+   "formacion": "Training varies: vocational qualifications such as the Higher Technician in Health Documentation and Administration, plus specific training in patient services, data protection and communication. The 2025–2027 Action Plan promotes the role of ‘health administrator’ with broader management responsibilities.",
+   "colaboracion": "Works with every profession in the team: applies demand-management protocols, spots people who need priority care and shares information on access problems to improve organisation.",
+   "datos": "Spain’s Primary and Community Care Action Plan 2025–2027 introduces the role of ‘health administrator’, a measure that, according to the Ministry of Health, responds to requests from regions and professional societies and will free clinicians from administrative tasks."
+  },
+  "fuentes": [
+   {
+    "t": "El CISNS aprueba el Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6591"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Primary health care",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2023,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/primary-health-care"
+   }
+  ],
+  "relacionadas": [
+   "administracion-sanitaria",
+   "acceso-y-demanda",
+   "agendas-y-continuidad",
+   "brecha-digital",
+   "experiencia-de-las-personas"
+  ]
+ },
+ {
+  "slug_es": "fisioterapia",
+  "slug_en": "physiotherapy",
+  "img_query": "physiotherapist exercise therapy",
+  "es": {
+   "titulo": "Fisioterapia",
+   "resumen": "Fisioterapeutas que ayudan a recuperar y mantener el movimiento, la función y la autonomía, con el ejercicio como herramienta central.",
+   "que_hace": [
+    "Valora y trata problemas musculoesqueléticos frecuentes: dolor de espalda, de hombro, de rodilla o esguinces.",
+    "Diseña programas de ejercicio terapéutico individual y en grupo (escuelas de espalda, suelo pélvico, prevención de caídas).",
+    "Interviene en la recuperación funcional tras enfermedades, fracturas o ingresos.",
+    "Atiende en el domicilio a personas con movilidad reducida y asesora sobre ayudas técnicas y adaptación del hogar.",
+    "Educa en autocuidado, ergonomía y manejo activo del dolor persistente.",
+    "Participa en programas de rehabilitación comunitaria y actividad física."
+   ],
+   "cuando_acudir": [
+    "Si un dolor musculoesquelético limita tu actividad y tu profesional de referencia te deriva, o directamente donde la comunidad autónoma permite el acceso directo.",
+    "Tras una caída o una fractura, para recuperar fuerza y confianza.",
+    "Para aprender ejercicios de suelo pélvico, espalda o equilibrio.",
+    "Consulta con medicina de familia de forma urgente si el dolor de espalda se acompaña de pérdida de fuerza en las piernas, alteraciones al orinar o pérdida de sensibilidad en la zona genital."
+   ],
+   "formacion": "Se accede con el grado en Fisioterapia, de 240 créditos ECTS (cuatro años), cuyos requisitos regula la Orden CIN/2135/2008. La formación posterior en áreas como fisioterapia musculoesquelética, neurológica o de suelo pélvico se realiza mediante másteres y formación continuada.",
+   "colaboracion": "Recibe derivaciones de medicina de familia, pediatría y enfermería, y trabaja con ellas en la prevención de caídas, el dolor persistente y la recuperación tras el alta. Colabora con trabajo social y terapia ocupacional en la autonomía en el hogar.",
+   "datos": "El Plan de Acción de Atención Primaria y Comunitaria 2025-2027 contempla incorporar fisioterapeutas a los equipos de atención primaria. Varias comunidades autónomas disponen ya de unidades de fisioterapia en atención primaria, con organización y vías de acceso distintas."
+  },
+  "en": {
+   "titulo": "Physiotherapy",
+   "resumen": "Physiotherapists help people recover and maintain movement, function and independence, with exercise as the core tool.",
+   "que_hace": [
+    "Assesses and treats common musculoskeletal problems: back, shoulder or knee pain, sprains.",
+    "Designs individual and group therapeutic exercise programmes (back classes, pelvic floor, falls prevention).",
+    "Supports functional recovery after illness, fractures or hospital stays.",
+    "Visits housebound people and advises on assistive devices and home adaptations.",
+    "Teaches self-management, ergonomics and active management of persistent pain.",
+    "Takes part in community rehabilitation and physical activity programmes."
+   ],
+   "cuando_acudir": [
+    "If musculoskeletal pain limits your activity and your usual clinician refers you, or directly where your region allows self-referral.",
+    "After a fall or fracture, to regain strength and confidence.",
+    "To learn pelvic floor, back or balance exercises.",
+    "See your family doctor urgently if back pain comes with leg weakness, problems passing urine or numbness around the genitals."
+   ],
+   "formacion": "Entry is through a 240-ECTS (four-year) degree in Physiotherapy, regulated by Order CIN/2135/2008. Further training in musculoskeletal, neurological or pelvic floor physiotherapy is through master’s degrees and continuing education.",
+   "colaboracion": "Receives referrals from family medicine, paediatrics and nursing and works with them on falls prevention, persistent pain and recovery after discharge. Works with social work and occupational therapy on independence at home.",
+   "datos": "Spain’s Primary and Community Care Action Plan 2025–2027 provides for adding physiotherapists to primary care teams. Several regions already have primary care physiotherapy units, with different organisation and access routes."
+  },
+  "fuentes": [
+   {
+    "t": "Orden CIN/2135/2008, de 3 de julio, requisitos de los títulos que habilitan para la profesión de Fisioterapeuta",
+    "org": "Boletín Oficial del Estado",
+    "year": 2008,
+    "url": "https://www.boe.es/eli/es/o/2008/07/03/cin2135"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "El CISNS aprueba el Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6591"
+   }
+  ],
+  "relacionadas": [
+   "fisioterapia-en-atencion-primaria",
+   "ejercicio-terapeutico",
+   "prevencion-de-caidas",
+   "dolor-de-espalda",
+   "grupos-de-espalda-y-movimiento"
+  ]
+ },
+ {
+  "slug_es": "nutricion-y-dietetica",
+  "slug_en": "nutrition-and-dietetics",
+  "img_query": "dietitian nutrition counselling",
+  "es": {
+   "titulo": "Nutrición y dietética",
+   "resumen": "Dietistas-nutricionistas que ayudan a comer mejor según la etapa de la vida, la salud y el contexto de cada persona.",
+   "que_hace": [
+    "Realiza la valoración alimentaria y nutricional, incluida la detección de desnutrición en personas mayores.",
+    "Acompaña cambios de alimentación en enfermedades crónicas como diabetes, enfermedad renal o hipertensión.",
+    "Ofrece educación alimentaria individual y grupal, adaptada a la cultura y a los recursos de cada familia.",
+    "Aborda la obesidad sin estigma, con objetivos de salud y no solo de peso.",
+    "Colabora en programas de nutrición comunitaria, comedores escolares y acceso a una alimentación saludable.",
+    "Apoya a otros profesionales del equipo con formación y materiales."
+   ],
+   "cuando_acudir": [
+    "Si tu equipo te recomienda un cambio de alimentación por una enfermedad y necesitas ayuda práctica.",
+    "Ante una pérdida de peso o de apetito no buscada, especialmente en personas mayores (consulta también con medicina de familia).",
+    "Para orientación sobre alimentación en el embarazo, la infancia o el deporte.",
+    "Si tienes una relación difícil con la comida, consulta con tu equipo de atención primaria: los trastornos de la conducta alimentaria requieren una valoración profesional."
+   ],
+   "formacion": "Se accede con el grado en Nutrición Humana y Dietética, de 240 créditos ECTS (cuatro años), que habilita para la profesión de dietista-nutricionista según la Orden CIN/730/2009.",
+   "colaboracion": "Trabaja con enfermería y medicina de familia en enfermedades crónicas, con pediatría en la alimentación infantil, con trabajo social en la inseguridad alimentaria y con la comunidad en proyectos de alimentación saludable.",
+   "datos": "Según el Consejo General de Colegios Oficiales de Dietistas-Nutricionistas, a 31 de diciembre de 2024 había en España 8.075 dietistas-nutricionistas colegiados (dato del INE). Su presencia en atención primaria es todavía escasa y desigual entre comunidades; el Plan de Acción 2025-2027 contempla incorporar profesionales de nutrición a los equipos."
+  },
+  "en": {
+   "titulo": "Nutrition and dietetics",
+   "resumen": "Dietitians who help people eat better according to their life stage, health and circumstances.",
+   "que_hace": [
+    "Carries out dietary and nutritional assessment, including detecting undernutrition in older people.",
+    "Supports dietary change in long-term conditions such as diabetes, kidney disease or hypertension.",
+    "Provides individual and group food education adapted to each family’s culture and resources.",
+    "Addresses obesity without stigma, with health goals rather than weight alone.",
+    "Contributes to community nutrition programmes, school meals and access to healthy food.",
+    "Supports other team members with training and materials."
+   ],
+   "cuando_acudir": [
+    "If your team recommends a dietary change for a health condition and you need practical help.",
+    "For unintended weight or appetite loss, especially in older people (also see your family doctor).",
+    "For advice on eating in pregnancy, childhood or sport.",
+    "If you have a difficult relationship with food, talk to your primary care team: eating disorders need professional assessment."
+   ],
+   "formacion": "Entry is through a 240-ECTS (four-year) degree in Human Nutrition and Dietetics, which qualifies graduates as dietitians under Order CIN/730/2009.",
+   "colaboracion": "Works with nursing and family medicine on long-term conditions, with paediatrics on child nutrition, with social work on food insecurity and with the community on healthy eating projects.",
+   "datos": "According to Spain’s General Council of Dietitians-Nutritionists, there were 8,075 registered dietitians in Spain on 31 December 2024 (National Statistics Institute data). Their presence in primary care is still limited and uneven across regions; the 2025–2027 Action Plan provides for adding nutrition professionals to teams."
+  },
+  "fuentes": [
+   {
+    "t": "Orden CIN/730/2009, de 18 de marzo, requisitos de los títulos que habilitan para la profesión de Dietista-Nutricionista",
+    "org": "Boletín Oficial del Estado",
+    "year": 2009,
+    "url": "https://www.boe.es/eli/es/o/2009/03/18/cin730"
+   },
+   {
+    "t": "Boletín informativo, 3 de junio de 2025",
+    "org": "Consejo General de Colegios Oficiales de Dietistas-Nutricionistas",
+    "year": 2025,
+    "url": "https://www.consejodietistasnutricionistas.com/wp-content/uploads/2025/06/03jun25_Boletin.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "El CISNS aprueba el Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6591"
+   }
+  ],
+  "relacionadas": [
+   "valoracion-alimentaria-y-nutricional",
+   "educacion-alimentaria",
+   "obesidad-sin-estigma",
+   "malnutricion-en-personas-mayores",
+   "nutricion-comunitaria"
+  ]
+ },
+ {
+  "slug_es": "psicologia-y-bienestar-emocional",
+  "slug_en": "psychology-and-emotional-wellbeing",
+  "img_query": "psychologist counselling session",
+  "es": {
+   "titulo": "Psicología clínica y bienestar emocional",
+   "resumen": "Psicólogas y psicólogos que ofrecen apoyo psicológico accesible desde el centro de salud y promueven el bienestar emocional en la comunidad.",
+   "que_hace": [
+    "Atiende problemas emocionales frecuentes, como ansiedad, depresión leve o moderada o malestar ligado a acontecimientos vitales, con intervenciones breves basadas en la evidencia.",
+    "Coordina grupos de psicoeducación, manejo del estrés, duelo o habilidades de afrontamiento.",
+    "Apoya al resto del equipo con interconsultas, sesiones clínicas y formación.",
+    "Ayuda a evitar la medicalización innecesaria del malestar de la vida cotidiana.",
+    "Facilita la coordinación con los servicios de salud mental cuando el problema lo requiere.",
+    "Participa en proyectos de bienestar emocional comunitario y prevención del suicidio."
+   ],
+   "cuando_acudir": [
+    "Si llevas tiempo con ansiedad, tristeza o estrés que interfieren con tu vida: habla primero con tu profesional de referencia, que valorará la derivación.",
+    "Tras una pérdida o un acontecimiento vital difícil que te cuesta afrontar.",
+    "Para participar en grupos de apoyo o de manejo del estrés que ofrezca tu centro.",
+    "Si tienes pensamientos de quitarte la vida, busca ayuda hoy: en España, la línea 024 atiende de forma gratuita y confidencial las 24 horas; en peligro inmediato, llama al 112."
+   ],
+   "formacion": "Tras el grado en Psicología, se accede por examen PIR a la especialidad de Psicología Clínica, de cuatro años de residencia (Orden SAS/1620/2009), que incluye una rotación de tres meses en atención primaria. También existe el máster habilitante en Psicología General Sanitaria. La presencia de psicólogos en los centros de salud depende de cada comunidad autónoma.",
+   "colaboracion": "Trabaja con medicina de familia y enfermería en un modelo escalonado: intervenciones de baja intensidad en atención primaria y derivación a salud mental cuando es necesario. Colabora con trabajo social en situaciones de vulnerabilidad y con la comunidad en actividades de bienestar.",
+   "datos": "El programa oficial de Psicología Clínica (Orden SAS/1620/2009) incluye una rotación obligatoria de tres meses en atención primaria, recomendada en el segundo año de residencia."
+  },
+  "en": {
+   "titulo": "Clinical psychology and emotional wellbeing",
+   "resumen": "Psychologists who offer accessible psychological support from the health centre and promote emotional wellbeing in the community.",
+   "que_hace": [
+    "Treats common emotional problems, such as anxiety, mild to moderate depression or distress linked to life events, with brief evidence-based interventions.",
+    "Runs groups on psychoeducation, stress management, grief or coping skills.",
+    "Supports the rest of the team with consultations, case discussions and training.",
+    "Helps avoid unnecessary medicalisation of everyday distress.",
+    "Facilitates coordination with mental health services when needed.",
+    "Takes part in community emotional wellbeing and suicide prevention projects."
+   ],
+   "cuando_acudir": [
+    "If anxiety, low mood or stress have been interfering with your life for a while: talk first to your usual clinician, who will consider referral.",
+    "After a loss or difficult life event you are struggling to cope with.",
+    "To join support or stress management groups offered by your practice.",
+    "If you are having thoughts of ending your life, seek help today: in Spain, the 024 line offers free, confidential support 24 hours a day; in immediate danger, call 112."
+   ],
+   "formacion": "After a psychology degree, graduates sit the PIR exam to enter Clinical Psychology, a four-year residency (Order SAS/1620/2009) that includes a three-month placement in primary care. There is also a qualifying master’s degree in General Health Psychology. Whether health centres have psychologists depends on each region.",
+   "colaboracion": "Works with family medicine and nursing in a stepped-care model: low-intensity interventions in primary care and referral to mental health services when needed. Works with social work in vulnerable situations and with the community on wellbeing activities.",
+   "datos": "The official Clinical Psychology programme (Order SAS/1620/2009) includes a mandatory three-month placement in primary care, recommended in the second year of residency."
+  },
+  "fuentes": [
+   {
+    "t": "Orden SAS/1620/2009, de 2 de junio, programa formativo de la especialidad de Psicología Clínica",
+    "org": "Boletín Oficial del Estado",
+    "year": 2009,
+    "url": "https://www.boe.es/eli/es/o/2009/06/02/sas1620"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Primary health care",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2023,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/primary-health-care"
+   }
+  ],
+  "relacionadas": [
+   "promocion-del-bienestar-emocional",
+   "grupos-de-apoyo-y-psicoeducacion",
+   "coordinacion-con-salud-mental",
+   "ansiedad-y-sintomas-emocionales",
+   "riesgo-de-suicidio-preguntar-y-acompanar"
+  ]
+ },
+ {
+  "slug_es": "farmacia-de-atencion-primaria",
+  "slug_en": "primary-care-pharmacy",
+  "img_query": "pharmacist medication review",
+  "es": {
+   "titulo": "Farmacia de atención primaria",
+   "resumen": "Farmacéuticas y farmacéuticos que trabajan con los equipos para que los medicamentos se usen de forma segura, eficaz y eficiente.",
+   "que_hace": [
+    "Revisa tratamientos de personas polimedicadas y apoya la conciliación de la medicación en las transiciones asistenciales.",
+    "Evalúa medicamentos y elabora información independiente y recomendaciones para los equipos.",
+    "Diseña estrategias para mejorar el uso de los medicamentos, como la prescripción prudente de antibióticos.",
+    "Forma a otros profesionales sanitarios en farmacoterapia.",
+    "Coordina con farmacia hospitalaria y farmacia comunitaria.",
+    "Participa en la gestión, conservación y seguridad de medicamentos en centros y residencias."
+   ],
+   "cuando_acudir": [
+    "Normalmente no se pide cita directa: tu médica o enfermera puede pedir su colaboración para revisar tu tratamiento.",
+    "Si tomas muchos medicamentos y tienes dudas, pide en tu centro de salud una revisión de la medicación.",
+    "Para dudas sobre cómo tomar un medicamento, también puedes consultar en tu farmacia comunitaria.",
+    "Ante una reacción grave tras tomar un medicamento (dificultad para respirar, hinchazón de cara o lengua), llama al 112."
+   ],
+   "formacion": "Se accede con el grado en Farmacia. Muchos farmacéuticos de atención primaria tienen la especialidad de Farmacia Hospitalaria obtenida por la vía FIR u otra formación de posgrado en farmacoterapia y gestión. La Sociedad Española de Farmacéuticos de Atención Primaria (SEFAP) lleva años reclamando una formación especializada reglada para este ámbito.",
+   "colaboracion": "Trabaja con medicina de familia y enfermería en la revisión de tratamientos y la deprescripción, con el hospital en la conciliación al alta y con la farmacia comunitaria en la dispensación y el seguimiento.",
+   "datos": "Según la SEFAP, los farmacéuticos de atención primaria están integrados en los servicios de salud de las comunidades autónomas como miembros del equipo multidisciplinar, y sus funciones se recogen en las leyes de ordenación farmacéutica autonómicas. El Plan de Acción 2025-2027 menciona a los farmacéuticos entre los profesionales a incorporar a los equipos."
+  },
+  "en": {
+   "titulo": "Primary care pharmacy",
+   "resumen": "Pharmacists who work with primary care teams so that medicines are used safely, effectively and efficiently.",
+   "que_hace": [
+    "Reviews treatment for people on many medicines and supports medicines reconciliation at transitions of care.",
+    "Evaluates medicines and produces independent information and recommendations for teams.",
+    "Designs strategies to improve medicines use, such as prudent antibiotic prescribing.",
+    "Trains other health professionals in pharmacotherapy.",
+    "Coordinates with hospital and community pharmacy.",
+    "Contributes to medicines management, storage and safety in practices and care homes."
+   ],
+   "cuando_acudir": [
+    "You do not usually book directly: your doctor or nurse can ask for their input to review your treatment.",
+    "If you take many medicines and have questions, ask your health centre for a medication review.",
+    "For questions about how to take a medicine, you can also ask your community pharmacy.",
+    "If you have a severe reaction after taking a medicine (difficulty breathing, swelling of the face or tongue), call your local emergency number (112 in Europe)."
+   ],
+   "formacion": "Entry is through a degree in Pharmacy. Many primary care pharmacists hold the Hospital Pharmacy specialty obtained through the FIR residency or other postgraduate training in pharmacotherapy and management. The Spanish Society of Primary Care Pharmacists (SEFAP) has long called for regulated specialist training for this field.",
+   "colaboracion": "Works with family medicine and nursing on treatment reviews and deprescribing, with hospitals on discharge reconciliation and with community pharmacies on dispensing and follow-up.",
+   "datos": "According to SEFAP, primary care pharmacists are integrated into regional health services as members of the multidisciplinary team, and their roles are set out in regional pharmacy laws. The 2025–2027 Action Plan lists pharmacists among the professionals to be added to teams."
+  },
+  "fuentes": [
+   {
+    "t": "¿Sabías que hay farmacéuticos en atención primaria?",
+    "org": "Sociedad Española de Farmacéuticos de Atención Primaria (SEFAP)",
+    "year": 2026,
+    "url": "https://sefap.org/wp-content/uploads/2026/04/¿Sabias-que-hay-farmaceuticos-en-atencion-primaria-SEFAP.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "El CISNS aprueba el Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6591"
+   }
+  ],
+  "relacionadas": [
+   "uso-prudente-de-medicamentos",
+   "polifarmacia-y-deprescripcion",
+   "conciliacion-de-la-medicacion",
+   "antibioticos-con-prudencia",
+   "receta-y-plan-de-medicacion"
+  ]
+ },
+ {
+  "slug_es": "odontologia-y-salud-bucodental",
+  "slug_en": "dentistry-and-oral-health",
+  "img_query": "dentist oral health check",
+  "es": {
+   "titulo": "Odontología y salud bucodental",
+   "resumen": "Dentistas e higienistas de las unidades de salud bucodental que previenen y tratan los problemas de la boca dentro de la atención primaria.",
+   "que_hace": [
+    "Realiza revisiones, diagnóstico y tratamiento de problemas bucodentales incluidos en la cartera de servicios pública de cada comunidad.",
+    "Desarrolla programas de salud bucodental infantil: selladores, flúor, educación en higiene.",
+    "Atiende urgencias dentales como dolor, infección o traumatismos.",
+    "Hace seguimiento bucodental en el embarazo y en personas con enfermedades crónicas o discapacidad.",
+    "Detecta precozmente lesiones sospechosas en la mucosa oral.",
+    "Promueve la salud bucodental en escuelas y comunidad, con atención al azúcar y al tabaco."
+   ],
+   "cuando_acudir": [
+    "Para las revisiones de salud bucodental infantil que ofrezca tu comunidad autónoma.",
+    "Ante dolor de muelas, sangrado de encías persistente o una llaga en la boca que no cura en dos o tres semanas.",
+    "Durante el embarazo, para una revisión de la boca.",
+    "Acude a urgencias si una infección dental se acompaña de fiebre, hinchazón que se extiende por la cara o el cuello o dificultad para tragar o respirar; en este último caso, llama al 112."
+   ],
+   "formacion": "Se accede con el grado en Odontología, de 300 créditos ECTS (cinco años), que habilita para la profesión de dentista según la Orden CIN/2136/2008. Las higienistas dentales se forman en un ciclo de formación profesional de grado superior.",
+   "colaboracion": "Trabaja con pediatría y enfermería en la prevención infantil, con matronas en el embarazo, con medicina de familia en personas con diabetes, enfermedades cardiovasculares o tratamientos que afectan a la boca, y con centros educativos.",
+   "datos": "Los requisitos del título de dentista se regulan en la Orden CIN/2136/2008, que fija los planes de estudio en 300 créditos europeos. La cartera pública de salud bucodental varía entre comunidades autónomas, por lo que conviene consultar la del propio servicio de salud."
+  },
+  "en": {
+   "titulo": "Dentistry and oral health",
+   "resumen": "Dentists and dental hygienists in oral health units who prevent and treat mouth problems as part of primary care.",
+   "que_hace": [
+    "Provides check-ups, diagnosis and treatment of oral problems included in each region’s public service portfolio.",
+    "Runs children’s oral health programmes: sealants, fluoride, hygiene education.",
+    "Handles dental emergencies such as pain, infection or trauma.",
+    "Provides oral health follow-up in pregnancy and for people with long-term conditions or disabilities.",
+    "Detects suspicious lesions of the oral mucosa early.",
+    "Promotes oral health in schools and the community, with attention to sugar and tobacco."
+   ],
+   "cuando_acudir": [
+    "For the children’s oral health checks offered in your region.",
+    "For toothache, persistent bleeding gums or a mouth ulcer that has not healed in two to three weeks.",
+    "During pregnancy, for an oral health check.",
+    "Seek emergency care if a dental infection comes with fever, swelling spreading across the face or neck, or difficulty swallowing or breathing; in the latter case, call your local emergency number (112 in Europe)."
+   ],
+   "formacion": "Entry is through a 300-ECTS (five-year) degree in Dentistry, which qualifies graduates as dentists under Order CIN/2136/2008. Dental hygienists train through a higher vocational qualification.",
+   "colaboracion": "Works with paediatrics and nursing on children’s prevention, with midwives in pregnancy, with family medicine for people with diabetes, cardiovascular disease or treatments affecting the mouth, and with schools.",
+   "datos": "Requirements for the dentistry degree are set by Order CIN/2136/2008, which fixes study plans at 300 European credits. The public oral health portfolio varies between regions, so it is worth checking your own health service’s offer."
+  },
+  "fuentes": [
+   {
+    "t": "Orden CIN/2136/2008, de 3 de julio, requisitos de los títulos que habilitan para la profesión de Dentista",
+    "org": "Boletín Oficial del Estado",
+    "year": 2008,
+    "url": "https://www.boe.es/eli/es/o/2008/07/03/cin2136"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Primary health care",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2023,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/primary-health-care"
+   }
+  ],
+  "relacionadas": [
+   "salud-bucodental-infantil",
+   "salud-bucodental-en-adultos",
+   "prevencion-en-la-infancia",
+   "cartera-de-servicios",
+   "embarazo-y-atencion-primaria"
+  ]
+ }
+]

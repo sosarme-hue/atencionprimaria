@@ -1,0 +1,1686 @@
+[
+ {
+  "slug_es": "cansancio-y-malestar",
+  "img_query": "tired woman resting",
+  "es": {
+   "titulo": "Cansancio y malestar",
+   "resumen": "El cansancio es un motivo de consulta muy frecuente: cómo se valora en el centro de salud, qué puede hacer usted y cuándo consultar.",
+   "lead": "Sentirse cansado o «sin fuerzas» es uno de los motivos de consulta más habituales en atención primaria. Casi siempre tiene explicación en el sueño, el estrés, el estado de ánimo o una enfermedad sencilla de identificar, pero merece una valoración ordenada que tenga en cuenta toda la vida de la persona.",
+   "claves": [
+    "El cansancio es un síntoma, no un diagnóstico: hay que entender desde cuándo, cómo es y qué repercusión tiene.",
+    "Sueño, estrés, ánimo, medicamentos y carga de cuidados explican una gran parte de los casos.",
+    "Unas pocas pruebas básicas, bien elegidas, suelen bastar; pedir muchas a la vez aumenta los falsos positivos.",
+    "Pérdida de peso sin motivo, fiebre, sudores nocturnos o sangrados son señales que requieren valoración preferente.",
+    "Cuando el cansancio se prolonga y empeora tras el esfuerzo, conviene valorar la encefalomielitis miálgica o síndrome de fatiga crónica."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El cansancio (o fatiga) es la sensación de falta de energía física o mental que no mejora del todo con el descanso habitual. Se distingue de la somnolencia (ganas de dormir), de la debilidad muscular (falta de fuerza real en un brazo o una pierna) y de la falta de aire. El malestar general es una sensación más difusa de «no estar bien».",
+      "Puede ser reciente, tras una infección o un periodo de estrés, o prolongado durante meses. Su significado cambia mucho según la edad, los antecedentes y los síntomas acompañantes."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El médico o médica de familia conoce el contexto de la persona: su trabajo, su familia, sus tratamientos y su historia. Eso permite distinguir el cansancio esperable (un recién nacido en casa, turnos de noche, un duelo) del que sugiere una enfermedad como anemia, hipotiroidismo, diabetes, depresión, apnea del sueño o, con menos frecuencia, un cáncer.",
+      "La guía clínica de NICE sobre cansancio en adultos (CKS) recomienda una historia y exploración cuidadosas y un conjunto limitado de análisis iniciales. Además, la guía NICE NG206 de 2021 sobre encefalomielitis miálgica / síndrome de fatiga crónica recuerda que esta enfermedad existe, que su síntoma central es el empeoramiento tras el esfuerzo y que no debe tratarse con programas de ejercicio graduado rígidos."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La valoración empieza por escuchar. Preguntas como «¿qué le impide hacer este cansancio?» o «¿a qué lo atribuye usted?» orientan mucho."
+     ],
+     "ul": [
+      "Historia detallada: inicio, evolución, horario, relación con el esfuerzo, sueño, ronquidos, ánimo, consumo de alcohol, medicamentos y cambios vitales.",
+      "Síntomas acompañantes: pérdida de peso, fiebre, sudores, sangrados, falta de aire, dolor, cambios en el hábito intestinal.",
+      "Exploración física orientada: peso, tensión arterial, palidez, ganglios, tiroides, corazón y pulmones.",
+      "Análisis iniciales cuando están indicados: hemograma, glucosa, función renal y hepática, tiroides, ferritina y otros según el caso.",
+      "Cuestionarios validados si procede, por ejemplo para ansiedad, depresión o somnolencia diurna."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Anotar durante una o dos semanas cómo duerme, qué hace y cuándo se nota más cansado.",
+      "Revisar los horarios de sueño y reducir pantallas, cafeína y alcohol por la tarde y la noche.",
+      "Mantener algo de actividad física adaptada a cómo se encuentra, sin forzar si empeora claramente después.",
+      "Llevar a la consulta la lista de medicamentos y suplementos que toma.",
+      "Pensar en la carga que lleva: trabajo, cuidados, preocupaciones económicas. Hablarlo también es parte de la consulta."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia lidera la valoración y el seguimiento. Enfermería ayuda a revisar hábitos, sueño y adherencia a los tratamientos, y realiza seguimiento. Trabajo social interviene cuando el cansancio se relaciona con sobrecarga de cuidados, precariedad o soledad. Si hay sospecha de una enfermedad concreta, se coordina con la especialidad correspondiente o con las unidades de sueño. A menudo, el plan incluye una cita de revisión pactada en unas semanas, porque la evolución en el tiempo es muy informativa."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita si el cansancio dura más de unas semanas sin explicación clara o le impide hacer su vida normal.",
+      "Consulte de forma preferente si se acompaña de pérdida de peso sin buscarla, fiebre persistente, sudores nocturnos, sangrados o bultos.",
+      "Consulte si ronca mucho y se duerme durante el día, sobre todo conduciendo.",
+      "Llame al 112 si el cansancio aparece de forma brusca con dolor en el pecho, falta de aire intensa, desmayo, confusión o debilidad de un lado del cuerpo."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si los análisis salen bien, el cansancio es imaginario. Realidad: el cansancio es real aunque las pruebas sean normales; hay que buscar otras causas y apoyos.",
+      "Mito: un suplemento de vitaminas lo arregla. Realidad: solo ayuda si hay un déficit demostrado; sin él, no suele mejorar el cansancio.",
+      "Mito: cuantas más pruebas, antes se encuentra la causa. Realidad: las pruebas sin una pregunta clara generan hallazgos casuales y preocupación innecesaria."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué análisis me van a pedir?",
+     "a": "Depende de su historia y exploración. Suele incluir un hemograma y algunas determinaciones básicas como glucosa, función renal y tiroides; otras pruebas se añaden si hay una sospecha concreta."
+    },
+    {
+     "q": "¿El cansancio puede deberse a la depresión?",
+     "a": "Sí, es uno de sus síntomas más frecuentes, a menudo junto a falta de interés, alteraciones del sueño o del apetito. Tiene tratamiento y conviene hablarlo."
+    },
+    {
+     "q": "¿Qué es la fatiga poscovid?",
+     "a": "Algunas personas mantienen cansancio y otros síntomas durante meses tras una infección por COVID-19. Se valora en atención primaria y se orienta con un plan de recuperación gradual y adaptado."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Fatigue and feeling unwell",
+   "resumen": "Tiredness is a very common reason to see a GP: how it is assessed in primary care, what you can do and when to seek help.",
+   "lead": "Feeling tired or drained is one of the most common reasons for consulting in primary care. It is usually explained by sleep, stress, mood or a readily identifiable illness, but it deserves a structured assessment that takes the person's whole life into account.",
+   "claves": [
+    "Fatigue is a symptom, not a diagnosis: you need to understand how long, what it is like and how it affects life.",
+    "Sleep, stress, mood, medicines and caring responsibilities explain a large share of cases.",
+    "A few well-chosen basic tests are usually enough; ordering many at once increases false positives.",
+    "Unintended weight loss, fever, night sweats or bleeding are signs that need prompt assessment.",
+    "When fatigue persists and worsens after exertion, ME/CFS should be considered."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Fatigue is a feeling of lack of physical or mental energy that does not fully improve with usual rest. It differs from sleepiness (wanting to sleep), muscle weakness (real loss of strength in an arm or leg) and breathlessness. Feeling generally unwell is a vaguer sense of not being right.",
+      "It may be recent, after an infection or a stressful period, or last for months. Its meaning varies greatly with age, medical history and accompanying symptoms."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Family doctors know the person's context: their work, family, treatments and history. This makes it possible to tell expected tiredness (a newborn at home, night shifts, bereavement) from fatigue suggesting illness such as anaemia, hypothyroidism, diabetes, depression, sleep apnoea or, less often, cancer.",
+      "NICE's Clinical Knowledge Summary on tiredness in adults recommends a careful history and examination and a limited set of initial blood tests. NICE guideline NG206 (2021) on ME/CFS reminds clinicians that this condition exists, that its core symptom is worsening after exertion, and that it should not be managed with rigid graded exercise programmes."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Assessment starts with listening. Questions such as what is this tiredness stopping you from doing? or what do you think is causing it? are very helpful."
+     ],
+     "ul": [
+      "Detailed history: onset, course, time of day, relation to exertion, sleep, snoring, mood, alcohol, medicines and life changes.",
+      "Accompanying symptoms: weight loss, fever, sweats, bleeding, breathlessness, pain, change in bowel habit.",
+      "Focused examination: weight, blood pressure, pallor, lymph nodes, thyroid, heart and lungs.",
+      "Initial blood tests when indicated: full blood count, glucose, kidney and liver function, thyroid, ferritin and others depending on the case.",
+      "Validated questionnaires where relevant, for example for anxiety, depression or daytime sleepiness."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Keep a one- or two-week diary of sleep, activities and when you feel most tired.",
+      "Review sleep routines and cut down on screens, caffeine and alcohol in the afternoon and evening.",
+      "Keep some physical activity suited to how you feel, without pushing on if you clearly feel worse afterwards.",
+      "Bring a list of medicines and supplements to the appointment.",
+      "Think about the load you carry: work, caring, money worries. Talking about it is part of the consultation too."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors lead assessment and follow-up. Nurses help review habits, sleep and treatment adherence, and provide follow-up. Social workers step in when fatigue relates to caring burden, financial hardship or loneliness. If a specific condition is suspected, care is coordinated with the relevant specialty or sleep services. Plans often include an agreed review in a few weeks, because how things change over time is very informative."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Book an appointment if tiredness lasts more than a few weeks without a clear reason or stops you living normally.",
+      "Seek prompt advice if it comes with unintended weight loss, persistent fever, night sweats, bleeding or lumps.",
+      "Seek advice if you snore heavily and fall asleep during the day, especially while driving.",
+      "Call your local emergency number (112 in Europe) if tiredness comes on suddenly with chest pain, severe breathlessness, fainting, confusion or weakness on one side of the body."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if blood tests are normal, the tiredness is imaginary. Fact: fatigue is real even with normal tests; other causes and support should be explored.",
+      "Myth: a vitamin supplement will fix it. Fact: it only helps if there is a proven deficiency; otherwise it rarely improves tiredness.",
+      "Myth: the more tests, the sooner the cause is found. Fact: tests without a clear question produce incidental findings and needless worry."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which blood tests will I have?",
+     "a": "It depends on your history and examination. Usually a full blood count and some basic tests such as glucose, kidney function and thyroid; others are added if there is a specific concern."
+    },
+    {
+     "q": "Can tiredness be due to depression?",
+     "a": "Yes, it is one of its most common symptoms, often with loss of interest or changes in sleep or appetite. It is treatable and worth talking about."
+    },
+    {
+     "q": "What is post-COVID fatigue?",
+     "a": "Some people have tiredness and other symptoms for months after COVID-19. It is assessed in primary care and managed with a gradual, tailored recovery plan."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Tired all the time? What general practitioners request and find in patients with tiredness/fatigue: an audit against NICE Clinical Knowledge Summary of tiredness/fatigue in adults",
+    "org": "Annals of Clinical Biochemistry (Universidad de Dundee)",
+    "year": 2025,
+    "url": "https://discovery.dundee.ac.uk/en/publications/tired-all-the-time-what-general-practitioners-request-and-find-in/"
+   },
+   {
+    "t": "Myalgic encephalomyelitis (or encephalopathy)/chronic fatigue syndrome: diagnosis and management (NG206)",
+    "org": "NICE",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/ng206"
+   },
+   {
+    "t": "Suspected cancer: recognition and referral (NG12)",
+    "org": "NICE",
+    "year": 2026,
+    "url": "https://www.nice.org.uk/guidance/ng12"
+   }
+  ],
+  "relacionadas": [
+   "sintomas-sin-diagnostico-cerrado",
+   "insomnio",
+   "depresion-y-seguimiento",
+   "pruebas-con-una-pregunta",
+   "personas-cuidadoras"
+  ]
+ },
+ {
+  "slug_es": "dolor-y-limitacion-funcional",
+  "img_query": "physiotherapist knee exercise",
+  "es": {
+   "titulo": "Dolor y limitación funcional",
+   "resumen": "Cómo se valora el dolor en atención primaria: dónde, cómo, desde cuándo y, sobre todo, qué le impide hacer y qué quiere recuperar.",
+   "lead": "El dolor es uno de los motivos más frecuentes para acudir al médico. En atención primaria no solo se busca su causa: también se pregunta qué le impide hacer, cómo afecta a su vida y qué objetivos quiere recuperar la persona. Esa mirada funcional guía mejor el tratamiento que la intensidad del dolor por sí sola.",
+   "claves": [
+    "El dolor es una experiencia personal que tiene componentes físicos, emocionales y sociales.",
+    "Se distingue entre dolor agudo, que suele mejorar en días o semanas, y dolor persistente, que dura más de tres meses.",
+    "Pactar objetivos funcionales (caminar, dormir, volver al trabajo) es tan importante como reducir el dolor.",
+    "El movimiento y el ejercicio adaptado son la base del tratamiento en la mayoría de problemas musculoesqueléticos.",
+    "Los medicamentos tienen un papel limitado y deben revisarse con frecuencia, sobre todo los opioides."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La Asociación Internacional para el Estudio del Dolor (IASP) revisó en 2020 su definición: el dolor es una experiencia sensorial y emocional desagradable asociada, o similar a la asociada, a una lesión real o potencial. La definición subraya que el dolor siempre es personal, que está influido por factores biológicos, psicológicos y sociales, y que debe respetarse el relato de quien lo sufre.",
+      "La limitación funcional es la dificultad para realizar actividades cotidianas: vestirse, subir escaleras, trabajar, cuidar o dormir. Dos personas con el mismo diagnóstico pueden tener limitaciones muy distintas."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La mayoría de los problemas de dolor, como el de espalda, cuello, hombro o rodilla, se atienden y resuelven en atención primaria. El equipo conoce a la persona en el tiempo y puede ajustar el plan según su evolución, sus preferencias y su contexto laboral y familiar.",
+      "La guía NICE NG193 de 2021 sobre dolor crónico recomienda una valoración centrada en la persona y, para el dolor crónico primario, propone ejercicio supervisado, intervenciones psicológicas y acupuntura en algunos casos, y desaconseja iniciar muchos de los fármacos habituales, como los opioides, por falta de beneficio demostrado frente a sus riesgos."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La consulta se organiza para entender el dolor y su impacto, descartar señales de alarma y pactar un plan."
+     ],
+     "ul": [
+      "Describir el dolor: localización, inicio, ritmo, factores que lo alivian o empeoran, y síntomas asociados.",
+      "Preguntar por la función: «¿qué ha dejado de hacer por el dolor?» y «¿qué le gustaría volver a hacer?».",
+      "Explorar creencias y miedos: el miedo a moverse puede aumentar la discapacidad.",
+      "Exploración física dirigida y pruebas de imagen solo cuando cambian la decisión.",
+      "Plan compartido: información, ejercicio adaptado, fisioterapia, apoyo psicológico si procede, y fármacos con objetivos y fecha de revisión."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Mantenerse activo dentro de lo posible, aumentando poco a poco la actividad.",
+      "Fijar objetivos concretos y alcanzables, como caminar 15 minutos diarios o dormir toda la noche.",
+      "Alternar actividad y descanso, evitando tanto el reposo prolongado como los sobreesfuerzos.",
+      "Cuidar el sueño, el ánimo y las relaciones, que influyen en cómo se percibe el dolor.",
+      "Revisar con el equipo los analgésicos que toma, también los que compra sin receta."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia valora, diagnostica y coordina. Enfermería acompaña en el autocuidado y la revisión de la medicación. La fisioterapia de atención primaria es clave en la recuperación funcional, con ejercicio terapéutico y educación. Psicología, cuando está disponible en el centro, ayuda con técnicas para manejar el dolor. Trabajo social orienta en adaptaciones laborales o ayudas. Si el dolor no mejora o hay dudas diagnósticas, se deriva a reumatología, traumatología o unidades del dolor."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita si el dolor no mejora en unas semanas, empeora o le impide su actividad diaria.",
+      "Consulte si el dolor le despierta por la noche de forma habitual, o se acompaña de fiebre, pérdida de peso o hinchazón articular.",
+      "Consulte si toma analgésicos a diario durante semanas.",
+      "Llame al 112 ante un dolor torácico opresivo, un dolor intenso y brusco de cabeza o abdomen, un dolor con pérdida de fuerza o un traumatismo grave."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si duele, hay que hacer reposo. Realidad: en la mayoría de los dolores musculoesqueléticos, el movimiento acelera la recuperación.",
+      "Mito: más dolor significa más daño. Realidad: el dolor no siempre refleja la magnitud de la lesión, sobre todo cuando es persistente.",
+      "Mito: una resonancia aclarará la causa. Realidad: muchas imágenes muestran cambios que también tienen personas sin dolor."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es el dolor crónico primario?",
+     "a": "Es un dolor que dura más de tres meses, causa malestar emocional o limitación importante y no se explica mejor por otra enfermedad. Un ejemplo es la fibromialgia."
+    },
+    {
+     "q": "¿Los opioides sirven para el dolor crónico?",
+     "a": "En el dolor crónico no oncológico su beneficio a largo plazo es escaso y sus riesgos importantes. Si se usan, debe ser con objetivos claros, la dosis más baja y revisión frecuente."
+    },
+    {
+     "q": "¿Necesito fisioterapia?",
+     "a": "Muchas personas mejoran con ejercicio que pueden hacer en casa tras unas indicaciones. La fisioterapia de atención primaria se indica cuando hace falta una valoración o un programa específico."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Pain and functional limitation",
+   "resumen": "How pain is assessed in primary care: where, how, since when and, above all, what it stops you doing and what you want back.",
+   "lead": "Pain is one of the most common reasons to see a doctor. In primary care the aim is not just to find its cause, but also to ask what it stops the person doing, how it affects their life and what they want to get back. This functional view guides treatment better than pain intensity alone.",
+   "claves": [
+    "Pain is a personal experience with physical, emotional and social components.",
+    "Acute pain usually improves in days or weeks; persistent pain lasts more than three months.",
+    "Agreeing functional goals (walking, sleeping, returning to work) is as important as reducing pain.",
+    "Movement and tailored exercise are the cornerstone of treatment for most musculoskeletal problems.",
+    "Medicines play a limited role and should be reviewed often, especially opioids."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "In 2020 the International Association for the Study of Pain (IASP) revised its definition: pain is an unpleasant sensory and emotional experience associated with, or resembling that associated with, actual or potential tissue damage. The definition stresses that pain is always personal, shaped by biological, psychological and social factors, and that a person's report of pain should be respected.",
+      "Functional limitation is difficulty with daily activities: dressing, climbing stairs, working, caring or sleeping. Two people with the same diagnosis can have very different limitations."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most pain problems, such as back, neck, shoulder or knee pain, are managed and resolved in primary care. The team knows the person over time and can adjust the plan according to progress, preferences and work and family context.",
+      "NICE guideline NG193 (2021) on chronic pain recommends person-centred assessment and, for chronic primary pain, suggests supervised exercise, psychological therapies and, in some cases, acupuncture, while advising against starting many commonly used drugs, such as opioids, because benefits have not been shown to outweigh risks."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "The consultation aims to understand the pain and its impact, rule out warning signs and agree a plan."
+     ],
+     "ul": [
+      "Describe the pain: location, onset, pattern, what eases or worsens it, and associated symptoms.",
+      "Ask about function: what have you stopped doing because of the pain? and what would you like to get back to?",
+      "Explore beliefs and fears: fear of movement can increase disability.",
+      "Focused examination, with imaging only when it would change the decision.",
+      "Shared plan: information, tailored exercise, physiotherapy, psychological support where relevant, and medicines with goals and a review date."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Stay as active as you can, increasing activity gradually.",
+      "Set specific, achievable goals, such as walking 15 minutes a day or sleeping through the night.",
+      "Pace activity and rest, avoiding both prolonged rest and overdoing it.",
+      "Look after sleep, mood and relationships, which influence how pain is felt.",
+      "Review the painkillers you take with the team, including over-the-counter ones."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors assess, diagnose and coordinate. Nurses support self-management and medication review. Primary care physiotherapists are key to functional recovery, with therapeutic exercise and education. Psychologists, where available in the health centre, help with pain management techniques. Social workers advise on workplace adjustments or benefits. If pain does not improve or the diagnosis is unclear, referral to rheumatology, orthopaedics or pain services may follow."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Book an appointment if pain does not improve within a few weeks, gets worse or stops your daily activities.",
+      "Seek advice if pain regularly wakes you at night or comes with fever, weight loss or joint swelling.",
+      "Seek advice if you have been taking painkillers daily for weeks.",
+      "Call your local emergency number (112 in Europe) for crushing chest pain, sudden severe head or abdominal pain, pain with loss of strength, or major injury."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if it hurts, rest. Fact: for most musculoskeletal pain, movement speeds recovery.",
+      "Myth: more pain means more damage. Fact: pain does not always reflect the extent of injury, especially when it persists.",
+      "Myth: an MRI will reveal the cause. Fact: many scans show changes that are also found in people without pain."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is chronic primary pain?",
+     "a": "Pain lasting more than three months that causes significant distress or disability and is not better explained by another condition. Fibromyalgia is an example."
+    },
+    {
+     "q": "Do opioids help chronic pain?",
+     "a": "For chronic non-cancer pain, their long-term benefit is small and their risks significant. If used, it should be with clear goals, the lowest dose and frequent review."
+    },
+    {
+     "q": "Do I need physiotherapy?",
+     "a": "Many people improve with exercises they can do at home after some guidance. Primary care physiotherapy is offered when an assessment or a specific programme is needed."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "The revised International Association for the Study of Pain definition of pain: concepts, challenges, and compromises (Pain 2020;161:1976-82)",
+    "org": "IASP / Pain",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32694387/"
+   },
+   {
+    "t": "Chronic pain (primary and secondary) in over 16s: assessment of all chronic pain and management of chronic primary pain (NG193)",
+    "org": "NICE",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/ng193"
+   },
+   {
+    "t": "Low back pain and sciatica in over 16s: assessment and management (NG59)",
+    "org": "NICE",
+    "year": 2020,
+    "url": "https://www.nice.org.uk/guidance/ng59"
+   }
+  ],
+  "relacionadas": [
+   "dolor-persistente",
+   "dolor-de-espalda",
+   "fisioterapia-en-atencion-primaria",
+   "ejercicio-terapeutico",
+   "actividad-funcional"
+  ]
+ },
+ {
+  "slug_es": "tos-y-sintomas-respiratorios",
+  "img_query": "man coughing",
+  "es": {
+   "titulo": "Tos y síntomas respiratorios",
+   "resumen": "Tos, mocos, dolor de garganta o falta de aire: cuándo cuidarse en casa, cuándo consultar y por qué no siempre hacen falta antibióticos.",
+   "lead": "La tos y los síntomas respiratorios son de los motivos de consulta más frecuentes, sobre todo en otoño e invierno. La mayoría se deben a infecciones víricas que mejoran solas, pero la duración de la tos, la falta de aire y la vulnerabilidad de cada persona marcan cuándo hace falta una valoración.",
+   "claves": [
+    "La tos aguda por una infección respiratoria suele durar unas tres semanas, a veces más, sin que eso indique gravedad.",
+    "La mayoría de infecciones respiratorias son víricas y los antibióticos no las acortan.",
+    "La falta de aire, el dolor torácico o la confusión son señales que requieren valoración rápida.",
+    "Una tos que dura más de tres a ocho semanas merece una consulta para buscar su causa.",
+    "La edad avanzada, el embarazo y las enfermedades crónicas aumentan el riesgo de complicaciones."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La tos es un reflejo de defensa que limpia las vías respiratorias. Según su duración se habla de tos aguda (menos de tres semanas), subaguda (de tres a ocho semanas) y crónica (más de ocho semanas). Otros síntomas respiratorios frecuentes son la mucosidad nasal, el dolor de garganta, la ronquera, los pitos o sibilancias y la falta de aire (disnea).",
+      "Las causas más frecuentes de tos aguda son los resfriados, la gripe, la COVID-19 y las bronquitis agudas, casi siempre víricas. La tos crónica en adultos se asocia con frecuencia al tabaco, el asma, el goteo nasal posterior, el reflujo gastroesofágico, la EPOC o algunos fármacos, como ciertos antihipertensivos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Las infecciones respiratorias generan picos de demanda cada invierno. El equipo de atención primaria tiene un papel clave para atender a quien lo necesita, tranquilizar con información fiable y evitar antibióticos innecesarios, que no ayudan en las infecciones víricas y favorecen la resistencia antimicrobiana, considerada por la OMS una de las principales amenazas para la salud pública mundial.",
+      "La guía NICE NG120 sobre tos aguda recomienda no prescribir antibióticos de entrada a la mayoría de las personas, informar de que la tos puede durar tres o cuatro semanas y reservar el antibiótico para quienes tienen más riesgo o empeoran. En España, el Plan Nacional frente a la Resistencia a los Antibióticos (PRAN) promueve este uso prudente."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La valoración combina la historia, la exploración y la situación de cada persona."
+     ],
+     "ul": [
+      "Duración y características de la tos: seca o con flemas, con sangre, nocturna, tras el ejercicio.",
+      "Síntomas de alarma: falta de aire, dolor torácico, fiebre alta persistente, confusión, pérdida de peso.",
+      "Exploración: frecuencia respiratoria, saturación de oxígeno con pulsioxímetro, auscultación pulmonar.",
+      "Factores de vulnerabilidad: edad, embarazo, EPOC, asma, insuficiencia cardiaca, diabetes, inmunodepresión.",
+      "Pruebas cuando aportan: test rápido de gripe o COVID-19 si cambia el manejo, radiografía de tórax ante sospecha de neumonía o tos persistente, espirometría en la tos crónica."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Descansar, beber líquidos y aliviar los síntomas; la miel puede ayudar a calmar la tos en adultos y niños mayores de un año.",
+      "Evitar el humo del tabaco, y si fuma, aprovechar para plantearse dejarlo con apoyo.",
+      "Lavarse las manos, ventilar y usar mascarilla si tiene síntomas y está con personas vulnerables.",
+      "Vacunarse frente a la gripe, la COVID-19 y el neumococo si le corresponde según su edad o situación.",
+      "No guardar ni tomar antibióticos sobrantes de otras ocasiones."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería atiende muchas consultas de síntomas respiratorios leves con protocolos, mide constantes y educa en autocuidados y técnica de inhaladores. Medicina de familia valora los casos con más riesgo o de evolución atípica. Las consultas telefónicas son útiles para seguir la evolución, pero ante falta de aire o empeoramiento se prioriza la valoración presencial. En tos crónica se coordina con neumología, otorrinolaringología o digestivo según la sospecha."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si la tos dura más de tres semanas, o antes si es intensa o va a peor.",
+      "Consulte si tose con sangre, pierde peso sin motivo o tiene ronquera más de tres semanas, especialmente si fuma o ha fumado.",
+      "Consulte si tiene una enfermedad crónica y sus síntomas empeoran, o si la fiebre dura más de tres días.",
+      "Llame al 112 ante una dificultad respiratoria intensa, labios azulados, dolor torácico fuerte, confusión o somnolencia marcada."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si las flemas son verdes, hace falta antibiótico. Realidad: el color de las flemas no distingue entre infección vírica y bacteriana.",
+      "Mito: la tos debe desaparecer en una semana. Realidad: tras una infección respiratoria es normal que dure tres semanas o más.",
+      "Mito: los jarabes para la tos curan la infección. Realidad: como mucho alivian algo los síntomas; la evidencia de beneficio es limitada."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuándo necesito una radiografía?",
+     "a": "Cuando hay sospecha de neumonía, la tos dura más de tres semanas sin explicación o hay otros síntomas de alarma. En un resfriado o bronquitis aguda sin complicaciones no suele ser necesaria."
+    },
+    {
+     "q": "¿Es útil un pulsioxímetro en casa?",
+     "a": "Puede serlo en personas con enfermedades respiratorias crónicas o con indicación del equipo. Siempre se interpreta junto a cómo se encuentra la persona."
+    },
+    {
+     "q": "¿Qué es una receta diferida de antibiótico?",
+     "a": "Es una receta que el profesional entrega con la indicación de usarla solo si los síntomas empeoran o no mejoran en un plazo pactado. Reduce el uso innecesario sin dejar a la persona desprotegida."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Cough and respiratory symptoms",
+   "resumen": "Cough, runny nose, sore throat or breathlessness: when to self-care, when to seek advice and why antibiotics are often not needed.",
+   "lead": "Cough and respiratory symptoms are among the most common reasons for consulting, especially in autumn and winter. Most are caused by viral infections that get better on their own, but how long the cough lasts, breathlessness and each person's vulnerability determine when an assessment is needed.",
+   "claves": [
+    "Acute cough from a respiratory infection usually lasts around three weeks, sometimes longer, without this indicating anything serious.",
+    "Most respiratory infections are viral and antibiotics do not shorten them.",
+    "Breathlessness, chest pain or confusion are signs that need prompt assessment.",
+    "A cough lasting more than three to eight weeks deserves a consultation to find its cause.",
+    "Older age, pregnancy and long-term conditions increase the risk of complications."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Cough is a protective reflex that clears the airways. By duration it is called acute (less than three weeks), subacute (three to eight weeks) or chronic (more than eight weeks). Other common respiratory symptoms include a runny nose, sore throat, hoarseness, wheeze and breathlessness.",
+      "The commonest causes of acute cough are colds, flu, COVID-19 and acute bronchitis, almost always viral. Chronic cough in adults is often linked to smoking, asthma, postnasal drip, gastro-oesophageal reflux, COPD or certain medicines, such as some blood pressure drugs."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Respiratory infections cause peaks in demand every winter. The primary care team plays a key role in seeing those who need care, reassuring with reliable information and avoiding unnecessary antibiotics, which do not help viral infections and drive antimicrobial resistance, which WHO considers one of the top global public health threats.",
+      "NICE guideline NG120 on acute cough recommends not offering antibiotics initially to most people, explaining that cough can last three to four weeks, and reserving antibiotics for those at higher risk or who get worse. In Spain, the National Plan against Antibiotic Resistance (PRAN) promotes this prudent use."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Assessment combines the history, examination and the person's circumstances."
+     ],
+     "ul": [
+      "Duration and type of cough: dry or productive, with blood, at night, after exercise.",
+      "Warning symptoms: breathlessness, chest pain, persistent high fever, confusion, weight loss.",
+      "Examination: breathing rate, oxygen saturation with a pulse oximeter, listening to the chest.",
+      "Vulnerability: age, pregnancy, COPD, asthma, heart failure, diabetes, weakened immunity.",
+      "Tests when helpful: rapid flu or COVID-19 test if it changes management, chest X-ray if pneumonia is suspected or cough persists, spirometry for chronic cough."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Rest, drink fluids and relieve symptoms; honey can help soothe cough in adults and children over one year.",
+      "Avoid tobacco smoke and, if you smoke, consider this a chance to quit with support.",
+      "Wash your hands, ventilate rooms and wear a mask if you have symptoms and are around vulnerable people.",
+      "Get vaccinated against flu, COVID-19 and pneumococcus if recommended for your age or situation.",
+      "Do not keep or take leftover antibiotics from previous illnesses."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Nurses handle many consultations for mild respiratory symptoms using protocols, measure vital signs and teach self-care and inhaler technique. Family doctors assess higher-risk or unusual cases. Phone consultations are useful for follow-up, but breathlessness or deterioration call for face-to-face assessment. For chronic cough, care is coordinated with respiratory, ENT or gastroenterology services depending on the suspected cause."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Seek advice if your cough lasts more than three weeks, or sooner if it is severe or getting worse.",
+      "Seek advice if you cough up blood, lose weight without trying or have hoarseness for more than three weeks, especially if you smoke or used to.",
+      "Seek advice if you have a long-term condition and your symptoms worsen, or if fever lasts more than three days.",
+      "Call your local emergency number (112 in Europe) for severe breathing difficulty, blue lips, severe chest pain, confusion or marked drowsiness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: green phlegm means you need antibiotics. Fact: phlegm colour does not distinguish viral from bacterial infection.",
+      "Myth: a cough should be gone within a week. Fact: after a respiratory infection it is normal for it to last three weeks or more.",
+      "Myth: cough syrups cure the infection. Fact: at best they ease symptoms slightly; evidence of benefit is limited."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When do I need a chest X-ray?",
+     "a": "When pneumonia is suspected, the cough lasts more than three weeks without explanation or there are other warning symptoms. It is not usually needed for an uncomplicated cold or acute bronchitis."
+    },
+    {
+     "q": "Is a home pulse oximeter useful?",
+     "a": "It can be for people with long-term lung conditions or when advised by the team. Readings are always interpreted alongside how the person feels."
+    },
+    {
+     "q": "What is a delayed antibiotic prescription?",
+     "a": "A prescription given with advice to use it only if symptoms worsen or do not improve within an agreed time. It reduces unnecessary use without leaving the person unprotected."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Cough (acute): antimicrobial prescribing (NG120)",
+    "org": "NICE",
+    "year": 2019,
+    "url": "https://www.nice.org.uk/guidance/ng120"
+   },
+   {
+    "t": "Antimicrobial resistance (fact sheet)",
+    "org": "Organización Mundial de la Salud",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+   },
+   {
+    "t": "Plan Nacional frente a la Resistencia a los Antibióticos (PRAN) 2025-2027",
+    "org": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+    "year": 2025,
+    "url": "https://resistenciaantibioticos.es/sites/default/files/2025-05/Plan%20Nacional%20frente%20a%20la%20Resistencia%20a%20los%20Antibi%C3%B3ticos%202025-2027%20(Documento%20de%20trabajo).pdf"
+   },
+   {
+    "t": "Suspected cancer: recognition and referral (NG12)",
+    "org": "NICE",
+    "year": 2026,
+    "url": "https://www.nice.org.uk/guidance/ng12"
+   }
+  ],
+  "relacionadas": [
+   "antibioticos-con-prudencia",
+   "enfermedad-respiratoria-cronica",
+   "vacunacion-a-lo-largo-de-la-vida",
+   "fiebre-en-la-infancia",
+   "espirometria"
+  ]
+ },
+ {
+  "slug_es": "sintomas-digestivos",
+  "img_query": "abdominal pain woman",
+  "es": {
+   "titulo": "Síntomas digestivos",
+   "resumen": "Ardor, dolor de barriga, diarrea o estreñimiento: cómo se valoran en atención primaria, qué ayuda y qué señales requieren consultar.",
+   "lead": "Ardor, digestiones pesadas, hinchazón, diarrea o estreñimiento son molestias muy comunes. Casi siempre son benignas y mejoran con cambios sencillos, pero algunas señales, como la pérdida de peso, la sangre en las heces o la dificultad para tragar, deben valorarse sin demora.",
+   "claves": [
+    "Describir bien el patrón (cuándo, cómo, con qué se relaciona) es la mejor herramienta diagnóstica.",
+    "Muchos síntomas digestivos tienen relación con la alimentación, el estrés y algunos medicamentos.",
+    "Los trastornos funcionales, como el síndrome del intestino irritable, son frecuentes, reales y tratables.",
+    "Pérdida de peso, sangrado, anemia, vómitos persistentes o dificultad para tragar son señales de alarma.",
+    "El programa de cribado de cáncer colorrectal con test de sangre oculta en heces se ofrece cada dos años a partir de los 50 años, dentro de los límites de edad del programa de cada comunidad."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Los síntomas digestivos incluyen ardor o acidez, dolor o malestar en la parte alta del abdomen (dispepsia), náuseas y vómitos, hinchazón, gases, diarrea, estreñimiento, cambios en el ritmo intestinal y sangrado. Pueden ser agudos, como en una gastroenteritis, o crónicos y recurrentes.",
+      "Entre las causas más frecuentes están el reflujo gastroesofágico, la dispepsia funcional, el síndrome del intestino irritable, las infecciones, la intolerancia a algunos alimentos, la enfermedad celíaca y los efectos de fármacos como los antiinflamatorios, el hierro o algunos antidiabéticos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La gran mayoría de las personas con síntomas digestivos se atienden en el centro de salud. El reto es doble: evitar pruebas y tratamientos innecesarios en problemas funcionales, y reconocer a tiempo las señales que obligan a estudiar más a fondo.",
+      "Las guías NICE sobre dispepsia y reflujo (CG184) e intestino irritable (CG61) proponen un abordaje escalonado: cambios en el estilo de vida, revisión de fármacos, pruebas sencillas como la detección de Helicobacter pylori o la serología de celiaquía, y tratamientos dirigidos a los síntomas. La guía NICE NG12 enumera los síntomas que deben llevar a derivar con rapidez por sospecha de cáncer."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La consulta combina historia, exploración y algunas pruebas seleccionadas."
+     ],
+     "ul": [
+      "Patrón de los síntomas: relación con las comidas, el ayuno, el estrés o la posición; cambios en las deposiciones.",
+      "Revisión de medicamentos y consumo de alcohol y tabaco.",
+      "Exploración abdominal y, si procede, tacto rectal.",
+      "Análisis cuando aportan: hemograma, ferritina, serología de celiaquía, función hepática; test de Helicobacter pylori en dispepsia; sangre oculta en heces en contexto de cribado o de síntomas.",
+      "Derivación a endoscopia o a digestivo ante señales de alarma o falta de respuesta."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Llevar un diario de síntomas, comidas y deposiciones durante dos semanas.",
+      "Comer despacio, en raciones moderadas, y evitar acostarse justo después de cenar si tiene reflujo.",
+      "Aumentar poco a poco la fibra y los líquidos, y moverse a diario, si hay estreñimiento.",
+      "Reducir alcohol y tabaco, y consultar antes de tomar antiinflamatorios de forma habitual.",
+      "En una diarrea aguda, priorizar la hidratación y la higiene de manos para no contagiar."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia orienta el diagnóstico, decide qué pruebas pedir y cuándo derivar. Enfermería educa en alimentación, hidratación y manejo de los síntomas, y participa en el programa de cribado de cáncer colorrectal. Los profesionales de nutrición, cuando están disponibles, ayudan con dietas específicas como la baja en FODMAP en el intestino irritable, que conviene hacer con supervisión. Psicología puede ayudar cuando el estrés y la ansiedad amplifican los síntomas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si los síntomas duran varias semanas, recurren o afectan a su vida diaria.",
+      "Consulte de forma preferente si pierde peso sin buscarlo, nota dificultad o dolor al tragar, vomita de forma persistente, ve sangre en las heces o cambia su ritmo intestinal de forma mantenida, sobre todo a partir de los 50 años.",
+      "Consulte ante una diarrea que dura más de una semana o con signos de deshidratación.",
+      "Llame al 112 ante vómitos con sangre o en posos de café, heces negras como el alquitrán con mareo, dolor abdominal muy intenso y brusco, o abdomen duro con fiebre."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: el intestino irritable es psicológico. Realidad: es un trastorno de la interacción entre intestino y cerebro, con síntomas reales y tratamientos eficaces.",
+      "Mito: si tengo gases, debo dejar el gluten. Realidad: retirar el gluten sin estudio previo dificulta diagnosticar la celiaquía.",
+      "Mito: los protectores de estómago se pueden tomar siempre sin problema. Realidad: tomados durante años sin indicación tienen efectos adversos; conviene revisarlos."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es el test de sangre oculta en heces?",
+     "a": "Es una prueba sencilla que detecta restos de sangre no visibles en las heces. Se usa en el programa de cribado de cáncer colorrectal y, en algunos casos, para valorar síntomas."
+    },
+    {
+     "q": "¿Necesito una endoscopia?",
+     "a": "Solo en algunos casos: señales de alarma, edad y síntomas concretos o falta de respuesta al tratamiento. Muchas dispepsias se manejan sin ella."
+    },
+    {
+     "q": "¿Cuándo debo dejar de tomar un medicamento que me sienta mal?",
+     "a": "Coméntelo antes con su equipo. Puede haber alternativas o formas de tomarlo que reduzcan las molestias."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Digestive symptoms",
+   "resumen": "Heartburn, tummy pain, diarrhoea or constipation: how they are assessed in primary care, what helps and which signs need checking.",
+   "lead": "Heartburn, indigestion, bloating, diarrhoea or constipation are very common. They are usually benign and improve with simple changes, but some signs, such as weight loss, blood in the stools or difficulty swallowing, should be assessed without delay.",
+   "claves": [
+    "Describing the pattern well (when, how, linked to what) is the best diagnostic tool.",
+    "Many digestive symptoms are related to diet, stress and certain medicines.",
+    "Functional disorders such as irritable bowel syndrome are common, real and treatable.",
+    "Weight loss, bleeding, anaemia, persistent vomiting or difficulty swallowing are warning signs.",
+    "In Spain, bowel cancer screening with a faecal occult blood test is offered every two years from age 50, within the age limits of each regional programme."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Digestive symptoms include heartburn, pain or discomfort in the upper abdomen (dyspepsia), nausea and vomiting, bloating, wind, diarrhoea, constipation, changes in bowel habit and bleeding. They may be acute, as in gastroenteritis, or long-term and recurrent.",
+      "Common causes include gastro-oesophageal reflux, functional dyspepsia, irritable bowel syndrome, infections, food intolerances, coeliac disease and side effects of medicines such as anti-inflammatories, iron or some diabetes drugs."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most people with digestive symptoms are seen at the health centre. The challenge is twofold: avoiding unnecessary tests and treatments for functional problems, and recognising in time the signs that call for further investigation.",
+      "NICE guidelines on dyspepsia and reflux (CG184) and irritable bowel syndrome (CG61) set out a stepped approach: lifestyle changes, medicine review, simple tests such as Helicobacter pylori testing or coeliac serology, and treatments aimed at symptoms. NICE NG12 lists the symptoms that should prompt urgent referral for suspected cancer."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "The consultation combines history, examination and selected tests."
+     ],
+     "ul": [
+      "Symptom pattern: link to meals, fasting, stress or posture; changes in bowel movements.",
+      "Review of medicines, alcohol and tobacco.",
+      "Abdominal examination and, if needed, rectal examination.",
+      "Tests where helpful: full blood count, ferritin, coeliac serology, liver function; Helicobacter pylori test for dyspepsia; faecal occult blood test for screening or symptoms.",
+      "Referral for endoscopy or to gastroenterology for warning signs or lack of response."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Keep a two-week diary of symptoms, meals and bowel movements.",
+      "Eat slowly, in moderate portions, and avoid lying down straight after dinner if you have reflux.",
+      "Increase fibre and fluids gradually and move every day if you are constipated.",
+      "Cut down on alcohol and tobacco, and check before taking anti-inflammatories regularly.",
+      "With acute diarrhoea, focus on hydration and handwashing to avoid spreading infection."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors guide diagnosis, decide on tests and when to refer. Nurses advise on diet, hydration and symptom management and take part in the bowel cancer screening programme. Dietitians, where available, help with specific diets such as low-FODMAP for irritable bowel syndrome, which is best followed with supervision. Psychologists can help when stress and anxiety amplify symptoms."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Seek advice if symptoms last several weeks, keep coming back or affect daily life.",
+      "Seek prompt advice if you lose weight without trying, have difficulty or pain swallowing, vomit persistently, see blood in your stools or have a lasting change in bowel habit, especially from age 50.",
+      "Seek advice for diarrhoea lasting more than a week or with signs of dehydration.",
+      "Call your local emergency number (112 in Europe) for vomiting blood or coffee-ground material, black tarry stools with dizziness, sudden very severe abdominal pain, or a rigid abdomen with fever."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: irritable bowel syndrome is all in the mind. Fact: it is a disorder of gut-brain interaction, with real symptoms and effective treatments.",
+      "Myth: if I have wind I should stop eating gluten. Fact: cutting out gluten before testing makes coeliac disease harder to diagnose.",
+      "Myth: stomach protectors can be taken forever without problems. Fact: taken for years without a clear reason they have side effects; they should be reviewed."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is a faecal occult blood test?",
+     "a": "A simple test that detects traces of blood not visible in the stool. It is used in bowel cancer screening and sometimes to assess symptoms."
+    },
+    {
+     "q": "Do I need an endoscopy?",
+     "a": "Only in some cases: warning signs, certain ages and symptoms, or no response to treatment. Many cases of dyspepsia are managed without one."
+    },
+    {
+     "q": "When should I stop a medicine that upsets my stomach?",
+     "a": "Talk to your team first. There may be alternatives or ways of taking it that reduce side effects."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Gastro-oesophageal reflux disease and dyspepsia in adults: investigation and management (CG184)",
+    "org": "NICE",
+    "year": 2019,
+    "url": "https://www.nice.org.uk/guidance/cg184"
+   },
+   {
+    "t": "Irritable bowel syndrome in adults: diagnosis and management (CG61)",
+    "org": "NICE",
+    "year": 2017,
+    "url": "https://www.nice.org.uk/guidance/cg61"
+   },
+   {
+    "t": "Suspected cancer: recognition and referral (NG12)",
+    "org": "NICE",
+    "year": 2026,
+    "url": "https://www.nice.org.uk/guidance/ng12"
+   }
+  ],
+  "relacionadas": [
+   "cribados-con-criterio",
+   "polifarmacia-y-deprescripcion",
+   "alimentacion-y-enfermedades-cronicas",
+   "pruebas-con-una-pregunta",
+   "sintomas-sin-diagnostico-cerrado"
+  ]
+ },
+ {
+  "slug_es": "mareo-cefalea-y-sintomas-neurologicos",
+  "img_query": "woman headache",
+  "es": {
+   "titulo": "Mareo, cefalea y síntomas neurológicos",
+   "resumen": "Dolor de cabeza, mareo, hormigueos o pérdida de fuerza: cómo describirlos, cómo se valoran y qué señales exigen llamar al 112.",
+   "lead": "El dolor de cabeza y el mareo son muy frecuentes y casi siempre benignos. Aun así, describirlos con precisión ayuda mucho a orientar la causa, y conocer las señales de un ictus o de una cefalea de alarma permite actuar a tiempo cuando de verdad importa.",
+   "claves": [
+    "La mayoría de las cefaleas son primarias, como la tensional o la migraña, y no se deben a una enfermedad grave.",
+    "El uso frecuente de analgésicos puede cronificar el dolor de cabeza (cefalea por abuso de medicación).",
+    "«Mareo» puede significar vértigo, inestabilidad o sensación de desmayo: distinguirlos orienta el diagnóstico.",
+    "Una debilidad o adormecimiento brusco de un lado del cuerpo, la boca torcida o la dificultad para hablar son un ictus hasta que se demuestre lo contrario: llame al 112.",
+    "Un dolor de cabeza súbito y muy intenso, «el peor de su vida», requiere atención urgente."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Bajo este epígrafe se agrupan síntomas muy distintos. La cefalea (dolor de cabeza) puede ser primaria, cuando el dolor es la propia enfermedad, como en la migraña, la cefalea tensional o la cefalea en racimos, o secundaria a otra causa, como una infección, un traumatismo o, rara vez, una hemorragia o un tumor.",
+      "El mareo engloba el vértigo (sensación de que todo gira, a menudo de origen en el oído interno, como el vértigo posicional paroxístico benigno), la inestabilidad al caminar y la presíncope (sensación de que uno va a desmayarse, frecuente con cambios de tensión arterial o algunos fármacos). Otros síntomas neurológicos son los hormigueos, la pérdida de fuerza, los temblores, las alteraciones de la visión o de la memoria."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La gran mayoría de las cefaleas y los mareos se diagnostican y tratan en el centro de salud a partir de la historia clínica y la exploración. La guía NICE CG150 sobre cefaleas en mayores de 12 años desaconseja pedir pruebas de imagen solo para tranquilizar cuando la cefalea es primaria, y recomienda prestar atención al abuso de medicación. La guía NICE NG127 ayuda a decidir qué síntomas neurológicos deben derivarse y con qué urgencia.",
+      "Atención primaria también tiene un papel clave en el ictus: reconocer sus síntomas, activar el código ictus a través del 112 y, después, prevenir nuevos episodios controlando la tensión arterial, el colesterol, la diabetes, el tabaco y la fibrilación auricular."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La descripción precisa del síntoma es la herramienta más útil."
+     ],
+     "ul": [
+      "Cefalea: inicio, localización, tipo de dolor, duración, frecuencia, síntomas asociados (náuseas, luz, aura), desencadenantes y medicación usada.",
+      "Mareo: ¿gira todo, se siente inestable o va a desmayarse?, ¿cuánto dura?, ¿con qué movimientos aparece?",
+      "Exploración neurológica básica, tensión arterial (también de pie), fondo de ojo y maniobras posicionales si hay vértigo.",
+      "Diario de cefaleas para ver el patrón y el consumo de analgésicos.",
+      "Pruebas de imagen o derivación cuando hay signos de alarma, síntomas neurológicos focales o un patrón atípico."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Llevar un diario de dolor de cabeza o mareos durante unas semanas: cuándo, cuánto dura, qué tomó.",
+      "Limitar los analgésicos a menos de unos pocos días a la semana y comentar con su equipo si los necesita más.",
+      "Mantener horarios regulares de sueño y comidas, hidratación y actividad física.",
+      "En el vértigo posicional, levantarse despacio; existen maniobras sencillas que el profesional puede enseñarle.",
+      "Aprender a reconocer los signos de ictus: cara torcida, brazo que cae, habla alterada; y saber que hay que llamar al 112 de inmediato."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia diagnostica la mayoría de las cefaleas y mareos, pauta tratamientos preventivos cuando hacen falta y decide la derivación a neurología u otorrinolaringología. Enfermería revisa la tensión arterial, educa en el uso de la medicación y en hábitos, y realiza el seguimiento de los factores de riesgo vascular. La fisioterapia vestibular puede ayudar en algunos mareos persistentes."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si los dolores de cabeza son nuevos, cambian de patrón, aumentan de frecuencia o necesita analgésicos muchos días al mes.",
+      "Consulte si el mareo es frecuente, le provoca caídas o aparece tras empezar un medicamento.",
+      "Consulte de forma preferente si una cefalea nueva aparece a partir de los 50 años, empeora al toser o al tumbarse, o se acompaña de fiebre o malestar general.",
+      "Llame al 112 ante pérdida brusca de fuerza o sensibilidad en un lado del cuerpo, boca torcida, dificultad para hablar o entender, pérdida brusca de visión, cefalea súbita muy intensa, convulsión, confusión o cefalea con fiebre y rigidez de nuca. Anote la hora de inicio: en el ictus, cada minuto cuenta."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: un dolor de cabeza fuerte siempre necesita un escáner. Realidad: la intensidad no indica gravedad en las cefaleas primarias; lo que importa son las señales de alarma.",
+      "Mito: si el síntoma de ictus se pasa solo, no hace falta ir a urgencias. Realidad: un accidente isquémico transitorio avisa de un riesgo alto de ictus y requiere valoración urgente.",
+      "Mito: el mareo siempre viene de las cervicales. Realidad: las causas más frecuentes son el oído interno, la tensión arterial y los fármacos."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es la cefalea por abuso de medicación?",
+     "a": "Es un dolor de cabeza que se hace diario o casi diario por tomar analgésicos con mucha frecuencia. Se trata reduciendo esos fármacos con apoyo y, a menudo, con un tratamiento preventivo."
+    },
+    {
+     "q": "¿La migraña tiene tratamiento preventivo?",
+     "a": "Sí. Si las crisis son frecuentes o incapacitantes, existen tratamientos preventivos que su médico puede valorar, además de medidas de estilo de vida."
+    },
+    {
+     "q": "¿Qué es el vértigo posicional paroxístico benigno?",
+     "a": "Es un vértigo breve que aparece al girar la cabeza o tumbarse, por el desplazamiento de pequeños cristales del oído interno. Suele resolverse con maniobras de reposicionamiento."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Dizziness, headache and neurological symptoms",
+   "resumen": "Headache, dizziness, tingling or weakness: how to describe them, how they are assessed and which signs mean calling 112.",
+   "lead": "Headache and dizziness are very common and almost always benign. Even so, describing them precisely helps a great deal in pinpointing the cause, and knowing the signs of stroke or a worrying headache allows prompt action when it really matters.",
+   "claves": [
+    "Most headaches are primary, such as tension-type headache or migraine, and are not due to serious disease.",
+    "Frequent use of painkillers can make headaches chronic (medication overuse headache).",
+    "Dizziness may mean vertigo, unsteadiness or feeling faint: telling them apart guides diagnosis.",
+    "Sudden weakness or numbness on one side, a drooping face or difficulty speaking is a stroke until proven otherwise: call 112.",
+    "A sudden, very severe headache, the worst of your life, needs urgent care."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "This heading covers very different symptoms. Headache may be primary, when the pain is the condition itself, as in migraine, tension-type headache or cluster headache, or secondary to another cause, such as infection, injury or, rarely, bleeding or a tumour.",
+      "Dizziness includes vertigo (a spinning sensation, often from the inner ear, as in benign paroxysmal positional vertigo), unsteadiness when walking and presyncope (feeling about to faint, common with blood pressure changes or some medicines). Other neurological symptoms include tingling, weakness, tremor, and changes in vision or memory."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most headaches and dizziness are diagnosed and treated at the health centre based on history and examination. NICE guideline CG150 on headaches in over 12s advises against imaging solely for reassurance in primary headache and highlights medication overuse. NICE NG127 helps decide which neurological symptoms need referral and how urgently.",
+      "Primary care also has a key role in stroke: recognising its symptoms, activating the stroke pathway via the emergency number and, afterwards, preventing further events by managing blood pressure, cholesterol, diabetes, smoking and atrial fibrillation."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "A precise description of the symptom is the most useful tool."
+     ],
+     "ul": [
+      "Headache: onset, location, type of pain, duration, frequency, associated symptoms (nausea, light sensitivity, aura), triggers and medicines used.",
+      "Dizziness: does everything spin, do you feel unsteady or about to faint? How long does it last? Which movements bring it on?",
+      "Basic neurological examination, blood pressure (including standing), eye examination and positional tests for vertigo.",
+      "Headache diary to see the pattern and painkiller use.",
+      "Imaging or referral when there are warning signs, focal neurological symptoms or an atypical pattern."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Keep a diary of headaches or dizziness for a few weeks: when, how long, what you took.",
+      "Limit painkillers to a few days a week and tell your team if you need them more often.",
+      "Keep regular sleep and meal times, stay hydrated and be physically active.",
+      "With positional vertigo, get up slowly; there are simple manoeuvres your clinician can show you.",
+      "Learn the signs of stroke: face drooping, arm weakness, speech problems; and know to call the emergency number immediately."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors diagnose most headaches and dizziness, prescribe preventive treatment when needed and decide on referral to neurology or ENT. Nurses check blood pressure, advise on medicine use and habits, and follow up vascular risk factors. Vestibular physiotherapy can help some persistent dizziness."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Seek advice if headaches are new, change pattern, become more frequent or you need painkillers on many days a month.",
+      "Seek advice if dizziness is frequent, causes falls or starts after a new medicine.",
+      "Seek prompt advice for a new headache starting after age 50, one that worsens with coughing or lying down, or comes with fever or feeling generally unwell.",
+      "Call your local emergency number (112 in Europe) for sudden weakness or numbness on one side, a drooping face, difficulty speaking or understanding, sudden loss of vision, sudden very severe headache, seizure, confusion, or headache with fever and stiff neck. Note the time it started: in stroke, every minute counts."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a bad headache always needs a scan. Fact: intensity does not indicate seriousness in primary headaches; warning signs are what matter.",
+      "Myth: if stroke symptoms go away on their own, there is no need to go to hospital. Fact: a transient ischaemic attack signals a high risk of stroke and needs urgent assessment.",
+      "Myth: dizziness always comes from the neck. Fact: the commonest causes are the inner ear, blood pressure and medicines."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is medication overuse headache?",
+     "a": "A headache that becomes daily or near-daily from taking painkillers very often. It is treated by reducing those medicines with support and often with preventive treatment."
+    },
+    {
+     "q": "Is there preventive treatment for migraine?",
+     "a": "Yes. If attacks are frequent or disabling, there are preventive treatments your doctor can consider, alongside lifestyle measures."
+    },
+    {
+     "q": "What is benign paroxysmal positional vertigo?",
+     "a": "Brief vertigo triggered by turning the head or lying down, caused by small crystals moving in the inner ear. It usually resolves with repositioning manoeuvres."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Headaches in over 12s: diagnosis and management (CG150)",
+    "org": "NICE",
+    "year": 2025,
+    "url": "https://www.nice.org.uk/guidance/cg150"
+   },
+   {
+    "t": "Suspected neurological conditions: recognition and referral (NG127)",
+    "org": "NICE",
+    "year": 2023,
+    "url": "https://www.nice.org.uk/guidance/ng127"
+   },
+   {
+    "t": "Stroke and transient ischaemic attack in over 16s: diagnosis and initial management (NG128)",
+    "org": "NICE",
+    "year": 2022,
+    "url": "https://www.nice.org.uk/guidance/ng128"
+   }
+  ],
+  "relacionadas": [
+   "riesgo-cardiovascular",
+   "hipertension-arterial",
+   "uso-prudente-de-medicamentos",
+   "prevencion-de-caidas",
+   "exploracion-orientada"
+  ]
+ },
+ {
+  "slug_es": "problemas-de-piel",
+  "img_query": "dermatoscope skin examination",
+  "es": {
+   "titulo": "Problemas de piel",
+   "resumen": "Manchas, lunares, picores o erupciones: cómo se valoran en atención primaria, el papel de la teledermatología y cuándo consultar.",
+   "lead": "Los problemas de piel son un motivo de consulta muy frecuente en atención primaria. Muchos, como el eccema, el acné o las infecciones leves, se tratan en el centro de salud; otros, como un lunar que cambia, requieren una valoración cuidadosa. Una foto ayuda, pero no sustituye a la exploración completa.",
+   "claves": [
+    "Para orientar un problema de piel importan la forma de las lesiones, dónde están, cómo han cambiado y cuánto molestan.",
+    "La regla ABCDE (asimetría, bordes, color, diámetro, evolución) ayuda a vigilar los lunares; el cambio es la señal más importante.",
+    "La teledermatología permite consultar con dermatología a partir de imágenes, pero el diagnóstico se apoya también en la historia y la exploración.",
+    "La protección solar, sobre todo en la infancia, es la principal medida para prevenir el cáncer de piel.",
+    "Los problemas de piel crónicos, como el eccema o la psoriasis, afectan a la calidad de vida y al ánimo, no solo a la piel."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Bajo «problemas de piel» se incluyen erupciones, picor, manchas, lunares, lesiones que no cicatrizan, problemas de uñas y cabello, y enfermedades crónicas como la dermatitis atópica (eccema), la psoriasis, el acné o la rosácea. También las infecciones por bacterias, hongos o virus (impétigo, micosis, verrugas, herpes zóster) y las reacciones a medicamentos.",
+      "Los cánceres de piel más frecuentes son el carcinoma basocelular y el epidermoide, relacionados con la exposición solar acumulada, y el melanoma, menos frecuente pero más agresivo, en el que el diagnóstico precoz es clave."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La piel es visible y cambia, lo que facilita consultar pronto. El equipo de atención primaria puede resolver la mayoría de los problemas cutáneos frecuentes y seleccionar los que necesitan dermatología. Muchos centros de salud en España disponen de dermatoscopia y de teledermatología, que agilizan la valoración de lesiones sospechosas.",
+      "La guía NICE NG14 sobre melanoma recomienda usar listas de comprobación y la dermatoscopia en manos entrenadas para evaluar lesiones pigmentadas, y derivar con rapidez las sospechosas. Al mismo tiempo, evita extirpar lesiones benignas sin necesidad."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La valoración describe la lesión con precisión y la pone en su contexto."
+     ],
+     "ul": [
+      "Morfología: mancha, pápula, ampolla, placa, costra o úlcera; color, tamaño y bordes.",
+      "Distribución: localizada, simétrica, en zonas expuestas al sol, en pliegues.",
+      "Evolución: desde cuándo, si cambia, si pica, duele o sangra.",
+      "Contexto: nuevos medicamentos, productos de higiene, trabajo, mascotas, viajes, convivientes con síntomas.",
+      "Herramientas: dermatoscopia, cultivo o raspado de uñas, biopsia o cirugía menor, y teledermatología con imágenes de calidad."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Revisar la piel una vez al mes, con ayuda de un espejo o de otra persona para la espalda.",
+      "Fotografiar las lesiones que le preocupen, con fecha, para ver si cambian.",
+      "Usar protección solar, ropa y sombra, y evitar las quemaduras y las cabinas de bronceado.",
+      "En el eccema, hidratar a diario la piel con emolientes y evitar jabones agresivos.",
+      "No aplicar cremas con corticoides o antibióticos sin indicación ni usarlas más tiempo del pautado."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia diagnostica y trata la mayoría de los problemas, realiza dermatoscopia y cirugía menor en muchos centros, y deriva lo necesario. Enfermería tiene un papel esencial en el cuidado de heridas y úlceras, la educación en hidratación y protección solar y el seguimiento de enfermedades crónicas. Dermatología colabora a través de la teledermatología y de consultas presenciales para los casos complejos o sospechosos."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si un lunar cambia de forma, tamaño o color, sangra o aparece uno nuevo distinto al resto (el «patito feo»).",
+      "Consulte si una herida o costra no cicatriza en varias semanas.",
+      "Consulte si un picor o una erupción le impiden dormir o duran más de dos semanas.",
+      "Acuda pronto si tiene una zona roja, caliente y dolorosa que se extiende con fiebre, o un herpes zóster cerca del ojo.",
+      "Llame al 112 ante una erupción con hinchazón de labios o lengua y dificultad para respirar, ampollas extensas con afectación de mucosas, o manchas que no desaparecen al presionar con fiebre."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: una foto basta para saber qué es. Realidad: la imagen ayuda, pero el diagnóstico necesita la historia, la exploración y a veces otras pruebas.",
+      "Mito: el moreno protege del sol. Realidad: el bronceado es una señal de daño en la piel y ofrece muy poca protección.",
+      "Mito: las cremas con corticoides son peligrosas siempre. Realidad: bien usadas, en la potencia y el tiempo adecuados, son seguras y eficaces."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es la teledermatología?",
+     "a": "Es una forma de consulta en la que el profesional de atención primaria envía imágenes de la lesión y datos clínicos a dermatología, que responde con una orientación o una cita preferente si hace falta."
+    },
+    {
+     "q": "¿Cada cuánto debo revisarme los lunares?",
+     "a": "Para la mayoría de las personas basta con la autoexploración mensual y consultar si hay cambios. Quienes tienen muchos lunares, antecedentes de melanoma o mucho daño solar pueden necesitar revisiones periódicas."
+    },
+    {
+     "q": "¿El eccema se cura?",
+     "a": "Es una enfermedad crónica con brotes, pero se controla bien con hidratación diaria, evitar desencadenantes y tratamiento en los brotes. En la infancia, muchas veces mejora con la edad."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Skin concerns",
+   "resumen": "Patches, moles, itching or rashes: how they are assessed in primary care, the role of teledermatology and when to seek advice.",
+   "lead": "Skin problems are a very common reason for consulting in primary care. Many, such as eczema, acne or mild infections, are treated at the health centre; others, such as a changing mole, need careful assessment. A photo helps, but does not replace a full examination.",
+   "claves": [
+    "To assess a skin problem, what matters is the shape of the lesions, where they are, how they have changed and how much they bother you.",
+    "The ABCDE rule (asymmetry, border, colour, diameter, evolution) helps monitor moles; change is the most important sign.",
+    "Teledermatology allows dermatology input from images, but diagnosis also relies on history and examination.",
+    "Sun protection, especially in childhood, is the main way to prevent skin cancer.",
+    "Long-term skin conditions such as eczema or psoriasis affect quality of life and mood, not just the skin."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Skin concerns include rashes, itching, patches, moles, sores that do not heal, nail and hair problems, and long-term conditions such as atopic dermatitis (eczema), psoriasis, acne or rosacea. They also include bacterial, fungal or viral infections (impetigo, fungal infections, warts, shingles) and drug reactions.",
+      "The commonest skin cancers are basal cell and squamous cell carcinoma, linked to cumulative sun exposure, and melanoma, less common but more aggressive, where early diagnosis is key."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Skin is visible and changes, which makes early consultation easier. The primary care team can manage most common skin problems and select those needing dermatology. Many Spanish health centres have dermatoscopes and teledermatology, which speed up assessment of suspicious lesions.",
+      "NICE guideline NG14 on melanoma recommends using checklists and dermoscopy by trained clinicians to assess pigmented lesions, and referring suspicious ones quickly, while avoiding unnecessary removal of benign lesions."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Assessment describes the lesion precisely and places it in context."
+     ],
+     "ul": [
+      "Morphology: flat mark, raised spot, blister, plaque, crust or ulcer; colour, size and edges.",
+      "Distribution: localised, symmetrical, on sun-exposed areas, in skin folds.",
+      "Course: how long, whether it is changing, itching, painful or bleeding.",
+      "Context: new medicines, toiletries, work, pets, travel, household members with symptoms.",
+      "Tools: dermoscopy, skin or nail scrapings, biopsy or minor surgery, and teledermatology with good-quality images."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Check your skin once a month, using a mirror or another person for your back.",
+      "Photograph any lesion that worries you, with the date, to see if it changes.",
+      "Use sunscreen, clothing and shade, and avoid sunburn and sunbeds.",
+      "With eczema, moisturise daily with emollients and avoid harsh soaps.",
+      "Do not apply steroid or antibiotic creams without advice or for longer than prescribed."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors diagnose and treat most problems, perform dermoscopy and minor surgery in many centres, and refer when necessary. Nurses play an essential role in wound and ulcer care, education on moisturising and sun protection, and follow-up of long-term conditions. Dermatologists contribute through teledermatology and face-to-face appointments for complex or suspicious cases."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Seek advice if a mole changes shape, size or colour, bleeds, or a new one looks different from the rest (the ugly duckling sign).",
+      "Seek advice if a sore or crust does not heal within several weeks.",
+      "Seek advice if itching or a rash keeps you awake or lasts more than two weeks.",
+      "Get prompt care for a red, hot, painful area that is spreading with fever, or shingles near the eye.",
+      "Call your local emergency number (112 in Europe) for a rash with swelling of lips or tongue and breathing difficulty, widespread blistering involving the mouth or eyes, or spots that do not fade under pressure with fever."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a photo is enough to know what it is. Fact: images help, but diagnosis needs history, examination and sometimes other tests.",
+      "Myth: a tan protects against the sun. Fact: a tan is a sign of skin damage and offers very little protection.",
+      "Myth: steroid creams are always dangerous. Fact: used correctly, at the right strength and for the right time, they are safe and effective."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is teledermatology?",
+     "a": "A type of consultation in which the primary care clinician sends images and clinical details to dermatology, who reply with advice or a priority appointment if needed."
+    },
+    {
+     "q": "How often should I have my moles checked?",
+     "a": "For most people, monthly self-examination and seeking advice if anything changes is enough. People with many moles, a history of melanoma or a lot of sun damage may need regular checks."
+    },
+    {
+     "q": "Can eczema be cured?",
+     "a": "It is a long-term condition with flare-ups, but it can be well controlled with daily moisturising, avoiding triggers and treatment during flares. In children it often improves with age."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Melanoma: assessment and management (NG14)",
+    "org": "NICE",
+    "year": 2022,
+    "url": "https://www.nice.org.uk/guidance/ng14"
+   },
+   {
+    "t": "Atopic eczema in under 12s: diagnosis and management (CG57)",
+    "org": "NICE",
+    "year": 2025,
+    "url": "https://www.nice.org.uk/guidance/cg57"
+   },
+   {
+    "t": "Suspected cancer: recognition and referral (NG12)",
+    "org": "NICE",
+    "year": 2026,
+    "url": "https://www.nice.org.uk/guidance/ng12"
+   }
+  ],
+  "relacionadas": [
+   "cirugia-menor",
+   "curas-y-heridas",
+   "consulta-no-presencial",
+   "ulceras-por-presion-y-cuidados-de-la-piel",
+   "exploracion-orientada"
+  ]
+ },
+ {
+  "slug_es": "molestias-urinarias",
+  "img_query": "urine test strip",
+  "es": {
+   "titulo": "Molestias urinarias",
+   "resumen": "Escozor, urgencia o cambios al orinar: cómo se valoran, cuándo hace falta antibiótico y qué señales requieren consulta urgente.",
+   "lead": "El escozor al orinar, las ganas frecuentes y urgentes o los cambios en la orina son molestias muy comunes. En las mujeres jóvenes suelen deberse a una cistitis sin complicaciones, pero no todas las molestias urinarias son infecciones ni todas necesitan antibiótico. Valorar el contexto evita tratamientos innecesarios y detecta lo que sí importa.",
+   "claves": [
+    "La cistitis no complicada en mujeres es frecuente y se diagnostica sobre todo por los síntomas.",
+    "Las bacterias en la orina sin síntomas (bacteriuria asintomática) no deben tratarse en la mayoría de las personas, incluidas las personas mayores.",
+    "Fiebre, dolor en la zona lumbar, vómitos o malestar general sugieren una infección más alta (pielonefritis) que requiere valoración rápida.",
+    "En hombres, embarazadas, niños y personas con sonda, las infecciones urinarias se valoran de forma diferente.",
+    "La sangre visible en la orina sin explicación debe estudiarse, sobre todo a partir de los 45 años."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Las molestias urinarias incluyen el escozor o dolor al orinar (disuria), la necesidad de orinar con frecuencia o con urgencia, la sensación de vaciado incompleto, el chorro débil, las pérdidas de orina (incontinencia), la sangre en la orina (hematuria) y la orina turbia o maloliente.",
+      "Sus causas son variadas: la infección de la vejiga (cistitis) es la más conocida, pero también influyen las infecciones de transmisión sexual, la sequedad vaginal tras la menopausia, el crecimiento benigno de la próstata, los cálculos, algunos fármacos y, con menos frecuencia, los tumores de vejiga o riñón."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Las infecciones urinarias son una de las causas más frecuentes de prescripción de antibióticos. Usarlos solo cuando hacen falta, con la duración adecuada, es clave para frenar la resistencia antimicrobiana, una prioridad para la OMS y para el Plan Nacional frente a la Resistencia a los Antibióticos (PRAN) en España.",
+      "La guía NICE NG109 sobre infección urinaria baja recomienda valorar la gravedad de los síntomas, considerar en algunas mujeres sin factores de riesgo una receta diferida o el manejo sintomático, y no tratar la bacteriuria asintomática salvo en situaciones concretas como el embarazo. La guía NG112 aborda las infecciones recurrentes y las medidas para prevenirlas."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La valoración tiene en cuenta los síntomas, la persona y su contexto."
+     ],
+     "ul": [
+      "Síntomas típicos de cistitis: escozor, urgencia, aumento de la frecuencia, dolor en la parte baja del abdomen; y ausencia de flujo vaginal anómalo, que orientaría a otra causa.",
+      "Señales de infección alta o complicada: fiebre, escalofríos, dolor lumbar, vómitos, confusión.",
+      "Situaciones especiales: embarazo, hombres, niños, personas con sonda, diabetes mal controlada o inmunodepresión.",
+      "Pruebas: tira reactiva de orina con interpretación prudente, y urocultivo cuando hay riesgo, recurrencias o falta de respuesta; no se recomienda hacer tiras de rutina en mayores sin síntomas.",
+      "En hombres con síntomas al orinar persistentes, valoración de la próstata y, si procede, del PSA tras una decisión informada."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Beber líquidos suficientes y no aguantar las ganas de orinar en exceso.",
+      "Si los síntomas son leves y no hay señales de alarma, comentar con su equipo la posibilidad de manejo sintomático o receta diferida.",
+      "No tomar antibióticos sobrantes ni repetir uno por su cuenta.",
+      "En infecciones recurrentes, revisar con el equipo hábitos, métodos anticonceptivos y opciones preventivas.",
+      "Tras la menopausia, comentar la sequedad o las molestias vaginales: tienen tratamiento y pueden reducir infecciones."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería atiende muchas consultas por síntomas urinarios con protocolos, recoge muestras y educa en prevención y en el uso correcto de los antibióticos. Medicina de familia valora los casos complejos, decide el tratamiento y el estudio. En personas mayores y residencias, el equipo vigila el uso innecesario de antibióticos por cambios inespecíficos como confusión sin otros síntomas urinarios, que a menudo tienen otra causa. Urología y nefrología intervienen ante hematuria, cálculos o infecciones de repetición complicadas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si tiene escozor o urgencia al orinar que no mejora en dos o tres días, o si es usted hombre, está embarazada o tiene una enfermedad que baje las defensas.",
+      "Consulte si ve sangre en la orina, aunque sea una sola vez y no duela.",
+      "Consulte si tiene infecciones de orina repetidas o pérdidas de orina que le limitan.",
+      "Acuda el mismo día si tiene fiebre, escalofríos o dolor en la zona lumbar.",
+      "Llame al 112 si aparece confusión, mucha somnolencia, tensión baja con mareo intenso, o si no puede orinar en absoluto con dolor intenso."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si la orina huele fuerte o está turbia, hay infección. Realidad: sin síntomas, esos cambios suelen deberse a la hidratación o la alimentación.",
+      "Mito: una tira de orina positiva en una persona mayor sin síntomas obliga a dar antibiótico. Realidad: la bacteriuria asintomática es frecuente y tratarla no aporta beneficio y sí riesgos.",
+      "Mito: el zumo de arándanos cura la cistitis. Realidad: no trata una infección establecida; su papel en la prevención es limitado."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Siempre hace falta un cultivo de orina?",
+     "a": "No. En una cistitis típica en una mujer joven sin factores de riesgo no suele ser necesario. Se pide en embarazadas, hombres, infecciones recurrentes, falta de respuesta o sospecha de infección alta."
+    },
+    {
+     "q": "¿Qué es una receta diferida?",
+     "a": "Es una receta de antibiótico que se usa solo si los síntomas no mejoran o empeoran en un plazo acordado. Muchas cistitis leves mejoran sin antibiótico."
+    },
+    {
+     "q": "¿Las infecciones de orina en hombres son distintas?",
+     "a": "Sí. Son menos frecuentes y pueden afectar a la próstata, por lo que se estudian y tratan de forma diferente."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Urinary symptoms",
+   "resumen": "Burning, urgency or changes when passing urine: how they are assessed, when antibiotics are needed and which signs are urgent.",
+   "lead": "Burning when passing urine, frequent or urgent need to go, or changes in the urine are very common. In young women they are usually due to uncomplicated cystitis, but not all urinary symptoms are infections and not all need antibiotics. Looking at the context avoids unnecessary treatment and picks up what matters.",
+   "claves": [
+    "Uncomplicated cystitis in women is common and is diagnosed mainly from symptoms.",
+    "Bacteria in the urine without symptoms (asymptomatic bacteriuria) should not be treated in most people, including older people.",
+    "Fever, loin pain, vomiting or feeling very unwell suggest a higher infection (pyelonephritis) that needs prompt assessment.",
+    "In men, pregnant women, children and people with catheters, urinary infections are assessed differently.",
+    "Visible blood in the urine without explanation should be investigated, especially from age 45."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Urinary symptoms include burning or pain on passing urine (dysuria), needing to go often or urgently, a feeling of incomplete emptying, weak flow, leakage (incontinence), blood in the urine (haematuria) and cloudy or smelly urine.",
+      "Causes vary: bladder infection (cystitis) is the best known, but sexually transmitted infections, vaginal dryness after menopause, benign prostate enlargement, stones, certain medicines and, less commonly, bladder or kidney tumours also play a part."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Urinary infections are one of the most frequent reasons for antibiotic prescribing. Using antibiotics only when needed, for the right duration, is key to tackling antimicrobial resistance, a priority for WHO and for Spain's National Plan against Antibiotic Resistance (PRAN).",
+      "NICE guideline NG109 on lower urinary tract infection recommends assessing symptom severity, considering a back-up prescription or symptomatic management for some women without risk factors, and not treating asymptomatic bacteriuria except in specific situations such as pregnancy. NG112 covers recurrent infections and prevention."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Assessment takes into account the symptoms, the person and their context."
+     ],
+     "ul": [
+      "Typical cystitis symptoms: burning, urgency, frequency, lower abdominal pain; absence of abnormal vaginal discharge, which would suggest another cause.",
+      "Signs of upper or complicated infection: fever, shivering, loin pain, vomiting, confusion.",
+      "Special situations: pregnancy, men, children, people with catheters, poorly controlled diabetes or weakened immunity.",
+      "Tests: urine dipstick interpreted with caution, and urine culture when there is risk, recurrence or no response; routine dipsticks are not recommended in older people without symptoms.",
+      "For men with persistent urinary symptoms, assessment of the prostate and, where appropriate, PSA testing after an informed decision."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Drink enough fluids and avoid holding on for too long.",
+      "If symptoms are mild and there are no warning signs, discuss symptomatic management or a back-up prescription with your team.",
+      "Do not take leftover antibiotics or repeat a course on your own.",
+      "For recurrent infections, review habits, contraception and preventive options with the team.",
+      "After menopause, mention vaginal dryness or discomfort: it is treatable and may reduce infections."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Nurses handle many consultations for urinary symptoms using protocols, collect samples and advise on prevention and correct antibiotic use. Family doctors assess complex cases and decide on treatment and investigation. In older people and care homes, the team guards against unnecessary antibiotics for non-specific changes such as confusion without urinary symptoms, which often have another cause. Urology and nephrology are involved for haematuria, stones or complicated recurrent infections."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Seek advice if burning or urgency does not improve within two or three days, or if you are a man, pregnant or have a condition that weakens immunity.",
+      "Seek advice if you see blood in your urine, even once and even if painless.",
+      "Seek advice for repeated urinary infections or leakage that limits your life.",
+      "Get same-day care for fever, shivering or loin pain.",
+      "Call your local emergency number (112 in Europe) for confusion, marked drowsiness, low blood pressure with severe dizziness, or complete inability to pass urine with severe pain."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: strong-smelling or cloudy urine means infection. Fact: without symptoms, these changes are usually due to hydration or diet.",
+      "Myth: a positive dipstick in an older person without symptoms means antibiotics are needed. Fact: asymptomatic bacteriuria is common and treating it brings risks without benefit.",
+      "Myth: cranberry juice cures cystitis. Fact: it does not treat an established infection; its role in prevention is limited."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is a urine culture always needed?",
+     "a": "No. For typical cystitis in a young woman without risk factors it is not usually necessary. It is requested in pregnancy, men, recurrent infections, lack of response or suspected upper infection."
+    },
+    {
+     "q": "What is a back-up prescription?",
+     "a": "An antibiotic prescription to be used only if symptoms do not improve or get worse within an agreed time. Many mild cases of cystitis improve without antibiotics."
+    },
+    {
+     "q": "Are urinary infections in men different?",
+     "a": "Yes. They are less common and may involve the prostate, so they are investigated and treated differently."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Urinary tract infection (lower): antimicrobial prescribing (NG109)",
+    "org": "NICE",
+    "year": 2018,
+    "url": "https://www.nice.org.uk/guidance/ng109"
+   },
+   {
+    "t": "Urinary tract infection (recurrent): antimicrobial prescribing (NG112)",
+    "org": "NICE",
+    "year": 2024,
+    "url": "https://www.nice.org.uk/guidance/ng112"
+   },
+   {
+    "t": "Antimicrobial resistance (fact sheet)",
+    "org": "Organización Mundial de la Salud",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+   },
+   {
+    "t": "Plan Nacional frente a la Resistencia a los Antibióticos (PRAN) 2025-2027",
+    "org": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+    "year": 2025,
+    "url": "https://resistenciaantibioticos.es/sites/default/files/2025-05/Plan%20Nacional%20frente%20a%20la%20Resistencia%20a%20los%20Antibi%C3%B3ticos%202025-2027%20(Documento%20de%20trabajo).pdf"
+   },
+   {
+    "t": "Suspected cancer: recognition and referral (NG12)",
+    "org": "NICE",
+    "year": 2026,
+    "url": "https://www.nice.org.uk/guidance/ng12"
+   }
+  ],
+  "relacionadas": [
+   "antibioticos-con-prudencia",
+   "salud-del-hombre",
+   "menopausia",
+   "atencion-en-residencias",
+   "muestras-y-pruebas-rapidas"
+  ]
+ },
+ {
+  "slug_es": "dolor-de-espalda",
+  "img_query": "lower back pain",
+  "es": {
+   "titulo": "Dolor de espalda",
+   "resumen": "La mayoría del dolor de espalda mejora con movimiento y tiempo. Qué hacer, qué evitar y qué señales requieren valoración urgente.",
+   "lead": "Casi todas las personas tendrán dolor de espalda en algún momento de su vida. En la gran mayoría de los casos no se debe a una lesión grave y mejora en días o semanas manteniéndose activo. Reconocer las pocas señales de alarma permite actuar a tiempo cuando hace falta.",
+   "claves": [
+    "Según la OMS, el dolor lumbar es la principal causa de discapacidad en el mundo.",
+    "La mayoría del dolor de espalda es inespecífico: no se identifica una lesión concreta y tiene buen pronóstico.",
+    "Mantenerse activo y volver pronto a las actividades habituales ayuda más que el reposo en cama.",
+    "Las radiografías y resonancias no se recomiendan de rutina: muestran cambios frecuentes también en personas sin dolor.",
+    "Pérdida de control de la orina o las heces, adormecimiento en la zona genital o debilidad progresiva en las piernas requieren atención urgente."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El dolor de espalda más frecuente es el lumbar, en la parte baja de la espalda, aunque también es común el dolor cervical o dorsal. Puede acompañarse de dolor que baja por la pierna (ciática), por irritación de una raíz nerviosa.",
+      "En la mayoría de las personas el dolor es inespecífico: no se debe a una fractura, infección, tumor o enfermedad inflamatoria, sino a una combinación de factores mecánicos, de actividad, de sueño, de estrés y de carga laboral. La OMS lo considera la principal causa de años vividos con discapacidad en el mundo."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El dolor de espalda es uno de los motivos de consulta y de baja laboral más frecuentes. Su abordaje en atención primaria evita pruebas, fármacos y derivaciones innecesarias, y ayuda a prevenir que un episodio agudo se convierta en un dolor persistente.",
+      "La guía NICE NG59 recomienda valorar el riesgo de evolución tórpida con herramientas como el cuestionario STarT Back, ofrecer información y apoyo al autocuidado, promover el ejercicio, no pedir imagen de rutina y evitar fármacos con poco beneficio. En casos seleccionados se combinan ejercicio, terapia manual y apoyo psicológico."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El objetivo es descartar causas graves, explicar el problema y acordar un plan de recuperación."
+     ],
+     "ul": [
+      "Historia: inicio, características, irradiación a la pierna, factores que lo alivian o empeoran, trabajo y actividad.",
+      "Búsqueda de señales de alarma: traumatismo importante, fiebre, pérdida de peso, antecedente de cáncer, dolor nocturno constante, síntomas neurológicos.",
+      "Exploración de la espalda y neurológica de las piernas.",
+      "Valoración del riesgo de cronificación y de las creencias y miedos sobre el dolor.",
+      "Plan: información tranquilizadora y realista, ejercicio, fisioterapia si procede, analgesia con objetivos y adaptaciones laborales temporales."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Seguir moviéndose: caminar y retomar poco a poco las actividades, aunque haya algo de dolor.",
+      "Evitar el reposo en cama prolongado, que retrasa la recuperación.",
+      "Aplicar calor local si le alivia y buscar posturas cómodas para dormir.",
+      "Hacer ejercicio de forma regular una vez pase la fase más aguda: caminar, nadar, pilates, yoga o el que le guste.",
+      "Hablar con el equipo si el dolor afecta a su ánimo, su sueño o su trabajo."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia valora y descarta causas graves, informa y acompaña. La fisioterapia de atención primaria ofrece ejercicio terapéutico y educación, a menudo en grupos de espalda. Enfermería refuerza los autocuidados y revisa la medicación. Trabajo social y la coordinación con salud laboral ayudan en las adaptaciones del puesto y la reincorporación. Las derivaciones a traumatología, reumatología o neurocirugía se reservan para síntomas neurológicos persistentes o sospecha de causas específicas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si el dolor no mejora en unas semanas, empeora o le impide su vida diaria.",
+      "Consulte si el dolor baja por la pierna con hormigueos o debilidad.",
+      "Consulte de forma preferente si tiene fiebre, pérdida de peso sin motivo, antecedentes de cáncer, si el dolor es constante por la noche o si aparece tras una caída en personas con osteoporosis.",
+      "Llame al 112 o acuda a urgencias si pierde el control de la orina o las heces, nota adormecimiento en la zona genital o anal, o debilidad progresiva en ambas piernas (síndrome de cola de caballo), o si el dolor es intenso y brusco en el abdomen o el pecho."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: el dolor de espalda se cura con reposo. Realidad: el movimiento y el ejercicio aceleran la recuperación.",
+      "Mito: una resonancia mostrará la causa. Realidad: muchas personas sin dolor tienen discos degenerados o hernias en la imagen.",
+      "Mito: si tengo una hernia discal, necesitaré cirugía. Realidad: la mayoría de las ciáticas por hernia mejoran sin operación."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto dura un episodio de dolor lumbar?",
+     "a": "La mayoría mejora en pocas semanas, aunque pueden quedar molestias leves o repetirse episodios. Mantenerse activo y hacer ejercicio reduce las recaídas."
+    },
+    {
+     "q": "¿Cuándo necesito una radiografía o una resonancia?",
+     "a": "Solo si hay señales de alarma o si se plantea un tratamiento que dependa del resultado, como una cirugía en una ciática persistente."
+    },
+    {
+     "q": "¿Debo dejar de trabajar?",
+     "a": "Depende del trabajo y del dolor. A menudo es mejor seguir con adaptaciones temporales; si hace falta una baja, conviene que sea corta y con un plan de vuelta."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Back pain",
+   "resumen": "Most back pain improves with movement and time. What to do, what to avoid and which signs need urgent assessment.",
+   "lead": "Almost everyone will have back pain at some point. In the vast majority of cases it is not due to serious injury and improves within days or weeks by staying active. Recognising the few warning signs allows prompt action when it is needed.",
+   "claves": [
+    "According to WHO, low back pain is the leading cause of disability worldwide.",
+    "Most back pain is non-specific: no particular injury is found and the outlook is good.",
+    "Staying active and returning early to usual activities helps more than bed rest.",
+    "X-rays and MRI scans are not recommended routinely: they show changes that are common in people without pain too.",
+    "Loss of bladder or bowel control, numbness around the genitals or progressive leg weakness need urgent care."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "The most common back pain is low back pain, although neck and upper back pain are also frequent. It may come with pain travelling down the leg (sciatica) from irritation of a nerve root.",
+      "For most people the pain is non-specific: it is not caused by a fracture, infection, tumour or inflammatory disease, but by a combination of mechanical, activity, sleep, stress and workload factors. WHO considers it the leading cause of years lived with disability worldwide."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Back pain is one of the most frequent reasons for consultation and sick leave. Managing it in primary care avoids unnecessary tests, medicines and referrals, and helps prevent an acute episode from becoming persistent pain.",
+      "NICE guideline NG59 recommends assessing the risk of a poor outcome with tools such as the STarT Back questionnaire, offering information and self-management support, promoting exercise, not ordering routine imaging and avoiding medicines with little benefit. In selected cases, exercise, manual therapy and psychological support are combined."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "The aim is to rule out serious causes, explain the problem and agree a recovery plan."
+     ],
+     "ul": [
+      "History: onset, characteristics, spread to the leg, what eases or worsens it, work and activity.",
+      "Checking for warning signs: significant trauma, fever, weight loss, history of cancer, constant night pain, neurological symptoms.",
+      "Examination of the back and neurological examination of the legs.",
+      "Assessment of the risk of persistence and of beliefs and fears about pain.",
+      "Plan: reassuring and realistic information, exercise, physiotherapy if needed, pain relief with clear goals and temporary work adjustments."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Keep moving: walk and gradually return to activities, even with some pain.",
+      "Avoid prolonged bed rest, which slows recovery.",
+      "Use local heat if it helps and find comfortable positions to sleep.",
+      "Exercise regularly once the most acute phase passes: walking, swimming, Pilates, yoga or whatever you enjoy.",
+      "Talk to the team if pain affects your mood, sleep or work."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors assess and rule out serious causes, inform and support. Primary care physiotherapists offer therapeutic exercise and education, often in back pain groups. Nurses reinforce self-management and review medicines. Social workers and coordination with occupational health help with workplace adjustments and return to work. Referral to orthopaedics, rheumatology or neurosurgery is reserved for persistent neurological symptoms or suspected specific causes."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Seek advice if pain does not improve within a few weeks, gets worse or stops your daily life.",
+      "Seek advice if pain travels down the leg with tingling or weakness.",
+      "Seek prompt advice if you have fever, unexplained weight loss, a history of cancer, constant pain at night, or pain after a fall if you have osteoporosis.",
+      "Call your local emergency number (112 in Europe) or go to A&E if you lose control of your bladder or bowels, have numbness around the genitals or anus, or progressive weakness in both legs (cauda equina syndrome), or if pain is sudden and severe in the abdomen or chest."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: back pain is cured by rest. Fact: movement and exercise speed recovery.",
+      "Myth: an MRI will show the cause. Fact: many people without pain have degenerated or bulging discs on imaging.",
+      "Myth: if I have a slipped disc I will need surgery. Fact: most sciatica from a disc problem improves without an operation."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does an episode of low back pain last?",
+     "a": "Most improve within a few weeks, although mild discomfort may remain or episodes may recur. Staying active and exercising reduce relapses."
+    },
+    {
+     "q": "When do I need an X-ray or MRI?",
+     "a": "Only if there are warning signs or a treatment that depends on the result is being considered, such as surgery for persistent sciatica."
+    },
+    {
+     "q": "Should I stop working?",
+     "a": "It depends on the job and the pain. It is often better to continue with temporary adjustments; if sick leave is needed, it should be short and with a return plan."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Low back pain and sciatica in over 16s: assessment and management (NG59)",
+    "org": "NICE",
+    "year": 2020,
+    "url": "https://www.nice.org.uk/guidance/ng59"
+   },
+   {
+    "t": "Low back pain (fact sheet)",
+    "org": "Organización Mundial de la Salud",
+    "year": 2023,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/low-back-pain"
+   },
+   {
+    "t": "Chronic pain (primary and secondary) in over 16s: assessment of all chronic pain and management of chronic primary pain (NG193)",
+    "org": "NICE",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/ng193"
+   },
+   {
+    "t": "The revised International Association for the Study of Pain definition of pain: concepts, challenges, and compromises (Pain 2020;161:1976-82)",
+    "org": "IASP / Pain",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32694387/"
+   }
+  ],
+  "relacionadas": [
+   "dolor-y-limitacion-funcional",
+   "grupos-de-espalda-y-movimiento",
+   "ejercicio-terapeutico",
+   "dolor-persistente",
+   "fisioterapia-en-atencion-primaria"
+  ]
+ }
+]

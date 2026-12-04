@@ -1,0 +1,154 @@
+{
+"f-infancia-y-familia": {
+"query": "family doctor child parents",
+"topic": "Children and families"
+},
+"f-adolescencia": {
+"query": "teenager doctor consultation",
+"topic": "Adolescence"
+},
+"f-salud-de-la-mujer": {
+"query": "women's health consultation",
+"topic": "Women’s health"
+},
+"f-salud-del-hombre": {
+"query": "man doctor checkup",
+"topic": "Men’s health"
+},
+"f-envejecimiento-y-fragilidad": {
+"query": "elderly exercise group",
+"topic": "Ageing and frailty"
+},
+"f-cuidados-al-final-de-la-vida": {
+"query": "palliative care home nurse",
+"topic": "End-of-life care"
+},
+"f-embarazo-y-atencion-primaria": {
+"query": "pregnant woman midwife consultation",
+"topic": "Pregnancy and primary care"
+},
+"f-menopausia": {
+"query": "middle-aged woman doctor conversation",
+"topic": "Menopause"
+},
+"b-campana-vacunacion-gripe-2026-2027": {
+"query": "influenza vaccination nurse",
+"topic": ""
+},
+"b-calor-extremo-salud-lecciones-verano-2026": {
+"query": "heat wave city thermometer",
+"topic": ""
+},
+"b-calendario-vacunal-2026-que-cambia": {
+"query": "vaccination record card",
+"topic": ""
+},
+"b-plan-de-accion-atencion-primaria-2025-2027-ecuador": {
+"query": "health centre Spain primary care",
+"topic": ""
+},
+"b-prevencion-suicidio-atencion-primaria-024": {
+"query": "support hands helping",
+"topic": ""
+},
+"b-vacuna-vrs-adultos-mayores-2026": {
+"query": "older adult vaccination clinic",
+"topic": ""
+},
+"b-demoras-cita-medico-de-familia-barometro": {
+"query": "waiting room health centre",
+"topic": ""
+},
+"b-vacunacion-covid-19-2026-2027": {
+"query": "COVID-19 vaccine vial",
+"topic": ""
+},
+"b-vacuna-gripe-infancia-2026": {
+"query": "child nasal spray vaccine",
+"topic": ""
+},
+"b-bronquiolitis-vrs-bebes-inmunizacion-2026-2027": {
+"query": "newborn baby pediatrician",
+"topic": ""
+},
+"b-determinantes-sociales-historia-clinica": {
+"query": "social worker home visit",
+"topic": ""
+},
+"b-salud-mental-atencion-primaria-dia-mundial-2026": {
+"query": "doctor listening patient conversation",
+"topic": ""
+},
+"b-prescripcion-social-recomendacion-de-activos": {
+"query": "community walking group",
+"topic": ""
+},
+"b-soledad-no-deseada-informe-oms-conexion-social": {
+"query": "elderly people social gathering",
+"topic": ""
+},
+"b-inteligencia-artificial-consulta-atencion-primaria": {
+"query": "doctor computer electronic health record",
+"topic": ""
+},
+"b-cuidados-paliativos-estrategia-2026-2030-atencion-primaria": {
+"query": "palliative care home nurse",
+"topic": ""
+},
+"b-hipertension-guia-esc-2024-presion-arterial-elevada": {
+"query": "blood pressure measurement home",
+"topic": ""
+},
+"b-obesidad-clinica-nueva-definicion-sin-estigma": {
+"query": "waist circumference measurement",
+"topic": ""
+},
+"b-enfermeria-familiar-cronicidad-estrategia-2025-2028": {
+"query": "community nurse blood pressure",
+"topic": ""
+},
+"b-diabetes-estandares-ada-2026-dia-mundial": {
+"query": "continuous glucose monitor sensor arm",
+"topic": ""
+},
+"b-antibioticos-resistencias-dia-europeo-18-noviembre": {
+"query": "antibiotic pills bacteria",
+"topic": ""
+},
+"b-epoc-gold-2026-espirometria-diagnostico": {
+"query": "spirometry test patient",
+"topic": ""
+},
+"b-violencia-de-genero-deteccion-centro-de-salud-25n": {
+"query": "women support group",
+"topic": ""
+},
+"b-fragilidad-caidas-personas-mayores-consenso-2026": {
+"query": "older adults exercise class",
+"topic": ""
+},
+"e-medicina-de-familia": {
+"query": "family doctor consultation",
+"topic": ""
+},
+"e-enfermeria-familiar-y-comunitaria": {
+"query": "community nurse home visit",
+"topic": ""
+},
+"e-pediatria-de-atencion-primaria": {
+"query": "paediatrician examining child",
+"topic": ""
+},
+"e-matrona": {
+"query": "midwife prenatal consultation",
+"topic": ""
+},
+"e-trabajo-social-sanitario": {
+"query": "social worker meeting family",
+"topic": ""
+},
+"e-administracion-y-atencion-a-la-ciudadania": {
+"query": "health centre reception desk",
+"topic": ""
+}
+}

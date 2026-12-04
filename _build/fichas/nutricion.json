@@ -1,0 +1,1842 @@
+[
+ {
+  "slug_es": "valoracion-alimentaria-y-nutricional",
+  "img_query": "dietitian consultation food diary",
+  "es": {
+   "titulo": "Valoración alimentaria y nutricional",
+   "resumen": "Cómo se exploran en atención primaria los hábitos, necesidades, recursos y dificultades de la alimentación para acordar un plan realista.",
+   "lead": "Antes de dar cualquier consejo sobre alimentación conviene entender cómo come la persona, por qué come así y con qué recursos cuenta. La valoración alimentaria y nutricional combina conversación, algunas medidas sencillas y herramientas validadas para detectar riesgos y construir un plan a medida.",
+   "claves": [
+    "Valorar la alimentación es mucho más que pesar: incluye hábitos, contexto, preferencias, cultura y recursos económicos.",
+    "En atención primaria se usan herramientas breves y validadas, como el MUST o el MNA-SF, para cribar el riesgo de desnutrición.",
+    "La desnutrición se diagnostica con criterios GLIM: al menos un criterio fenotípico y uno etiológico.",
+    "El peso y el índice de masa corporal son datos útiles, pero nunca suficientes por sí solos para juzgar la salud.",
+    "La valoración termina con objetivos acordados con la persona, no con una lista de prohibiciones."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La valoración alimentaria y nutricional es el proceso por el que un profesional sanitario explora qué come una persona, cómo lo hace, en qué contexto y con qué consecuencias para su salud. Integra la historia alimentaria (comidas habituales, horarios, quién cocina, dónde se compra, qué se bebe), datos antropométricos (peso, talla, perímetro de cintura, evolución del peso), algunos datos clínicos y analíticos cuando están indicados, y la situación social y emocional que rodea a la comida.",
+      "No es un examen ni un juicio. Su objetivo es comprender para poder acompañar: identificar fortalezas que ya existen, detectar riesgos (por ejemplo, una pérdida de peso no buscada o un consumo muy bajo de frutas y hortalizas) y priorizar con la persona qué cambios tienen sentido."
+     ],
+     "ul": [
+      "Historia alimentaria: recordatorio de 24 horas, registro de varios días o cuestionario de frecuencia de consumo.",
+      "Medidas: peso, talla, índice de masa corporal (IMC), perímetro de cintura y, en algunos casos, fuerza de prensión o pruebas de función física.",
+      "Contexto: presupuesto, habilidades culinarias, tiempo, cultura, religión, apetito, salud bucodental, deglución y estado de ánimo."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La alimentación está detrás de muchos de los problemas de salud más frecuentes en el centro de salud: hipertensión, diabetes tipo 2, enfermedad cardiovascular, algunos cánceres, fragilidad o caídas. Por eso las Recomendaciones sobre el estilo de vida del PAPPS (actualización 2024) incluyen la alimentación saludable entre las actividades preventivas que conviene abordar en consulta.",
+      "Atención primaria tiene una ventaja única: conoce a la persona a lo largo del tiempo y puede detectar cambios lentos, como una pérdida progresiva de peso en una persona mayor que vive sola. La guía NICE de calidad sobre soporte nutricional (QS24) recomienda cribar el riesgo de desnutrición con una herramienta validada también en el ámbito comunitario, por ejemplo cuando hay pérdida de peso no intencionada o falta de apetito."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La valoración suele empezar con una pregunta abierta: «¿Cómo es un día normal de comidas para usted?». A partir de ahí se exploran patrones, y se comparan, sin culpabilizar, con las recomendaciones de referencia, como las de la AESAN de 2022 (por ejemplo, al menos 3 raciones de hortalizas y 2-3 de fruta al día, más legumbres y menos carne, aceite de oliva y agua como bebida principal) o las de la OMS (menos de 5 g de sal al día y azúcares libres por debajo del 10 % de la energía).",
+      "Para el riesgo de desnutrición se usan herramientas de cribado breves. El MUST combina IMC, pérdida de peso no intencionada y efecto de una enfermedad aguda. El MNA-SF, pensado para personas mayores, tiene seis preguntas y una puntuación de 0 a 14: de 12 a 14 indica estado normal, de 8 a 11 riesgo y de 0 a 7 desnutrición. Si el cribado es positivo, se pasa a una valoración más completa y, si procede, al diagnóstico con los criterios GLIM."
+     ],
+     "ul": [
+      "Criterios GLIM fenotípicos: pérdida de peso no intencionada, IMC bajo o masa muscular reducida.",
+      "Criterios GLIM etiológicos: menor ingesta o absorción de alimentos, e inflamación o carga de enfermedad.",
+      "Se diagnostica desnutrición con al menos un criterio de cada tipo, y la gravedad (moderada o grave) se gradúa por los fenotípicos.",
+      "Señales que merecen atención: problemas para masticar o tragar, dietas muy restrictivas, consumo de alcohol, aislamiento o dificultades económicas."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Anotar durante tres o cuatro días lo que come y bebe, sin cambiar nada, para llevarlo a la consulta.",
+      "Pesarse de vez en cuando en la misma báscula si hay pérdida de apetito o enfermedad, y comentar cambios de peso no buscados.",
+      "Contar con honestidad las dificultades: falta de tiempo, de dinero, de ganas de cocinar o problemas dentales.",
+      "Preguntar qué significan los datos (IMC, perímetro de cintura) y qué objetivos son razonables en su caso.",
+      "Pedir información fiable y desconfiar de pruebas de «intolerancias» sin validez científica o de dietas que prometen resultados rápidos."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería familiar y comunitaria suele realizar la valoración inicial, las mediciones y el cribado, y la medicina de familia integra los hallazgos con el resto de problemas de salud y la medicación. Allí donde existe, el dietista-nutricionista de atención primaria profundiza en la historia alimentaria, diseña planes individualizados y forma al resto del equipo.",
+      "Trabajo social aporta la mirada sobre recursos económicos, vivienda o soledad, que muchas veces explican por qué alguien come como come. La odontología, la logopedia (si hay problemas para tragar) y la farmacia comunitaria completan el círculo. Lo importante es que los datos se registren en la historia clínica compartida para no repetir preguntas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si pierde peso sin proponérselo (por ejemplo, la ropa le queda holgada en pocos meses) o si ha perdido el apetito de forma mantenida.",
+      "Consulte si tiene dificultad para masticar o tragar, se atraganta con frecuencia o tose al comer.",
+      "Consulte si sigue una dieta muy restrictiva, excluye grupos enteros de alimentos o siente que la comida le genera angustia.",
+      "Consulte si una enfermedad crónica o un tratamiento le obliga a cambiar su alimentación y no sabe cómo hacerlo.",
+      "Llame al 112 si hay atragantamiento con dificultad para respirar, deshidratación grave con confusión o desmayo, o vómitos persistentes que impiden beber."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si el IMC es normal, la alimentación está bien. Realidad: se puede tener un IMC normal con poca masa muscular o una dieta pobre en nutrientes.",
+      "Mito: la desnutrición solo afecta a personas muy delgadas. Realidad: también puede darse en personas con exceso de peso que pierden músculo, por ejemplo tras una enfermedad.",
+      "Mito: hace falta un análisis de sangre para saber si se come bien. Realidad: la historia alimentaria y las herramientas de cribado aportan la mayor parte de la información; los análisis se piden solo cuando están indicados."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Me van a poner a dieta después de la valoración?",
+     "a": "No necesariamente. La valoración sirve para entender su situación; los cambios, si los hay, se acuerdan con usted según sus prioridades y posibilidades."
+    },
+    {
+     "q": "¿Qué es el MNA-SF?",
+     "a": "Es un cuestionario breve de seis preguntas para detectar desnutrición o riesgo de desnutrición en personas mayores. Lo puede aplicar enfermería o medicina en pocos minutos."
+    },
+    {
+     "q": "¿Sirven las pruebas de intolerancias alimentarias que se venden en farmacias o internet?",
+     "a": "Muchas de ellas, como las basadas en anticuerpos IgG, no tienen validez para diagnosticar intolerancias. Si sospecha un problema con algún alimento, coméntelo en su centro de salud."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Dietary and nutritional assessment",
+   "resumen": "How primary care explores eating habits, needs, resources and difficulties in order to agree a realistic nutrition plan with each person.",
+   "lead": "Before giving any advice about food, it helps to understand how a person eats, why they eat that way and what resources they have. Dietary and nutritional assessment combines conversation, a few simple measurements and validated tools to spot risks and build a personalised plan.",
+   "claves": [
+    "Assessing diet is much more than weighing someone: it includes habits, context, preferences, culture and money.",
+    "Primary care uses brief validated tools, such as MUST or the MNA-SF, to screen for the risk of malnutrition.",
+    "Malnutrition is diagnosed with the GLIM criteria: at least one phenotypic and one aetiological criterion.",
+    "Weight and body mass index are useful, but never enough on their own to judge health.",
+    "Assessment ends with goals agreed with the person, not a list of forbidden foods."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Dietary and nutritional assessment is the process by which a health professional explores what a person eats, how they eat, in what context and with what consequences for their health. It brings together the diet history (usual meals, timing, who cooks, where food is bought, what is drunk), body measurements (weight, height, waist circumference, weight trend), clinical and laboratory data when indicated, and the social and emotional situation surrounding food.",
+      "It is not a test or a judgement. Its aim is to understand in order to support: to recognise strengths that already exist, detect risks (for example unintended weight loss or very low intake of fruit and vegetables) and prioritise, together with the person, which changes make sense."
+     ],
+     "ul": [
+      "Diet history: 24-hour recall, a food diary over several days or a food frequency questionnaire.",
+      "Measurements: weight, height, body mass index (BMI), waist circumference and, in some cases, grip strength or physical function tests.",
+      "Context: budget, cooking skills, time, culture, religion, appetite, oral health, swallowing and mood."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Diet lies behind many of the most common problems seen in general practice: high blood pressure, type 2 diabetes, cardiovascular disease, some cancers, frailty and falls. That is why the Spanish PAPPS lifestyle recommendations (2024 update) include healthy eating among the preventive activities to address in consultations.",
+      "Primary care has a unique advantage: it knows people over time and can notice slow changes, such as gradual weight loss in an older person living alone. The NICE quality standard on nutrition support in adults (QS24) recommends screening for malnutrition risk with a validated tool in community settings too, for example when there is unintentional weight loss or poor appetite."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "Assessment usually starts with an open question: ‘What does a normal day of eating look like for you?’. From there, patterns are explored and compared, without blame, with reference recommendations such as Spain’s AESAN 2022 guidance (for example at least 3 servings of vegetables and 2–3 of fruit a day, more pulses and less meat, olive oil, and water as the main drink) or WHO’s (less than 5 g of salt a day and free sugars below 10% of energy intake).",
+      "Brief screening tools are used for malnutrition risk. MUST combines BMI, unintentional weight loss and the effect of acute illness. The MNA-SF, designed for older people, has six questions scored from 0 to 14: 12–14 indicates normal status, 8–11 risk and 0–7 malnutrition. If screening is positive, a fuller assessment follows and, where appropriate, a diagnosis using the GLIM criteria."
+     ],
+     "ul": [
+      "GLIM phenotypic criteria: unintentional weight loss, low BMI or reduced muscle mass.",
+      "GLIM aetiological criteria: reduced food intake or absorption, and inflammation or disease burden.",
+      "Malnutrition is diagnosed with at least one criterion of each type; severity (moderate or severe) is graded using the phenotypic criteria.",
+      "Warning signs: chewing or swallowing problems, very restrictive diets, alcohol use, isolation or financial difficulty."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Write down everything you eat and drink for three or four days, without changing anything, and bring it to your appointment.",
+      "Weigh yourself occasionally on the same scales if you have lost your appetite or are unwell, and mention any unintended weight change.",
+      "Be open about difficulties: lack of time, money, motivation to cook, or dental problems.",
+      "Ask what the numbers (BMI, waist circumference) mean and what goals are reasonable for you.",
+      "Look for reliable information and be wary of ‘intolerance’ tests with no scientific validity or diets promising quick results."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Community and family nurses often carry out the initial assessment, measurements and screening, and the GP brings the findings together with other health problems and medicines. Where available, the primary care dietitian explores the diet history in depth, designs individual plans and trains the rest of the team.",
+      "Social workers add insight into finances, housing or loneliness, which often explain why someone eats the way they do. Dentistry, speech and language therapy (for swallowing problems) and community pharmacy complete the picture. What matters is that information is recorded in the shared health record so people are not asked the same questions again."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "See your practice if you are losing weight without trying (for example your clothes have become loose within a few months) or have lost your appetite for some time.",
+      "See your practice if you find it hard to chew or swallow, choke often or cough when eating.",
+      "See your practice if you follow a very restrictive diet, cut out whole food groups or feel distressed about food.",
+      "See your practice if a long-term condition or treatment means you need to change your diet and you are unsure how.",
+      "Call your local emergency number (112 in Europe) for choking with difficulty breathing, severe dehydration with confusion or fainting, or persistent vomiting that prevents drinking."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if your BMI is normal, your diet is fine. Fact: you can have a normal BMI with low muscle mass or a nutrient-poor diet.",
+      "Myth: malnutrition only affects very thin people. Fact: it can also occur in people with excess weight who lose muscle, for example after an illness.",
+      "Myth: you need a blood test to know whether you eat well. Fact: the diet history and screening tools provide most of the information; tests are only ordered when indicated."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Will I be put on a diet after the assessment?",
+     "a": "Not necessarily. The assessment is about understanding your situation; any changes are agreed with you according to your priorities and circumstances."
+    },
+    {
+     "q": "What is the MNA-SF?",
+     "a": "It is a short six-question questionnaire used to detect malnutrition or risk of malnutrition in older people. A nurse or doctor can complete it in a few minutes."
+    },
+    {
+     "q": "Are the food intolerance tests sold online or in pharmacies useful?",
+     "a": "Many of them, such as those based on IgG antibodies, are not valid for diagnosing intolerances. If you suspect a problem with a food, discuss it with your practice."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+    "org": "semFYC / Atención Primaria",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+   },
+   {
+    "t": "Recomendaciones dietéticas sostenibles y de actividad física para la población española (Comité Científico de la AESAN)",
+    "org": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+    "year": 2022,
+    "url": "https://www.aesan.gob.es/AECOSAN/web/noticias_y_actualizaciones/noticias/2022/recomendaciones_dieteticas.htm"
+   },
+   {
+    "t": "Nutrition support in adults. Quality statement 1: Screening for the risk of malnutrition (QS24)",
+    "org": "NICE",
+    "year": 2012,
+    "url": "https://nice.org.uk/guidance/QS24/chapter/quality-statement-1-screening-for-the-risk-of-malnutrition"
+   },
+   {
+    "t": "GLIM criteria for the diagnosis of malnutrition – A consensus report from the global clinical nutrition community",
+    "org": "Clinical Nutrition (ESPEN, ASPEN, FELANPE, PENSA)",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30181091/"
+   },
+   {
+    "t": "Screening for undernutrition in geriatric practice: developing the short-form mini-nutritional assessment (MNA-SF)",
+    "org": "Journal of Gerontology",
+    "year": 2001,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11382797/"
+   },
+   {
+    "t": "Healthy diet (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2020,
+    "url": "https://www.who.int/publications/m/item/healthy-diet-factsheet394"
+   }
+  ],
+  "relacionadas": [
+   "malnutricion-en-personas-mayores",
+   "educacion-alimentaria",
+   "valoracion-de-necesidades-de-cuidados",
+   "actividad-fisica-y-alimentacion",
+   "envejecimiento-y-fragilidad"
+  ]
+ },
+ {
+  "slug_es": "educacion-alimentaria",
+  "img_query": "healthy cooking class community kitchen",
+  "es": {
+   "titulo": "Educación alimentaria",
+   "resumen": "Educación alimentaria en atención primaria: cambios comprensibles y realistas, sin culpa ni dietas milagro, basados en recomendaciones oficiales.",
+   "lead": "Saber qué es comer bien no basta para cambiar lo que se come. La educación alimentaria en atención primaria ayuda a convertir las recomendaciones en pasos concretos, adaptados a la vida real de cada persona y libres de mensajes culpabilizadores.",
+   "claves": [
+    "La educación alimentaria eficaz parte de lo que la persona ya sabe, quiere y puede hacer.",
+    "Las recomendaciones de la AESAN (2022) priorizan hortalizas, fruta, legumbres, cereales integrales, aceite de oliva y agua.",
+    "Los cambios pequeños, concretos y acordados se mantienen mejor que las prohibiciones.",
+    "Las dietas milagro y los mensajes de culpa empeoran la relación con la comida y no funcionan a largo plazo.",
+    "La educación puede ser individual, grupal o comunitaria, y es tarea de todo el equipo."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La educación alimentaria es un conjunto de intervenciones que ayudan a las personas a desarrollar conocimientos, habilidades y confianza para comer de forma saludable, placentera y sostenible. Incluye mucho más que información: planificar la compra, leer etiquetas, cocinar con pocos recursos, adaptar recetas familiares o manejar situaciones como las comidas fuera de casa.",
+      "En el centro de salud se basa en la entrevista motivacional y en la toma de decisiones compartida: el profesional ofrece información fiable y la persona elige qué quiere cambiar y cómo."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Según la OMS, muchas personas consumen demasiados alimentos ricos en energía, grasas, azúcares libres o sal y demasiado pocas frutas, verduras y cereales integrales. Este patrón se asocia a diabetes, enfermedad cardiovascular y algunos cánceres. La atención primaria es el lugar donde más personas pasan cada año y donde se puede ofrecer un consejo breve y repetido en el tiempo.",
+      "La Estrategia de Promoción de la Salud y Prevención en el SNS incluye el consejo integral en estilo de vida en atención primaria vinculado a recursos comunitarios, y las Recomendaciones sobre el estilo de vida del PAPPS (actualización 2024) mantienen la alimentación saludable como una de sus áreas prioritarias."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Un buen punto de partida son las recomendaciones dietéticas saludables y sostenibles de la AESAN (2022), que actualizaron la antigua pirámide NAOS y, por primera vez, tienen en cuenta el impacto ambiental. Entre otras cosas, proponen tomar cada día al menos 3 raciones de hortalizas y 2-3 de fruta, aumentar las legumbres, reducir la carne, usar aceite de oliva y beber agua como bebida principal; los zumos no sustituyen a la fruta entera.",
+      "La OMS añade límites útiles: menos de 5 g de sal al día (aproximadamente una cucharadita), azúcares libres por debajo del 10 % de la energía (idealmente del 5 %) y grasas saturadas por debajo del 10 %."
+     ],
+     "ul": [
+      "Preguntar antes de informar: «¿Qué ha oído sobre…?», «¿Qué le resultaría más fácil cambiar?».",
+      "Elegir uno o dos objetivos concretos (por ejemplo, legumbres dos veces por semana) en lugar de muchos generales.",
+      "Usar herramientas visuales como el método del plato y ejemplos con alimentos que la persona ya compra.",
+      "Enseñar a leer el etiquetado nutricional y a reconocer los ultraprocesados.",
+      "Ofrecer talleres grupales de cocina, compra o planificación de menús, a menudo en colaboración con recursos del barrio.",
+      "Revisar el plan en consultas sucesivas y celebrar los avances, por pequeños que sean."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Empezar por añadir, no por quitar: una ración más de verdura en la comida o fruta como postre.",
+      "Planificar los menús de la semana y hacer una lista de la compra para evitar improvisar.",
+      "Cocinar con legumbres en conserva, verduras congeladas y otras opciones prácticas y económicas.",
+      "Beber agua como bebida habitual y reservar refrescos y zumos para ocasiones puntuales.",
+      "Comer en compañía siempre que se pueda y disfrutar de la comida sin culpa.",
+      "Desconfiar de productos o dietas que prometen resultados rápidos o «depurar» el organismo."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería de familia ofrecen consejo breve en las visitas habituales y derivan a intervenciones más intensas cuando es necesario. El dietista-nutricionista, donde está integrado en el equipo, diseña programas individuales y grupales y forma a otros profesionales. Pediatría y matronas adaptan los mensajes a la infancia, el embarazo y la lactancia.",
+      "La educación alimentaria se potencia mucho cuando se conecta con la comunidad: mercados municipales, huertos urbanos, comedores escolares, asociaciones vecinales o programas municipales de salud. Trabajo social ayuda a que la educación no ignore las limitaciones económicas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si quiere cambiar su alimentación por un problema de salud (diabetes, colesterol, hipertensión, enfermedad renal) y necesita orientación personalizada.",
+      "Consulte si ha probado varias dietas sin éxito o siente que su relación con la comida le causa malestar.",
+      "Consulte si planea una dieta vegetariana o vegana estricta, un embarazo o tiene un bebé, para asegurar nutrientes clave.",
+      "Consulte si come de forma compulsiva, se provoca el vómito o restringe mucho la comida: los trastornos de la conducta alimentaria tienen tratamiento.",
+      "Llame al 112 si hay una reacción alérgica grave tras comer (hinchazón de labios o lengua, dificultad para respirar, mareo intenso)."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: comer sano es caro. Realidad: legumbres, huevos, verduras de temporada, fruta y cereales integrales suelen ser asequibles; planificar ayuda a ahorrar.",
+      "Mito: hay alimentos «quemagrasas» o «detox». Realidad: ningún alimento elimina grasa ni depura; hígado y riñones ya cumplen esa función.",
+      "Mito: hay que eliminar por completo los dulces. Realidad: lo que cuenta es el patrón habitual; las prohibiciones estrictas suelen fracasar.",
+      "Mito: con saber qué es sano ya es suficiente. Realidad: el entorno, el tiempo, el dinero y las emociones influyen tanto como la información."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuántas raciones de fruta y verdura debo tomar?",
+     "a": "La AESAN propone al menos 3 raciones de hortalizas y 2-3 de fruta al día. La OMS recomienda un mínimo de 400 g diarios de frutas y verduras."
+    },
+    {
+     "q": "¿Tengo que contar calorías?",
+     "a": "En general no. Para la mayoría de personas es más útil mejorar la calidad y el patrón de alimentación que contar calorías."
+    },
+    {
+     "q": "¿Hay talleres de alimentación en mi centro de salud?",
+     "a": "Depende de cada centro y comunidad autónoma. Pregunte en enfermería o en el área de educación para la salud; muchos ayuntamientos también ofrecen actividades."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Food and nutrition education",
+   "resumen": "Food education in primary care: understandable, realistic changes without blame or miracle diets, based on official recommendations.",
+   "lead": "Knowing what healthy eating looks like is not enough to change what we eat. Food and nutrition education in primary care helps turn recommendations into concrete steps that fit each person’s real life, without blaming messages.",
+   "claves": [
+    "Effective food education starts from what the person already knows, wants and is able to do.",
+    "Spain’s AESAN recommendations (2022) prioritise vegetables, fruit, pulses, whole grains, olive oil and water.",
+    "Small, concrete, agreed changes last longer than prohibitions.",
+    "Miracle diets and blaming messages harm people’s relationship with food and do not work in the long term.",
+    "Education can be individual, group-based or community-based, and the whole team has a part to play."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Food and nutrition education is a set of interventions that help people develop the knowledge, skills and confidence to eat in a healthy, enjoyable and sustainable way. It covers much more than information: planning the shopping, reading labels, cooking on a budget, adapting family recipes or managing situations such as eating out.",
+      "In the health centre it builds on motivational interviewing and shared decision-making: the professional provides reliable information and the person decides what they want to change and how."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "According to WHO, many people eat too many foods high in energy, fat, free sugars or salt and too little fruit, vegetables and whole grains. This pattern is linked to diabetes, cardiovascular disease and some cancers. Primary care sees more people each year than any other part of the health system and can offer brief advice repeated over time.",
+      "Spain’s Health Promotion and Prevention Strategy includes integrated lifestyle advice in primary care linked to community resources, and the PAPPS lifestyle recommendations (2024 update) keep healthy eating as one of their priority areas."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "A good starting point is the AESAN healthy and sustainable dietary recommendations (2022), which replaced the old NAOS pyramid and, for the first time, take environmental impact into account. Among other things, they suggest eating at least 3 servings of vegetables and 2–3 of fruit every day, more pulses and less meat, using olive oil, and drinking water as the main drink; fruit juice does not replace whole fruit.",
+      "WHO adds useful limits: less than 5 g of salt a day (about one teaspoon), free sugars below 10% of energy (ideally 5%) and saturated fat below 10%."
+     ],
+     "ul": [
+      "Ask before telling: ‘What have you heard about…?’, ‘What would be easiest for you to change?’.",
+      "Choose one or two specific goals (for example pulses twice a week) rather than many general ones.",
+      "Use visual tools such as the plate method and examples with foods the person already buys.",
+      "Teach how to read nutrition labels and recognise ultra-processed foods.",
+      "Offer group workshops on cooking, shopping or meal planning, often with local community partners.",
+      "Review the plan at follow-up visits and celebrate progress, however small."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Start by adding rather than removing: an extra portion of vegetables at lunch, or fruit for dessert.",
+      "Plan the week’s meals and write a shopping list to avoid improvising.",
+      "Cook with tinned pulses, frozen vegetables and other practical, affordable options.",
+      "Drink water as your usual drink and keep soft drinks and juices for occasional use.",
+      "Eat with others whenever you can and enjoy food without guilt.",
+      "Be wary of products or diets that promise quick results or claim to ‘detox’ your body."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "GPs and practice nurses give brief advice during routine visits and refer people to more intensive support when needed. Dietitians, where they are part of the team, design individual and group programmes and train other professionals. Paediatric teams and midwives adapt messages for childhood, pregnancy and breastfeeding.",
+      "Food education is much stronger when it connects with the community: local markets, urban gardens, school canteens, neighbourhood associations and municipal health programmes. Social workers help ensure that education does not ignore financial constraints."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "See your practice if you want to change your diet because of a health problem (diabetes, cholesterol, high blood pressure, kidney disease) and need personalised guidance.",
+      "See your practice if you have tried several diets without success or feel that your relationship with food is causing you distress.",
+      "See your practice if you are planning a strict vegetarian or vegan diet, a pregnancy or have a baby, to make sure you get key nutrients.",
+      "See your practice if you binge, make yourself sick or severely restrict food: eating disorders are treatable.",
+      "Call your local emergency number (112 in Europe) for a severe allergic reaction after eating (swollen lips or tongue, difficulty breathing, feeling very faint)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: healthy eating is expensive. Fact: pulses, eggs, seasonal vegetables, fruit and whole grains are usually affordable, and planning helps save money.",
+      "Myth: some foods ‘burn fat’ or ‘detox’. Fact: no food removes fat or cleanses the body; the liver and kidneys already do that job.",
+      "Myth: you must cut out sweets completely. Fact: what counts is your usual pattern; strict bans tend to fail.",
+      "Myth: knowing what is healthy is enough. Fact: environment, time, money and emotions matter as much as information."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How many servings of fruit and vegetables should I eat?",
+     "a": "AESAN suggests at least 3 servings of vegetables and 2–3 of fruit a day. WHO recommends at least 400 g of fruit and vegetables daily."
+    },
+    {
+     "q": "Do I need to count calories?",
+     "a": "Generally not. For most people it is more useful to improve the quality and pattern of their diet than to count calories."
+    },
+    {
+     "q": "Are there nutrition workshops at my health centre?",
+     "a": "It depends on the centre and region. Ask the nursing team or health education service; many local councils also run activities."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Recomendaciones dietéticas sostenibles y de actividad física para la población española (Comité Científico de la AESAN)",
+    "org": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+    "year": 2022,
+    "url": "https://www.aesan.gob.es/AECOSAN/web/noticias_y_actualizaciones/noticias/2022/recomendaciones_dieteticas.htm"
+   },
+   {
+    "t": "La AESAN presenta la Campaña COME SANO, MUÉVETE Y CUIDA TU PLANETA",
+    "org": "AESAN",
+    "year": 2022,
+    "url": "https://www.aesan.gob.es/AECOSAN/web/noticias_y_actualizaciones/noticias/2022/come_sano.htm"
+   },
+   {
+    "t": "Healthy diet (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2020,
+    "url": "https://www.who.int/publications/m/item/healthy-diet-factsheet394"
+   },
+   {
+    "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+    "org": "semFYC / Atención Primaria",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+   },
+   {
+    "t": "Consejo integral en estilo de vida en Atención Primaria, vinculado con recursos comunitarios en población adulta",
+    "org": "Ministerio de Sanidad",
+    "year": 2015,
+    "url": "https://mirror.mscbs.gob.es/areas/promocionPrevencion/envejecimientoSaludable/activo/docs/Consejo_Integral_EstiloVida_en_AtencionPrimaria.pdf"
+   }
+  ],
+  "relacionadas": [
+   "valoracion-alimentaria-y-nutricional",
+   "educacion-para-la-salud",
+   "actividad-fisica-y-alimentacion",
+   "nutricion-comunitaria",
+   "alfabetizacion-en-salud"
+  ]
+ },
+ {
+  "slug_es": "alimentacion-y-enfermedades-cronicas",
+  "img_query": "mediterranean diet vegetables olive oil",
+  "es": {
+   "titulo": "Alimentación y enfermedades crónicas",
+   "resumen": "Cómo coordina el equipo de atención primaria el apoyo nutricional en diabetes, hipertensión, enfermedad renal y otras condiciones crónicas.",
+   "lead": "En muchas enfermedades crónicas la alimentación es parte del tratamiento, no un complemento. El reto en atención primaria es que los consejos nutricionales encajen con los objetivos clínicos, la medicación y, sobre todo, con la vida y preferencias de la persona.",
+   "claves": [
+    "La alimentación influye en el control de la diabetes, la presión arterial, el colesterol y la enfermedad renal.",
+    "Los patrones de alimentación (como el mediterráneo) importan más que los nutrientes aislados.",
+    "En la multimorbilidad hay que priorizar y evitar dietas contradictorias o demasiado restrictivas.",
+    "Los sustitutos de la sal con potasio no son adecuados para todo el mundo, por ejemplo en enfermedad renal.",
+    "Los planes deben acordarse y revisarse con el equipo, incluida la medicación."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablamos del uso de la alimentación como herramienta de cuidado en personas que viven con una o varias enfermedades crónicas: diabetes tipo 2, hipertensión arterial, dislipemia, enfermedad cardiovascular, enfermedad renal crónica, EPOC, insuficiencia cardiaca, enfermedad hepática o cáncer, entre otras.",
+      "No se trata de dietas estándar fotocopiadas, sino de un plan individual que considera los objetivos clínicos (por ejemplo, glucemia o presión arterial), la medicación (algunos fármacos interactúan con alimentos o modifican el apetito), el estado nutricional y lo que la persona puede y quiere hacer."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La mayoría de las personas con enfermedades crónicas reciben su seguimiento en el centro de salud. La American Diabetes Association, en sus Standards of Care, recomienda patrones de alimentación basados en la evidencia, con variedad de alimentos ricos en nutrientes y raciones adecuadas, teniendo en cuenta las preferencias personales y culturales, la alfabetización en salud y el acceso a alimentos saludables.",
+      "La sal es un ejemplo claro. La OMS recomienda limitar el sodio por debajo de 2 g al día (equivalente a menos de 5 g de sal). En 2025 publicó además una guía que recomienda de forma condicional sustituir la sal de mesa por sustitutos bajos en sodio enriquecidos con potasio, pero no está pensada para personas con enfermedad renal u otras situaciones en que el potasio no se elimina bien. Por eso los consejos generales deben revisarse en cada caso."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El abordaje combina valoración, educación y seguimiento coordinado. En la práctica, los mensajes clave suelen coincidir entre enfermedades: más vegetales, legumbres y cereales integrales; menos sal, azúcares libres, ultraprocesados y carnes procesadas; aceite de oliva como grasa principal; y agua como bebida.",
+      "Hay matices importantes según la condición, que el equipo ajusta de forma individual:"
+     ],
+     "ul": [
+      "Diabetes: regularidad en las comidas, calidad de los hidratos de carbono y, si se usan insulina u otros fármacos que pueden causar hipoglucemia, coordinación entre comida y medicación.",
+      "Hipertensión: reducción de sal (incluida la oculta en pan, embutidos y platos preparados) y patrones ricos en frutas y verduras.",
+      "Enfermedad renal crónica: ajustes en proteínas, potasio o fósforo solo cuando estén indicados por el equipo; no aplicar consejos generales sin supervisión.",
+      "Insuficiencia cardiaca o EPOC avanzada: vigilar la pérdida de peso y de músculo, que es frecuente y empeora el pronóstico.",
+      "Multimorbilidad: priorizar dos o tres mensajes y revisar la coherencia entre las recomendaciones de distintos especialistas."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar qué cambios de alimentación tienen más impacto en su enfermedad concreta.",
+      "Llevar a la consulta la lista de medicamentos y suplementos, incluidos los de herbolario.",
+      "Reducir poco a poco la sal y usar hierbas, especias, limón o vinagre para dar sabor.",
+      "Consultar antes de usar sales «bajas en sodio» si tiene enfermedad renal o toma fármacos que aumentan el potasio.",
+      "Registrar glucemias, presión arterial o peso si así lo ha acordado con su equipo, y comentarlos en las revisiones.",
+      "Pedir apoyo si siente que las recomendaciones son demasiadas o contradictorias."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería de familia es a menudo la referencia en el seguimiento de la diabetes, la hipertensión y otras condiciones crónicas, y ofrece educación terapéutica individual y grupal. Medicina de familia integra diagnóstico, tratamiento farmacológico y objetivos. El dietista-nutricionista aporta planes específicos en casos complejos (enfermedad renal avanzada, desnutrición, diabetes con difícil control).",
+      "La farmacia comunitaria ayuda a detectar interacciones entre fármacos y alimentos o suplementos, y trabajo social interviene cuando el problema de fondo es económico. La coordinación con especialistas hospitalarios evita mensajes contradictorios."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si tras el diagnóstico de una enfermedad crónica no sabe qué cambios hacer en su alimentación.",
+      "Consulte si pierde peso o apetito sin explicación, o si los cambios de dieta le resultan imposibles de mantener.",
+      "Consulte si nota hipoglucemias frecuentes (sudor, temblor, hambre intensa) al cambiar su alimentación con fármacos para la diabetes.",
+      "Consulte si aumenta de peso rápidamente en pocos días con hinchazón de piernas, especialmente si tiene insuficiencia cardiaca.",
+      "Llame al 112 ante una hipoglucemia con confusión o pérdida de conciencia, dolor en el pecho, dificultad respiratoria intensa o síntomas de ictus."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: las personas con diabetes no pueden comer fruta. Realidad: la fruta entera forma parte de una alimentación saludable también en la diabetes.",
+      "Mito: la sal marina o rosa es más sana. Realidad: aportan prácticamente el mismo sodio que la sal común.",
+      "Mito: con la medicación ya no importa la dieta. Realidad: la alimentación potencia el efecto del tratamiento y protege otros órganos.",
+      "Mito: los suplementos naturales no tienen riesgos. Realidad: algunos interactúan con fármacos; coméntelos siempre."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Existe una dieta única para la diabetes?",
+     "a": "No. Hay varios patrones eficaces, como el mediterráneo; lo mejor es el que se adapta a sus objetivos, gustos y posibilidades y puede mantener."
+    },
+    {
+     "q": "¿Puedo usar sal con potasio si tengo la tensión alta?",
+     "a": "La OMS la considera una opción para adultos sanos, pero no si hay enfermedad renal u otras situaciones en que el potasio se acumula. Consulte antes con su equipo."
+    },
+    {
+     "q": "¿Tengo derecho a ver a un dietista-nutricionista en el centro de salud?",
+     "a": "La presencia de dietistas-nutricionistas en atención primaria varía según la comunidad autónoma. Pregunte en su centro qué recursos hay disponibles."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Nutrition and chronic conditions",
+   "resumen": "How the primary care team coordinates nutrition support in diabetes, high blood pressure, kidney disease and other long-term conditions.",
+   "lead": "In many long-term conditions, food is part of the treatment rather than an add-on. The challenge in primary care is to make dietary advice fit clinical goals, medicines and, above all, the person’s life and preferences.",
+   "claves": [
+    "Diet affects the control of diabetes, blood pressure, cholesterol and kidney disease.",
+    "Eating patterns (such as the Mediterranean pattern) matter more than single nutrients.",
+    "With multiple conditions, priorities must be set and contradictory or overly restrictive diets avoided.",
+    "Potassium-based salt substitutes are not suitable for everyone, for example people with kidney disease.",
+    "Plans should be agreed and reviewed with the team, including medicines."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "This is about using food as a care tool for people living with one or more long-term conditions: type 2 diabetes, high blood pressure, high cholesterol, cardiovascular disease, chronic kidney disease, COPD, heart failure, liver disease or cancer, among others.",
+      "It is not about photocopied standard diets but an individual plan that considers clinical goals (for example blood glucose or blood pressure), medicines (some interact with food or change appetite), nutritional status and what the person is able and willing to do."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most people with long-term conditions are followed up in primary care. The American Diabetes Association Standards of Care recommend evidence-based eating patterns with a variety of nutrient-dense foods in appropriate portions, taking into account personal and cultural preferences, health literacy and access to healthy food.",
+      "Salt is a clear example. WHO recommends keeping sodium below 2 g a day (less than 5 g of salt). In 2025 it also published a guideline conditionally recommending replacing table salt with lower-sodium, potassium-enriched substitutes, but it is not intended for people with kidney disease or other situations where potassium is not cleared well. General advice therefore has to be checked case by case."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "The approach combines assessment, education and coordinated follow-up. In practice, the key messages are often shared across conditions: more vegetables, pulses and whole grains; less salt, free sugars, ultra-processed foods and processed meat; olive oil as the main fat; and water as the main drink.",
+      "There are important differences between conditions, which the team adjusts individually:"
+     ],
+     "ul": [
+      "Diabetes: regular meals, quality of carbohydrates and, if insulin or other medicines that can cause hypoglycaemia are used, coordination between food and medication.",
+      "High blood pressure: cutting salt (including hidden salt in bread, cured meats and ready meals) and eating patterns rich in fruit and vegetables.",
+      "Chronic kidney disease: adjusting protein, potassium or phosphate only when advised by the team; general advice should not be applied without supervision.",
+      "Heart failure or advanced COPD: watching for weight and muscle loss, which is common and worsens outlook.",
+      "Multimorbidity: prioritising two or three messages and checking that advice from different specialists is consistent."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Ask which dietary changes have the greatest impact on your particular condition.",
+      "Bring a list of all your medicines and supplements, including herbal products, to appointments.",
+      "Reduce salt gradually and use herbs, spices, lemon or vinegar for flavour.",
+      "Check before using ‘low-sodium’ salts if you have kidney disease or take medicines that raise potassium.",
+      "Record blood glucose, blood pressure or weight if agreed with your team, and discuss the results at reviews.",
+      "Ask for support if the advice feels too much or contradictory."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Practice nurses are often the main contact for diabetes, high blood pressure and other long-term conditions and provide individual and group self-management education. GPs bring together diagnosis, medicines and goals. Dietitians provide specific plans in complex cases (advanced kidney disease, malnutrition, hard-to-control diabetes).",
+      "Community pharmacists help spot interactions between medicines and food or supplements, and social workers step in when the underlying problem is financial. Coordination with hospital specialists prevents contradictory messages."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "See your practice if, after a diagnosis of a long-term condition, you do not know what changes to make to your diet.",
+      "See your practice if you lose weight or appetite without explanation, or find dietary changes impossible to keep up.",
+      "See your practice if you have frequent hypoglycaemia (sweating, shaking, intense hunger) after changing your diet while taking diabetes medicines.",
+      "See your practice if you gain weight quickly over a few days with swollen legs, especially if you have heart failure.",
+      "Call your local emergency number (112 in Europe) for hypoglycaemia with confusion or loss of consciousness, chest pain, severe breathlessness or signs of stroke."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: people with diabetes cannot eat fruit. Fact: whole fruit is part of a healthy diet in diabetes too.",
+      "Myth: sea salt or pink salt is healthier. Fact: they provide practically the same sodium as ordinary salt.",
+      "Myth: once you take medication, diet no longer matters. Fact: diet boosts the effect of treatment and protects other organs.",
+      "Myth: natural supplements are risk-free. Fact: some interact with medicines, so always mention them."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is there a single diet for diabetes?",
+     "a": "No. Several patterns work, such as the Mediterranean diet; the best is one that fits your goals, tastes and circumstances and that you can keep up."
+    },
+    {
+     "q": "Can I use potassium salt if I have high blood pressure?",
+     "a": "WHO considers it an option for healthy adults, but not for people with kidney disease or other conditions in which potassium builds up. Check with your team first."
+    },
+    {
+     "q": "Can I see a dietitian at my health centre?",
+     "a": "In Spain, access to dietitians in primary care varies by region. Ask your practice what is available locally."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "5. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2025",
+    "org": "American Diabetes Association / Diabetes Care",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39651983/"
+   },
+   {
+    "t": "Our Nutrition & Wellness Philosophy",
+    "org": "American Diabetes Association",
+    "year": 2025,
+    "url": "https://professional.diabetes.org/clinical-support/nutrition-wellness"
+   },
+   {
+    "t": "Launch of the WHO guideline on the use of lower-sodium salt substitutes",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/events/detail/2025/01/27/default-calendar/launch-of-the-who-guideline-on-the-use-of-lower-sodium-salt-substitutes"
+   },
+   {
+    "t": "Healthy diet (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2020,
+    "url": "https://www.who.int/publications/m/item/healthy-diet-factsheet394"
+   },
+   {
+    "t": "Recomendaciones dietéticas sostenibles y de actividad física para la población española (Comité Científico de la AESAN)",
+    "org": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+    "year": 2022,
+    "url": "https://www.aesan.gob.es/AECOSAN/web/noticias_y_actualizaciones/noticias/2022/recomendaciones_dieteticas.htm"
+   }
+  ],
+  "relacionadas": [
+   "diabetes-y-salud-metabolica",
+   "hipertension-arterial",
+   "enfermedad-renal-cronica",
+   "multimorbilidad",
+   "autocuidado-acompanado"
+  ]
+ },
+ {
+  "slug_es": "alimentacion-a-lo-largo-de-la-vida",
+  "img_query": "family meal generations eating together",
+  "es": {
+   "titulo": "Alimentación a lo largo de la vida",
+   "resumen": "Necesidades y consejos de alimentación en cada etapa: lactancia, infancia, adolescencia, embarazo, edad adulta y vejez, desde atención primaria.",
+   "lead": "Las bases de una alimentación saludable son las mismas a cualquier edad, pero cada etapa vital trae necesidades, riesgos y circunstancias distintas. Atención primaria acompaña a las personas desde la lactancia hasta la vejez, adaptando la orientación a sus capacidades y a su contexto.",
+   "claves": [
+    "La OMS recomienda lactancia materna exclusiva durante seis meses y continuarla junto con otros alimentos hasta los dos años o más.",
+    "En España, más de un tercio de los escolares de 6 a 9 años tiene exceso de peso según el estudio ALADINO 2023.",
+    "La adolescencia y el embarazo son etapas de necesidades especiales y de oportunidades para crear hábitos.",
+    "En las personas mayores preocupa más la pérdida de peso y de músculo que el exceso de peso.",
+    "Los principios básicos no cambian: más alimentos vegetales, menos ultraprocesados, sal y azúcares, y agua como bebida."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablar de alimentación a lo largo de la vida significa reconocer que lo que necesitamos comer, y lo que nos dificulta hacerlo, cambia con la edad. La OMS recuerda que las necesidades concretas varían según edad, sexo, estilo de vida, actividad física y cultura, aunque los principios básicos de una dieta saludable se mantienen.",
+      "Atención primaria tiene un papel privilegiado porque acompaña a las familias durante años: revisiones del programa de salud infantil, consulta joven, seguimiento del embarazo, revisiones de salud del adulto y atención a la fragilidad en personas mayores."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Los primeros años marcan preferencias y hábitos. Según la OMS, solo alrededor del 48 % de los lactantes menores de seis meses recibe lactancia materna exclusiva en el mundo. En España, el estudio ALADINO 2023 de la AESAN encontró exceso de peso en el 36,1 % de los escolares de 6 a 9 años (20,2 % sobrepeso y 15,9 % obesidad), con cifras más altas en los hogares con menos ingresos, aunque con el mayor descenso de la serie respecto a 2019.",
+      "En el otro extremo de la vida, la guía práctica de ESPEN sobre nutrición e hidratación en geriatría (2022) recuerda que todas las personas mayores deben considerarse en riesgo de deshidratación por baja ingesta y que, en general, conviene evitar restricciones dietéticas innecesarias."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Lactancia y primeros meses: apoyo a la lactancia materna por matronas, pediatría y enfermería pediátrica; acompañamiento también cuando se elige o necesita lactancia artificial; alimentación complementaria a partir de los seis meses.",
+      "Infancia: revisiones del niño sano con curvas de crecimiento, consejos sobre desayunos, meriendas, bebidas azucaradas y comedor escolar, sin centrar el mensaje en el peso del niño.",
+      "Adolescencia: atención a dietas restrictivas, influencia de redes sociales, bebidas energéticas y señales de trastornos de la conducta alimentaria.",
+      "Embarazo y lactancia: orientación sobre seguridad alimentaria, suplementos indicados por el equipo, ganancia de peso y alimentación variada.",
+      "Edad adulta: consejo integral en estilo de vida y valoración del riesgo cardiovascular, con recursos comunitarios.",
+      "Vejez: cribado de desnutrición (por ejemplo, con el MNA-SF), hidratación, salud bucodental, deglución, soledad y capacidad para comprar y cocinar."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "En familia, comer juntos siempre que se pueda y ofrecer agua como bebida habitual desde la infancia.",
+      "Dejar que los niños participen en la compra y la cocina; probar alimentos nuevos sin forzar.",
+      "Evitar comentarios sobre el cuerpo o el peso de niños y adolescentes; hablar de salud, energía y disfrute.",
+      "En el embarazo, preguntar por los suplementos recomendados y por los alimentos que conviene evitar.",
+      "En la edad mayor, mantener proteínas en cada comida (legumbres, huevos, lácteos, pescado), beber aunque no haya sed y combinar la comida con actividad física.",
+      "Comentar en el centro de salud cambios de apetito, peso o dificultades para masticar a cualquier edad."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Pediatría y enfermería pediátrica lideran la alimentación infantil; las matronas, el embarazo y la lactancia; medicina y enfermería de familia, la edad adulta y la vejez. El dietista-nutricionista, donde existe, refuerza estas etapas con planes específicos y actividades grupales.",
+      "La coordinación con los centros educativos (comedores, salud escolar), servicios sociales (ayudas a la alimentación infantil, comida a domicilio para mayores) y entidades comunitarias es esencial. El Plan Estratégico Nacional para la Reducción de la Obesidad Infantil (2022-2030) plantea precisamente una respuesta intersectorial."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Si un bebé moja pocos pañales, gana poco peso o tiene dificultades para alimentarse.",
+      "Si un niño o adolescente cambia de forma brusca su manera de comer, pierde mucho peso o muestra preocupación intensa por su cuerpo.",
+      "Si durante el embarazo tiene vómitos que impiden comer o beber.",
+      "Si una persona mayor pierde peso sin buscarlo, come mucho menos o tiene problemas para tragar.",
+      "Llame al 112 si un bebé está decaído, no reacciona o tiene signos de deshidratación grave, ante atragantamiento con dificultad para respirar o si una persona mayor está confusa y no bebe."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: un bebé gordito es un bebé sano. Realidad: lo importante es que crezca de forma armónica en su curva; cada bebé es distinto.",
+      "Mito: en el embarazo hay que comer por dos. Realidad: las necesidades aumentan poco; importa más la calidad que la cantidad.",
+      "Mito: los mayores necesitan comer menos proteínas. Realidad: con la edad suele ser necesario mantener o aumentar el aporte de proteínas para preservar el músculo.",
+      "Mito: los zumos son como la fruta. Realidad: la AESAN recuerda que los zumos no sustituyen a la fruta entera."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuándo empezar a dar alimentos al bebé además de la leche?",
+     "a": "La OMS recomienda introducir alimentos complementarios a partir de los seis meses, manteniendo la lactancia. Su pediatra o enfermera pediátrica le orientará."
+    },
+    {
+     "q": "¿Hay que poner a dieta a un niño con exceso de peso?",
+     "a": "Normalmente no se recomiendan dietas restrictivas en la infancia. Se trabaja con toda la familia en hábitos, entorno y actividad física, sin culpabilizar al niño."
+    },
+    {
+     "q": "Mi madre come muy poco, ¿es normal con la edad?",
+     "a": "Comer algo menos puede ser habitual, pero perder peso o apetito de forma mantenida no lo es. Conviene comentarlo en el centro de salud."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Nutrition across the life course",
+   "resumen": "Nutrition needs and tips at every stage: breastfeeding, childhood, adolescence, pregnancy, adulthood and older age, from a primary care view.",
+   "lead": "The basics of healthy eating are the same at any age, but each stage of life brings different needs, risks and circumstances. Primary care supports people from infancy to old age, adapting guidance to their abilities and situation.",
+   "claves": [
+    "WHO recommends exclusive breastfeeding for six months, continuing alongside other foods to two years or beyond.",
+    "In Spain, more than a third of schoolchildren aged 6–9 carry excess weight, according to the ALADINO 2023 study.",
+    "Adolescence and pregnancy bring special needs and opportunities to build habits.",
+    "In older people, weight and muscle loss are a greater concern than excess weight.",
+    "The basics do not change: more plant foods, fewer ultra-processed foods, less salt and sugar, and water as the main drink."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Talking about nutrition across the life course means recognising that what we need to eat, and what makes it hard, changes with age. WHO notes that specific needs vary by age, sex, lifestyle, physical activity and culture, although the basic principles of a healthy diet stay the same.",
+      "Primary care is in a privileged position because it accompanies families for years: child health check-ups, youth clinics, antenatal care, adult health checks and frailty care for older people."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The early years shape preferences and habits. According to WHO, only about 48% of infants under six months are exclusively breastfed worldwide. In Spain, AESAN’s ALADINO 2023 study found excess weight in 36.1% of schoolchildren aged 6–9 (20.2% overweight and 15.9% obesity), with higher figures in lower-income households, although this was the largest fall in the series compared with 2019.",
+      "At the other end of life, the ESPEN practical guideline on nutrition and hydration in geriatrics (2022) states that all older people should be considered at risk of low-intake dehydration and that unnecessary dietary restrictions should generally be avoided."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "ul": [
+      "Infancy: breastfeeding support from midwives, paediatricians and paediatric nurses; support too when formula feeding is chosen or needed; complementary foods from six months.",
+      "Childhood: child health checks with growth charts and advice on breakfasts, snacks, sugary drinks and school meals, without making the child’s weight the focus.",
+      "Adolescence: attention to restrictive diets, social media influence, energy drinks and signs of eating disorders.",
+      "Pregnancy and breastfeeding: advice on food safety, supplements recommended by the team, weight gain and a varied diet.",
+      "Adulthood: integrated lifestyle advice and cardiovascular risk assessment, linked with community resources.",
+      "Older age: malnutrition screening (for example with the MNA-SF), hydration, oral health, swallowing, loneliness and the ability to shop and cook."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "As a family, eat together whenever possible and offer water as the usual drink from childhood.",
+      "Let children help with shopping and cooking; offer new foods without forcing them.",
+      "Avoid comments about the bodies or weight of children and teenagers; talk about health, energy and enjoyment.",
+      "During pregnancy, ask about recommended supplements and foods to avoid.",
+      "In older age, include protein at every meal (pulses, eggs, dairy, fish), drink even when not thirsty and combine food with physical activity.",
+      "Tell your health centre about changes in appetite, weight or chewing difficulties at any age."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Paediatric teams lead on infant and child feeding; midwives on pregnancy and breastfeeding; GPs and practice nurses on adulthood and older age. Dietitians, where available, strengthen each stage with specific plans and group activities.",
+      "Coordination with schools (canteens, school health), social services (child food support, meals on wheels for older people) and community organisations is essential. Spain’s National Strategic Plan to Reduce Childhood Obesity (2022–2030) calls for exactly this kind of cross-sector response."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "If a baby has few wet nappies, gains little weight or has feeding difficulties.",
+      "If a child or teenager suddenly changes the way they eat, loses a lot of weight or is intensely worried about their body.",
+      "If you have vomiting in pregnancy that stops you eating or drinking.",
+      "If an older person loses weight without trying, eats much less or has trouble swallowing.",
+      "Call your local emergency number (112 in Europe) if a baby is floppy, unresponsive or severely dehydrated, for choking with difficulty breathing, or if an older person is confused and not drinking."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a chubby baby is a healthy baby. Fact: what matters is steady growth along their own curve; every baby is different.",
+      "Myth: in pregnancy you need to eat for two. Fact: needs increase only slightly; quality matters more than quantity.",
+      "Myth: older people need less protein. Fact: with age it is often necessary to maintain or increase protein to preserve muscle.",
+      "Myth: juice is the same as fruit. Fact: AESAN points out that fruit juice does not replace whole fruit."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When should my baby start eating food as well as milk?",
+     "a": "WHO recommends introducing complementary foods from six months while continuing breastfeeding. Your paediatric team will guide you."
+    },
+    {
+     "q": "Should a child with excess weight go on a diet?",
+     "a": "Restrictive diets are not usually recommended in childhood. The whole family works on habits, environment and activity, without blaming the child."
+    },
+    {
+     "q": "My mother eats very little. Is that normal with age?",
+     "a": "Eating a little less can be common, but ongoing loss of weight or appetite is not. It is worth raising with her practice."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Infant and young child feeding",
+    "org": "Organización Mundial de la Salud (OMS), Oficina Regional del Pacífico Occidental",
+    "year": 2025,
+    "url": "https://www.who.int/westernpacific/health-topics/infant-nutrition"
+   },
+   {
+    "t": "48 percent of infants under 6 months old are exclusively breastfed",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/multi-media/details/48-percent-of-infants-under-6-months-old-are-exclusively-breastfed"
+   },
+   {
+    "t": "Estudio ALADINO 2023",
+    "org": "AESAN",
+    "year": 2024,
+    "url": "https://www.aesan.gob.es/AECOSAN/web/nutricion/detalle/aladino_2023.htm"
+   },
+   {
+    "t": "ESPEN practical guideline: Clinical nutrition and hydration in geriatrics",
+    "org": "ESPEN / Clinical Nutrition",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35306388/"
+   },
+   {
+    "t": "Healthy diet (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2020,
+    "url": "https://www.who.int/publications/m/item/healthy-diet-factsheet394"
+   },
+   {
+    "t": "Intervención del presidente del Gobierno. Plan Estratégico Nacional para la Reducción de la Obesidad Infantil",
+    "org": "La Moncloa, Gobierno de España",
+    "year": 2022,
+    "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2022/prsp10062022.aspx"
+   }
+  ],
+  "relacionadas": [
+   "apoyo-a-la-crianza",
+   "embarazo-y-atencion-primaria",
+   "adolescencia",
+   "malnutricion-en-personas-mayores",
+   "envejecimiento-y-fragilidad"
+  ]
+ },
+ {
+  "slug_es": "acceso-a-una-alimentacion-saludable",
+  "img_query": "food bank volunteers groceries",
+  "es": {
+   "titulo": "Acceso a una alimentación saludable",
+   "resumen": "Presupuesto, entorno, cultura y disponibilidad condicionan lo que comemos. Cómo tenerlos en cuenta en atención primaria al construir un plan.",
+   "lead": "Comer bien no depende solo de querer hacerlo. El dinero, el barrio, el tiempo, la vivienda o la cultura condicionan qué alimentos están realmente al alcance. Atención primaria puede detectar la inseguridad alimentaria y construir planes que la tengan en cuenta.",
+   "claves": [
+    "La inseguridad alimentaria es no poder acceder de forma regular a alimentos suficientes en cantidad y calidad.",
+    "Un estudio de la Universidad de Barcelona estimó que el 13,3 % de los hogares españoles la sufría en 2021.",
+    "Según la FAO, unos 2.600 millones de personas en el mundo no podían permitirse una dieta saludable en 2024.",
+    "Preguntar por los recursos con respeto permite adaptar los consejos y conectar con ayudas.",
+    "Un plan de alimentación que la persona no puede pagar no es un buen plan."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El acceso a una alimentación saludable depende de factores económicos (ingresos, precios), físicos (tiendas cercanas, transporte, cocina y nevera en casa), sociales (redes de apoyo, cargas de cuidado, horarios laborales) y culturales (costumbres, religión, conocimientos culinarios). Cuando estos factores fallan aparece la inseguridad alimentaria, que puede ser leve (preocupación o cambios en la calidad de la dieta), moderada (reducir cantidades) o grave (pasar días sin comer).",
+      "La inseguridad alimentaria no siempre se ve: puede convivir con exceso de peso, porque los alimentos más baratos y saciantes suelen ser más densos en energía y menos nutritivos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "En España, el estudio «Alimentando un futuro sostenible» de la Universidad de Barcelona y la Fundación Daniel y Nina Carasso, con la escala FIES de Naciones Unidas, estimó que el 13,3 % de los hogares no podía acceder de forma regular a alimentos suficientes en calidad y cantidad en 2021, frente al 11,9 % antes de la pandemia. El Consejo General de Dietistas-Nutricionistas ha reclamado mayor visibilidad de este problema.",
+      "A escala mundial, el informe SOFI 2025 de la FAO y otras agencias de la ONU, centrado en la inflación de los precios de los alimentos, señala que alrededor de 2.600 millones de personas no podían permitirse una dieta saludable en 2024. Y el estudio ALADINO 2023 muestra más exceso de peso infantil en los hogares con menos ingresos. Ignorar estas condiciones lleva a consejos inútiles y a culpabilizar a quien no puede seguirlos."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Preguntar con naturalidad y sin juicio: «En el último año, ¿le ha preocupado que se acabara la comida antes de tener dinero para comprar más?».",
+      "Explorar condiciones de la vivienda: si hay cocina, nevera, suministro de energía y tiempo para cocinar.",
+      "Adaptar el plan a alimentos asequibles: legumbres secas o en conserva, huevos, verduras y frutas de temporada, congelados, cereales integrales a granel.",
+      "Respetar la cultura alimentaria de cada persona y aprovechar sus platos tradicionales saludables.",
+      "Derivar a trabajo social para valorar prestaciones (como el ingreso mínimo vital o ayudas autonómicas y municipales), comedores escolares y bancos de alimentos o tarjetas monedero.",
+      "Registrar la inseguridad alimentaria en la historia clínica como un determinante social que afecta a la salud."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Contar en el centro de salud si le cuesta llegar a fin de mes con la comida: no es motivo de vergüenza y puede abrir puertas a ayudas.",
+      "Planificar menús semanales y comprar con lista, aprovechando ofertas y productos de temporada.",
+      "Cocinar en cantidad y congelar raciones; usar las sobras de forma creativa.",
+      "Informarse en servicios sociales del ayuntamiento sobre ayudas, becas de comedor y recursos alimentarios.",
+      "Participar en actividades comunitarias: huertos urbanos, grupos de consumo o talleres de cocina económica."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería detectan situaciones de riesgo en la consulta, especialmente en familias con menores, personas mayores solas, personas migrantes o personas con enfermedades crónicas que requieren dietas específicas. Trabajo social sanitario valora la situación y coordina con servicios sociales y entidades del tercer sector.",
+      "El dietista-nutricionista aporta estrategias de alimentación saludable con bajo presupuesto. A nivel comunitario, el equipo puede colaborar con ayuntamientos, escuelas y asociaciones en el diagnóstico de salud del barrio y en la recomendación de activos para la salud."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si en su hogar se saltan comidas o se reducen cantidades por falta de dinero.",
+      "Consulte si un niño, una persona mayor o una persona enferma de su entorno está perdiendo peso.",
+      "Consulte si una enfermedad le exige una dieta especial que no puede costear.",
+      "Consulte si no tiene medios para conservar o cocinar alimentos en casa.",
+      "Llame al 112 si una persona está muy débil, confusa o sin poder levantarse tras días sin comer ni beber adecuadamente."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la inseguridad alimentaria solo existe en países pobres. Realidad: afecta a una parte significativa de los hogares en España.",
+      "Mito: quien tiene exceso de peso no puede tener problemas para alimentarse. Realidad: la inseguridad alimentaria y el exceso de peso a menudo conviven.",
+      "Mito: es cuestión de saber comprar. Realidad: los conocimientos ayudan, pero no compensan la falta de ingresos, tiempo o una cocina adecuada."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Por qué me preguntan en el centro de salud por mi situación económica?",
+     "a": "Porque influye directamente en su salud y en lo que puede comer. Conocerla permite dar consejos útiles y ofrecerle recursos. Puede decidir qué compartir."
+    },
+    {
+     "q": "¿Qué alimentos saludables son más económicos?",
+     "a": "Legumbres, huevos, arroz y pasta integrales, verduras y frutas de temporada, congelados sin salsas y pescado en conserva suelen ofrecer buena relación calidad-precio."
+    },
+    {
+     "q": "¿Dónde puedo pedir ayuda para la alimentación?",
+     "a": "En los servicios sociales de su ayuntamiento y en el trabajo social de su centro de salud, que conocen las prestaciones y entidades de su zona."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Access to healthy food",
+   "resumen": "Budget, environment, culture and availability shape what we eat. How primary care can take them into account when building a plan.",
+   "lead": "Eating well is not just a matter of wanting to. Money, neighbourhood, time, housing and culture all affect which foods are really within reach. Primary care can identify food insecurity and build plans that take it into account.",
+   "claves": [
+    "Food insecurity means not having regular access to enough food of adequate quantity and quality.",
+    "A University of Barcelona study estimated that 13.3% of Spanish households experienced it in 2021.",
+    "According to FAO, about 2.6 billion people worldwide could not afford a healthy diet in 2024.",
+    "Asking respectfully about resources makes it possible to adapt advice and link people with support.",
+    "A diet plan that a person cannot afford is not a good plan."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Access to healthy food depends on economic factors (income, prices), physical factors (nearby shops, transport, a kitchen and fridge at home), social factors (support networks, caring responsibilities, working hours) and cultural factors (customs, religion, cooking skills). When these fail, food insecurity appears. It may be mild (worry or lower diet quality), moderate (eating less) or severe (going whole days without food).",
+      "Food insecurity is not always visible: it can coexist with excess weight, because the cheapest and most filling foods tend to be energy-dense and less nutritious."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "In Spain, the University of Barcelona and Daniel and Nina Carasso Foundation study ‘Alimentando un futuro sostenible’, using the UN FIES scale, estimated that 13.3% of households could not regularly access enough food of adequate quality and quantity in 2021, compared with 11.9% before the pandemic. Spain’s General Council of Dietitians-Nutritionists has called for greater visibility of the problem.",
+      "Globally, the SOFI 2025 report from FAO and other UN agencies, which focused on food price inflation, states that around 2.6 billion people could not afford a healthy diet in 2024. And Spain’s ALADINO 2023 study shows more childhood excess weight in lower-income households. Ignoring these conditions leads to useless advice and to blaming people who cannot follow it."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "ul": [
+      "Ask naturally and without judgement: ‘In the past year, have you worried that food would run out before you had money to buy more?’.",
+      "Explore housing conditions: whether there is a kitchen, a fridge, energy supply and time to cook.",
+      "Adapt the plan to affordable foods: dried or tinned pulses, eggs, seasonal fruit and vegetables, frozen produce, wholegrain cereals bought in bulk.",
+      "Respect each person’s food culture and build on healthy traditional dishes.",
+      "Refer to social work to assess benefits (such as Spain’s minimum living income or regional and local support), school meal grants and food banks or food cards.",
+      "Record food insecurity in the health record as a social determinant affecting health."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Tell your health centre if you struggle to afford food: there is no shame in it, and it can open the door to support.",
+      "Plan weekly menus and shop with a list, making the most of offers and seasonal produce.",
+      "Batch cook and freeze portions; use leftovers creatively.",
+      "Ask your local council’s social services about benefits, school meal grants and food resources.",
+      "Join community activities: urban gardens, food co-ops or budget cooking workshops."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Doctors and nurses spot risk situations in consultations, especially in families with children, older people living alone, migrants or people with long-term conditions requiring specific diets. Health service social workers assess the situation and coordinate with social services and voluntary organisations.",
+      "Dietitians provide strategies for healthy eating on a low budget. At community level, the team can work with councils, schools and associations on the neighbourhood health assessment and on social prescribing of community assets."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "See your practice if people in your household skip meals or eat less because of lack of money.",
+      "See your practice if a child, older person or sick person around you is losing weight.",
+      "See your practice if an illness requires a special diet you cannot afford.",
+      "See your practice if you have no way of storing or cooking food at home.",
+      "Call your local emergency number (112 in Europe) if someone is very weak, confused or unable to get up after days without adequate food or drink."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: food insecurity only exists in poor countries. Fact: it affects a significant share of households in Spain.",
+      "Myth: people with excess weight cannot have problems getting enough food. Fact: food insecurity and excess weight often coexist.",
+      "Myth: it is just a matter of shopping wisely. Fact: knowledge helps, but it cannot make up for lack of income, time or a proper kitchen."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why does my health centre ask about my finances?",
+     "a": "Because they directly affect your health and what you can eat. Knowing about them helps the team give useful advice and offer resources. You decide what to share."
+    },
+    {
+     "q": "Which healthy foods are cheapest?",
+     "a": "Pulses, eggs, wholegrain rice and pasta, seasonal fruit and vegetables, plain frozen vegetables and tinned fish usually offer good value."
+    },
+    {
+     "q": "Where can I get help with food?",
+     "a": "From your local council’s social services and the social worker at your health centre, who know the benefits and organisations in your area."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Alimentando un futuro sostenible. Estudio sobre la inseguridad alimentaria en hogares españoles antes y durante la COVID-19",
+    "org": "Universitat de Barcelona / Fundación Daniel y Nina Carasso",
+    "year": 2022,
+    "url": "https://ub.edu/alimentandounfuturosostenible/documents/informe-alimentacion_doble-pag.pdf"
+   },
+   {
+    "t": "Manifiesto por la visibilidad de la inseguridad alimentaria en España",
+    "org": "Consejo General de Dietistas-Nutricionistas",
+    "year": 2024,
+    "url": "https://consejodietistasnutricionistas.com/wp-content/uploads/2024/10/MANIFIESTO-POR-LA-VISIBILIDAD-DE-LA-INSEGURIDAD-ALIMENTARIA-EN-ESPANA.pdf"
+   },
+   {
+    "t": "SOFI 2025: FAO calls for urgent, coordinated and inclusive action to end global hunger",
+    "org": "FAO",
+    "year": 2025,
+    "url": "https://www.fao.org/newsroom/detail/sofi-2025--fao-calls-for-urgent--coordinated-and-inclusive-action-to-end-global-hunger/en"
+   },
+   {
+    "t": "FAO presents the SOFI 2025 Report in New Delhi",
+    "org": "Naciones Unidas en India",
+    "year": 2025,
+    "url": "https://india.un.org/en/node/301406"
+   },
+   {
+    "t": "Estudio ALADINO 2023",
+    "org": "AESAN",
+    "year": 2024,
+    "url": "https://www.aesan.gob.es/AECOSAN/web/nutricion/detalle/aladino_2023.htm"
+   }
+  ],
+  "relacionadas": [
+   "determinantes-sociales",
+   "salud-y-precariedad",
+   "nutricion-comunitaria",
+   "recomendacion-de-activos-para-la-salud",
+   "personas-sin-hogar"
+  ]
+ },
+ {
+  "slug_es": "nutricion-comunitaria",
+  "img_query": "community garden urban allotment",
+  "es": {
+   "titulo": "Nutrición comunitaria",
+   "resumen": "Educación y actividades alimentarias diseñadas con la comunidad: escuelas, mercados, huertos y entidades del barrio junto al centro de salud.",
+   "lead": "Lo que comemos depende en gran parte del lugar donde vivimos, estudiamos y trabajamos. La nutrición comunitaria lleva la promoción de una alimentación saludable más allá de la consulta, diseñándola junto con las personas y entidades del barrio.",
+   "claves": [
+    "La nutrición comunitaria actúa sobre entornos (escuelas, mercados, comercios, espacios públicos), no solo sobre personas.",
+    "La participación de la comunidad desde el diseño hace que las actividades sean más útiles y duraderas.",
+    "El exceso de peso infantil en España es mayor en los hogares con menos ingresos, por lo que las acciones deben priorizar la equidad.",
+    "Las recomendaciones de la AESAN incorporan por primera vez la sostenibilidad ambiental de la dieta.",
+    "Atención primaria puede conectar a las personas con los activos del barrio mediante la recomendación de activos."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La nutrición comunitaria es la parte de la salud pública y de la atención primaria que trabaja con grupos, barrios o municipios para mejorar la alimentación de la población. Combina diagnóstico (qué come la comunidad, qué recursos tiene, qué barreras encuentra), planificación participativa, actividades de educación y cambios en el entorno.",
+      "Sus herramientas van desde talleres de cocina y paseos por el mercado hasta la mejora de los menús escolares, la creación de huertos comunitarios, el trabajo con el pequeño comercio o la colaboración en políticas municipales de alimentación."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Los consejos individuales tienen un efecto limitado si el entorno empuja en dirección contraria. El estudio ALADINO 2023 de la AESAN encontró exceso de peso en el 36,1 % de los escolares de 6 a 9 años, con diferencias según el nivel de ingresos del hogar. Por eso el Plan Estratégico Nacional para la Reducción de la Obesidad Infantil (2022-2030), con unas 200 medidas, plantea una alianza intersectorial y no solo sanitaria.",
+      "La Estrategia de Promoción de la Salud y Prevención en el SNS promueve el consejo integral en estilo de vida en atención primaria vinculado con recursos comunitarios, de modo que el centro de salud forme parte de una red local que facilita la alimentación saludable."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El trabajo comunitario sigue un ciclo: conocer la comunidad, priorizar con ella, actuar y evaluar. Algunos ejemplos prácticos:"
+     ],
+     "ul": [
+      "Mapa de activos alimentarios del barrio: mercados, fruterías, huertos, comedores sociales, asociaciones de cocina tradicional.",
+      "Talleres de cocina saludable y económica en colaboración con asociaciones vecinales o centros cívicos.",
+      "Programas escolares de desayunos y meriendas saludables, apoyo a los comedores escolares y actividades en el aula con el equipo de pediatría.",
+      "Grupos de educación para la salud para personas con diabetes o riesgo cardiovascular, con sesiones prácticas de compra y cocina.",
+      "Difusión de campañas oficiales, como «Come sano, muévete y cuida tu planeta» de la AESAN.",
+      "Participación en consejos de salud de zona y mesas intersectoriales sobre alimentación."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar en su centro de salud o ayuntamiento por actividades de alimentación en su zona.",
+      "Participar en el consejo de salud o en asociaciones vecinales para proponer necesidades y actividades.",
+      "Compartir recetas y saberes culinarios: la cultura alimentaria del barrio es un activo.",
+      "Implicarse en la comunidad educativa para mejorar el comedor y el entorno del colegio.",
+      "Apoyar el comercio de proximidad y los mercados locales de alimentos frescos."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería familiar y comunitaria suele liderar las actividades grupales y comunitarias, con el apoyo de medicina de familia, pediatría, matronas y trabajo social. El dietista-nutricionista, donde está presente, aporta conocimiento técnico para diseñar contenidos y evaluar resultados.",
+      "Fuera del centro, son aliados clave los servicios municipales de salud pública, los centros educativos, el tejido asociativo, las entidades sociales y el comercio local. La clave es compartir el liderazgo con la comunidad y no imponer programas desde fuera."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte en su centro de salud si quiere participar en actividades grupales de alimentación o proponer una nueva.",
+      "Consulte si su familia tiene dificultades para acceder a alimentos saludables: el equipo puede conectarle con recursos.",
+      "Consulte de forma individual si, además de las actividades grupales, necesita un plan para un problema de salud concreto.",
+      "En actividades con alimentos, informe siempre de alergias: ante una reacción grave (dificultad para respirar, hinchazón de cara o garganta) llame al 112."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la alimentación es una responsabilidad solo individual. Realidad: el entorno (precios, oferta, publicidad, tiempo) condiciona fuertemente lo que se come.",
+      "Mito: los talleres son solo para personas con enfermedad. Realidad: la nutrición comunitaria se dirige a toda la población y especialmente a quienes tienen menos oportunidades.",
+      "Mito: comer sano y comer sostenible están reñidos. Realidad: la AESAN propone un patrón con más alimentos vegetales que es a la vez más saludable y de menor impacto ambiental."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es un activo para la salud?",
+     "a": "Cualquier recurso de la comunidad que ayuda a las personas a mantener o mejorar su salud: un mercado, un huerto, una asociación o una persona que enseña a cocinar."
+    },
+    {
+     "q": "¿Cómo puedo proponer una actividad de alimentación en mi barrio?",
+     "a": "Puede dirigirse al equipo de enfermería de su centro de salud, al consejo de salud de zona o a los servicios municipales de salud pública."
+    },
+    {
+     "q": "¿Las actividades comunitarias tienen evidencia?",
+     "a": "Las intervenciones que combinan educación y cambios en el entorno, y que implican a la comunidad, son las que tienen más probabilidades de mantener sus efectos. Por eso se recomiendan evaluar desde el inicio."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Community nutrition",
+   "resumen": "Food education and activities designed with the community: schools, markets, gardens and local organisations working with the health centre.",
+   "lead": "What we eat depends largely on where we live, study and work. Community nutrition takes the promotion of healthy eating beyond the consulting room, designing it together with local people and organisations.",
+   "claves": [
+    "Community nutrition acts on environments (schools, markets, shops, public spaces), not only on individuals.",
+    "Involving the community from the design stage makes activities more useful and longer lasting.",
+    "Childhood excess weight in Spain is higher in lower-income households, so action must prioritise equity.",
+    "Spain’s AESAN recommendations include the environmental sustainability of diet for the first time.",
+    "Primary care can connect people with local assets through social prescribing."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Community nutrition is the part of public health and primary care that works with groups, neighbourhoods or municipalities to improve the population’s diet. It combines assessment (what the community eats, what resources it has, what barriers it faces), participatory planning, educational activities and changes to the environment.",
+      "Its tools range from cooking workshops and market walks to improving school menus, creating community gardens, working with small local shops and contributing to local food policy."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Individual advice has limited effect when the environment pushes the other way. AESAN’s ALADINO 2023 study found excess weight in 36.1% of schoolchildren aged 6–9, with differences by household income. That is why Spain’s National Strategic Plan to Reduce Childhood Obesity (2022–2030), with around 200 measures, calls for a cross-sector alliance rather than a purely health-service response.",
+      "Spain’s Health Promotion and Prevention Strategy promotes integrated lifestyle advice in primary care linked with community resources, so that the health centre becomes part of a local network that supports healthy eating."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "Community work follows a cycle: get to know the community, set priorities with it, act and evaluate. Some practical examples:"
+     ],
+     "ul": [
+      "Mapping local food assets: markets, greengrocers, gardens, community kitchens, traditional cooking groups.",
+      "Healthy, budget cooking workshops with residents’ associations or community centres.",
+      "School programmes on healthy breakfasts and snacks, support for school canteens and classroom activities with the paediatric team.",
+      "Health education groups for people with diabetes or cardiovascular risk, including practical shopping and cooking sessions.",
+      "Promoting official campaigns such as AESAN’s ‘Eat healthy, move and care for your planet’.",
+      "Taking part in local health councils and cross-sector food networks."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Ask your health centre or local council about food activities in your area.",
+      "Join the local health council or residents’ associations to suggest needs and activities.",
+      "Share recipes and cooking knowledge: the neighbourhood’s food culture is an asset.",
+      "Get involved with the school community to improve the canteen and school surroundings.",
+      "Support local shops and fresh food markets."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Community nurses often lead group and community activities, supported by GPs, paediatric teams, midwives and social workers. Dietitians, where present, provide technical expertise to design content and evaluate results.",
+      "Outside the centre, key allies include municipal public health services, schools, community groups, charities and local shops. The key is to share leadership with the community rather than impose programmes from outside."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Contact your health centre if you would like to join group food activities or suggest a new one.",
+      "Contact your practice if your family struggles to access healthy food: the team can link you with resources.",
+      "Book an individual appointment if, as well as group activities, you need a plan for a specific health problem.",
+      "Always mention allergies at food activities; for a severe reaction (difficulty breathing, swelling of the face or throat) call your local emergency number (112 in Europe)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: eating is purely an individual responsibility. Fact: the environment (prices, availability, advertising, time) strongly shapes what people eat.",
+      "Myth: workshops are only for people who are ill. Fact: community nutrition is for the whole population, especially those with fewer opportunities.",
+      "Myth: healthy eating and sustainable eating are at odds. Fact: AESAN proposes a more plant-based pattern that is both healthier and lower in environmental impact."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is a health asset?",
+     "a": "Any community resource that helps people maintain or improve their health: a market, a garden, an association or a person who teaches cooking."
+    },
+    {
+     "q": "How can I suggest a food activity in my neighbourhood?",
+     "a": "Contact the nursing team at your health centre, the local health council or the municipal public health service."
+    },
+    {
+     "q": "Is there evidence for community activities?",
+     "a": "Interventions that combine education with changes to the environment and involve the community are the most likely to have lasting effects. That is why evaluation should be built in from the start."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Estrategia de Promoción de la Salud y Prevención en el Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2013,
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/estrategiaSNS/"
+   },
+   {
+    "t": "Consejo integral en estilo de vida en Atención Primaria, vinculado con recursos comunitarios en población adulta",
+    "org": "Ministerio de Sanidad",
+    "year": 2015,
+    "url": "https://mirror.mscbs.gob.es/areas/promocionPrevencion/envejecimientoSaludable/activo/docs/Consejo_Integral_EstiloVida_en_AtencionPrimaria.pdf"
+   },
+   {
+    "t": "Estudio ALADINO 2023",
+    "org": "AESAN",
+    "year": 2024,
+    "url": "https://www.aesan.gob.es/AECOSAN/web/nutricion/detalle/aladino_2023.htm"
+   },
+   {
+    "t": "La AESAN presenta la Campaña COME SANO, MUÉVETE Y CUIDA TU PLANETA",
+    "org": "AESAN",
+    "year": 2022,
+    "url": "https://www.aesan.gob.es/AECOSAN/web/noticias_y_actualizaciones/noticias/2022/come_sano.htm"
+   },
+   {
+    "t": "Intervención del presidente del Gobierno. Plan Estratégico Nacional para la Reducción de la Obesidad Infantil",
+    "org": "La Moncloa, Gobierno de España",
+    "year": 2022,
+    "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2022/prsp10062022.aspx"
+   }
+  ],
+  "relacionadas": [
+   "activos-para-la-salud",
+   "participacion-comunitaria",
+   "acceso-a-una-alimentacion-saludable",
+   "salud-escolar",
+   "educacion-alimentaria"
+  ]
+ },
+ {
+  "slug_es": "obesidad-sin-estigma",
+  "img_query": "doctor patient respectful conversation",
+  "es": {
+   "titulo": "Obesidad sin estigma",
+   "resumen": "Un abordaje de la obesidad respetuoso y centrado en la salud, no en el peso: lenguaje sin estigma, nuevos criterios y apoyo en atención primaria.",
+   "lead": "La obesidad es una condición crónica compleja, influida por la genética, el entorno, el sueño, el estrés, la medicación y las condiciones de vida. Culpar a la persona no ayuda: el estigma de peso daña la salud y aleja a la gente de la consulta. Atención primaria puede ofrecer un abordaje respetuoso, centrado en la salud y en lo que importa a cada persona.",
+   "claves": [
+    "El estigma de peso causa daño físico y psicológico y hace menos probable que las personas reciban una atención adecuada.",
+    "Se recomienda un lenguaje que pone a la persona primero: «persona con obesidad», no «obeso».",
+    "La Comisión de The Lancet Diabetes & Endocrinology (2025) propone no basarse solo en el IMC y distinguir obesidad clínica y preclínica.",
+    "La guía NICE NG246 (2025) reúne en un único documento la prevención y el manejo del sobrepeso y la obesidad.",
+    "El objetivo es mejorar la salud, la función y la calidad de vida, no solo la cifra de la báscula."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La obesidad se define como un exceso de grasa corporal que puede afectar a la salud. Durante años se ha diagnosticado casi solo con el índice de masa corporal (IMC), pero este dato no distingue entre grasa y músculo ni dice dónde se acumula la grasa. En 2025, una Comisión internacional publicada en The Lancet Diabetes & Endocrinology propuso añadir medidas como el perímetro de cintura y distinguir entre obesidad clínica (exceso de adiposidad con alteración de la función de órganos o limitación de las actividades diarias) y obesidad preclínica (exceso de adiposidad sin esas consecuencias, pero con mayor riesgo).",
+      "El estigma de peso son las actitudes negativas, los estereotipos (por ejemplo, considerar a las personas con obesidad perezosas o sin fuerza de voluntad) y la discriminación hacia las personas por su tamaño corporal. Está presente en los medios, el trabajo, la escuela y también en el sistema sanitario."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La declaración de consenso internacional para acabar con el estigma de la obesidad, publicada en Nature Medicine en 2020, concluyó que el estigma de peso puede causar daño físico y psicológico, que las personas afectadas tienen menos probabilidades de recibir una atención adecuada y que vulnera derechos humanos y sociales. Pidió a universidades, organizaciones profesionales, medios y gobiernos un nuevo relato sobre la obesidad coherente con la ciencia.",
+      "En la práctica, muchas personas retrasan revisiones o cribados por miedo a ser juzgadas. En España el problema es frecuente desde la infancia: el estudio ALADINO 2023 encontró obesidad en el 15,9 % de los escolares de 6 a 9 años. Una atención primaria sin estigma es imprescindible para llegar a quien más lo necesita."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Pedir permiso antes de hablar del peso: «¿Le parece bien que hablemos de su peso hoy?».",
+      "Usar lenguaje centrado en la persona y neutro: «peso» o «exceso de peso», evitando términos ofensivos.",
+      "Disponer de básculas de gran capacidad, manguitos de presión del tamaño adecuado y sillas sin brazos.",
+      "Valorar la salud de forma global: presión arterial, glucemia, sueño, dolor articular, estado de ánimo, movilidad y calidad de vida, además del IMC y la cintura.",
+      "Explorar la historia del peso, las dietas previas, los fármacos que pueden aumentarlo y las condiciones de vida.",
+      "Acordar objetivos centrados en la salud y el bienestar (moverse con menos dolor, dormir mejor, controlar la glucemia), con apoyo en alimentación, actividad física, sueño y salud emocional.",
+      "Informar de que existen tratamientos farmacológicos y quirúrgicos para algunas personas, que se valoran según las guías (como NICE NG246) y siempre de forma individual."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Pedir que le pesen solo cuando sea necesario y decir si prefiere no conocer la cifra.",
+      "Contar qué ha probado antes y qué le ha funcionado o no.",
+      "Elegir uno o dos cambios sostenibles (por ejemplo, caminar a diario o mejorar el desayuno) en lugar de dietas drásticas.",
+      "Buscar actividades físicas que le resulten agradables, sin centrarlas solo en «quemar calorías».",
+      "Cuidar el sueño y la salud emocional, que influyen en el apetito y la energía.",
+      "Si se siente juzgado, comentarlo o pedir otro profesional: tiene derecho a un trato respetuoso."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Todo el equipo, incluido el personal administrativo, contribuye a un entorno sin estigma. Medicina y enfermería de familia coordinan la valoración y el seguimiento; el dietista-nutricionista diseña planes realistas; fisioterapia orienta el ejercicio terapéutico, sobre todo si hay dolor; psicología ayuda con la relación con la comida, la imagen corporal o el estrés.",
+      "Cuando están indicados, se coordinan las derivaciones a unidades especializadas, a programas de manejo de peso multicomponente o a cirugía bariátrica, y el seguimiento posterior a largo plazo vuelve a atención primaria."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si su peso le limita en la vida diaria, le causa dolor o le preocupa.",
+      "Consulte si ha ganado peso rápidamente sin explicación o tras empezar un nuevo medicamento.",
+      "Consulte si ronca mucho y está somnoliento durante el día, o si tiene sed y orina mucho.",
+      "Consulte si come de forma descontrolada, se provoca el vómito o siente angustia intensa por su cuerpo.",
+      "Llame al 112 ante dolor en el pecho, falta de aire intensa, síntomas de ictus o si tras una cirugía bariátrica tiene dolor abdominal intenso o vómitos persistentes."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la obesidad es solo cuestión de fuerza de voluntad. Realidad: intervienen la genética, la biología del apetito, el entorno, el sueño, el estrés y la medicación.",
+      "Mito: avergonzar motiva a perder peso. Realidad: el estigma se asocia a peor salud, más evitación de la atención sanitaria y, a menudo, más ganancia de peso.",
+      "Mito: el IMC lo dice todo. Realidad: hay que valorar también la distribución de la grasa, la función de los órganos y la calidad de vida.",
+      "Mito: si no adelgaza no vale la pena cambiar hábitos. Realidad: la actividad física y una alimentación saludable mejoran la salud incluso sin grandes cambios de peso."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué significa obesidad clínica?",
+     "a": "Es una propuesta de 2025 para referirse a la obesidad que ya está alterando la función de algún órgano o limitando las actividades diarias, a diferencia de la obesidad preclínica, que aumenta el riesgo pero aún no lo hace."
+    },
+    {
+     "q": "¿Me pueden recetar medicamentos para la obesidad?",
+     "a": "Existen fármacos indicados para algunas personas, según criterios de las guías y de cada sistema de salud. Su equipo valorará si son adecuados para usted, sus beneficios, riesgos y coste."
+    },
+    {
+     "q": "¿Cómo puedo pedir que no me pesen en cada visita?",
+     "a": "Puede decirlo con tranquilidad. El peso solo es necesario en algunas situaciones clínicas, y puede pedir no ver la cifra."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Obesity without stigma",
+   "resumen": "A respectful approach to obesity that focuses on health rather than weight: stigma-free language, new criteria and support in primary care.",
+   "lead": "Obesity is a complex long-term condition shaped by genetics, environment, sleep, stress, medicines and living conditions. Blaming the person does not help: weight stigma harms health and keeps people away from care. Primary care can offer a respectful approach centred on health and on what matters to each person.",
+   "claves": [
+    "Weight stigma causes physical and psychological harm and makes it less likely that people receive appropriate care.",
+    "Person-first language is recommended: ‘person with obesity’, not ‘obese person’.",
+    "The Lancet Diabetes & Endocrinology Commission (2025) proposes not relying on BMI alone and distinguishing clinical from preclinical obesity.",
+    "NICE guideline NG246 (2025) brings together the prevention and management of overweight and obesity in one document.",
+    "The aim is better health, function and quality of life, not just a number on the scales."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Obesity is defined as excess body fat that may affect health. For years it has been diagnosed almost solely by body mass index (BMI), but BMI does not distinguish fat from muscle or show where fat is stored. In 2025, an international Commission published in The Lancet Diabetes & Endocrinology proposed adding measures such as waist circumference and distinguishing clinical obesity (excess adiposity with impaired organ function or limitation of daily activities) from preclinical obesity (excess adiposity without these consequences but with higher risk).",
+      "Weight stigma means negative attitudes, stereotypes (for example, seeing people with obesity as lazy or lacking willpower) and discrimination based on body size. It is present in the media, workplaces, schools and the health system itself."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The joint international consensus statement for ending stigma of obesity, published in Nature Medicine in 2020, concluded that weight stigma can cause physical and psychological harm, that affected people are less likely to receive adequate care and that it undermines human and social rights. It called on universities, professional bodies, media and governments to build a new narrative about obesity consistent with science.",
+      "In practice, many people delay check-ups or screening for fear of being judged. In Spain the issue starts early: the ALADINO 2023 study found obesity in 15.9% of schoolchildren aged 6–9. Stigma-free primary care is essential to reach those who need it most."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "ul": [
+      "Ask permission before discussing weight: ‘Would it be all right to talk about your weight today?’.",
+      "Use person-centred, neutral language such as ‘weight’ or ‘higher weight’ and avoid offensive terms.",
+      "Provide high-capacity scales, correctly sized blood pressure cuffs and armless chairs.",
+      "Assess health as a whole: blood pressure, blood glucose, sleep, joint pain, mood, mobility and quality of life, as well as BMI and waist.",
+      "Explore weight history, previous diets, medicines that can cause weight gain and living conditions.",
+      "Agree goals focused on health and wellbeing (moving with less pain, sleeping better, controlling glucose), with support on food, activity, sleep and emotional health.",
+      "Explain that medicines and surgery are options for some people, assessed according to guidelines (such as NICE NG246) and always individually."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Ask to be weighed only when necessary and say if you would rather not know the number.",
+      "Share what you have tried before and what has or has not worked.",
+      "Choose one or two sustainable changes (for example a daily walk or a better breakfast) rather than drastic diets.",
+      "Find physical activities you enjoy, without focusing only on ‘burning calories’.",
+      "Look after your sleep and emotional health, which affect appetite and energy.",
+      "If you feel judged, say so or ask to see another professional: you have the right to respectful care."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "The whole team, including reception staff, contributes to a stigma-free environment. GPs and nurses coordinate assessment and follow-up; dietitians design realistic plans; physiotherapists guide therapeutic exercise, especially when there is pain; psychologists help with the relationship with food, body image or stress.",
+      "When appropriate, referrals are coordinated to specialist services, multicomponent weight management programmes or bariatric surgery, and long-term follow-up afterwards returns to primary care."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "See your practice if your weight limits your daily life, causes pain or worries you.",
+      "See your practice if you have gained weight quickly without explanation or after starting a new medicine.",
+      "See your practice if you snore heavily and feel sleepy during the day, or are very thirsty and passing a lot of urine.",
+      "See your practice if you binge, make yourself sick or feel intense distress about your body.",
+      "Call your local emergency number (112 in Europe) for chest pain, severe breathlessness, signs of stroke, or severe abdominal pain or persistent vomiting after bariatric surgery."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: obesity is just about willpower. Fact: genetics, appetite biology, environment, sleep, stress and medicines all play a part.",
+      "Myth: shaming motivates weight loss. Fact: stigma is linked to poorer health, avoiding healthcare and, often, more weight gain.",
+      "Myth: BMI tells you everything. Fact: fat distribution, organ function and quality of life also need assessing.",
+      "Myth: if you do not lose weight, changing habits is pointless. Fact: physical activity and healthy eating improve health even without large weight changes."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does clinical obesity mean?",
+     "a": "It is a 2025 proposal describing obesity that is already impairing the function of an organ or limiting daily activities, unlike preclinical obesity, which raises risk but has not yet done so."
+    },
+    {
+     "q": "Can I be prescribed medicines for obesity?",
+     "a": "There are medicines licensed for some people, according to guideline criteria and each health system’s rules. Your team will consider whether they are suitable for you, along with benefits, risks and cost."
+    },
+    {
+     "q": "How can I ask not to be weighed at every visit?",
+     "a": "Just say so. Weight is needed only in some clinical situations, and you can ask not to see the number."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Joint international consensus statement for ending stigma of obesity",
+    "org": "Nature Medicine",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32127716/"
+   },
+   {
+    "t": "Definition and diagnostic criteria of clinical obesity",
+    "org": "The Lancet Diabetes & Endocrinology Commission",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39824205/"
+   },
+   {
+    "t": "Overweight and obesity management (NG246)",
+    "org": "NICE",
+    "year": 2025,
+    "url": "https://www.nice.org.uk/guidance/ng246"
+   },
+   {
+    "t": "Estudio ALADINO 2023",
+    "org": "AESAN",
+    "year": 2024,
+    "url": "https://www.aesan.gob.es/AECOSAN/web/nutricion/detalle/aladino_2023.htm"
+   },
+   {
+    "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+    "org": "semFYC / Atención Primaria",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+   }
+  ],
+  "relacionadas": [
+   "diabetes-y-salud-metabolica",
+   "riesgo-cardiovascular",
+   "actividad-fisica-y-alimentacion",
+   "educacion-alimentaria",
+   "experiencia-de-las-personas"
+  ]
+ },
+ {
+  "slug_es": "malnutricion-en-personas-mayores",
+  "img_query": "elderly person eating meal",
+  "es": {
+   "titulo": "Malnutrición en personas mayores",
+   "resumen": "Detectar a tiempo la pérdida de peso y de músculo en personas mayores: cribado con MNA-SF o MUST, criterios GLIM y apoyo del equipo de primaria.",
+   "lead": "Perder peso sin buscarlo no es una parte normal de envejecer. La desnutrición en las personas mayores es frecuente, pasa desapercibida con facilidad y aumenta el riesgo de caídas, infecciones, ingresos y dependencia. Detectarla a tiempo en atención primaria permite actuar antes de que sea grave.",
+   "claves": [
+    "La pérdida de peso no intencionada y la pérdida de músculo son señales de alarma, no algo inevitable con la edad.",
+    "Herramientas como el MNA-SF o el MUST permiten cribar el riesgo en pocos minutos.",
+    "El diagnóstico se basa en los criterios GLIM: un criterio fenotípico y uno etiológico.",
+    "ESPEN recomienda planes individualizados, multidisciplinares y evitar restricciones dietéticas innecesarias.",
+    "Hidratación, salud bucodental, actividad física y compañía en las comidas son parte del tratamiento."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La malnutrición por defecto, o desnutrición, aparece cuando la ingesta o el aprovechamiento de energía y nutrientes no cubre las necesidades del organismo. En las personas mayores suele manifestarse como pérdida de peso, de masa muscular y de fuerza, y se relaciona estrechamente con la sarcopenia y la fragilidad.",
+      "No afecta solo a personas muy delgadas: alguien con sobrepeso puede estar desnutrido si pierde músculo tras una enfermedad o un ingreso. Por eso el diagnóstico no se basa solo en el peso."
+     ],
+     "ul": [
+      "Causas frecuentes: falta de apetito, enfermedades crónicas o agudas, problemas dentales o de deglución, medicamentos, depresión, deterioro cognitivo, soledad, dificultades para comprar o cocinar y escasez de recursos.",
+      "Consecuencias: debilidad, caídas, peor cicatrización, más infecciones, recuperación más lenta y pérdida de autonomía."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Atención primaria ve con regularidad a las personas mayores, en el centro y en el domicilio, y puede detectar cambios graduales. La norma de calidad de NICE sobre soporte nutricional en adultos (QS24) recomienda cribar el riesgo de desnutrición con una herramienta validada en los entornos asistenciales, incluido el comunitario, y especialmente cuando hay pérdida de peso no intencionada o falta de apetito.",
+      "La guía práctica de ESPEN sobre nutrición clínica e hidratación en geriatría (2022) añade que todas las personas mayores deben considerarse en riesgo de deshidratación por baja ingesta, que conviene evitar en general las dietas restrictivas y que las intervenciones deben ser individualizadas y formar parte de un abordaje multidisciplinar."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El proceso tiene dos pasos. Primero, el cribado con una herramienta validada: el MNA-SF (seis preguntas, puntuación de 0 a 14; de 12 a 14 normal, de 8 a 11 riesgo y de 0 a 7 desnutrición) o el MUST (IMC, pérdida de peso y efecto de una enfermedad aguda). Segundo, si el cribado es positivo, una valoración completa y el diagnóstico con los criterios GLIM: al menos un criterio fenotípico (pérdida de peso no intencionada, IMC bajo o masa muscular reducida) y uno etiológico (menor ingesta o absorción, o inflamación por enfermedad). La actualización de GLIM publicada en 2025 revisa sobre todo cómo valorar la masa muscular y la inflamación."
+     ],
+     "ul": [
+      "Revisar la medicación que reduce el apetito o causa sequedad de boca, náuseas o estreñimiento.",
+      "Valorar la boca, las prótesis dentales y la deglución.",
+      "Explorar el estado de ánimo, la memoria y la situación social (soledad, recursos, capacidad de compra y cocina).",
+      "Medir la fuerza (por ejemplo, con dinamómetro) o la velocidad de la marcha cuando sea posible.",
+      "Acordar un plan: enriquecer los platos, repartir la comida en más tomas, asegurar proteínas, fomentar la hidratación y la actividad física, y valorar suplementos nutricionales cuando estén indicados.",
+      "Pesar de forma periódica y revisar el plan en cada contacto."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona (y su familia)",
+     "ul": [
+      "Pesarse una vez al mes en la misma báscula y anotarlo; comentar cualquier pérdida no buscada.",
+      "Incluir alimentos proteicos en cada comida: legumbres, huevos, lácteos, pescado o carne.",
+      "Enriquecer los platos con aceite de oliva, frutos secos molidos, queso o leche en polvo, según indique el equipo.",
+      "Hacer comidas más pequeñas y frecuentes si hay poco apetito, y cuidar la presentación.",
+      "Beber a lo largo del día aunque no haya sed: agua, infusiones, caldos, leche.",
+      "Mantenerse activo: caminar y hacer ejercicios de fuerza ayuda a conservar el músculo.",
+      "Comer acompañado siempre que se pueda; buscar recursos como comedores sociales o comida a domicilio si cocinar es difícil."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería familiar y comunitaria realiza el cribado y el seguimiento, a menudo en el domicilio. Medicina de familia busca causas tratables, revisa la medicación y coordina con otros niveles. El dietista-nutricionista diseña planes de enriquecimiento y valora la necesidad de suplementos. Fisioterapia propone ejercicio de fuerza adaptado y logopedia evalúa los problemas de deglución.",
+      "Trabajo social es clave cuando la causa es la soledad, la falta de recursos o la sobrecarga de la persona cuidadora: ayuda a domicilio, comida a domicilio, centros de día o actividades comunitarias. En residencias, la coordinación con el personal del centro es fundamental."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si pierde peso sin proponérselo o la ropa y las prótesis dentales le quedan holgadas.",
+      "Consulte si come mucho menos durante más de una semana, o tiene dificultad para masticar o tragar.",
+      "Consulte si nota más debilidad, cansancio o caídas.",
+      "Consulte si una persona mayor de su entorno vive sola y parece no estar comiendo bien.",
+      "Llame al 112 ante confusión aguda, somnolencia excesiva, signos de deshidratación grave (no orina, boca muy seca, mareo al levantarse), atragantamiento con dificultad para respirar o una caída con lesión."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: es normal adelgazar al hacerse mayor. Realidad: la pérdida de peso no intencionada siempre merece una valoración.",
+      "Mito: a cierta edad hay que restringir la sal, el azúcar o las grasas en todo caso. Realidad: ESPEN aconseja evitar restricciones innecesarias si comprometen la ingesta.",
+      "Mito: los suplementos nutricionales sustituyen a la comida. Realidad: se usan como complemento cuando están indicados, junto a una alimentación enriquecida.",
+      "Mito: el ejercicio no sirve en personas mayores. Realidad: el ejercicio de fuerza ayuda a conservar el músculo a cualquier edad."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto peso perdido es preocupante?",
+     "a": "Cualquier pérdida de peso que no se busca merece comentarse. Las herramientas de cribado tienen en cuenta cuánto peso se ha perdido y en cuánto tiempo."
+    },
+    {
+     "q": "¿Debo comprar batidos nutricionales en la farmacia?",
+     "a": "Es mejor consultar antes. Su equipo valorará si los necesita, cuál es el adecuado y cómo combinarlos con la comida habitual."
+    },
+    {
+     "q": "Mi padre tiene diabetes y está perdiendo peso, ¿debe seguir con la dieta estricta?",
+     "a": "No cambie nada por su cuenta, pero coméntelo pronto. En personas mayores con pérdida de peso a menudo hay que revisar las restricciones y la medicación."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Malnutrition in older people",
+   "resumen": "Spotting weight and muscle loss early in older people: MNA-SF or MUST screening, GLIM criteria and support from the primary care team.",
+   "lead": "Losing weight without trying is not a normal part of ageing. Malnutrition in older people is common, easily missed and increases the risk of falls, infections, hospital admissions and dependency. Detecting it early in primary care allows action before it becomes severe.",
+   "claves": [
+    "Unintentional weight loss and muscle loss are warning signs, not an inevitable part of ageing.",
+    "Tools such as the MNA-SF or MUST make it possible to screen for risk in a few minutes.",
+    "Diagnosis is based on the GLIM criteria: one phenotypic and one aetiological criterion.",
+    "ESPEN recommends individualised, multidisciplinary plans and avoiding unnecessary dietary restrictions.",
+    "Hydration, oral health, physical activity and company at mealtimes are part of the treatment."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Undernutrition occurs when intake or use of energy and nutrients does not meet the body’s needs. In older people it usually shows as loss of weight, muscle mass and strength, and is closely linked to sarcopenia and frailty.",
+      "It does not affect only very thin people: someone with overweight can be malnourished if they lose muscle after an illness or a hospital stay. That is why diagnosis is not based on weight alone."
+     ],
+     "ul": [
+      "Common causes: poor appetite, long-term or acute illness, dental or swallowing problems, medicines, depression, cognitive decline, loneliness, difficulty shopping or cooking and lack of money.",
+      "Consequences: weakness, falls, poorer wound healing, more infections, slower recovery and loss of independence."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care sees older people regularly, at the practice and at home, and can pick up gradual changes. The NICE quality standard on nutrition support in adults (QS24) recommends screening for malnutrition risk with a validated tool in care settings, including the community, especially when there is unintentional weight loss or poor appetite.",
+      "The ESPEN practical guideline on clinical nutrition and hydration in geriatrics (2022) adds that all older people should be considered at risk of low-intake dehydration, that restrictive diets should generally be avoided and that interventions should be individualised and part of a multidisciplinary approach."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "The process has two steps. First, screening with a validated tool: the MNA-SF (six questions scored 0–14; 12–14 normal, 8–11 at risk and 0–7 malnourished) or MUST (BMI, weight loss and effect of acute illness). Second, if screening is positive, a full assessment and diagnosis using the GLIM criteria: at least one phenotypic criterion (unintentional weight loss, low BMI or reduced muscle mass) and one aetiological criterion (reduced intake or absorption, or disease-related inflammation). The GLIM update published in 2025 mainly revisits how to assess muscle mass and inflammation."
+     ],
+     "ul": [
+      "Review medicines that reduce appetite or cause dry mouth, nausea or constipation.",
+      "Check the mouth, dentures and swallowing.",
+      "Explore mood, memory and social situation (loneliness, resources, ability to shop and cook).",
+      "Measure strength (for example with a hand dynamometer) or walking speed when possible.",
+      "Agree a plan: fortify meals, spread food across more meals, ensure enough protein, encourage drinking and physical activity, and consider oral nutritional supplements when indicated.",
+      "Weigh regularly and review the plan at each contact."
+     ]
+    },
+    {
+     "h": "What you and your family can do",
+     "ul": [
+      "Weigh yourself once a month on the same scales and write it down; mention any unintended loss.",
+      "Include protein foods at every meal: pulses, eggs, dairy, fish or meat.",
+      "Fortify dishes with olive oil, ground nuts, cheese or milk powder, as advised by the team.",
+      "Have smaller, more frequent meals if appetite is poor, and make food look appealing.",
+      "Drink throughout the day even when not thirsty: water, herbal teas, broths, milk.",
+      "Stay active: walking and strength exercises help preserve muscle.",
+      "Eat with others when you can; look into lunch clubs or meals on wheels if cooking is difficult."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Community nurses carry out screening and follow-up, often at home. GPs look for treatable causes, review medicines and coordinate with other services. Dietitians design food fortification plans and assess the need for supplements. Physiotherapists offer adapted strength exercise and speech and language therapists assess swallowing problems.",
+      "Social workers are key when the cause is loneliness, lack of resources or carer strain: home care, meals on wheels, day centres or community activities. In care homes, coordination with staff is essential."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "See your practice if you are losing weight without trying or your clothes or dentures have become loose.",
+      "See your practice if you have been eating much less for more than a week, or find it hard to chew or swallow.",
+      "See your practice if you notice more weakness, tiredness or falls.",
+      "See your practice if an older person you know lives alone and does not seem to be eating well.",
+      "Call your local emergency number (112 in Europe) for sudden confusion, excessive drowsiness, signs of severe dehydration (not passing urine, very dry mouth, dizziness on standing), choking with difficulty breathing or a fall with injury."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: it is normal to lose weight as you get older. Fact: unintentional weight loss always deserves assessment.",
+      "Myth: at a certain age salt, sugar or fat must always be restricted. Fact: ESPEN advises avoiding unnecessary restrictions when they compromise intake.",
+      "Myth: nutritional supplements replace food. Fact: they are used as an add-on when indicated, alongside fortified meals.",
+      "Myth: exercise is pointless in older people. Fact: strength exercise helps preserve muscle at any age."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How much weight loss is worrying?",
+     "a": "Any weight loss that is not intended is worth mentioning. Screening tools take into account how much weight has been lost and over what period."
+    },
+    {
+     "q": "Should I buy nutritional drinks from the pharmacy?",
+     "a": "It is best to ask first. Your team will assess whether you need them, which one is suitable and how to combine them with your usual food."
+    },
+    {
+     "q": "My father has diabetes and is losing weight. Should he keep to a strict diet?",
+     "a": "Do not change anything on your own, but mention it soon. In older people who are losing weight, restrictions and medicines often need reviewing."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "GLIM criteria for the diagnosis of malnutrition – A consensus report from the global clinical nutrition community",
+    "org": "Clinical Nutrition (ESPEN, ASPEN, FELANPE, PENSA)",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30181091/"
+   },
+   {
+    "t": "GLIM consensus approach to diagnosis of malnutrition: A 5-year update",
+    "org": "JPEN / GLIM",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40223699/"
+   },
+   {
+    "t": "ESPEN practical guideline: Clinical nutrition and hydration in geriatrics",
+    "org": "ESPEN / Clinical Nutrition",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35306388/"
+   },
+   {
+    "t": "Screening for undernutrition in geriatric practice: developing the short-form mini-nutritional assessment (MNA-SF)",
+    "org": "Journal of Gerontology",
+    "year": 2001,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11382797/"
+   },
+   {
+    "t": "Nutrition support in adults. Quality statement 1: Screening for the risk of malnutrition (QS24)",
+    "org": "NICE",
+    "year": 2012,
+    "url": "https://nice.org.uk/guidance/QS24/chapter/quality-statement-1-screening-for-the-risk-of-malnutrition"
+   },
+   {
+    "t": "Identifying and treating older patients with malnutrition in primary care: the MUST screening tool",
+    "org": "British Journal of General Practice",
+    "year": 2018,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6014405/"
+   }
+  ],
+  "relacionadas": [
+   "envejecimiento-y-fragilidad",
+   "valoracion-alimentaria-y-nutricional",
+   "prevencion-de-caidas",
+   "visita-domiciliaria",
+   "atencion-en-residencias"
+  ]
+ }
+]

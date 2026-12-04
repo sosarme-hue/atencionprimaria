@@ -1,0 +1,1742 @@
+[
+ {
+  "slug_es": "entrevista-clinica",
+  "img_query": "doctor patient conversation",
+  "es": {
+   "titulo": "Entrevista clínica",
+   "resumen": "Cómo se conversa en la consulta de familia: motivos, ideas, preocupaciones y expectativas para llegar juntos a un plan que tenga sentido.",
+   "lead": "La entrevista clínica es la herramienta diagnóstica y terapéutica más usada en atención primaria. No es un interrogatorio: es una conversación estructurada en la que la persona cuenta qué le pasa y qué le preocupa, y el profesional ayuda a ordenar esa información para decidir juntos los siguientes pasos.",
+   "claves": [
+    "Buena parte de la orientación diagnóstica en atención primaria sale de escuchar bien la historia.",
+    "Preguntar por ideas, preocupaciones y expectativas evita malentendidos y consultas repetidas.",
+    "Los primeros minutos sin interrupciones suelen aportar más información que muchas preguntas cerradas.",
+    "Resumir y comprobar lo entendido es parte de la entrevista, no un añadido.",
+    "Una buena entrevista termina con un plan acordado y con señales claras de cuándo volver."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La entrevista clínica es el encuentro conversacional entre una persona y un profesional sanitario para entender un problema de salud y decidir qué hacer. En medicina de familia y en enfermería se ha estudiado durante décadas como una habilidad que se aprende y se entrena, igual que una técnica.",
+      "Los modelos docentes más usados, como la guía Calgary-Cambridge o el modelo de entrevista semiestructurada difundido en España por la semFYC, dividen la consulta en fases: iniciar y crear un clima de confianza, recoger información, explorar, explicar y planificar, y cerrar. Lo común a todos es que la persona no es solo portadora de síntomas: tiene una experiencia, un contexto y unas preferencias que cambian lo que conviene hacer."
+     ],
+     "ul": [
+      "Motivo de consulta: lo que la persona trae, a veces más de un tema.",
+      "Ideas: qué cree que le pasa.",
+      "Preocupaciones: qué teme.",
+      "Expectativas: qué espera de la consulta (una explicación, una prueba, una baja, tranquilidad...).",
+      "Repercusión: cómo afecta a su vida diaria, trabajo, sueño o familia."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "En el centro de salud llegan problemas en fases tempranas, poco definidos y mezclados con circunstancias vitales. Muchas veces no hay una prueba que dé la respuesta; la historia bien recogida es la que orienta. Además, la consulta de familia es longitudinal: la conversación de hoy se apoya en lo que se sabe de la persona y prepara las siguientes.",
+      "La guía de NICE sobre la experiencia de las personas en los servicios de salud (CG138, actualizada en 2021) insiste en conocer a cada paciente como individuo, adaptar la información y favorecer que participe activamente en sus cuidados. El Marco Estratégico para la Atención Primaria y Comunitaria de 2019 sitúa la orientación a la persona y la longitudinalidad en el centro del modelo español."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "En la práctica, el profesional intenta dejar hablar al principio sin cortar, pregunta si hay algo más que quiera tratar y, si hay varios temas, acuerda con la persona por cuál empezar. Después combina preguntas abiertas (¿cómo empezó?) con preguntas concretas (¿le despierta por la noche?) y usa técnicas de apoyo como el silencio, la empatía o el resumen.",
+      "Al final, explica lo que piensa con palabras comprensibles, comprueba que se ha entendido y propone opciones. La legislación española (Ley 41/2002 de autonomía del paciente) reconoce el derecho a recibir información adecuada y comprensible para poder decidir."
+     ],
+     "ul": [
+      "Preguntas abiertas al inicio y escucha sin interrupciones.",
+      "Exploración de ideas, preocupaciones y expectativas.",
+      "Resúmenes periódicos: «A ver si lo he entendido bien...».",
+      "Información en bloques pequeños y comprobación de lo entendido.",
+      "Plan acordado y red de seguridad: qué vigilar y cuándo volver."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Pensar antes de venir qué es lo que más le preocupa y decirlo al principio.",
+      "Anotar desde cuándo ocurre, qué lo empeora o lo mejora y qué ha probado.",
+      "Traer la lista de medicamentos, incluidos los que no necesitan receta y los productos naturales.",
+      "Decir con franqueza qué espera de la consulta, aunque parezca poco importante.",
+      "Preguntar lo que no se entienda y pedir que se lo escriban si le ayuda.",
+      "Repetir con sus palabras el plan acordado antes de salir."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La entrevista no es exclusiva del médico. Enfermería, trabajo social, fisioterapia, matronas o el personal administrativo que recibe la demanda hacen entrevistas con objetivos distintos. Compartir lo recogido en la historia clínica evita que la persona tenga que contar lo mismo muchas veces.",
+      "La formación en comunicación forma parte del programa de la especialidad de Medicina Familiar y Comunitaria y de Enfermería Familiar y Comunitaria, y se entrena con grabaciones, simulación y supervisión."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita si tiene un síntoma nuevo que no mejora, una duda sobre su tratamiento o algo que le preocupa aunque no sepa ponerle nombre.",
+      "Si siente que no se le ha escuchado o no ha entendido el plan, puede pedir una nueva consulta para aclararlo.",
+      "Llame al 112 ante dolor en el pecho intenso, dificultad grave para respirar, pérdida de fuerza o del habla, desmayo o sangrado abundante."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: una buena entrevista necesita mucho tiempo. Realidad: dejar hablar al principio y centrar los temas suele ahorrar tiempo y consultas posteriores.",
+      "Mito: lo importante son las pruebas, la conversación es un trámite. Realidad: en atención primaria la historia clínica orienta la mayoría de las decisiones y evita pruebas innecesarias.",
+      "Mito: preguntar por las preocupaciones abre problemas que no tocan. Realidad: conocerlas permite dar la información que la persona necesita de verdad."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo llevar una lista de temas a la consulta?",
+     "a": "Sí, ayuda mucho. Dígalo al principio para que el profesional pueda priorizar con usted qué tratar hoy y qué dejar para otra cita."
+    },
+    {
+     "q": "¿Por qué me preguntan qué creo que me pasa?",
+     "a": "Porque sus ideas y temores influyen en lo que necesita saber. Si teme algo concreto, el profesional puede explicarle si es probable o no y por qué."
+    },
+    {
+     "q": "¿Puedo pedir que me lo expliquen otra vez?",
+     "a": "Por supuesto. Tiene derecho a recibir información comprensible. Pedir que se repita o se escriba es parte normal de la consulta."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Clinical interviewing",
+   "resumen": "How conversations work in family practice: reasons, ideas, concerns and expectations, leading to a plan that makes sense to both sides.",
+   "lead": "The clinical interview is the most widely used diagnostic and therapeutic tool in primary care. It is not an interrogation: it is a structured conversation in which the person explains what is happening and what worries them, and the clinician helps to organise that information so they can decide the next steps together.",
+   "claves": [
+    "Much of the diagnostic direction in primary care comes from listening carefully to the story.",
+    "Asking about ideas, concerns and expectations prevents misunderstandings and repeat visits.",
+    "The first uninterrupted minutes often yield more than many closed questions.",
+    "Summarising and checking understanding is part of the interview, not an extra.",
+    "A good interview ends with an agreed plan and clear signs of when to come back."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "The clinical interview is the conversation between a person and a health professional aimed at understanding a health problem and deciding what to do. In family medicine and nursing it has been studied for decades as a skill that can be learned and practised, just like a procedure.",
+      "The most widely used teaching models, such as the Calgary-Cambridge guide or the semi-structured interview model promoted in Spain by semFYC, divide the consultation into phases: initiating and building rapport, gathering information, examining, explaining and planning, and closing. What they share is that the person is not just a carrier of symptoms: they bring an experience, a context and preferences that change what is worth doing."
+     ],
+     "ul": [
+      "Presenting problem: what the person brings, sometimes more than one issue.",
+      "Ideas: what they think is happening.",
+      "Concerns: what they fear.",
+      "Expectations: what they hope to get (an explanation, a test, a fit note, reassurance...).",
+      "Impact: how it affects daily life, work, sleep or family."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Health centres see problems early, when they are poorly defined and mixed up with life circumstances. Often no test gives the answer; a well-taken history is what points the way. Family practice is also longitudinal: today’s conversation builds on what is already known about the person and prepares the next ones.",
+      "NICE’s guideline on patient experience in adult NHS services (CG138, updated 2021) stresses knowing each patient as an individual, tailoring information and supporting active participation in care. Spain’s 2019 Strategic Framework for Primary and Community Care places person-centredness and longitudinal care at the heart of the model."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "In practice, the clinician tries to let the person speak at the start without interrupting, asks whether there is anything else to cover and, if there are several issues, agrees with the person where to begin. They then combine open questions (how did it start?) with specific ones (does it wake you at night?) and use supportive techniques such as silence, empathy and summarising.",
+      "Finally, they explain their thinking in plain words, check understanding and propose options. Spanish law (Law 41/2002 on patient autonomy) recognises the right to adequate, understandable information in order to make decisions."
+     ],
+     "ul": [
+      "Open questions at the start and listening without interrupting.",
+      "Exploring ideas, concerns and expectations.",
+      "Regular summaries: “Let me check I have understood...”.",
+      "Information in small chunks, with checks on understanding.",
+      "An agreed plan and safety-netting: what to watch for and when to come back."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Think beforehand about what worries you most and say it at the start.",
+      "Note when it began, what makes it better or worse and what you have tried.",
+      "Bring a list of your medicines, including over-the-counter and herbal products.",
+      "Say honestly what you hope to get from the visit, even if it seems minor.",
+      "Ask about anything you do not understand and ask for it in writing if that helps.",
+      "Repeat the agreed plan in your own words before you leave."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Interviewing is not just for doctors. Nurses, social workers, physiotherapists, midwives and the reception staff who handle requests all interview people with different aims. Sharing what has been gathered in the clinical record saves the person from telling the same story many times.",
+      "Communication training is part of specialist training in Family and Community Medicine and Family and Community Nursing in Spain, using recordings, simulation and supervision."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Book an appointment for a new symptom that is not improving, a question about your treatment, or anything that worries you even if you cannot name it.",
+      "If you feel you were not listened to or did not understand the plan, you can ask for another appointment to clarify it.",
+      "Call your local emergency number (112 in Europe) for severe chest pain, serious difficulty breathing, sudden weakness or loss of speech, fainting or heavy bleeding."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a good interview takes a lot of time. Fact: letting people speak at the start and agreeing the agenda usually saves time and later visits.",
+      "Myth: tests are what matter; the conversation is a formality. Fact: in primary care the history guides most decisions and avoids unnecessary tests.",
+      "Myth: asking about worries opens problems that are not relevant. Fact: knowing them lets the clinician give the information the person really needs."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I bring a list of issues to my appointment?",
+     "a": "Yes, it helps a lot. Mention it at the start so the clinician can agree with you what to cover today and what to leave for another visit."
+    },
+    {
+     "q": "Why am I asked what I think is wrong?",
+     "a": "Because your ideas and fears shape what you need to know. If you fear something specific, the clinician can explain whether it is likely and why."
+    },
+    {
+     "q": "Can I ask for things to be explained again?",
+     "a": "Of course. You are entitled to understandable information. Asking for a repeat or a written note is a normal part of the consultation."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Patient experience in adult NHS services: improving the experience of care for people using adult NHS services (CG138)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429"
+   },
+   {
+    "t": "Shared decision making (NICE guideline NG197)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/NG197/chapter/finding-more-information-and-committee-details"
+   },
+   {
+    "t": "Patient-Clinician Communication: American Society of Clinical Oncology Consensus Guideline",
+    "org": "American Society of Clinical Oncology (ASCO), Journal of Clinical Oncology",
+    "year": 2017,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28892432/"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2023,
+    "url": "https://boe.gob.es/buscar/pdf/2002/BOE-A-2002-22188-consolidado.pdf"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad (Boletín Oficial del Estado)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   }
+  ],
+  "relacionadas": [
+   "decisiones-compartidas",
+   "sintomas-sin-diagnostico-cerrado",
+   "seguimiento-y-red-de-seguridad",
+   "alfabetizacion-en-salud",
+   "consulta-con-acompanantes-y-familia"
+  ]
+ },
+ {
+  "slug_es": "sintomas-sin-diagnostico-cerrado",
+  "img_query": "general practitioner listening patient",
+  "es": {
+   "titulo": "Síntomas sin diagnóstico cerrado",
+   "resumen": "En atención primaria muchos síntomas no tienen un nombre definitivo el primer día. Así se trabaja con hipótesis, seguimiento y criterios para reevaluar.",
+   "lead": "Cansancio, molestias abdominales, mareos o dolores que van y vienen: muchas consultas empiezan sin un diagnóstico claro. En atención primaria esto es normal, y existe una forma rigurosa de manejarlo: plantear hipótesis, descartar lo grave, observar la evolución y acordar cuándo volver a mirar.",
+   "claves": [
+    "Que no haya un diagnóstico el primer día no significa que no se esté haciendo nada.",
+    "El tiempo, bien utilizado y con seguimiento pactado, es una herramienta diagnóstica.",
+    "Se buscan primero señales de alarma que obliguen a actuar rápido.",
+    "Hacer pruebas «por si acaso» puede generar hallazgos sin importancia y más ansiedad.",
+    "Si los síntomas persisten, cambian o aparecen señales nuevas, se reevalúa."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablamos de síntomas indiferenciados cuando una persona consulta por molestias reales que, en ese momento, no encajan en un diagnóstico concreto. Es muy frecuente en la consulta de familia porque la gente acude en fases precoces, antes de que los problemas se definan, y porque muchos malestares tienen causas leves y pasajeras.",
+      "Trabajar con incertidumbre no es improvisar. El profesional ordena las posibilidades de más a menos probables, piensa también en lo menos probable pero grave, y decide qué información necesita: más preguntas, una exploración, una prueba concreta o, a veces, simplemente esperar unos días con un plan claro."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El centro de salud es la puerta de entrada al sistema y atiende problemas antes de que estén filtrados por otros niveles. Por eso la probabilidad de enfermedad grave ante un síntoma aislado suele ser baja, y aplicar el mismo nivel de pruebas que en un hospital produciría muchos falsos positivos y molestias innecesarias.",
+      "A la vez, algunas enfermedades serias empiezan con síntomas vagos. La guía de NICE sobre sospecha de cáncer (NG12, actualizada en 2026) describe síntomas y combinaciones que justifican estudio o derivación rápida, y recuerda la importancia de la red de seguridad: que la persona sepa qué vigilar y que el sistema no la pierda de vista."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La estrategia habitual combina varias herramientas. Primero, una historia detallada y una exploración orientada. Después, la búsqueda activa de señales de alarma. Si no las hay, se puede proponer una espera vigilada: observar la evolución durante un plazo acordado, con instrucciones concretas. Las pruebas se piden cuando responden a una pregunta clínica que cambiará la decisión."
+     ],
+     "ul": [
+      "Lista de hipótesis compartida con la persona, en lenguaje claro.",
+      "Señales de alarma explicadas por escrito o de forma verbal clara.",
+      "Plazo de reevaluación concreto (por ejemplo, una nueva cita o una llamada).",
+      "Registro en la historia clínica para que cualquier profesional del equipo pueda continuar.",
+      "Herramientas de recordatorio en la historia electrónica para no perder resultados o seguimientos."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Llevar un diario breve de síntomas: cuándo aparecen, cuánto duran, qué los cambia.",
+      "Anotar cambios de peso, sueño, apetito o energía.",
+      "Preguntar: ¿qué cree que puede ser?, ¿qué sería preocupante?, ¿cuándo debo volver?",
+      "Cumplir la cita de revisión aunque se encuentre mejor, o avisar si ya no la necesita.",
+      "Consultar antes si aparece algo de lo acordado como señal de alarma."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La continuidad con el mismo profesional ayuda mucho: quien ya conoce a la persona detecta antes los cambios. Enfermería puede hacer seguimientos de constantes, peso o síntomas, y el personal administrativo facilita citas de revisión. Cuando hay sospecha fundada, se usan circuitos de diagnóstico rápido hacia el hospital que existen en muchas comunidades autónomas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Vuelva antes de lo pactado si el síntoma empeora, cambia de carácter o aparecen otros nuevos.",
+      "Consulte si nota pérdida de peso sin buscarla, sangrado inexplicado, fiebre persistente o un bulto que crece.",
+      "Llame al 112 si aparece dolor intenso y súbito, dificultad respiratoria grave, pérdida de conocimiento, debilidad o dificultad para hablar de inicio brusco."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si no me hacen pruebas es que no me toman en serio. Realidad: a veces la mejor prueba es la evolución observada con un plan; las pruebas sin indicación pueden confundir.",
+      "Mito: un análisis normal descarta todo. Realidad: ninguna prueba es perfecta; por eso se acuerda qué hacer si los síntomas siguen.",
+      "Mito: no tener diagnóstico significa que es psicológico. Realidad: significa que todavía no hay suficiente información; se sigue valorando."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto tiempo es razonable esperar?",
+     "a": "Depende del síntoma y de su riesgo. Lo importante es que el plazo se pacte en la consulta y que usted sepa qué haría adelantar la revisión."
+    },
+    {
+     "q": "¿Puedo pedir una prueba concreta?",
+     "a": "Puede preguntarlo. El profesional le explicará si esa prueba ayudaría a decidir algo y qué ventajas e inconvenientes tiene en su caso."
+    },
+    {
+     "q": "¿Y si nunca se encuentra una causa?",
+     "a": "A veces los síntomas desaparecen sin una explicación concreta. Si persisten, se revisa el plan y se buscan formas de aliviarlos y mejorar la función."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Undifferentiated symptoms",
+   "resumen": "In primary care many symptoms have no definite name on day one. This is how clinicians work with hypotheses, follow-up and reassessment criteria.",
+   "lead": "Tiredness, tummy discomfort, dizziness or pains that come and go: many consultations begin without a clear diagnosis. In primary care this is normal, and there is a rigorous way to handle it: form hypotheses, rule out serious causes, watch how things evolve and agree when to look again.",
+   "claves": [
+    "Having no diagnosis on day one does not mean nothing is being done.",
+    "Time, used well and with agreed follow-up, is a diagnostic tool.",
+    "Clinicians first look for red flags that call for quick action.",
+    "Testing ‘just in case’ can produce trivial findings and more anxiety.",
+    "If symptoms persist, change or new warning signs appear, the situation is reassessed."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "We talk about undifferentiated symptoms when someone has genuine complaints that, for now, do not fit a specific diagnosis. This is very common in family practice because people attend early, before problems take shape, and because many symptoms have mild, short-lived causes.",
+      "Working with uncertainty is not improvising. The clinician ranks possibilities from most to least likely, also considers the unlikely but serious ones, and decides what information is needed: more questions, an examination, a specific test or, sometimes, simply waiting a few days with a clear plan."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The health centre is the front door of the system and sees problems before they are filtered by other services. So the chance of serious disease behind an isolated symptom is usually low, and applying hospital-level testing would produce many false positives and needless harm.",
+      "At the same time, some serious illnesses begin with vague symptoms. NICE’s guideline on suspected cancer (NG12, updated 2026) sets out symptoms and combinations that justify investigation or fast-track referral, and highlights the importance of safety-netting: the person knows what to watch for and the system does not lose sight of them."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "The usual strategy combines several tools: first, a detailed history and focused examination; then an active search for red flags. If there are none, the clinician may suggest watchful waiting: observing how things evolve over an agreed period, with specific instructions. Tests are requested when they answer a clinical question that will change the decision."
+     ],
+     "ul": [
+      "A list of possibilities shared with the person in plain language.",
+      "Red flags explained clearly, verbally or in writing.",
+      "A specific reassessment point (for example, a new appointment or a phone call).",
+      "Notes in the record so any team member can pick up the thread.",
+      "Electronic reminders so results and follow-ups are not missed."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Keep a brief symptom diary: when symptoms appear, how long they last, what changes them.",
+      "Note changes in weight, sleep, appetite or energy.",
+      "Ask: what do you think it could be? what would be worrying? when should I come back?",
+      "Attend the review even if you feel better, or let the practice know if you no longer need it.",
+      "Seek help earlier if any of the agreed warning signs appear."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Continuity with the same clinician helps a great deal: someone who already knows the person spots changes sooner. Nurses can follow up vital signs, weight or symptoms, and reception staff arrange review appointments. When there is a well-founded suspicion, fast-track diagnostic pathways to hospital services, available in many Spanish regions and in other health systems, are used."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Come back earlier than agreed if the symptom worsens, changes in character or new ones appear.",
+      "Seek care if you lose weight without trying, have unexplained bleeding, a persistent fever or a growing lump.",
+      "Call your local emergency number (112 in Europe) for sudden severe pain, serious breathing difficulty, loss of consciousness, or sudden weakness or difficulty speaking."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if they do not order tests, they are not taking me seriously. Fact: sometimes the best test is observing the course with a plan; tests without a clear reason can mislead.",
+      "Myth: a normal blood test rules everything out. Fact: no test is perfect, which is why there is an agreed plan if symptoms continue.",
+      "Myth: no diagnosis means it is all in the mind. Fact: it means there is not enough information yet; assessment continues."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long is it reasonable to wait?",
+     "a": "It depends on the symptom and its risk. What matters is that the timeframe is agreed in the consultation and you know what would bring the review forward."
+    },
+    {
+     "q": "Can I ask for a specific test?",
+     "a": "You can ask. The clinician will explain whether that test would help decide anything and what its pros and cons are in your case."
+    },
+    {
+     "q": "What if no cause is ever found?",
+     "a": "Sometimes symptoms resolve without a specific explanation. If they persist, the plan is reviewed and the focus turns to relief and maintaining function."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Suspected cancer: recognition and referral (NICE guideline NG12)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2026,
+    "url": "https://www.nice.org.uk/guidance/ng12/chapter/Finding-more-information-and-committee-details"
+   },
+   {
+    "t": "Electronic safety netting toolkit",
+    "org": "Macmillan Cancer Support",
+    "year": 2018,
+    "url": "https://www.macmillan.org.uk/healthcare-professionals/cancer-pathways/prevention-and-diagnosis/safety-netting/toolkit"
+   },
+   {
+    "t": "CASNET2: evaluation of an electronic safety netting cancer toolkit for the primary care electronic health record: protocol for a pragmatic stepped-wedge RCT",
+    "org": "BMJ Open (PubMed Central)",
+    "year": 2020,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449309/"
+   },
+   {
+    "t": "Patient experience in adult NHS services: improving the experience of care for people using adult NHS services (CG138)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429"
+   },
+   {
+    "t": "Shared decision making (NICE guideline NG197)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/NG197/chapter/finding-more-information-and-committee-details"
+   }
+  ],
+  "relacionadas": [
+   "seguimiento-y-red-de-seguridad",
+   "pruebas-con-una-pregunta",
+   "cansancio-y-malestar",
+   "prevencion-de-la-sobremedicalizacion",
+   "exploracion-orientada"
+  ]
+ },
+ {
+  "slug_es": "exploracion-orientada",
+  "img_query": "physical examination stethoscope",
+  "es": {
+   "titulo": "Exploración orientada",
+   "resumen": "La exploración física en atención primaria se guía por la historia: buscar los hallazgos que confirman o descartan las hipótesis que importan.",
+   "lead": "Tomar la tensión, auscultar, palpar el abdomen o mirar una articulación: la exploración física sigue siendo central en la consulta de familia. Pero no se trata de revisar todo el cuerpo cada vez, sino de buscar, con intención, los signos que ayudan a responder la pregunta clínica que ha planteado la conversación.",
+   "claves": [
+    "La exploración se decide a partir de la historia, no al revés.",
+    "Buscar signos concretos ayuda a confirmar o descartar las hipótesis más relevantes.",
+    "Una exploración normal también es información útil, sobre todo si se explica.",
+    "La intimidad, el consentimiento y la posibilidad de acompañante forman parte de la exploración.",
+    "En la consulta a distancia la exploración es limitada; si hace falta, se cita presencialmente."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La exploración orientada es la parte de la consulta en la que el profesional examina el cuerpo buscando datos que se relacionan con el motivo de consulta y con las hipótesis surgidas en la entrevista. Incluye mirar, palpar, percutir, auscultar, medir constantes y hacer maniobras específicas (por ejemplo, de una rodilla, del oído o del sistema nervioso).",
+      "La idea clave es la pregunta clínica. Ante un dolor de garganta con fiebre interesa mirar las amígdalas, palpar los ganglios del cuello y valorar el estado general; ante un dolor de espalda, la movilidad, la fuerza y la sensibilidad de las piernas. Cada hallazgo cambia la probabilidad de las distintas posibilidades."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "En el centro de salud, una exploración bien hecha permite resolver muchos problemas sin pruebas adicionales, decidir con más seguridad cuándo hace falta una prueba y priorizar las derivaciones. Además, el contacto físico atento tiene un valor relacional: transmite que se está tomando en serio lo que la persona cuenta.",
+      "El Marco Estratégico para la Atención Primaria y Comunitaria insiste en aumentar la capacidad de resolución del primer nivel. Herramientas como la ecografía clínica, el electrocardiograma, la espirometría o el índice tobillo-brazo amplían esa exploración cuando están indicadas, pero no sustituyen a la historia y la exploración básicas."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Antes de explorar, el profesional explica qué va a hacer y por qué, y pide permiso. La Ley 41/2002 recoge el derecho a la intimidad y a la información; en exploraciones íntimas se ofrece la presencia de otra persona del equipo o de un acompañante, y se respeta si la persona prefiere aplazarla.",
+      "Durante la exploración se va comentando lo que se encuentra. Al terminar, se resume: qué es normal, qué no y qué significa. Si algo no se puede valorar en ese momento, se acuerda cómo completarlo."
+     ],
+     "ul": [
+      "Constantes según el caso: tensión arterial, frecuencia cardiaca, temperatura, saturación de oxígeno, peso.",
+      "Exploración por aparatos dirigida a las hipótesis.",
+      "Maniobras específicas validadas cuando están indicadas.",
+      "Explicación de los hallazgos en lenguaje comprensible.",
+      "Registro en la historia para comparar en futuras visitas."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Llevar ropa cómoda que facilite explorar la zona que molesta.",
+      "Decir si algo le duele o le incomoda durante la exploración.",
+      "Pedir que le expliquen qué se va a hacer y por qué.",
+      "Solicitar un acompañante o un profesional del mismo sexo para exploraciones íntimas, cuando sea posible.",
+      "Si se mide la tensión en casa, llevar los registros con fecha y hora."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería explora y valora de forma habitual piel, heridas, pies de personas con diabetes, constantes y estado nutricional. Fisioterapia aporta una valoración funcional detallada del aparato locomotor. Compartir hallazgos en la historia permite ver la evolución: una exploración solo tiene todo su valor si se puede comparar con la anterior."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita presencial si un problema necesita ser visto o tocado: un bulto, una lesión de piel que cambia, una articulación inflamada o un dolor localizado persistente.",
+      "En una consulta telefónica, pida ser visto si cree que la valoración no es suficiente.",
+      "Llame al 112 ante dolor torácico intenso, dificultad respiratoria grave, pérdida de fuerza o del habla, convulsiones o una herida con sangrado que no se controla."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: una revisión completa de todo el cuerpo es siempre más segura. Realidad: explorar sin pregunta clínica alarga la consulta y genera hallazgos sin importancia.",
+      "Mito: con una foto basta. Realidad: algunas lesiones se orientan bien por imagen, pero muchas necesitan palpación, contexto y comparación.",
+      "Mito: si la exploración es normal, la consulta no ha servido. Realidad: un resultado normal ayuda a descartar causas importantes y a decidir el siguiente paso."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo negarme a una exploración?",
+     "a": "Sí. La exploración requiere su consentimiento. El profesional le explicará qué información se perdería y qué alternativas hay."
+    },
+    {
+     "q": "¿Por qué no me auscultan si vengo por la rodilla?",
+     "a": "Porque la exploración se centra en lo relevante. Si hay otros síntomas, coméntelos y se valorará si conviene explorar más."
+    },
+    {
+     "q": "¿Puedo pedir que esté presente otra persona?",
+     "a": "Sí, especialmente en exploraciones íntimas. Puede ser un acompañante suyo o un miembro del equipo."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Focused examination",
+   "resumen": "Physical examination in primary care is guided by the history: looking for findings that confirm or rule out the hypotheses that matter.",
+   "lead": "Measuring blood pressure, listening to the chest, feeling the abdomen or looking at a joint: physical examination remains central to family practice. But it is not about checking the whole body every time; it means deliberately looking for the signs that help answer the clinical question raised in the conversation.",
+   "claves": [
+    "The examination is chosen on the basis of the history, not the other way round.",
+    "Looking for specific signs helps confirm or rule out the most relevant hypotheses.",
+    "A normal examination is also useful information, especially when it is explained.",
+    "Privacy, consent and the option of a chaperone are part of the examination.",
+    "Remote consultations limit examination; if needed, an in-person visit is arranged."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A focused examination is the part of the consultation in which the clinician examines the body looking for findings related to the presenting problem and to the hypotheses that emerged from the interview. It includes looking, feeling, percussing, listening, measuring vital signs and specific manoeuvres (for example of a knee, the ear or the nervous system).",
+      "The key idea is the clinical question. With a sore throat and fever, it is worth looking at the tonsils, feeling the neck glands and judging general condition; with back pain, movement, strength and sensation in the legs. Each finding shifts the likelihood of the different possibilities."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "In the health centre, a good examination allows many problems to be resolved without further tests, supports safer decisions on when a test is needed and helps prioritise referrals. Attentive physical contact also has relational value: it shows that what the person says is being taken seriously.",
+      "Spain’s Strategic Framework for Primary and Community Care emphasises increasing the problem-solving capacity of primary care. Tools such as point-of-care ultrasound, ECG, spirometry or the ankle-brachial index extend the examination when indicated, but they do not replace a good history and basic examination."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Before examining, the clinician explains what they will do and why, and asks permission. Spain’s Law 41/2002 protects privacy and the right to information; for intimate examinations a chaperone or companion is offered, and the person’s wish to postpone is respected.",
+      "During the examination the clinician comments on findings. At the end they summarise what is normal, what is not and what it means. If something cannot be assessed at that moment, they agree how to complete it."
+     ],
+     "ul": [
+      "Vital signs as appropriate: blood pressure, heart rate, temperature, oxygen saturation, weight.",
+      "System examination targeted at the hypotheses.",
+      "Specific validated manoeuvres when indicated.",
+      "Findings explained in plain language.",
+      "Notes in the record to compare at future visits."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Wear comfortable clothing that makes it easy to examine the area of concern.",
+      "Say if anything hurts or feels uncomfortable during the examination.",
+      "Ask what will be done and why.",
+      "Request a chaperone or a clinician of the same sex for intimate examinations, where possible.",
+      "If you measure your blood pressure at home, bring the readings with dates and times."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Nurses routinely examine skin, wounds, the feet of people with diabetes, vital signs and nutritional status. Physiotherapists provide detailed functional assessment of the musculoskeletal system. Sharing findings in the record shows the trend over time: an examination is most valuable when it can be compared with the previous one."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Book a face-to-face appointment if a problem needs to be seen or felt: a lump, a skin lesion that is changing, a swollen joint or persistent localised pain.",
+      "During a phone consultation, ask to be seen if you feel the assessment is not enough.",
+      "Call your local emergency number (112 in Europe) for severe chest pain, serious breathing difficulty, sudden weakness or loss of speech, seizures or bleeding that will not stop."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a full head-to-toe check is always safer. Fact: examining without a clinical question lengthens the visit and produces irrelevant findings.",
+      "Myth: a photo is enough. Fact: some lesions can be assessed well from an image, but many need touch, context and comparison.",
+      "Myth: if the examination is normal, the visit was pointless. Fact: a normal result helps rule out important causes and decide the next step."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I decline an examination?",
+     "a": "Yes. Examination requires your consent. The clinician will explain what information would be missed and what alternatives exist."
+    },
+    {
+     "q": "Why do they not listen to my chest when I came about my knee?",
+     "a": "Because the examination focuses on what is relevant. If you have other symptoms, mention them and the clinician will consider examining further."
+    },
+    {
+     "q": "Can I ask for someone else to be present?",
+     "a": "Yes, especially for intimate examinations. It can be your own companion or a member of the team."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Patient experience in adult NHS services: improving the experience of care for people using adult NHS services (CG138)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2023,
+    "url": "https://boe.gob.es/buscar/pdf/2002/BOE-A-2002-22188-consolidado.pdf"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad (Boletín Oficial del Estado)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   },
+   {
+    "t": "Consolidated telemedicine implementation guide",
+    "org": "World Health Organization (WHO)",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240059184"
+   },
+   {
+    "t": "Suspected cancer: recognition and referral (NICE guideline NG12)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2026,
+    "url": "https://www.nice.org.uk/guidance/ng12/chapter/Finding-more-information-and-committee-details"
+   }
+  ],
+  "relacionadas": [
+   "entrevista-clinica",
+   "pruebas-con-una-pregunta",
+   "ecografia-clinica",
+   "consulta-presencial-y-a-distancia",
+   "problemas-de-piel"
+  ]
+ },
+ {
+  "slug_es": "decisiones-compartidas",
+  "img_query": "doctor patient shared decision making",
+  "es": {
+   "titulo": "Decisiones compartidas",
+   "resumen": "Decidir juntos: el profesional aporta la evidencia sobre opciones, beneficios y riesgos; la persona aporta sus valores y preferencias.",
+   "lead": "Muchas decisiones en salud no tienen una única respuesta correcta: tratar o esperar, hacerse un cribado o no, empezar un fármaco preventivo o centrarse en cambios de hábitos. La toma de decisiones compartida es la forma de llegar a la opción que mejor encaja con cada persona, combinando conocimiento científico y lo que a ella le importa.",
+   "claves": [
+    "Cuando hay varias opciones razonables, la preferencia informada de la persona es decisiva.",
+    "Los riesgos se entienden mejor en frecuencias absolutas (de cada 100 personas...) que en porcentajes relativos.",
+    "Las herramientas de ayuda a la decisión mejoran el conocimiento y la claridad sobre lo que uno valora.",
+    "No decidir hoy también es una opción; se puede volver a hablar.",
+    "Decidir juntos no es dejar sola a la persona: el profesional también da su opinión."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La toma de decisiones compartida es un proceso en el que profesional y persona trabajan juntos para elegir pruebas, tratamientos o planes de cuidado. El profesional explica las opciones, incluida la de no hacer nada o esperar, con sus beneficios, riesgos e incertidumbres; la persona expresa qué le preocupa, qué espera y qué está dispuesta a asumir.",
+      "La guía de NICE sobre decisiones compartidas (NG197, 2021) la describe como parte de la atención habitual en todos los ámbitos y recomienda formación de los profesionales, comunicación clara de riesgos y uso de ayudas a la decisión. En España, la Ley 41/2002 establece que toda actuación requiere el consentimiento libre y voluntario tras recibir información adecuada."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "En la consulta de familia se toman a diario decisiones sensibles a las preferencias: tratamientos preventivos cardiovasculares, cribados de cáncer, manejo de la diabetes en personas mayores, deprescripción de fármacos o cuidados al final de la vida. En estas situaciones, la mejor opción para una persona no es necesariamente la mejor para otra.",
+      "La revisión Cochrane de 2024 sobre ayudas a la decisión, que reúne 209 estudios con más de 107.000 participantes, concluye que quienes las usan tienen más conocimiento, se sienten mejor informados, tienen más claros sus valores y perciben los riesgos con más precisión que con la atención habitual."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Un esquema práctico tiene tres pasos: presentar que hay una decisión que tomar, describir las opciones y explorar preferencias hasta llegar a una decisión, o a acordar cuándo tomarla. Se usan ejemplos concretos y, si existen, ayudas a la decisión en papel o en línea."
+     ],
+     "ul": [
+      "«Hay varias opciones razonables y su opinión cuenta.»",
+      "Explicar beneficios y daños en números absolutos y con el mismo denominador.",
+      "Preguntar: ¿qué es lo más importante para usted en esta decisión?",
+      "Comprobar comprensión con preguntas abiertas.",
+      "Dejar tiempo y ofrecer una nueva cita si la persona quiere pensarlo o consultarlo con su familia."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Hacer tres preguntas: ¿cuáles son mis opciones?, ¿qué ventajas e inconvenientes tiene cada una?, ¿qué pasa si no hago nada?",
+      "Contar qué le importa: evitar efectos secundarios, mantener su independencia, no tomar más pastillas, tranquilidad...",
+      "Pedir los datos en forma de «de cada 100 personas como yo».",
+      "Pedir material por escrito o enlaces fiables para revisar en casa.",
+      "Recordar que puede cambiar de opinión más adelante."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería, farmacia comunitaria y otros profesionales participan en decisiones sobre autocuidado, vacunas, técnicas o tratamientos crónicos. Registrar en la historia la decisión y sus motivos ayuda a que todo el equipo la respete y la revise cuando cambien las circunstancias. Cuando la persona no tiene capacidad para decidir, se tienen en cuenta sus deseos expresados previamente, como las instrucciones previas o el documento de voluntades anticipadas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida una cita específica si tiene pendiente una decisión importante y necesita más tiempo o información.",
+      "Consulte si aparecen efectos adversos o si sus prioridades han cambiado desde la última decisión.",
+      "En una emergencia vital no hay tiempo para deliberar: llame al 112; las decisiones compartidas se retoman cuando la situación lo permite."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: decidir juntos es dejar que el paciente elija solo. Realidad: el profesional aporta su conocimiento y puede recomendar, pero la decisión integra las preferencias.",
+      "Mito: la gente no quiere participar. Realidad: muchas personas quieren hacerlo si se les ofrece información clara; otras prefieren delegar, y eso también se respeta.",
+      "Mito: lleva demasiado tiempo. Realidad: con práctica y herramientas sencillas se integra en la consulta habitual."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es una ayuda a la decisión?",
+     "a": "Es un material, impreso o digital, que presenta las opciones, sus beneficios y riesgos con datos comprensibles y ayuda a reflexionar sobre lo que uno valora."
+    },
+    {
+     "q": "¿Y si no quiero decidir yo?",
+     "a": "Puede decirlo. El profesional le dará su recomendación y tendrá en cuenta lo que sepa de usted. Participar es un derecho, no una obligación."
+    },
+    {
+     "q": "¿Puedo llevar a alguien para decidir?",
+     "a": "Sí. Muchas personas deciden mejor con alguien de confianza. Lo importante es que la decisión final refleje sus propios valores."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Shared decisions",
+   "resumen": "Deciding together: the clinician brings evidence on options, benefits and risks; the person brings their values and preferences.",
+   "lead": "Many health decisions have no single right answer: treat or wait, be screened or not, start a preventive medicine or focus on lifestyle changes. Shared decision making is how to reach the option that best fits each person, combining scientific knowledge with what matters to them.",
+   "claves": [
+    "When several reasonable options exist, the person’s informed preference is decisive.",
+    "Risks are easier to understand as absolute frequencies (out of 100 people...) than as relative percentages.",
+    "Decision aids improve knowledge and clarity about what people value.",
+    "Not deciding today is also an option; the conversation can continue later.",
+    "Deciding together does not leave the person alone: the clinician also gives a view."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Shared decision making is a process in which clinician and person work together to choose tests, treatments or care plans. The clinician explains the options, including doing nothing or waiting, with their benefits, risks and uncertainties; the person says what worries them, what they hope for and what they are willing to accept.",
+      "NICE’s guideline on shared decision making (NG197, 2021) describes it as part of routine care in all settings and recommends training for staff, clear communication of risk and the use of decision aids. In Spain, Law 41/2002 states that any intervention requires free and voluntary consent after adequate information."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Family practice involves daily preference-sensitive decisions: preventive cardiovascular treatment, cancer screening, diabetes management in older people, deprescribing or end-of-life care. In these situations, the best option for one person is not necessarily the best for another.",
+      "The 2024 Cochrane review of decision aids, covering 209 studies with more than 107,000 participants, found that people who use them have greater knowledge, feel better informed, are clearer about their values and perceive risks more accurately than with usual care."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "A practical approach has three steps: introduce the fact that there is a decision to make, describe the options and explore preferences until a decision is reached, or agree when to make it. Concrete examples are used and, where available, paper or online decision aids."
+     ],
+     "ul": [
+      "“There are several reasonable options and your view matters.”",
+      "Explain benefits and harms in absolute numbers with the same denominator.",
+      "Ask: what matters most to you in this decision?",
+      "Check understanding with open questions.",
+      "Allow time and offer another appointment if the person wants to think it over or talk to family."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask three questions: what are my options? what are the pros and cons of each? what happens if I do nothing?",
+      "Say what matters to you: avoiding side effects, staying independent, taking fewer tablets, peace of mind...",
+      "Ask for figures as ‘out of 100 people like me’.",
+      "Ask for written material or reliable links to review at home.",
+      "Remember you can change your mind later."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Nurses, community pharmacists and other professionals take part in decisions on self-care, vaccines, procedures and long-term treatments. Recording the decision and the reasons for it helps the whole team respect it and revisit it when circumstances change. When a person lacks capacity to decide, their previously expressed wishes, such as an advance directive, are taken into account."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Book a dedicated appointment if you have an important decision pending and need more time or information.",
+      "Seek advice if you develop side effects or your priorities have changed since the last decision.",
+      "In a life-threatening emergency there is no time to deliberate: call your local emergency number (112 in Europe); shared decisions resume when the situation allows."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: deciding together means leaving the patient to choose alone. Fact: the clinician contributes knowledge and can recommend, but the decision integrates preferences.",
+      "Myth: people do not want to take part. Fact: many do when given clear information; others prefer to delegate, and that is respected too.",
+      "Myth: it takes too long. Fact: with practice and simple tools it fits into routine consultations."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is a decision aid?",
+     "a": "It is printed or digital material that sets out the options, their benefits and risks with understandable figures, and helps you reflect on what you value."
+    },
+    {
+     "q": "What if I do not want to decide myself?",
+     "a": "You can say so. The clinician will give a recommendation, taking into account what they know about you. Taking part is a right, not an obligation."
+    },
+    {
+     "q": "Can I bring someone to help me decide?",
+     "a": "Yes. Many people decide better with someone they trust. What matters is that the final decision reflects your own values."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Shared decision making (NICE guideline NG197)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/NG197/chapter/finding-more-information-and-committee-details"
+   },
+   {
+    "t": "Decision aids for people facing health treatment or screening decisions",
+    "org": "Cochrane Database of Systematic Reviews",
+    "year": 2024,
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001431.pub6/information"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2023,
+    "url": "https://boe.gob.es/buscar/pdf/2002/BOE-A-2002-22188-consolidado.pdf"
+   },
+   {
+    "t": "Patient-Clinician Communication: American Society of Clinical Oncology Consensus Guideline",
+    "org": "American Society of Clinical Oncology (ASCO), Journal of Clinical Oncology",
+    "year": 2017,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28892432/"
+   },
+   {
+    "t": "Patient experience in adult NHS services: improving the experience of care for people using adult NHS services (CG138)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429"
+   }
+  ],
+  "relacionadas": [
+   "entrevista-clinica",
+   "cribados-con-criterio",
+   "polifarmacia-y-deprescripcion",
+   "consentimiento-y-autonomia",
+   "planificacion-anticipada"
+  ]
+ },
+ {
+  "slug_es": "seguimiento-y-red-de-seguridad",
+  "img_query": "doctor explaining patient follow-up",
+  "es": {
+   "titulo": "Seguimiento y red de seguridad",
+   "resumen": "La red de seguridad es acordar qué evolución esperar, qué señales vigilar y cómo volver a pedir ayuda si algo cambia. Así funciona en primaria.",
+   "lead": "Al salir de la consulta, la persona debería saber tres cosas: qué es probable que pase, qué señales indicarían que algo no va bien y qué hacer entonces. Eso es la red de seguridad, una práctica clave en atención primaria para manejar la incertidumbre sin dejar a nadie solo con sus síntomas.",
+   "claves": [
+    "La red de seguridad convierte una incertidumbre en un plan concreto.",
+    "Incluye la evolución esperada, las señales de alarma, el plazo de revisión y el canal para volver.",
+    "Mejor por escrito o resumida con las palabras de la persona.",
+    "El sistema también debe tener su red: resultados que se revisan y derivaciones que se siguen.",
+    "No sustituye a una valoración urgente cuando hay datos de gravedad."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La red de seguridad (en inglés, safety-netting) es el conjunto de instrucciones y mecanismos que se acuerdan al final de una consulta para detectar a tiempo si el problema no evoluciona como se esperaba. Tiene dos partes: lo que se comunica a la persona y lo que el equipo organiza para no perder el seguimiento.",
+      "La guía de NICE sobre sospecha de cáncer (NG12) recomienda explícitamente revisar a las personas con síntomas que podrían deberse a un cáncer aunque las pruebas iniciales sean normales, y recuerda que ninguna prueba descarta del todo una enfermedad. Investigaciones de seguridad del paciente en el Reino Unido han llevado a reforzar esta idea en la actualización más reciente de la guía."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Muchas enfermedades empiezan con síntomas comunes, y la mayoría de esos síntomas se deben a causas leves. La red de seguridad permite no sobrediagnosticar ni sobretratar a la mayoría y, a la vez, detectar pronto a la minoría que necesita algo más.",
+      "También protege frente a fallos del sistema: resultados que no llegan, citas que no se dan o derivaciones que se pierden. En el Reino Unido se han desarrollado herramientas electrónicas para la historia clínica que programan recordatorios de seguimiento; una de ellas, impulsada por Macmillan y una red de cáncer de Londres, se está evaluando en un ensayo con 60 consultas de medicina general (estudio CASNET2)."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Una red de seguridad útil es concreta y está adaptada a la persona: tiene en cuenta si vive sola, si tiene facilidad para pedir cita o si entiende bien el idioma."
+     ],
+     "ul": [
+      "Evolución esperada: «Lo normal es que mejore en unos días».",
+      "Señales de alarma específicas: no «si empeora», sino qué síntomas concretos.",
+      "Qué hacer: pedir cita, llamar al centro, acudir a urgencias o llamar al 112.",
+      "Plazo de revisión: una cita ya programada o una llamada de seguimiento.",
+      "Mecanismos del equipo: revisión de resultados, alertas en la historia y seguimiento de derivaciones."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Repetir con sus palabras qué debe vigilar y cuándo volver.",
+      "Pedir que se lo apunten o anotarlo en el móvil.",
+      "Preguntar cómo y cuándo recibirá los resultados de pruebas; si no llegan, reclamarlos.",
+      "Avisar si cambia de teléfono o dirección.",
+      "Compartir el plan con alguien cercano si vive solo o se siente inseguro."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La red de seguridad es responsabilidad compartida. El personal administrativo facilita citas preferentes y avisa de resultados; enfermería hace llamadas de seguimiento y controles; el médico o la médica revisa resultados y derivaciones. La continuidad con el mismo profesional y una buena historia clínica compartida hacen que cualquier miembro del equipo entienda el plan."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte antes de lo previsto si aparece cualquiera de las señales acordadas o si no mejora en el plazo esperado.",
+      "Consulte si no ha recibido el resultado de una prueba o la cita con el especialista en el plazo que le dijeron.",
+      "Llame al 112 ante dificultad respiratoria grave, dolor torácico intenso, confusión súbita, pérdida de conocimiento o signos de infección grave como manchas en la piel que no desaparecen al presionar."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si me dicen que vuelva si empeoro, es que no saben qué tengo. Realidad: es una forma responsable de manejar la incertidumbre propia de los primeros días.",
+      "Mito: si la prueba ha salido normal ya no tengo que vigilar nada. Realidad: si los síntomas siguen, hay que reevaluar.",
+      "Mito: volver a consultar es molestar. Realidad: volver ante las señales acordadas es justo lo que se espera."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué hago si aparece una señal de alarma fuera del horario del centro?",
+     "a": "Use el servicio de atención continuada o urgencias de su comunidad autónoma. Si la situación es grave, llame al 112."
+    },
+    {
+     "q": "¿Debo volver aunque me encuentre bien?",
+     "a": "Si se acordó una revisión, conviene acudir o avisar. A veces sirve para comprobar resultados o cerrar el proceso con seguridad."
+    },
+    {
+     "q": "¿Me avisarán si un resultado sale mal?",
+     "a": "Cada centro tiene su circuito. Pregunte cómo se comunican los resultados y no dé por hecho que todo está bien si no recibe noticias en el plazo indicado."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Follow-up and safety-netting",
+   "resumen": "Safety-netting means agreeing the expected course, which signs to watch for and how to seek help again if things change. Here is how it works.",
+   "lead": "When leaving a consultation, a person should know three things: what is likely to happen, which signs would mean something is wrong and what to do then. That is safety-netting, a key practice in primary care for managing uncertainty without leaving anyone alone with their symptoms.",
+   "claves": [
+    "Safety-netting turns uncertainty into a concrete plan.",
+    "It covers the expected course, warning signs, a review point and how to get back in touch.",
+    "It works best in writing or summarised in the person’s own words.",
+    "The system needs its own net too: results that are reviewed and referrals that are tracked.",
+    "It does not replace urgent assessment when there are signs of serious illness."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Safety-netting is the set of instructions and processes agreed at the end of a consultation to detect promptly if a problem does not evolve as expected. It has two parts: what is communicated to the person and what the team organises so that follow-up is not lost.",
+      "NICE’s guideline on suspected cancer (NG12) explicitly recommends reviewing people whose symptoms could be due to cancer even when initial tests are normal, and reminds clinicians that no test completely rules out disease. Patient safety investigations in the UK have led to this message being reinforced in the most recent update."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Many illnesses begin with common symptoms, and most such symptoms have mild causes. Safety-netting avoids over-diagnosing and over-treating the majority while still catching early the minority who need more.",
+      "It also protects against system failures: results that do not arrive, appointments that are not booked or referrals that get lost. In the UK, electronic record tools have been developed that schedule follow-up reminders; one, supported by Macmillan and a London cancer alliance, is being evaluated in a trial across 60 general practices (the CASNET2 study)."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Useful safety-netting is specific and tailored to the person: it takes into account whether they live alone, how easily they can book appointments and whether they understand the language well."
+     ],
+     "ul": [
+      "Expected course: “This usually gets better within a few days.”",
+      "Specific warning signs: not just ‘if it gets worse’, but which symptoms.",
+      "What to do: book an appointment, call the practice, go to an emergency department or call 112.",
+      "Review point: an appointment already booked or a follow-up call.",
+      "Team processes: results review, record alerts and referral tracking."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Repeat in your own words what to watch for and when to come back.",
+      "Ask for it in writing or note it on your phone.",
+      "Ask how and when you will get test results; if they do not arrive, chase them.",
+      "Let the practice know if your phone number or address changes.",
+      "Share the plan with someone close if you live alone or feel unsure."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Safety-netting is a shared responsibility. Reception staff arrange priority appointments and pass on results; nurses make follow-up calls and checks; doctors review results and referrals. Continuity with the same clinician and a good shared record mean any team member can understand the plan."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Seek care sooner than planned if any agreed warning sign appears or you do not improve within the expected time.",
+      "Get in touch if you have not received a test result or specialist appointment within the timeframe you were given.",
+      "Call your local emergency number (112 in Europe) for serious breathing difficulty, severe chest pain, sudden confusion, loss of consciousness or signs of severe infection such as a rash that does not fade when pressed."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: being told to come back if worse means they do not know what I have. Fact: it is a responsible way to manage the uncertainty of the early days.",
+      "Myth: if the test was normal I do not need to watch anything. Fact: if symptoms continue, they need reassessment.",
+      "Myth: coming back is a nuisance. Fact: returning when the agreed signs appear is exactly what is expected."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What if a warning sign appears when the practice is closed?",
+     "a": "Use the out-of-hours or urgent care service in your area. If the situation is serious, call your local emergency number (112 in Europe)."
+    },
+    {
+     "q": "Should I return even if I feel well?",
+     "a": "If a review was agreed, it is worth attending or letting the practice know. It may be needed to check results or close the episode safely."
+    },
+    {
+     "q": "Will I be told if a result is abnormal?",
+     "a": "Each practice has its own process. Ask how results are communicated and do not assume all is well if you hear nothing within the stated time."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Suspected cancer: recognition and referral (NICE guideline NG12)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2026,
+    "url": "https://www.nice.org.uk/guidance/ng12/chapter/Finding-more-information-and-committee-details"
+   },
+   {
+    "t": "Electronic safety netting toolkit",
+    "org": "Macmillan Cancer Support",
+    "year": 2018,
+    "url": "https://www.macmillan.org.uk/healthcare-professionals/cancer-pathways/prevention-and-diagnosis/safety-netting/toolkit"
+   },
+   {
+    "t": "CASNET2: evaluation of an electronic safety netting cancer toolkit for the primary care electronic health record: protocol for a pragmatic stepped-wedge RCT",
+    "org": "BMJ Open (PubMed Central)",
+    "year": 2020,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449309/"
+   },
+   {
+    "t": "Patient experience in adult NHS services: improving the experience of care for people using adult NHS services (CG138)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429"
+   }
+  ],
+  "relacionadas": [
+   "sintomas-sin-diagnostico-cerrado",
+   "derivacion-y-retorno",
+   "seguridad-del-paciente",
+   "entrevista-clinica",
+   "atencion-continuada-y-urgencias"
+  ]
+ },
+ {
+  "slug_es": "consulta-presencial-y-a-distancia",
+  "img_query": "telemedicine video consultation doctor",
+  "es": {
+   "titulo": "Consulta presencial y a distancia",
+   "resumen": "Teléfono, vídeo, mensajes o cita en el centro: cómo elegir el canal según la necesidad, la accesibilidad, la privacidad y los límites de cada uno.",
+   "lead": "Desde la pandemia, las consultas telefónicas, por vídeo o por mensajería forman parte habitual de la atención primaria. Bien usadas, ahorran desplazamientos y facilitan el seguimiento; mal usadas, pueden dejar sin explorar lo que necesitaba ser visto. La clave es elegir el canal adecuado para cada situación.",
+   "claves": [
+    "Ningún canal es mejor para todo: depende del motivo, de la persona y de lo que haya que valorar.",
+    "La consulta a distancia sirve bien para resultados, seguimiento, ajustes de tratamiento y trámites.",
+    "Si hace falta explorar, o hay dudas, se cita en persona.",
+    "La privacidad y la identificación de la persona son igual de importantes que en la consulta presencial.",
+    "Hay que tener en cuenta la brecha digital para que nadie quede excluido."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La consulta no presencial incluye la atención telefónica, la videoconsulta, la consulta electrónica a través de la carpeta de salud o aplicaciones oficiales y la interconsulta entre profesionales. La consulta presencial sigue siendo la referencia cuando hace falta explorar, hacer técnicas o abordar temas complejos o delicados.",
+      "La OMS publicó en 2022 una guía de implantación de la telemedicina que la presenta como complemento de la atención, no como sustituto, y que subraya la evaluación previa de necesidades, la equidad de acceso, la protección de datos y el seguimiento de resultados."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Una parte de la demanda del centro de salud puede resolverse sin desplazamiento: comunicar resultados normales, renovar planes de medicación, revisar la evolución de un problema ya valorado o resolver dudas administrativas. Esto libera tiempo presencial para quien más lo necesita.",
+      "El Plan de Acción de Atención Primaria y Comunitaria 2025-2027, aprobado por el Consejo Interterritorial en diciembre de 2024, incluye entre sus líneas la capacidad de resolución, la gestión de la demanda y la accesibilidad, y se alinea con la Estrategia de Salud Digital del SNS. El reto es usar los canales digitales sin perder calidad clínica ni continuidad."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Muchos centros organizan la demanda con una primera valoración (administrativa, enfermera o médica) que orienta el canal. Durante una consulta a distancia, el profesional comprueba la identidad, se asegura de que la persona puede hablar con privacidad y, si detecta que la valoración es insuficiente, la convierte en presencial. Las organizaciones profesionales, como el General Medical Council británico o el Royal College of Nursing, recuerdan que los estándares de calidad y de seguridad son los mismos que en persona."
+     ],
+     "ul": [
+      "Adecuado a distancia: resultados, seguimiento de problemas estables, dudas sobre medicación, trámites, algunos problemas de piel con imagen.",
+      "Mejor presencial: dolor abdominal, dolor torácico no urgente, bultos, problemas que requieren exploración, primeras consultas complejas, temas emocionales delicados.",
+      "Visita domiciliaria: personas que no pueden desplazarse.",
+      "Siempre: plan claro y red de seguridad, también por teléfono."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Indicar al pedir cita el motivo, para que se ofrezca el canal adecuado.",
+      "Preparar un lugar tranquilo y privado para la llamada o el vídeo.",
+      "Tener a mano la medicación, los registros de tensión o glucosa y, si sirve, una foto clara de la lesión.",
+      "Decir si prefiere ser visto en persona o si tiene dificultades con el teléfono o el ordenador.",
+      "Confirmar al final qué se ha acordado y cuándo volver."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "El personal administrativo es clave para orientar la demanda; enfermería resuelve muchas consultas telefónicas y hace seguimiento de crónicos; el médico o la médica valora qué casos necesitan presencia. Trabajo social puede ayudar a quien tiene dificultades de acceso. La historia clínica compartida permite que cualquier canal deje constancia de lo hablado."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida consulta presencial si su problema necesita exploración, si no mejora tras una consulta telefónica o si no se siente bien atendido a distancia.",
+      "No use mensajes ni correo para síntomas urgentes: pueden tardar en leerse.",
+      "Llame al 112 ante dolor torácico, dificultad respiratoria grave, pérdida de fuerza o del habla, convulsiones o pérdida de conocimiento."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la consulta telefónica es una consulta de segunda. Realidad: para muchos motivos es eficaz y cómoda; lo importante es saber cuándo no basta.",
+      "Mito: con el vídeo se puede explorar igual. Realidad: se ve algo, pero no se puede palpar, auscultar ni medir muchos signos.",
+      "Mito: lo digital es para jóvenes. Realidad: muchas personas mayores lo usan bien; quien no puede, debe tener siempre alternativa presencial o telefónica."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo pedir que me vean en persona?",
+     "a": "Sí. Si cree que su problema necesita ser visto o no se siente cómodo por teléfono, dígalo. El equipo valorará cómo atenderle mejor."
+    },
+    {
+     "q": "¿Es segura la videoconsulta?",
+     "a": "Los servicios de salud usan plataformas con medidas de protección de datos. Usted puede ayudar conectándose desde un lugar privado y sin compartir la sesión."
+    },
+    {
+     "q": "¿Me pueden hacer una receta por teléfono?",
+     "a": "Sí, la receta electrónica permite renovar o iniciar tratamientos sin acudir, siempre que el profesional tenga la información suficiente para hacerlo con seguridad."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "In-person and remote care",
+   "resumen": "Phone, video, messaging or a visit to the health centre: choosing the channel by need, access, privacy and the limits of each.",
+   "lead": "Since the pandemic, telephone, video and message-based consultations have become a routine part of primary care. Used well, they save journeys and make follow-up easier; used badly, they can leave unexamined what needed to be seen. The key is choosing the right channel for each situation.",
+   "claves": [
+    "No channel is best for everything: it depends on the reason, the person and what needs assessing.",
+    "Remote consultation works well for results, follow-up, treatment adjustments and paperwork.",
+    "If examination is needed, or there is doubt, the person is seen face to face.",
+    "Privacy and identity checks matter just as much as in person.",
+    "The digital divide must be considered so nobody is excluded."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Remote consultation includes telephone care, video consultation, electronic consultation via patient portals or official apps, and professional-to-professional advice. The face-to-face visit remains the reference when examination, procedures or complex or sensitive topics are involved.",
+      "In 2022 WHO published a consolidated telemedicine implementation guide that presents telemedicine as a complement to care, not a substitute, and stresses prior needs assessment, equitable access, data protection and outcome monitoring."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Part of the demand on a health centre can be met without travel: reporting normal results, renewing medication plans, reviewing a problem already assessed or resolving administrative queries. This frees in-person time for those who need it most.",
+      "Spain’s Primary and Community Care Action Plan 2025-2027, approved by the Interterritorial Council in December 2024, includes problem-solving capacity, demand management and accessibility among its lines of action and is aligned with the national Digital Health Strategy. The challenge is to use digital channels without losing clinical quality or continuity."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Many centres manage demand with an initial assessment (by reception, nursing or medical staff) that guides the channel. During a remote consultation the clinician checks identity, makes sure the person can talk privately and, if the assessment is not enough, converts it to an in-person visit. Professional bodies such as the UK General Medical Council and the Royal College of Nursing stress that standards of quality and safety are the same as face to face."
+     ],
+     "ul": [
+      "Suitable remotely: results, follow-up of stable problems, medication queries, paperwork, some skin problems with images.",
+      "Better in person: abdominal pain, non-urgent chest pain, lumps, problems needing examination, complex first presentations, sensitive emotional issues.",
+      "Home visit: people who cannot travel.",
+      "Always: a clear plan and safety-netting, by phone too."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "State the reason when booking, so the right channel can be offered.",
+      "Find a quiet, private place for the call or video.",
+      "Have your medicines, blood pressure or glucose readings and, if useful, a clear photo of the lesion to hand.",
+      "Say if you prefer to be seen in person or have difficulty with phones or computers.",
+      "Confirm at the end what was agreed and when to come back."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Reception staff are key to directing demand; nurses resolve many phone consultations and follow up long-term conditions; doctors decide which cases need to be seen. Social workers can help those with access difficulties. A shared clinical record ensures every channel leaves a note of what was discussed."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Ask for an in-person appointment if your problem needs examining, if you do not improve after a phone consultation, or if you do not feel well cared for remotely.",
+      "Do not use messages or email for urgent symptoms: they may not be read quickly.",
+      "Call your local emergency number (112 in Europe) for chest pain, serious breathing difficulty, sudden weakness or loss of speech, seizures or loss of consciousness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: phone consultations are second-rate. Fact: for many issues they are effective and convenient; what matters is knowing when they are not enough.",
+      "Myth: video allows the same examination. Fact: some things can be seen, but nothing can be felt, listened to or measured in many cases.",
+      "Myth: digital care is for young people. Fact: many older people use it well; those who cannot must always have an in-person or phone alternative."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I ask to be seen in person?",
+     "a": "Yes. If you think your problem needs to be seen or you are not comfortable on the phone, say so. The team will consider how best to care for you."
+    },
+    {
+     "q": "Is video consultation safe?",
+     "a": "Health services use platforms with data protection measures. You can help by joining from a private place and not sharing the session."
+    },
+    {
+     "q": "Can I get a prescription by phone?",
+     "a": "Yes. Electronic prescribing allows treatments to be renewed or started without a visit, as long as the clinician has enough information to do so safely."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Consolidated telemedicine implementation guide",
+    "org": "World Health Organization (WHO)",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240059184"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Updated guidance to help doctors keep pace with increase in remote prescribing",
+    "org": "General Medical Council (GMC)",
+    "year": 2021,
+    "url": "https://www.gmc-uk.org/news/news-archive/updated-guidance-to-help-doctors-keep-pace-with-increase-in-remote-prescribing"
+   },
+   {
+    "t": "Remote Consultations Guidance",
+    "org": "Royal College of Nursing (RCN)",
+    "year": 2020,
+    "url": "https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2020/April/009-256.pdf"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2023,
+    "url": "https://boe.gob.es/buscar/pdf/2002/BOE-A-2002-22188-consolidado.pdf"
+   }
+  ],
+  "relacionadas": [
+   "consulta-no-presencial",
+   "brecha-digital",
+   "acceso-y-demanda",
+   "exploracion-orientada",
+   "privacidad-y-uso-de-datos"
+  ]
+ },
+ {
+  "slug_es": "comunicar-malas-noticias",
+  "img_query": "doctor comforting patient",
+  "es": {
+   "titulo": "Comunicar malas noticias",
+   "resumen": "Cómo se comunica una noticia difícil en atención primaria: con verdad, al ritmo de la persona, con espacio para las emociones y con un plan de apoyo.",
+   "lead": "Un diagnóstico grave, un resultado inesperado o la confirmación de que una enfermedad avanza cambian la vida de quien los recibe. La forma en que se comunican influye en cómo se entienden, se recuerdan y se afrontan. Existen protocolos que ayudan a hacerlo con honestidad y humanidad.",
+   "claves": [
+    "Una mala noticia se comunica en un lugar tranquilo, con tiempo y sin interrupciones.",
+    "Antes de informar, se explora qué sabe la persona y cuánto quiere saber.",
+    "La información se da poco a poco, con palabras claras y dejando espacio a las emociones.",
+    "La verdad no está reñida con la esperanza: siempre hay algo que se puede hacer.",
+    "Se termina con un plan y con el compromiso de seguir acompañando."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Una mala noticia es cualquier información que cambia de forma negativa la visión que una persona tiene de su futuro. Puede ser el diagnóstico de un cáncer, una enfermedad crónica, un resultado que obliga a cambiar planes vitales o el fallecimiento de un ser querido.",
+      "El protocolo más conocido es SPIKES, publicado en 2000 por Baile, Buckman y colaboradores. Organiza la conversación en seis pasos: preparar el entorno, explorar la percepción de la persona, obtener su invitación a recibir información, dar el conocimiento, responder a las emociones con empatía y resumir con una estrategia. La guía de consenso de la ASCO sobre comunicación (2017) recoge recomendaciones similares y añade la implicación de la familia y la discusión temprana de objetivos de cuidado."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La médica o el médico de familia suele conocer a la persona desde hace años, y muchas veces es quien recibe primero un resultado o quien acompaña después del diagnóstico hospitalario. Esa relación previa es una fortaleza: permite adaptar el mensaje y estar disponible en las semanas siguientes.",
+      "Además, en atención primaria se comunican con frecuencia noticias difíciles que no siempre se reconocen como tales: una diabetes, una demencia incipiente, la pérdida de la capacidad para conducir o la necesidad de cuidados en casa."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La Ley 41/2002 reconoce el derecho a la información, pero también el derecho a no ser informado si así lo expresa la persona, y establece que el titular de la información es el paciente. Por eso se pregunta antes cuánto quiere saber y a quién quiere implicar."
+     ],
+     "ul": [
+      "Preparar: revisar la historia, buscar un espacio privado, silenciar el teléfono, prever tiempo.",
+      "Explorar: «¿Qué le han comentado hasta ahora?» «¿Qué piensa usted que puede estar pasando?».",
+      "Pedir permiso: «¿Quiere que le explique los resultados en detalle?».",
+      "Informar: anunciar que viene algo difícil, frases cortas, sin tecnicismos, pausas.",
+      "Acoger emociones: silencio, nombrar la emoción, validar.",
+      "Planificar: próximos pasos, quién coordina, cuándo volver a hablar."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Ir acompañado si lo desea, o pedir que la conversación se haga con alguien de confianza.",
+      "Decir cuánto quiere saber y a qué ritmo.",
+      "Pedir que le repitan o le escriban lo más importante; es normal no recordar todo.",
+      "Preguntar qué opciones hay, qué se puede esperar y quién será su referente.",
+      "Pedir una nueva cita para seguir hablando cuando haya asimilado la noticia."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería acompaña el día a día y suele detectar dudas o necesidades que surgen después. Trabajo social ayuda con aspectos laborales, económicos o de cuidados, y la psicología clínica en atención primaria, donde existe, ofrece apoyo emocional. La coordinación con el hospital evita mensajes contradictorios: conviene saber qué se ha dicho y qué entiende la persona."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita si tras una noticia difícil tiene dudas, no duerme, no puede con su vida diaria o se siente desbordado.",
+      "Consulte si su familiar necesita apoyo o si no sabe cómo contarlo a hijos u otras personas cercanas.",
+      "Si tiene pensamientos de hacerse daño, llame al 024 (línea de atención a la conducta suicida) o al 112 si hay riesgo inmediato."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: es mejor ocultar la verdad para proteger a la persona. Realidad: la mayoría quiere saber, y la incertidumbre o el engaño suelen generar más sufrimiento.",
+      "Mito: dar la noticia es un acto único. Realidad: es un proceso; la información se completa en varias conversaciones.",
+      "Mito: si la persona llora, algo se ha hecho mal. Realidad: la emoción es una respuesta normal y acompañarla es parte del cuidado."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puede mi familia pedir que no me cuenten el diagnóstico?",
+     "a": "La información pertenece a la persona. Solo si usted lo indica, o si no tiene capacidad para entenderla, se informa a otras personas en su lugar."
+    },
+    {
+     "q": "¿Y si no quiero saber todos los detalles?",
+     "a": "Puede decirlo. Tiene derecho a no recibir información y a indicar quién quiere que la reciba por usted."
+    },
+    {
+     "q": "¿Quién me acompaña después?",
+     "a": "Su equipo de atención primaria sigue siendo su referencia, en coordinación con los especialistas. Puede pedir cita para hablar en cualquier momento."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Breaking bad news",
+   "resumen": "How difficult news is shared in primary care: truthfully, at the person’s pace, with room for emotions and a plan of support.",
+   "lead": "A serious diagnosis, an unexpected result or confirmation that an illness is progressing changes the life of the person who receives it. How the news is shared influences how it is understood, remembered and faced. There are protocols that help clinicians do this with honesty and humanity.",
+   "claves": [
+    "Bad news is shared in a quiet place, with time and without interruptions.",
+    "Before informing, the clinician explores what the person knows and how much they want to know.",
+    "Information is given gradually, in clear words, leaving room for emotions.",
+    "Truth and hope are not opposites: there is always something that can be done.",
+    "The conversation ends with a plan and a commitment to continued support."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Bad news is any information that negatively changes a person’s view of their future. It may be a cancer diagnosis, a long-term condition, a result that forces a change in life plans, or the death of a loved one.",
+      "The best-known protocol is SPIKES, published in 2000 by Baile, Buckman and colleagues. It organises the conversation in six steps: setting up the interview, assessing the person’s perception, obtaining their invitation to share information, giving knowledge, addressing emotions with empathy, and summarising with a strategy. ASCO’s consensus guideline on patient-clinician communication (2017) makes similar recommendations and adds family involvement and early discussion of goals of care."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The family doctor has often known the person for years and is frequently the first to receive a result or the one who supports them after a hospital diagnosis. That existing relationship is a strength: it allows the message to be tailored and the clinician to be available in the following weeks.",
+      "Primary care also regularly shares difficult news that is not always recognised as such: diabetes, early dementia, losing the ability to drive, or the need for care at home."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Spanish Law 41/2002 recognises the right to information but also the right not to be informed if the person so wishes, and states that the patient owns the information. That is why clinicians first ask how much the person wants to know and whom they want involved."
+     ],
+     "ul": [
+      "Prepare: review the record, find a private space, silence the phone, allow time.",
+      "Explore: “What have you been told so far?” “What do you think might be happening?”.",
+      "Ask permission: “Would you like me to go through the results in detail?”.",
+      "Inform: signal that difficult news is coming, use short sentences, no jargon, pauses.",
+      "Acknowledge emotions: silence, naming the emotion, validating.",
+      "Plan: next steps, who coordinates, when to talk again."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Bring someone if you wish, or ask for the conversation to include someone you trust.",
+      "Say how much you want to know and at what pace.",
+      "Ask for the key points to be repeated or written down; it is normal not to remember everything.",
+      "Ask what options exist, what to expect and who will be your main contact.",
+      "Ask for another appointment to keep talking once you have absorbed the news."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Nurses support everyday life and often pick up questions or needs that arise later. Social workers help with work, financial and care issues, and clinical psychologists in primary care, where available, offer emotional support. Coordination with hospital teams avoids mixed messages: it helps to know what has been said and what the person has understood."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Book an appointment if after difficult news you have questions, cannot sleep, cannot cope with daily life or feel overwhelmed.",
+      "Seek help if a relative needs support or you do not know how to tell children or others close to you.",
+      "If you have thoughts of harming yourself, contact a crisis line (024 in Spain) or call your local emergency number (112 in Europe) if there is immediate risk."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: it is better to hide the truth to protect the person. Fact: most people want to know, and uncertainty or deception usually cause more suffering.",
+      "Myth: breaking bad news is a one-off event. Fact: it is a process; information is completed over several conversations.",
+      "Myth: if the person cries, something went wrong. Fact: emotion is a normal response, and supporting it is part of care."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can my family ask for my diagnosis to be withheld from me?",
+     "a": "The information belongs to you. Only if you say so, or if you lack capacity to understand it, are others informed in your place."
+    },
+    {
+     "q": "What if I do not want all the details?",
+     "a": "You can say so. You have the right not to receive information and to name who should receive it on your behalf."
+    },
+    {
+     "q": "Who supports me afterwards?",
+     "a": "Your primary care team remains your point of reference, working with specialists. You can book to talk at any time."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "SPIKES: a six-step protocol for delivering bad news: application to the patient with cancer",
+    "org": "The Oncologist (PubMed)",
+    "year": 2000,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10964998/"
+   },
+   {
+    "t": "Patient-Clinician Communication: American Society of Clinical Oncology Consensus Guideline",
+    "org": "American Society of Clinical Oncology (ASCO), Journal of Clinical Oncology",
+    "year": 2017,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28892432/"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2023,
+    "url": "https://boe.gob.es/buscar/pdf/2002/BOE-A-2002-22188-consolidado.pdf"
+   },
+   {
+    "t": "Patient experience in adult NHS services: improving the experience of care for people using adult NHS services (CG138)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429"
+   }
+  ],
+  "relacionadas": [
+   "entrevista-clinica",
+   "cuidados-al-final-de-la-vida",
+   "duelo-y-acontecimientos-vitales",
+   "consulta-con-acompanantes-y-familia",
+   "riesgo-de-suicidio-preguntar-y-acompanar"
+  ]
+ },
+ {
+  "slug_es": "consulta-con-acompanantes-y-familia",
+  "img_query": "elderly patient with family doctor",
+  "es": {
+   "titulo": "Consulta con acompañantes y familia",
+   "resumen": "La familia puede ayudar mucho en la consulta. Cómo integrarla respetando la voz, la intimidad y las decisiones de la persona atendida.",
+   "lead": "Muchas personas acuden al centro de salud acompañadas: por su pareja, por hijos o hijas, por una persona cuidadora o por alguien que traduce. Su presencia aporta información, apoyo y memoria. El reto es incluirles sin que la conversación pase por encima de quien está siendo atendido.",
+   "claves": [
+    "La persona atendida es la protagonista: se le habla y se le pregunta a ella primero.",
+    "El acompañante puede aportar datos valiosos, sobre todo si hay problemas de memoria o comunicación.",
+    "La información clínica pertenece a la persona; compartirla depende de su permiso.",
+    "Conviene reservar un momento a solas cuando haya temas sensibles o sospecha de maltrato.",
+    "Las personas cuidadoras también tienen necesidades de salud que el equipo debe atender."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablamos de consulta con acompañantes cuando en la conversación participa una tercera persona además del profesional y el paciente. Su papel puede ser muy variado: apoyo emocional, ayuda para recordar o explicar, toma de notas, cuidado diario, interpretación lingüística o representación legal en caso de incapacidad.",
+      "La guía de consenso de la ASCO sobre comunicación (2017) dedica un apartado a la implicación de la familia y recomienda aclarar el papel de cada participante, facilitar que todos expresen sus preocupaciones y gestionar los desacuerdos sin perder de vista los deseos del paciente."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La medicina de familia atiende a las personas en su contexto, y la familia forma parte de ese contexto. En situaciones de cronicidad, dependencia, demencia o final de la vida, la familia suele ser quien sostiene los cuidados y quien mejor conoce los cambios diarios.",
+      "Al mismo tiempo, la Ley 41/2002 establece que el titular del derecho a la información es el paciente, y que las personas vinculadas a él solo serán informadas en la medida en que él lo permita de forma expresa o tácita, salvo situaciones de incapacidad. Equilibrar participación y confidencialidad es una habilidad central."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Al inicio se presenta a todos y se pregunta a la persona si desea que el acompañante esté presente. Se le dirige la palabra a ella, aunque tenga dificultades, y se pide al acompañante su visión en un segundo momento. Si alguien interrumpe o responde por la persona, se reconduce con amabilidad."
+     ],
+     "ul": [
+      "Preguntar: «¿Le parece bien que su hija esté presente durante toda la consulta?».",
+      "Mirar y hablar a la persona atendida, también si tiene deterioro cognitivo o discapacidad.",
+      "Invitar al acompañante a aportar: «¿Ha notado usted algún cambio en casa?».",
+      "Ofrecer unos minutos a solas en temas sensibles: sexualidad, consumo de sustancias, estado de ánimo o violencia.",
+      "Usar intérpretes profesionales cuando sea posible, en lugar de familiares, sobre todo menores."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Decidir quién le acompaña y qué información quiere compartir con esa persona.",
+      "Pedir un momento a solas con el profesional si lo necesita, sin dar explicaciones.",
+      "Si va como acompañante: dejar hablar primero al paciente y aportar después lo que haya observado.",
+      "Traer anotados los cambios recientes, la medicación y las dudas de ambos.",
+      "Registrar en el centro, si lo desea, a la persona autorizada a recibir información."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería familiar y comunitaria trabaja de forma habitual con la familia en el domicilio y valora la sobrecarga de quien cuida. Trabajo social orienta sobre recursos de dependencia y respiro. El equipo debe estar atento a señales de conflicto familiar, sobrecarga o maltrato, y activar los circuitos correspondientes cuando sea necesario."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita si cuida de alguien y siente cansancio extremo, tristeza, problemas de sueño o falta de apoyo.",
+      "Consulte si su familiar muestra cambios de conducta, confusión, caídas o pérdida de peso.",
+      "Llame al 112 ante una urgencia vital o si alguien está en peligro inmediato; en casos de violencia de género, el 016 ofrece atención las 24 horas y no deja rastro en la factura."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si el paciente es mayor, es mejor hablar directamente con los hijos. Realidad: la persona tiene derecho a ser informada y a decidir; la familia ayuda, no sustituye.",
+      "Mito: pedir hablar a solas genera desconfianza. Realidad: es una práctica habitual que protege la intimidad y permite tratar temas difíciles.",
+      "Mito: cualquier familiar puede traducir. Realidad: la interpretación por familiares puede omitir información o condicionar respuestas; si es posible, mejor intérprete profesional."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Pueden darle información a mi familiar sin mi permiso?",
+     "a": "Por regla general no. La información clínica es suya y se comparte con quien usted autorice, salvo que no tenga capacidad para decidir."
+    },
+    {
+     "q": "Cuido a mi madre: ¿puedo pedir cita para hablar de ella?",
+     "a": "Puede consultar sus dudas como cuidador. Para recibir información clínica concreta, hace falta que ella lo autorice o que exista una situación legal que lo permita."
+    },
+    {
+     "q": "¿Puedo entrar solo aunque haya venido acompañado?",
+     "a": "Sí. Puede pedirlo al llegar o en cualquier momento de la consulta."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Consultations with companions and family",
+   "resumen": "Family can be a great help in the consultation. How to include them while respecting the person’s voice, privacy and decisions.",
+   "lead": "Many people come to the health centre with someone else: a partner, sons or daughters, a carer or someone who interprets. Their presence brings information, support and memory. The challenge is to include them without the conversation passing over the person being cared for.",
+   "claves": [
+    "The person being cared for is the protagonist: they are spoken to and asked first.",
+    "Companions can provide valuable information, especially when there are memory or communication difficulties.",
+    "Clinical information belongs to the person; sharing it depends on their consent.",
+    "Some time alone should be offered for sensitive topics or suspected abuse.",
+    "Carers also have health needs the team should attend to."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A consultation with companions involves a third person in the conversation besides the clinician and the patient. Their role can vary widely: emotional support, help to remember or explain, note-taking, daily care, language interpreting or legal representation when the person lacks capacity.",
+      "ASCO’s consensus guideline on patient-clinician communication (2017) includes a section on family involvement and recommends clarifying each participant’s role, helping everyone voice their concerns and managing disagreement without losing sight of the patient’s wishes."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Family medicine cares for people in their context, and family is part of that context. In long-term conditions, dependency, dementia or end-of-life care, family members often sustain daily care and know best about day-to-day changes.",
+      "At the same time, Spanish Law 41/2002 states that the patient holds the right to information, and that people linked to them are informed only as far as the patient expressly or tacitly allows, except when the patient lacks capacity. Balancing participation and confidentiality is a core skill."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "At the start everyone is introduced and the person is asked whether they want the companion present. The clinician addresses the person directly, even if they have difficulties, and asks for the companion’s view afterwards. If someone interrupts or answers for the person, the clinician gently redirects."
+     ],
+     "ul": [
+      "Ask: “Are you happy for your daughter to stay for the whole consultation?”.",
+      "Look at and speak to the person being cared for, including if they have cognitive impairment or disability.",
+      "Invite the companion to contribute: “Have you noticed any changes at home?”.",
+      "Offer a few minutes alone for sensitive topics: sexuality, substance use, mood or violence.",
+      "Use professional interpreters where possible rather than relatives, especially children."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Decide who comes with you and what information you want to share with them.",
+      "Ask for time alone with the clinician if you need it, without having to explain.",
+      "If you are the companion: let the patient speak first and then add what you have observed.",
+      "Bring notes on recent changes, medicines and both of your questions.",
+      "If you wish, register at the practice who is authorised to receive information."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family and community nurses routinely work with families at home and assess carer strain. Social workers advise on dependency and respite resources. The team must watch for signs of family conflict, carer overload or abuse, and activate the appropriate pathways when needed."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Book an appointment if you care for someone and feel extreme tiredness, low mood, sleep problems or lack of support.",
+      "Seek advice if your relative shows changes in behaviour, confusion, falls or weight loss.",
+      "Call your local emergency number (112 in Europe) for a life-threatening emergency or if someone is in immediate danger; in Spain, 016 offers 24-hour support for gender-based violence and does not appear on the phone bill."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: with older patients it is better to talk directly to their children. Fact: the person has the right to be informed and to decide; family helps but does not replace them.",
+      "Myth: asking to speak alone creates mistrust. Fact: it is routine practice that protects privacy and allows difficult topics to be discussed.",
+      "Myth: any relative can interpret. Fact: family interpreters may omit information or influence answers; a professional interpreter is better where possible."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can my relative be given information without my permission?",
+     "a": "As a rule, no. Clinical information is yours and is shared with whoever you authorise, unless you lack capacity to decide."
+    },
+    {
+     "q": "I care for my mother: can I book an appointment to talk about her?",
+     "a": "You can discuss your questions as a carer. To receive specific clinical information, she needs to authorise it or there must be a legal basis that allows it."
+    },
+    {
+     "q": "Can I go in alone even if I came with someone?",
+     "a": "Yes. You can ask on arrival or at any point during the consultation."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2023,
+    "url": "https://boe.gob.es/buscar/pdf/2002/BOE-A-2002-22188-consolidado.pdf"
+   },
+   {
+    "t": "Patient-Clinician Communication: American Society of Clinical Oncology Consensus Guideline",
+    "org": "American Society of Clinical Oncology (ASCO), Journal of Clinical Oncology",
+    "year": 2017,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28892432/"
+   },
+   {
+    "t": "Patient experience in adult NHS services: improving the experience of care for people using adult NHS services (CG138)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429"
+   },
+   {
+    "t": "Shared decision making (NICE guideline NG197)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/NG197/chapter/finding-more-information-and-committee-details"
+   }
+  ],
+  "relacionadas": [
+   "personas-cuidadoras",
+   "interculturalidad-e-interpretacion",
+   "consentimiento-y-autonomia",
+   "violencias-y-vulnerabilidad",
+   "entrevista-clinica"
+  ]
+ }
+]

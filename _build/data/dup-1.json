@@ -1,0 +1,290 @@
+{
+"claves": {
+"e-pediatria-de-atencion-primaria": {
+"query": "paediatrician examining child",
+"topic": ""
+},
+"f-grupos-de-apoyo-y-psicoeducacion": {
+"query": "support group circle chairs",
+"topic": "Support and psychoeducation groups"
+},
+"f-experiencia-de-las-personas": {
+"query": "patient talking with doctor",
+"topic": "People’s experience"
+},
+"f-mejora-continua": {
+"query": "team meeting whiteboard",
+"topic": "Continuous improvement"
+},
+"f-sintomas-sin-diagnostico-cerrado": {
+"query": "general practitioner listening patient",
+"topic": "Undifferentiated symptoms"
+},
+"f-exploracion-orientada": {
+"query": "physical examination stethoscope",
+"topic": "Focused examination"
+},
+"f-riesgo-cardiovascular": {
+"query": "blood pressure measurement",
+"topic": "Cardiovascular risk"
+},
+"f-dolor-persistente": {
+"query": "physiotherapy exercise back pain",
+"topic": "Persistent pain"
+},
+"f-multimorbilidad": {
+"query": "elderly patient medication review",
+"topic": "Multimorbidity"
+},
+"f-receta-y-plan-de-medicacion": {
+"query": "pharmacy prescription medicines",
+"topic": "Prescribing and medicine plans"
+},
+"f-valoracion-de-necesidades-de-cuidados": {
+"query": "nurse home visit elderly",
+"topic": "Assessment of care needs"
+},
+"f-conciliacion-tras-el-alta": {
+"query": "medication review pill organizer",
+"topic": "Medication reconciliation after discharge"
+},
+"f-planificacion-anticipada": {
+"query": "advance care planning conversation",
+"topic": "Advance care planning"
+},
+"f-consentimiento-y-autonomia": {
+"query": "doctor patient informed consent",
+"topic": "Consent and autonomy"
+},
+"f-cuidados-paliativos-en-comunidad": {
+"query": "palliative care home nurse",
+"topic": "Community palliative care"
+},
+"f-seguimiento-enfermero": {
+"query": "nurse blood pressure check clinic",
+"topic": "Nursing follow-up"
+},
+"f-cuidados-comunitarios": {
+"query": "community health workshop neighbourhood",
+"topic": "Community nursing"
+},
+"f-consulta-de-enfermeria-a-demanda": {
+"query": "practice nurse consultation",
+"topic": "Nurse-led same-day care"
+},
+"f-enfermeria-y-cronicidad": {
+"query": "nurse diabetes patient education",
+"topic": "Nursing and chronic conditions"
+},
+"f-transicion-a-la-atencion-adulta": {
+"query": "teenager doctor appointment",
+"topic": "Transition to adult care"
+},
+"f-ansiedad-y-sintomas-emocionales": {
+"query": "anxiety woman counselling",
+"topic": "Anxiety and emotional symptoms"
+},
+"f-riesgo-de-suicidio-preguntar-y-acompanar": {
+"query": "suicide prevention helpline",
+"topic": "Suicide risk: asking and supporting"
+},
+"f-dolor-y-limitacion-funcional": {
+"query": "physiotherapist knee exercise",
+"topic": "Pain and functional limitation"
+},
+"f-acceso-a-una-alimentacion-saludable": {
+"query": "food bank volunteers groceries",
+"topic": "Access to healthy food"
+},
+"f-obesidad-sin-estigma": {
+"query": "doctor patient respectful conversation",
+"topic": "Obesity without stigma"
+},
+"f-agendas-y-continuidad": {
+"query": "family doctor patient continuity",
+"topic": "Scheduling and continuity"
+},
+"f-cartera-de-servicios": {
+"query": "primary health care centre Spain",
+"topic": "Service portfolio"
+},
+"f-coordinacion-sociosanitaria": {
+"query": "social worker elderly home visit",
+"topic": "Health and social care coordination"
+}
+},
+"ids_usados": [
+"-CDN2nTKfrA",
+"-Xv7k95vOFA",
+"08bOYnH_r_E",
+"0OQMAnA8aLQ",
+"0brH8nlXv0M",
+"0izFVmwJ5pw",
+"0jE8ynV4mis",
+"0lD4hF1fBv0",
+"1-aA2Fadydc",
+"1TL8AoEDj_c",
+"26MJGnCM0Wc",
+"2WlwSXFw7Kk",
+"2Y8ol_OBS1I",
+"2obyM4zYt3Y",
+"3k3l2brxmwQ",
+"3r0Mv2Muvyk",
+"4Wl2YkDqHjU",
+"4nKOEAQaTgA",
+"4o3FFu9jenw",
+"5TFzrNgl9bA",
+"5VkNa1LrS8A",
+"6EnTPvPPL6I",
+"6NMcUDG37Yc",
+"7EekainQr0Y",
+"8BkF0sTC6Uo",
+"8NDGA3RepNg",
+"8WYkI3cEZm8",
+"8cxuRk9N0Ns",
+"96Eiu2AdZG0",
+"9k4Fglw6eFQ",
+"9tBwmOQLlcE",
+"AG2ujwcYHGE",
+"AO3YjzAU4EE",
+"AP7KmJXEVVI",
+"BUNNEclz-yQ",
+"C5zb9PE9Ccc",
+"DK--4VWK1tw",
+"DbCfSrTnflA",
+"DkHva1p24Bk",
+"E0xu1n9yiPk",
+"E0ylfF52C6M",
+"EKHB_4kEYzw",
+"EQlTyDZRx7U",
+"EVX9pt2dD1o",
+"EiL21cqvo58",
+"Ey-IxmbZ5TQ",
+"FQQoUPVb_1c",
+"FVbZZpP58dY",
+"FaiU4fRQzzE",
+"FnA5pAzqhMM",
+"GIJWGUXKEzY",
+"GPrh_GLiWCI",
+"GStFfDrOygo",
+"GrSfB6-OPoY",
+"I0ItPtIsVEE",
+"IDM3n0LfNCY",
+"IdNeUaeZ9XQ",
+"Iukdi0VvNEE",
+"J0benOYAPbw",
+"J5UTvRgse7Q",
+"JH3R3JP2w4c",
+"JkAa68-odiU",
+"Jusy7vxGPLM",
+"JyPAY9-WNE8",
+"KJBTFR6pD7Y",
+"Ks4RTBgQ_64",
+"LQ1t-8Ms5PY",
+"LbUOh89q4Es",
+"LclE8PqL9qw",
+"LhSGnuiHlq0",
+"MDu-53qRVr4",
+"MP9W9DtdoBI",
+"NFvdKIhxYlU",
+"NGdaKKVt4w0",
+"NNpo-liY5aU",
+"Nqak6ZKyOho",
+"NyEcJXFOz6A",
+"PNdOpC-6q-I",
+"PTRzqc_h1r4",
+"Pd4lRfKo16U",
+"Pk-KuizxQv8",
+"QSuou3VAtf4",
+"QxkvMblcaJ0",
+"RYY2heEKJpQ",
+"RcxR1aLw8X0",
+"RqR2pnTpmHA",
+"RsD2s0yWF8M",
+"RtFPJ2HlTYI",
+"SBtNby0IiG0",
+"SaN6XB1DrJk",
+"SktdARcCuys",
+"U3Ptj3jafX8",
+"U4FyCp3-KzY",
+"V0sZeTunIvY",
+"V5nq6u-Ce_U",
+"VD-Vjc8VmRA",
+"W7IiKQwbvQ0",
+"Wxhsx3X10OA",
+"XjpH81N6rDc",
+"Y5VBtBgswLQ",
+"YFzKE1P6l80",
+"YhhrVdYgICc",
+"Ytcp0r7SIE4",
+"Z6sbbTdPJTY",
+"ZSo4axN3ZXI",
+"Zyx1bK9mqmA",
+"_0iV9LmPDn0",
+"_9xRHrMOjeg",
+"_JjYYsQPneE",
+"_cJT-w00-VE",
+"a8PLy4NWLfM",
+"aBYBPVlBl38",
+"aF1NPSnDQLw",
+"bNdiJ1FEbV4",
+"bsT-u4nBe7o",
+"byGTytEGjBo",
+"c8fnD1rKGCk",
+"cHbyGVOQspk",
+"cfGG0niafjc",
+"cixohzDpNIo",
+"craybH44oWU",
+"cw-cj_nFa14",
+"d5NFf1SLguY",
+"dMhB7w99ju8",
+"dlkeCHsagmU",
+"dw6tvK_PuxM",
+"eDcsfNgW38k",
+"eVrm8G3UhYQ",
+"ei9XEwGnk1o",
+"en53Cos2qBA",
+"fDYUqiGKe7g",
+"fgqLiOKNjU8",
+"fx9RJgZYRUE",
+"gO-iULv-qbU",
+"gXURJ0S0jUU",
+"hLxFKjTtv9M",
+"i1iqQRLULlg",
+"iaHZUC69YHA",
+"ibZ2QiKkEsg",
+"inoZpsBQRqk",
+"iyeUwItlIPk",
+"jwWtZrm67VI",
+"kB4FXX1KXhQ",
+"keNxgPcV3t8",
+"kinSYGfBSzc",
+"ljr_ZbBkyQw",
+"ma3DwZ6EOUI",
+"mbND4xtrlVY",
+"nMyM7fxpokE",
+"nR2C9AVzfHY",
+"oLe8HPgySUU",
+"ou-MszyjNew",
+"pOS2YvNNeUI",
+"pV_ixbLn4QU",
+"pbUWW-CBoqY",
+"qEmgnTkQY1c",
+"qo6_mo9dsYg",
+"qvzjG2pF4bE",
+"rQJ3xo-0WYE",
+"rqdWlkRzerg",
+"ryBnRg4c3L0",
+"tIEsUnmLaKY",
+"tl447mekwuQ",
+"uN8TV9Pw2ik",
+"uZyE3w7khzw",
+"vN5s_G5SPkY",
+"vpVE1Xk1eR4",
+"xM_1ZYHOc9E",
+"xcgh5_-QIXc",
+"yibiS8PnRh0",
+"yo01Z-9HQAw",
+"z8BIWPwV3zo"
+]
+}

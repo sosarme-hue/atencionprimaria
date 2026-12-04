@@ -1,0 +1,154 @@
+{
+"f-transicion-a-la-atencion-adulta": {
+"query": "teenager doctor appointment",
+"topic": "Transition to adult care"
+},
+"f-apoyo-a-la-crianza": {
+"query": "parent reading to baby",
+"topic": "Parenting support"
+},
+"f-fiebre-en-la-infancia": {
+"query": "digital thermometer child",
+"topic": "Fever in childhood"
+},
+"f-salud-bucodental-infantil": {
+"query": "child brushing teeth",
+"topic": "Children's oral health"
+},
+"f-ansiedad-y-sintomas-emocionales": {
+"query": "anxiety woman counselling",
+"topic": "Anxiety and emotional symptoms"
+},
+"f-depresion-y-seguimiento": {
+"query": "depression mental health support",
+"topic": "Depression and follow-up"
+},
+"f-insomnio": {
+"query": "insomnia bedroom night",
+"topic": "Insomnia"
+},
+"f-duelo-y-acontecimientos-vitales": {
+"query": "grief comfort hands",
+"topic": "Grief and life events"
+},
+"f-soledad-y-aislamiento": {
+"query": "elderly man alone window",
+"topic": "Loneliness and isolation"
+},
+"f-violencias-y-vulnerabilidad": {
+"query": "domestic violence support",
+"topic": "Violence and vulnerability"
+},
+"f-riesgo-de-suicidio-preguntar-y-acompanar": {
+"query": "suicide prevention helpline",
+"topic": "Suicide risk: asking and supporting"
+},
+"f-malestar-de-la-vida-cotidiana": {
+"query": "stress everyday life",
+"topic": "Everyday distress"
+},
+"f-cansancio-y-malestar": {
+"query": "tired woman resting",
+"topic": "Fatigue and feeling unwell"
+},
+"f-dolor-y-limitacion-funcional": {
+"query": "physiotherapist knee exercise",
+"topic": "Pain and functional limitation"
+},
+"f-tos-y-sintomas-respiratorios": {
+"query": "man coughing",
+"topic": "Cough and respiratory symptoms"
+},
+"f-sintomas-digestivos": {
+"query": "abdominal pain woman",
+"topic": "Digestive symptoms"
+},
+"f-mareo-cefalea-y-sintomas-neurologicos": {
+"query": "woman headache",
+"topic": "Dizziness, headache and neurological symptoms"
+},
+"f-problemas-de-piel": {
+"query": "dermatoscope skin examination",
+"topic": "Skin concerns"
+},
+"f-molestias-urinarias": {
+"query": "urine test strip",
+"topic": "Urinary symptoms"
+},
+"f-dolor-de-espalda": {
+"query": "lower back pain",
+"topic": "Back pain"
+},
+"f-valoracion-alimentaria-y-nutricional": {
+"query": "dietitian consultation food diary",
+"topic": "Dietary and nutritional assessment"
+},
+"f-educacion-alimentaria": {
+"query": "healthy cooking class community kitchen",
+"topic": "Food and nutrition education"
+},
+"f-alimentacion-y-enfermedades-cronicas": {
+"query": "mediterranean diet vegetables olive oil",
+"topic": "Nutrition and chronic conditions"
+},
+"f-alimentacion-a-lo-largo-de-la-vida": {
+"query": "family meal generations eating together",
+"topic": "Nutrition across the life course"
+},
+"f-acceso-a-una-alimentacion-saludable": {
+"query": "food bank volunteers groceries",
+"topic": "Access to healthy food"
+},
+"f-nutricion-comunitaria": {
+"query": "community garden urban allotment",
+"topic": "Community nutrition"
+},
+"f-obesidad-sin-estigma": {
+"query": "doctor patient respectful conversation",
+"topic": "Obesity without stigma"
+},
+"f-malnutricion-en-personas-mayores": {
+"query": "elderly person eating meal",
+"topic": "Malnutrition in older people"
+},
+"f-acceso-y-demanda": {
+"query": "health centre waiting room",
+"topic": "Access and demand"
+},
+"f-agendas-y-continuidad": {
+"query": "family doctor patient continuity",
+"topic": "Scheduling and continuity"
+},
+"f-administracion-sanitaria": {
+"query": "medical receptionist health centre",
+"topic": "Primary care administration"
+},
+"f-cartera-de-servicios": {
+"query": "primary health care centre Spain",
+"topic": "Service portfolio"
+},
+"f-coordinacion-sociosanitaria": {
+"query": "social worker elderly home visit",
+"topic": "Health and social care coordination"
+},
+"f-gestion-de-casos": {
+"query": "nurse case manager patient",
+"topic": "Case management"
+},
+"f-atencion-continuada-y-urgencias": {
+"query": "ambulance emergency medical service Spain",
+"topic": "Out-of-hours and urgent care"
+},
+"f-trabajo-en-equipo-y-liderazgo": {
+"query": "primary care team meeting",
+"topic": "Teamwork and leadership"
+},
+"f-vacunacion-a-lo-largo-de-la-vida": {
+"query": "adult vaccination nurse",
+"topic": "Vaccination across the life course"
+},
+"f-cribados-con-criterio": {
+"query": "mammography screening",
+"topic": "Informed screening"
+}
+}

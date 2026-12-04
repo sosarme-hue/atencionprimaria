@@ -1,0 +1,1730 @@
+[
+ {
+  "slug_es": "indicadores-con-contexto",
+  "img_query": "health statistics chart",
+  "es": {
+   "titulo": "Indicadores con contexto",
+   "resumen": "Qué es un indicador de calidad en atención primaria, cómo se construye y por qué no debe compararse sin conocer población, datos y finalidad.",
+   "lead": "Los indicadores ayudan a saber si la atención primaria hace lo que se propone, pero un número aislado puede engañar. Antes de comparar centros o profesionales hay que saber qué se mide, a quién se cuenta y para qué se usa el resultado.",
+   "claves": [
+    "Un indicador tiene siempre un numerador, un denominador, un periodo y una fuente de datos; si falta alguno, no se puede interpretar.",
+    "La OMS y UNICEF publicaron en 2022 un marco de medición de la atención primaria que combina indicadores de estructura, proceso y resultado.",
+    "Comparar sin ajustar por edad, nivel socioeconómico o calidad del registro puede castigar a los equipos que atienden a poblaciones más vulnerables.",
+    "Un buen indicador sirve para aprender y mejorar; si solo se usa para premiar o sancionar, tiende a deformar la práctica.",
+    "Los atributos clásicos de la atención primaria (primer contacto, longitudinalidad, integralidad y coordinación) también se pueden medir."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Un indicador es una medida que resume un aspecto de la atención en una cifra comparable en el tiempo o entre lugares. Por ejemplo, el porcentaje de personas con diabetes conocida a quienes se ha realizado un examen de fondo de ojo en el último año. Para que tenga sentido, se define con precisión el numerador (quién cumple el criterio), el denominador (a quién se tiene en cuenta), el periodo, la fuente de datos y las exclusiones justificadas.",
+      "Desde el modelo clásico de Donabedian, los indicadores se agrupan en tres familias: estructura (recursos, por ejemplo profesionales por población asignada), proceso (lo que se hace, como la revisión de la medicación) y resultado (lo que le pasa a la persona, como hospitalizaciones evitables o la experiencia percibida). Ninguna familia basta por sí sola."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria acompaña a la población durante años y resuelve la mayoría de los problemas de salud. La revisión de Starfield, Shi y Macinko (2005) relacionó una atención primaria fuerte con menor mortalidad y una distribución más equitativa de la salud, y ayudó a definir lo que merece la pena medir: el primer contacto, la longitudinalidad (relación continuada en el tiempo), la integralidad y la coordinación.",
+      "En 2022, la OMS y UNICEF publicaron el marco de medición de la atención primaria, que propone un menú de indicadores con especificaciones técnicas (definición, numerador, denominador y fuentes preferentes) y señala cuáles sirven especialmente para vigilar calidad, equidad y resiliencia. En España, la Ley 16/2003 de cohesión y calidad del Sistema Nacional de Salud incluye los indicadores dentro de la infraestructura de la calidad, junto a normas, guías y registros."
+     ]
+    },
+    {
+     "h": "Cómo se usa en el centro de salud",
+     "p": [
+      "Un equipo que trabaja bien con indicadores no se limita a mirar el cuadro de mando: se pregunta qué hay detrás de cada cifra. Un porcentaje bajo puede deberse a un problema de atención, a un registro incompleto, a una población con más dificultades de acceso o a decisiones compartidas legítimas de personas que no desean una intervención."
+     ],
+     "ul": [
+      "Definir la finalidad antes de medir: aprender, planificar recursos o rendir cuentas no exigen el mismo indicador.",
+      "Revisar la calidad del registro en la historia clínica antes de interpretar resultados.",
+      "Ajustar por edad, sexo, nivel socioeconómico y carga de enfermedad cuando se comparan centros.",
+      "Combinar indicadores de proceso con resultados y con la experiencia de las personas.",
+      "Mirar la tendencia en el tiempo y los intervalos de confianza, no solo la posición en un ranking.",
+      "Evitar indicadores que premien hacer más pruebas o tratamientos sin beneficio demostrado."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Que sus datos clínicos se usen de forma agregada y protegida para mejorar la atención, no para juzgarla individualmente.",
+      "Que una recomendación se adapte a su situación aunque eso haga bajar un indicador (por ejemplo, objetivos menos estrictos en personas muy mayores o frágiles).",
+      "Que los resultados de su centro se expliquen con claridad cuando se publiquen.",
+      "Poder preguntar por qué se le propone una prueba o una revisión y qué aporta."
+     ]
+    },
+    {
+     "h": "Retos y riesgos",
+     "p": [
+      "Los indicadores mal diseñados tienen efectos no deseados. Si un sistema de incentivos solo mide cifras de control, puede empujar a tratar de forma más intensa de lo que conviene a algunas personas, o a seleccionar a quién se registra. También existe el riesgo de medir lo fácil (lo que queda bien registrado) en lugar de lo importante (la continuidad, la confianza o la capacidad de resolver).",
+      "Otro reto es la equidad: un centro que atiende a una población con más pobreza, más barreras idiomáticas o más carga de enfermedad partirá de cifras peores aunque trabaje mejor. El marco de la OMS insiste en desagregar los datos por grupos de población para detectar desigualdades en lugar de ocultarlas en una media."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Continuidad: proporción de consultas de una persona atendidas por su médica o enfermera de referencia.",
+      "Acceso: días hasta la primera cita disponible con el profesional de referencia.",
+      "Prevención: cobertura de vacunación frente a la gripe en mayores de 65 años, desagregada por zona básica.",
+      "Seguridad: personas con más de diez fármacos con revisión de la medicación en el último año.",
+      "Resultado: hospitalizaciones por problemas sensibles a la atención primaria, como descompensaciones de insuficiencia cardiaca.",
+      "Experiencia: porcentaje de personas que sienten que se les explicó su tratamiento de forma comprensible."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: un centro con peores cifras es un centro peor. Realidad: sin ajustar por población y calidad del registro, la comparación puede ser injusta.",
+      "Mito: cuantos más indicadores, mejor control de la calidad. Realidad: muchos indicadores generan ruido y carga administrativa; es mejor pocos, relevantes y bien definidos.",
+      "Mito: llegar al 100 % siempre es el objetivo. Realidad: en muchos indicadores un resultado del 100 % sugiere que no se están respetando las preferencias ni las excepciones clínicas justificadas."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Quién decide qué indicadores se miden en mi centro de salud?",
+     "a": "Normalmente los servicios de salud de cada comunidad autónoma, a menudo a través de contratos de gestión o acuerdos de objetivos, con la participación de los equipos y las sociedades científicas. Los propios equipos pueden definir indicadores para sus proyectos de mejora."
+    },
+    {
+     "q": "¿Se usan mis datos personales para calcular indicadores?",
+     "a": "Se usan datos de la historia clínica, pero de forma agregada y con las garantías de la normativa de protección de datos. El objetivo es conocer cómo funciona la atención, no identificar a personas concretas."
+    },
+    {
+     "q": "¿Por qué mi médica no me hace una prueba que aparece en un indicador?",
+     "a": "Puede haber motivos clínicos para no hacerla en su caso, o puede ser un olvido. Pregunte con confianza: la decisión debe tener en cuenta su situación y sus preferencias, no solo el número."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Indicators in context",
+   "resumen": "What a primary care quality indicator is, how it is built and why it should never be compared without knowing the population, data and purpose.",
+   "lead": "Indicators help us know whether primary care is achieving what it sets out to do, but a number on its own can mislead. Before comparing practices or clinicians, we need to know what is measured, who is counted and what the result will be used for.",
+   "claves": [
+    "Every indicator has a numerator, a denominator, a time period and a data source; if any of these is missing, it cannot be interpreted.",
+    "In 2022 WHO and UNICEF published a primary health care measurement framework combining structure, process and outcome indicators.",
+    "Comparing without adjusting for age, deprivation or recording quality can penalise teams serving more vulnerable populations.",
+    "A good indicator is for learning and improvement; when used only to reward or punish, it tends to distort practice.",
+    "The classic attributes of primary care (first contact, continuity, comprehensiveness and coordination) can also be measured."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "An indicator is a measure that summarises one aspect of care in a figure that can be compared over time or between places. For example, the percentage of people with known diabetes who have had a retinal examination in the past year. To make sense, it needs a precise numerator (who meets the criterion), denominator (who is counted), time period, data source and justified exclusions.",
+      "Following Donabedian’s classic model, indicators fall into three families: structure (resources, such as clinicians per registered population), process (what is done, such as medication reviews) and outcome (what happens to the person, such as avoidable admissions or reported experience). No single family is enough on its own."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care accompanies the population over many years and resolves most health problems. The review by Starfield, Shi and Macinko (2005) linked strong primary care with lower mortality and a fairer distribution of health, and helped define what is worth measuring: first contact, longitudinality (an ongoing relationship over time), comprehensiveness and coordination.",
+      "In 2022 WHO and UNICEF published the primary health care measurement framework, which proposes a menu of indicators with technical specifications (definition, numerator, denominator and preferred sources) and flags those especially useful for monitoring quality, equity and resilience. In Spain, Law 16/2003 on the cohesion and quality of the National Health System includes indicators within the quality infrastructure, alongside standards, guidelines and registers."
+     ]
+    },
+    {
+     "h": "How it is used in the health centre",
+     "p": [
+      "A team that works well with indicators does not just look at the dashboard: it asks what lies behind each figure. A low percentage may reflect a care problem, incomplete recording, a population facing greater barriers to access, or legitimate shared decisions by people who do not want an intervention."
+     ],
+     "ul": [
+      "Define the purpose before measuring: learning, planning resources and accountability do not require the same indicator.",
+      "Check the quality of recording in the clinical record before interpreting results.",
+      "Adjust for age, sex, deprivation and disease burden when comparing practices.",
+      "Combine process indicators with outcomes and with people’s experience.",
+      "Look at trends over time and confidence intervals, not just league-table position.",
+      "Avoid indicators that reward more tests or treatments without proven benefit."
+     ]
+    },
+    {
+     "h": "What people can expect",
+     "ul": [
+      "That their clinical data are used in aggregated, protected form to improve care, not to judge them individually.",
+      "That a recommendation is tailored to their situation even if this lowers an indicator (for example, less strict targets in very old or frail people).",
+      "That their practice’s results are explained clearly when published.",
+      "To be able to ask why a test or review is being offered and what it adds."
+     ]
+    },
+    {
+     "h": "Challenges and risks",
+     "p": [
+      "Poorly designed indicators have unintended effects. If an incentive scheme only measures control targets, it may push towards treating some people more intensively than is good for them, or towards selecting who gets recorded. There is also a risk of measuring what is easy (what is well recorded) rather than what matters (continuity, trust or problem-solving capacity).",
+      "Equity is another challenge: a practice serving a population with more poverty, more language barriers or more illness will start from worse figures even if it works better. The WHO framework stresses disaggregating data by population group to reveal inequalities rather than hiding them in an average."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "Continuity: proportion of a person’s consultations seen by their named doctor or nurse.",
+      "Access: days until the first available appointment with the usual clinician.",
+      "Prevention: influenza vaccination coverage in people aged 65 and over, broken down by area.",
+      "Safety: people taking more than ten medicines who have had a medication review in the past year.",
+      "Outcome: admissions for conditions sensitive to primary care, such as heart failure exacerbations.",
+      "Experience: percentage of people who feel their treatment was explained in a way they understood."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a practice with worse figures is a worse practice. Fact: without adjusting for population and recording quality, the comparison can be unfair.",
+      "Myth: the more indicators, the better quality control. Fact: too many indicators create noise and administrative burden; a few relevant, well-defined ones are better.",
+      "Myth: reaching 100% is always the goal. Fact: for many indicators a 100% result suggests that preferences and justified clinical exceptions are not being respected."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who decides which indicators are measured at my health centre?",
+     "a": "Usually the regional health services, often through management contracts or target agreements, with input from teams and professional societies. Teams can also define their own indicators for improvement projects."
+    },
+    {
+     "q": "Are my personal data used to calculate indicators?",
+     "a": "Data from the clinical record are used, but in aggregated form and with the safeguards required by data protection law. The aim is to understand how care works, not to identify individuals."
+    },
+    {
+     "q": "Why hasn’t my doctor done a test that appears in an indicator?",
+     "a": "There may be clinical reasons not to do it in your case, or it may have been missed. Feel free to ask: the decision should take your situation and preferences into account, not just the number."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Primary health care measurement framework and indicators: monitoring health systems through a primary health care lens",
+    "org": "Organización Mundial de la Salud (OMS) y UNICEF",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240044210"
+   },
+   {
+    "t": "Contribution of primary care to health systems and health",
+    "org": "The Milbank Quarterly (Starfield B, Shi L, Macinko J)",
+    "year": 2005,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16202000/"
+   },
+   {
+    "t": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2003,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715"
+   },
+   {
+    "t": "Atlas VPM: two decades informing on unwarranted variations in health care in Spain",
+    "org": "Atlas de Variaciones en la Práctica Médica (Instituto Aragonés de Ciencias de la Salud)",
+    "year": 2024,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11264760/"
+   }
+  ],
+  "relacionadas": [
+   "mejora-continua",
+   "variabilidad-de-la-practica",
+   "experiencia-de-las-personas",
+   "organizacion-y-calidad",
+   "agendas-y-continuidad"
+  ]
+ },
+ {
+  "slug_es": "experiencia-de-las-personas",
+  "img_query": "patient talking with doctor",
+  "es": {
+   "titulo": "Experiencia de las personas",
+   "resumen": "Cómo la atención primaria escucha la experiencia de pacientes y familias y la usa para evaluar accesibilidad, trato y participación.",
+   "lead": "La calidad no se mide solo con análisis y cifras de control: también con lo que las personas viven cuando piden cita, entran en la consulta o necesitan coordinar su atención. Escuchar esa experiencia de forma sistemática es una herramienta de mejora, no un simple buzón de quejas.",
+   "claves": [
+    "La experiencia de la persona es una dimensión de la calidad tan relevante como la efectividad o la seguridad.",
+    "No es lo mismo satisfacción (una valoración global) que experiencia (qué ocurrió en concreto: si le explicaron, si pudo preguntar, si le llamaron).",
+    "Existen cuestionarios validados de experiencia (PREM) y de resultados percibidos (PROM) que permiten comparar en el tiempo.",
+    "Las reclamaciones y sugerencias son un derecho y una fuente de aprendizaje para el equipo.",
+    "La participación va más allá de opinar: incluye implicar a pacientes y comunidad en el diseño de los servicios."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablamos de experiencia de las personas para referirnos a todo lo que pacientes, familias y personas cuidadoras viven en su contacto con el sistema sanitario: la facilidad para conseguir cita, el tiempo de espera, la forma en que se les escucha, la claridad de la información, el respeto a sus decisiones, la coordinación entre profesionales y la sensación de ser tratadas como personas y no como casos.",
+      "Los instrumentos que la recogen se conocen como PREM (patient-reported experience measures, medidas de experiencia comunicadas por los pacientes) y se complementan con los PROM (patient-reported outcome measures), que preguntan por la salud y la calidad de vida percibidas. Ambos ponen la voz de la persona en el centro de la evaluación."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria se basa en la relación continuada. La confianza, la sensación de ser escuchado y la posibilidad de volver a la misma profesional influyen en que la persona consulte a tiempo, comparta información delicada o siga un plan acordado. Los atributos que Barbara Starfield describió como esenciales (primer contacto, longitudinalidad, integralidad y coordinación) se viven sobre todo desde la experiencia del paciente.",
+      "El marco de medición de la atención primaria de la OMS y UNICEF (2022) incluye la experiencia y la participación de las personas y las comunidades como componentes de la evaluación. En España, la Ley General de Sanidad de 1986 ya previó órganos de participación comunitaria, y la Ley 41/2002 reconoce el derecho a la información y a decidir sobre la propia salud."
+     ]
+    },
+    {
+     "h": "Cómo se recoge y se usa",
+     "p": [
+      "Los servicios de salud y los propios equipos combinan varias fuentes. Ninguna por separado da una imagen completa, por eso conviene cruzarlas y revisarlas en las reuniones de equipo."
+     ],
+     "ul": [
+      "Encuestas periódicas de experiencia, idealmente con cuestionarios validados y muestras representativas, incluidas personas con menos acceso digital.",
+      "Encuestas nacionales como el Barómetro Sanitario, que recoge la opinión de la población sobre el sistema sanitario público.",
+      "Reclamaciones, agradecimientos y sugerencias, analizados como fuente de mejora y no solo como trámite.",
+      "Grupos focales o entrevistas con colectivos concretos: personas mayores, jóvenes, personas migrantes, cuidadoras.",
+      "Consejos de salud de zona y otros espacios de participación comunitaria.",
+      "Revisión de recorridos concretos: seguir paso a paso lo que vive una persona desde que pide cita hasta que recibe un resultado."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Responder a las encuestas de experiencia cuando se las ofrezcan: su opinión cuenta de forma agregada.",
+      "Decir en la consulta si no ha entendido algo o si el plan no encaja con su vida.",
+      "Usar el servicio de atención al paciente para reclamaciones o sugerencias; es un derecho y no perjudica su atención.",
+      "Participar en el consejo de salud o en las actividades comunitarias de su centro si le interesa.",
+      "Contar también lo que funciona bien: ayuda a mantenerlo."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "Las encuestas tienden a recoger más la voz de quien ya está satisfecho o tiene más facilidad para responder. Las personas con barreras de idioma, discapacidad, baja alfabetización en salud o brecha digital pueden quedar fuera si no se diseñan estrategias específicas. También hay riesgo de recoger datos y no devolver nada: si la población no ve cambios, deja de participar.",
+      "Otro reto es separar la experiencia con el equipo de los problemas estructurales, como la falta de profesionales o las listas de espera hospitalarias. Analizar bien los comentarios ayuda a dirigir cada mejora a quien puede hacerla."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Un equipo detecta en las reclamaciones que muchas llamadas no se atienden por la mañana y reorganiza el turno administrativo de primera hora.",
+      "Tras escuchar a personas cuidadoras, se crea un circuito para renovar la medicación crónica sin acudir en persona.",
+      "Un grupo de pacientes revisa la claridad de las hojas informativas antes de imprimirlas.",
+      "Se pregunta sistemáticamente al final de la consulta si quedan dudas, siguiendo técnicas de comunicación como devolver con sus palabras lo explicado."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la experiencia del paciente es algo subjetivo y poco útil. Realidad: medida con instrumentos validados, es un indicador fiable y relacionado con la seguridad y la adherencia.",
+      "Mito: poner una reclamación perjudica la relación con el centro. Realidad: es un derecho y, bien gestionada, ayuda a mejorar.",
+      "Mito: si la gente está satisfecha, la atención es buena. Realidad: la satisfacción global puede ser alta aunque haya problemas concretos de información, coordinación o acceso."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Dónde puedo poner una reclamación o una sugerencia?",
+     "a": "En el servicio de atención al paciente o la unidad administrativa de su centro de salud y, en muchas comunidades autónomas, también por internet. Tiene derecho a recibir una respuesta."
+    },
+    {
+     "q": "¿Son anónimas las encuestas de experiencia?",
+     "a": "Habitualmente sí o se tratan de forma confidencial y agregada. Si tiene dudas, pregunte quién las gestiona y para qué se usarán los resultados."
+    },
+    {
+     "q": "¿Sirve de algo dar mi opinión?",
+     "a": "Sí, especialmente cuando se analiza junto a la de otras personas. Muchos cambios organizativos de los centros, como horarios telefónicos o circuitos de recetas, nacen de comentarios repetidos de pacientes."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "People’s experience",
+   "resumen": "How primary care listens to patients’ and families’ experience and uses it to assess access, respect and participation.",
+   "lead": "Quality is not measured only through test results and control targets, but also through what people go through when they book an appointment, enter the consulting room or need their care coordinated. Listening to that experience systematically is a tool for improvement, not just a complaints box.",
+   "claves": [
+    "People’s experience is a dimension of quality as important as effectiveness or safety.",
+    "Satisfaction (an overall rating) is not the same as experience (what actually happened: whether things were explained, whether you could ask questions, whether someone called back).",
+    "Validated questionnaires exist for experience (PREMs) and for patient-reported outcomes (PROMs), allowing comparison over time.",
+    "Complaints and suggestions are a right and a source of learning for the team.",
+    "Participation goes beyond giving opinions: it includes involving patients and communities in designing services."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "People’s experience refers to everything patients, families and carers go through in their contact with the health system: how easy it is to get an appointment, waiting times, how they are listened to, how clear the information is, respect for their decisions, coordination between professionals and the sense of being treated as people rather than cases.",
+      "The tools used to capture it are known as PREMs (patient-reported experience measures) and are complemented by PROMs (patient-reported outcome measures), which ask about perceived health and quality of life. Both put the person’s voice at the centre of evaluation."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care is built on an ongoing relationship. Trust, feeling heard and being able to see the same clinician again influence whether people seek help in time, share sensitive information or follow an agreed plan. The attributes Barbara Starfield described as essential (first contact, longitudinality, comprehensiveness and coordination) are experienced above all from the patient’s side.",
+      "The WHO and UNICEF primary health care measurement framework (2022) includes the experience and participation of people and communities as components of evaluation. In Spain, the 1986 General Health Law already provided for community participation bodies, and Law 41/2002 recognises the right to information and to make decisions about one’s own health."
+     ]
+    },
+    {
+     "h": "How it is gathered and used",
+     "p": [
+      "Health services and teams combine several sources. None gives the full picture on its own, so it helps to cross-check them and review them in team meetings."
+     ],
+     "ul": [
+      "Regular experience surveys, ideally using validated questionnaires and representative samples, including people with less digital access.",
+      "National surveys such as Spain’s Health Barometer (Barómetro Sanitario), which gathers public opinion on the public health system.",
+      "Complaints, compliments and suggestions, analysed as a source of improvement rather than as paperwork.",
+      "Focus groups or interviews with specific groups: older people, young people, migrants, carers.",
+      "Local health councils and other community participation forums.",
+      "Walking through real journeys: following step by step what a person experiences from booking to receiving a result."
+     ]
+    },
+    {
+     "h": "What people can do",
+     "ul": [
+      "Answer experience surveys when offered: your view counts in aggregate.",
+      "Say in the consultation if you have not understood something or if the plan does not fit your life.",
+      "Use the patient services office for complaints or suggestions; it is your right and does not affect your care.",
+      "Join the local health council or community activities at your practice if you are interested.",
+      "Also mention what works well: it helps keep it that way."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "Surveys tend to capture the voices of people who are already satisfied or find it easier to respond. People facing language barriers, disability, low health literacy or the digital divide may be left out unless specific strategies are designed. There is also a risk of collecting data and giving nothing back: if people see no change, they stop taking part.",
+      "Another challenge is separating experience with the team from structural problems such as staff shortages or hospital waiting lists. Analysing comments carefully helps direct each improvement to whoever can make it."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "A team notices from complaints that many calls go unanswered in the morning and reorganises the early reception shift.",
+      "After listening to carers, a pathway is set up to renew long-term prescriptions without an in-person visit.",
+      "A patient group reviews the clarity of information leaflets before they are printed.",
+      "Clinicians routinely check at the end of the consultation whether questions remain, using communication techniques such as teach-back."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: patient experience is subjective and of little use. Fact: measured with validated tools, it is a reliable indicator linked to safety and adherence.",
+      "Myth: making a complaint damages your relationship with the practice. Fact: it is a right and, when well handled, helps improve care.",
+      "Myth: if people are satisfied, care is good. Fact: overall satisfaction can be high even when there are specific problems with information, coordination or access."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where can I make a complaint or suggestion?",
+     "a": "At the patient services or reception desk of your health centre and, in many regions, online as well. You have the right to receive a reply."
+    },
+    {
+     "q": "Are experience surveys anonymous?",
+     "a": "Usually yes, or they are handled confidentially and in aggregate. If in doubt, ask who runs them and how the results will be used."
+    },
+    {
+     "q": "Does giving my opinion make any difference?",
+     "a": "Yes, especially when analysed together with other people’s views. Many organisational changes in practices, such as phone hours or prescription pathways, come from repeated patient comments."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Primary health care measurement framework and indicators: monitoring health systems through a primary health care lens",
+    "org": "Organización Mundial de la Salud (OMS) y UNICEF",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240044210"
+   },
+   {
+    "t": "Contribution of primary care to health systems and health",
+    "org": "The Milbank Quarterly (Starfield B, Shi L, Macinko J)",
+    "year": 2005,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16202000/"
+   },
+   {
+    "t": "Ley 14/1986, de 25 de abril, General de Sanidad",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 1986,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2002,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188"
+   },
+   {
+    "t": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2003,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715"
+   }
+  ],
+  "relacionadas": [
+   "participacion-en-la-gestion",
+   "indicadores-con-contexto",
+   "acceso-y-demanda",
+   "participacion-comunitaria",
+   "decisiones-compartidas"
+  ]
+ },
+ {
+  "slug_es": "seguridad-del-paciente",
+  "img_query": "patient safety healthcare",
+  "es": {
+   "titulo": "Seguridad del paciente",
+   "resumen": "Cómo se previenen y analizan los incidentes en atención primaria: errores de medicación, diagnóstico y transiciones, sin culpar a personas.",
+   "lead": "Cualquier actividad sanitaria conlleva riesgos, también en el centro de salud. La seguridad del paciente busca reducir los daños evitables aprendiendo de los incidentes y reforzando los procesos, en lugar de buscar culpables individuales.",
+   "claves": [
+    "En atención primaria los riesgos más frecuentes tienen que ver con la medicación, el diagnóstico, la comunicación y las transiciones entre niveles.",
+    "La mayoría de los incidentes se deben a fallos de sistema, no a una sola persona descuidada.",
+    "Notificar incidentes, incluso los que no causan daño, permite aprender antes de que ocurra algo grave.",
+    "La Ley 16/2003 incluye un registro de acontecimientos adversos dentro de la infraestructura de calidad del SNS.",
+    "El paciente y su familia son parte activa de la seguridad: preguntar, informar y llevar una lista actualizada de medicamentos ayuda mucho."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La seguridad del paciente es el conjunto de prácticas, estructuras y cultura organizativa dirigidas a evitar daños innecesarios asociados a la atención sanitaria. Se distingue entre incidente (algo que podría haber causado daño o lo causó), evento adverso (incidente que causa daño) y casi error (se detecta antes de llegar al paciente).",
+      "El enfoque moderno parte de una idea sencilla: las personas cometemos errores, y los sistemas deben diseñarse para que esos errores sean difíciles de cometer y fáciles de detectar. El conocido modelo del queso suizo explica que un daño suele producirse cuando se alinean varios fallos en distintas barreras."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La mayor parte de los contactos con el sistema sanitario ocurren en atención primaria, así que aunque cada consulta tenga un riesgo bajo, el volumen total es enorme. Los incidentes más habituales se relacionan con la prescripción y el seguimiento de medicamentos, los retrasos diagnósticos en síntomas poco específicos, la pérdida de resultados de pruebas, la comunicación con la persona y las transiciones entre hospital, urgencias, residencias y domicilio.",
+      "En España, la Ley 16/2003 de cohesión y calidad del SNS recoge entre los elementos de la infraestructura de la calidad un registro de acontecimientos adversos. Las comunidades autónomas disponen de sistemas de notificación y aprendizaje, y el programa formativo de Medicina Familiar y Comunitaria de 2024 incluye la seguridad del paciente y la identificación de errores entre las competencias que deben adquirir los residentes."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Un equipo comprometido con la seguridad combina medidas preventivas con un análisis sereno cuando algo falla. La clave es una cultura justa: se protege a quien notifica, se analizan las causas y se exige responsabilidad sobre lo que sí depende de cada uno."
+     ],
+     "ul": [
+      "Revisión periódica de la medicación, sobre todo en personas con muchos fármacos, y conciliación tras el alta hospitalaria.",
+      "Circuitos fiables para recibir, revisar y comunicar resultados de pruebas, con un responsable claro.",
+      "Red de seguridad en la consulta: explicar qué signos deben hacer volver o llamar y cuándo.",
+      "Identificación inequívoca de la persona en extracciones, vacunas y procedimientos.",
+      "Notificación voluntaria y confidencial de incidentes y análisis de causas con métodos estructurados.",
+      "Higiene de manos, uso prudente de antibióticos y prevención de caídas en el domicilio."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Llevar una lista actualizada de todos sus medicamentos, incluidos productos sin receta y suplementos.",
+      "Preguntar para qué es cada medicamento, cómo tomarlo y durante cuánto tiempo.",
+      "Si no recibe noticias de una prueba en el plazo indicado, preguntar: la ausencia de noticias no siempre significa que todo esté bien.",
+      "Comprobar su nombre y fecha de nacimiento cuando le hagan una extracción o le administren algo.",
+      "Avisar si tras el alta hospitalaria hay cambios de tratamiento que no entiende.",
+      "Contar al equipo cualquier efecto inesperado tras un tratamiento."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina, enfermería, farmacia de atención primaria, administración y trabajo social tienen un papel en la seguridad. El personal administrativo, por ejemplo, es esencial para que los resultados lleguen y las citas de seguimiento no se pierdan; enfermería detecta en el domicilio problemas de medicación o riesgos de caída que no se ven en la consulta.",
+      "Las sesiones de análisis de incidentes funcionan mejor cuando se centran en preguntas como qué pasó, por qué pasó y qué cambiamos, y cuando se revisa después si el cambio ha funcionado."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte con su centro si sospecha que ha tomado mal un medicamento o ha recibido una dosis duplicada, aunque se encuentre bien.",
+      "Consulte si nota efectos adversos persistentes tras iniciar un tratamiento.",
+      "Llame al 112 si aparece dificultad para respirar, hinchazón de cara o lengua, dolor en el pecho, pérdida de conocimiento o confusión brusca tras un medicamento o procedimiento.",
+      "Ante una ingesta accidental importante de medicamentos, llame al 112 o al Servicio de Información Toxicológica."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: los errores los cometen los malos profesionales. Realidad: la mayoría se deben a fallos del sistema que pueden afectar a cualquiera.",
+      "Mito: notificar un incidente es delatar a un compañero. Realidad: la notificación es confidencial y sirve para aprender, no para sancionar.",
+      "Mito: en el centro de salud no hay riesgos porque no se operan pacientes. Realidad: la medicación, el diagnóstico y la coordinación son fuentes frecuentes de daño evitable."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué hago si creo que ha habido un error en mi atención?",
+     "a": "Coméntelo con su profesional o con la dirección del centro. Tiene derecho a recibir información y a presentar una reclamación. Muchas veces el diálogo permite aclarar lo ocurrido y evitar que se repita."
+    },
+    {
+     "q": "¿Por qué me preguntan tantas veces mi nombre y mis medicamentos?",
+     "a": "Es una medida de seguridad deliberada. Verificar la identidad y la medicación en cada contacto reduce errores de confusión y de interacciones."
+    },
+    {
+     "q": "¿Puedo pedir que me revisen la medicación?",
+     "a": "Sí. Si toma varios medicamentos o ha tenido cambios recientes, pida una revisión a su médica, enfermera o farmacéutico. Es una de las medidas de seguridad más útiles."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Patient safety",
+   "resumen": "How incidents are prevented and analysed in primary care: medication, diagnostic and transition errors, without blaming individuals.",
+   "lead": "All healthcare carries risks, including at the health centre. Patient safety aims to reduce avoidable harm by learning from incidents and strengthening processes, rather than looking for individuals to blame.",
+   "claves": [
+    "In primary care the most frequent risks involve medication, diagnosis, communication and transitions between care settings.",
+    "Most incidents stem from system failures, not from a single careless person.",
+    "Reporting incidents, including those causing no harm, allows learning before something serious happens.",
+    "Spanish Law 16/2003 includes an adverse event register within the National Health System’s quality infrastructure.",
+    "Patients and families play an active part in safety: asking questions, reporting problems and keeping an up-to-date medicines list help a great deal."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Patient safety is the set of practices, structures and organisational culture aimed at avoiding unnecessary harm associated with healthcare. A distinction is made between an incident (something that could have caused or did cause harm), an adverse event (an incident that causes harm) and a near miss (caught before reaching the patient).",
+      "The modern approach starts from a simple idea: people make mistakes, and systems should be designed so that mistakes are hard to make and easy to detect. The well-known Swiss cheese model explains that harm usually occurs when several failures in different defensive layers line up."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most contacts with the health system take place in primary care, so even if each consultation carries low risk, the total volume is huge. The most common incidents relate to prescribing and monitoring medicines, diagnostic delays with non-specific symptoms, lost test results, communication with the person, and transitions between hospital, emergency services, care homes and home.",
+      "In Spain, Law 16/2003 on the cohesion and quality of the National Health System lists an adverse event register among the elements of the quality infrastructure. The regions run reporting and learning systems, and the 2024 Family and Community Medicine training programme includes patient safety and error identification among the competences residents must acquire."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "A team committed to safety combines preventive measures with calm analysis when something goes wrong. The key is a just culture: people who report are protected, causes are analysed, and individuals remain accountable for what is genuinely within their control."
+     ],
+     "ul": [
+      "Regular medication reviews, especially for people on many medicines, and reconciliation after hospital discharge.",
+      "Reliable pathways for receiving, reviewing and communicating test results, with a clearly named person responsible.",
+      "Safety-netting in the consultation: explaining which signs should prompt a return visit or a call, and when.",
+      "Positive patient identification for blood tests, vaccines and procedures.",
+      "Voluntary, confidential incident reporting and root cause analysis using structured methods.",
+      "Hand hygiene, prudent antibiotic use and falls prevention at home."
+     ]
+    },
+    {
+     "h": "What people can do",
+     "ul": [
+      "Keep an up-to-date list of all your medicines, including over-the-counter products and supplements.",
+      "Ask what each medicine is for, how to take it and for how long.",
+      "If you have not heard about a test result within the expected time, ask: no news is not always good news.",
+      "Check your name and date of birth when you have a blood test or are given any treatment.",
+      "Speak up if, after hospital discharge, there are treatment changes you do not understand.",
+      "Tell the team about any unexpected effect after a treatment."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Doctors, nurses, primary care pharmacists, administrative staff and social workers all play a part in safety. Administrative staff, for example, are essential to make sure results arrive and follow-up appointments are not lost; nurses visiting at home spot medication problems or falls risks that are not visible in the consulting room.",
+      "Incident review sessions work best when they focus on questions such as what happened, why it happened and what we will change, and when the team later checks whether the change has worked."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Contact your practice if you think you have taken a medicine incorrectly or had a duplicate dose, even if you feel well.",
+      "Seek advice if you notice persistent side effects after starting a treatment.",
+      "Call your local emergency number (112 in Europe) if you develop difficulty breathing, swelling of the face or tongue, chest pain, loss of consciousness or sudden confusion after a medicine or procedure.",
+      "After a significant accidental overdose of medicines, call your local emergency number (112 in Europe) or a poisons information service."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: errors are made by bad professionals. Fact: most result from system failures that could affect anyone.",
+      "Myth: reporting an incident means informing on a colleague. Fact: reporting is confidential and is for learning, not punishment.",
+      "Myth: there are no risks at the health centre because no operations are done. Fact: medication, diagnosis and coordination are frequent sources of avoidable harm."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What should I do if I think there has been an error in my care?",
+     "a": "Raise it with your clinician or the practice management. You have the right to information and to make a complaint. Often a conversation helps clarify what happened and prevent it recurring."
+    },
+    {
+     "q": "Why am I asked my name and my medicines so often?",
+     "a": "It is a deliberate safety measure. Checking identity and medication at every contact reduces mix-ups and interactions."
+    },
+    {
+     "q": "Can I ask for my medicines to be reviewed?",
+     "a": "Yes. If you take several medicines or have had recent changes, ask your doctor, nurse or pharmacist for a review. It is one of the most useful safety measures."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2003,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715"
+   },
+   {
+    "t": "Orden PJC/798/2024, de 26 de julio, por la que se aprueba y publica el programa formativo de la especialidad de Medicina Familiar y Comunitaria, los criterios de evaluación de los especialistas en formación y los requisitos de acreditación de las Unidades Docentes Multiprofesionales de Atención Familiar y Comunitaria",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2024,
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15685"
+   },
+   {
+    "t": "Primary health care measurement framework and indicators: monitoring health systems through a primary health care lens",
+    "org": "Organización Mundial de la Salud (OMS) y UNICEF",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240044210"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2002,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188"
+   }
+  ],
+  "relacionadas": [
+   "uso-prudente-de-medicamentos",
+   "conciliacion-de-la-medicacion",
+   "transiciones-asistenciales",
+   "seguimiento-y-red-de-seguridad",
+   "mejora-continua"
+  ]
+ },
+ {
+  "slug_es": "mejora-continua",
+  "img_query": "team meeting whiteboard",
+  "es": {
+   "titulo": "Mejora continua",
+   "resumen": "Ciclos de mejora en el centro de salud: definir un problema, probar cambios pequeños, medir su efecto y consolidar lo que funciona.",
+   "lead": "La mejora continua es la forma práctica de convertir los datos y la experiencia de las personas en cambios reales. No exige grandes proyectos: un equipo que se pregunta qué quiere mejorar, prueba un cambio y mide si ha servido ya está haciendo mejora de la calidad.",
+   "claves": [
+    "Todo proyecto de mejora empieza por un problema concreto, relevante para las personas atendidas y asumible por el equipo.",
+    "El ciclo PDSA (planificar, hacer, estudiar, actuar) permite probar cambios pequeños antes de generalizarlos.",
+    "Medir antes y después, con pocos indicadores bien definidos, evita confundir actividad con mejora.",
+    "La mejora es un trabajo de equipo: incluye a administración, enfermería, medicina y, cuando es posible, a pacientes.",
+    "La definición europea de medicina de familia de WONCA incorpora la mejora continua de la calidad como parte de la disciplina."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La mejora continua de la calidad es un enfoque sistemático para identificar problemas en la atención, entender sus causas, introducir cambios y comprobar su efecto, de forma repetida. Se apoya en métodos sencillos: el ciclo de Deming o PDSA (plan, do, study, act), el modelo de mejora que plantea tres preguntas (qué queremos conseguir, cómo sabremos que un cambio es una mejora y qué cambios podemos probar), los diagramas de causa-efecto y los gráficos de evolución en el tiempo.",
+      "A diferencia de la auditoría puntual o la inspección, la mejora continua no busca solo detectar fallos, sino aprender de forma ordenada. Su unidad básica es el pequeño cambio probado en condiciones reales."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Los centros de salud trabajan con mucha demanda, poblaciones diversas y procesos que dependen de muchas personas. Los problemas cotidianos (resultados que no llegan, citas que se pierden, recetas que caducan) rara vez se resuelven con una norma nueva, y sí con ajustes concretos en el circuito.",
+      "La revisión de 2011 de la definición europea de medicina de familia de WONCA introdujo la mejora continua de la calidad como concepto central, y la edición de 2023 lo mantiene. La Ley 16/2003 establece que la mejora de la calidad debe presidir las actuaciones de las instituciones sanitarias, y el programa formativo de Medicina Familiar y Comunitaria de 2024 pide a los residentes participar en la identificación de errores y en la implantación de buenas prácticas."
+     ]
+    },
+    {
+     "h": "Cómo funciona un ciclo de mejora",
+     "ul": [
+      "Elegir el problema: frecuente, importante para las personas y con margen de cambio. Por ejemplo, demoras en comunicar resultados alterados.",
+      "Analizar causas con el equipo: diagrama de espina de pescado, revisión de casos, escucha a pacientes.",
+      "Definir un objetivo medible y con plazo: qué porcentaje y en cuánto tiempo.",
+      "Escoger uno o dos indicadores sencillos y medir la situación de partida.",
+      "Probar un cambio pequeño durante unas semanas (un PDSA), registrar qué pasa y ajustar.",
+      "Si funciona, extenderlo y estandarizarlo; si no, aprender y probar otra idea.",
+      "Volver a medir al cabo de unos meses para comprobar que la mejora se mantiene."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Cambios organizativos en el centro, como nuevos horarios de atención telefónica o circuitos de recetas, que suelen responder a proyectos de mejora.",
+      "Que se le pregunte su opinión en encuestas breves o grupos de pacientes.",
+      "Mayor fiabilidad en procesos clave: resultados comunicados a tiempo, revisiones programadas y avisos de vacunación.",
+      "Transparencia: algunos equipos comparten en la sala de espera qué están mejorando y por qué."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "El principal obstáculo suele ser el tiempo: sin espacios protegidos para que el equipo se reúna y analice datos, la mejora queda en buenas intenciones. También influyen los sistemas de información poco flexibles, la rotación de profesionales y la tentación de cambiar demasiadas cosas a la vez, lo que impide saber qué ha funcionado.",
+      "Otro riesgo es convertir la mejora en un ejercicio burocrático para cumplir objetivos externos. Los proyectos que mejor funcionan nacen de un problema que el propio equipo percibe como importante y se mantienen cuando el liderazgo los apoya."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Resultados de laboratorio: asignar cada día a una persona la revisión de resultados pendientes de profesionales ausentes.",
+      "Prescripción: revisar con farmacia de atención primaria a las personas con más de diez fármacos y medir cuántas tienen revisión anual.",
+      "Acceso: analizar la demanda por franjas horarias y adaptar la agenda de enfermería y medicina.",
+      "Prevención: llamar activamente a personas que no han acudido a la vacunación de la gripe, priorizando grupos de riesgo.",
+      "Seguridad: después de un incidente con un resultado perdido, rediseñar el circuito y comprobar al trimestre que no se repite."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: mejorar la calidad requiere más recursos. Realidad: muchos cambios eficaces reorganizan lo que ya existe; otros sí necesitan recursos y los datos ayudan a justificarlos.",
+      "Mito: la mejora es cosa de la dirección. Realidad: funciona mejor cuando la impulsan quienes trabajan en el proceso.",
+      "Mito: si un cambio no funciona, el proyecto ha fracasado. Realidad: un PDSA que no da resultado es información útil para el siguiente intento."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Mi centro de salud hace proyectos de mejora?",
+     "a": "La mayoría de servicios de salud promueven proyectos de mejora en sus equipos, a menudo ligados a objetivos anuales o a la acreditación docente. Puede preguntar en su centro qué iniciativas están en marcha."
+    },
+    {
+     "q": "¿Puedo proponer una mejora?",
+     "a": "Sí. A través del servicio de atención al paciente, del consejo de salud o hablando con su profesional. Las sugerencias concretas y repetidas son muy útiles para orientar los proyectos."
+    },
+    {
+     "q": "¿Qué diferencia hay entre una auditoría y un ciclo de mejora?",
+     "a": "La auditoría compara la práctica con un estándar en un momento dado. El ciclo de mejora usa esa información para probar cambios y vuelve a medir, de forma repetida, hasta lograr un resultado estable."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Continuous improvement",
+   "resumen": "Improvement cycles in the health centre: define a problem, test small changes, measure their effect and keep what works.",
+   "lead": "Continuous improvement is the practical way of turning data and people’s experience into real change. It does not require big projects: a team that asks what it wants to improve, tests a change and measures whether it worked is already doing quality improvement.",
+   "claves": [
+    "Every improvement project starts with a concrete problem that matters to the people served and is manageable for the team.",
+    "The PDSA cycle (plan, do, study, act) allows small changes to be tested before being scaled up.",
+    "Measuring before and after, with a few well-defined indicators, avoids confusing activity with improvement.",
+    "Improvement is teamwork: it includes reception staff, nurses, doctors and, where possible, patients.",
+    "WONCA Europe’s definition of family medicine includes continuous quality improvement as part of the discipline."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Continuous quality improvement is a systematic approach to identifying problems in care, understanding their causes, introducing changes and checking their effect, repeatedly. It relies on simple methods: the Deming or PDSA cycle (plan, do, study, act), the model for improvement with its three questions (what are we trying to accomplish, how will we know a change is an improvement, and what changes can we try), cause-and-effect diagrams and run charts over time.",
+      "Unlike one-off audits or inspections, continuous improvement does not just seek to detect failures but to learn in an orderly way. Its basic unit is the small change tested in real conditions."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Health centres work under heavy demand, with diverse populations and processes that depend on many people. Everyday problems (results that do not arrive, appointments that get lost, prescriptions that expire) are rarely solved by a new rule, but often by specific adjustments to the pathway.",
+      "The 2011 revision of WONCA Europe’s definition of family medicine introduced continuous quality improvement as a core concept, and the 2023 edition retains it. Spanish Law 16/2003 states that quality improvement should guide the actions of health institutions, and the 2024 Family and Community Medicine training programme asks residents to take part in identifying errors and implementing good practice."
+     ]
+    },
+    {
+     "h": "How an improvement cycle works",
+     "ul": [
+      "Choose the problem: frequent, important to people and open to change. For example, delays in communicating abnormal results.",
+      "Analyse causes with the team: fishbone diagram, case review, listening to patients.",
+      "Set a measurable, time-bound aim: what percentage and by when.",
+      "Pick one or two simple indicators and measure the baseline.",
+      "Test a small change for a few weeks (a PDSA cycle), record what happens and adjust.",
+      "If it works, spread and standardise it; if not, learn and try another idea.",
+      "Measure again a few months later to check that the improvement holds."
+     ]
+    },
+    {
+     "h": "What people can expect",
+     "ul": [
+      "Organisational changes at the practice, such as new phone hours or prescription pathways, which often come from improvement projects.",
+      "Being asked for their views in short surveys or patient groups.",
+      "Greater reliability in key processes: results communicated on time, scheduled reviews and vaccination reminders.",
+      "Transparency: some teams display in the waiting room what they are improving and why."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "The main obstacle is usually time: without protected time for the team to meet and analyse data, improvement remains a good intention. Inflexible information systems, staff turnover and the temptation to change too many things at once, which makes it impossible to know what worked, also play a part.",
+      "Another risk is turning improvement into a bureaucratic exercise to meet external targets. The projects that work best arise from a problem the team itself sees as important and are sustained when leadership supports them."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "Laboratory results: assigning one person each day to review pending results of absent clinicians.",
+      "Prescribing: reviewing people on more than ten medicines with the primary care pharmacist and measuring how many have an annual review.",
+      "Access: analysing demand by time slot and adapting nurse and doctor schedules.",
+      "Prevention: actively calling people who have not attended for flu vaccination, prioritising at-risk groups.",
+      "Safety: after an incident involving a lost result, redesigning the pathway and checking each quarter that it does not recur."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: improving quality requires more resources. Fact: many effective changes reorganise what already exists; others do need resources, and data help justify them.",
+      "Myth: improvement is management’s job. Fact: it works best when driven by those who work in the process.",
+      "Myth: if a change does not work, the project has failed. Fact: an unsuccessful PDSA is useful information for the next attempt."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does my health centre run improvement projects?",
+     "a": "Most health services encourage improvement projects in their teams, often linked to annual objectives or teaching accreditation. You can ask at your practice which initiatives are under way."
+    },
+    {
+     "q": "Can I suggest an improvement?",
+     "a": "Yes, through patient services, the local health council or by talking to your clinician. Specific, recurring suggestions are very useful for guiding projects."
+    },
+    {
+     "q": "What is the difference between an audit and an improvement cycle?",
+     "a": "An audit compares practice against a standard at a point in time. An improvement cycle uses that information to test changes and measures again, repeatedly, until a stable result is achieved."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "The European Definition of General Practice / Family Medicine. WONCA Europe 2023 Edition",
+    "org": "WONCA Europe",
+    "year": 2023,
+    "url": "https://www.woncaeurope.org/kb/european-definition-gp-fm-2023"
+   },
+   {
+    "t": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2003,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715"
+   },
+   {
+    "t": "Orden PJC/798/2024, de 26 de julio, por la que se aprueba y publica el programa formativo de la especialidad de Medicina Familiar y Comunitaria, los criterios de evaluación de los especialistas en formación y los requisitos de acreditación de las Unidades Docentes Multiprofesionales de Atención Familiar y Comunitaria",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2024,
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15685"
+   },
+   {
+    "t": "Primary health care measurement framework and indicators: monitoring health systems through a primary health care lens",
+    "org": "Organización Mundial de la Salud (OMS) y UNICEF",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240044210"
+   }
+  ],
+  "relacionadas": [
+   "indicadores-con-contexto",
+   "seguridad-del-paciente",
+   "trabajo-en-equipo-y-liderazgo",
+   "experiencia-de-las-personas",
+   "organizacion-y-calidad"
+  ]
+ },
+ {
+  "slug_es": "sostenibilidad-ambiental",
+  "img_query": "green hospital solar panels",
+  "es": {
+   "titulo": "Sostenibilidad ambiental",
+   "resumen": "Atención primaria y salud planetaria: cómo reducir la huella ambiental de la asistencia y proteger a la población del cambio climático.",
+   "lead": "La actividad sanitaria consume energía, materiales y medicamentos, y genera residuos y emisiones. La atención primaria puede reducir ese impacto sin perder calidad y, a la vez, ayudar a las personas a protegerse de los efectos del clima en su salud.",
+   "claves": [
+    "La definición europea de medicina de familia de WONCA (2023) incorpora la salud planetaria, el enfoque One Health y los Objetivos de Desarrollo Sostenible.",
+    "La atención más sostenible suele coincidir con la de más calidad: prevenir, evitar pruebas y fármacos innecesarios y resolver cerca de casa.",
+    "Algunos inhaladores presurizados tienen una huella de carbono mucho mayor que los de polvo seco; la elección debe ser siempre clínica y compartida.",
+    "Las olas de calor y otros fenómenos climáticos afectan más a personas mayores, con enfermedades crónicas o en situación de pobreza.",
+    "La Ley 7/2021 de cambio climático pide integrar los riesgos del clima en las políticas de salud pública."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La sostenibilidad ambiental en sanidad consiste en prestar una atención de calidad usando los recursos de forma responsable y reduciendo los daños al medio ambiente: emisiones de gases de efecto invernadero, residuos, consumo de agua y energía, y contaminación por medicamentos. Se relaciona con el concepto de salud planetaria, que reconoce que la salud humana depende de la de los ecosistemas, y con el enfoque One Health, que une salud humana, animal y ambiental.",
+      "En 2023, WONCA Europe revisó la definición europea de la medicina general y de familia para destacar precisamente estos retos: salud planetaria, One Health y Objetivos de Desarrollo Sostenible como parte de la responsabilidad del médico de familia."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El sector sanitario es una fuente relevante de emisiones, sobre todo por la cadena de suministro (medicamentos, material, equipamiento), la energía de los edificios y los desplazamientos. Una atención primaria fuerte, que previene, resuelve cerca del domicilio y evita hospitalizaciones y pruebas innecesarias, es por definición una atención con menor huella.",
+      "Además, los equipos de atención primaria ven de cerca los efectos del clima: personas mayores descompensadas durante las olas de calor, alergias con temporadas más largas o problemas de salud mental tras fenómenos extremos. La Ley 7/2021 de cambio climático y transición energética prevé fomentar el conocimiento de los efectos del cambio climático en la salud pública y su prevención."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Evitar lo que no aporta valor: seguir las recomendaciones «no hacer» reduce a la vez daños a la persona y consumo de recursos.",
+      "Revisar y deprescribir medicamentos innecesarios, y gestionar bien los restos de medicación (en España, los puntos SIGRE de las farmacias).",
+      "Valorar con cada persona el tipo de inhalador más adecuado; cuando clínicamente son equivalentes, considerar los de menor huella.",
+      "Usar la consulta no presencial cuando es apropiada, para ahorrar desplazamientos sin perder seguridad.",
+      "Reducir consumo energético, papel y material de un solo uso en el centro; separar residuos correctamente.",
+      "Promover la movilidad activa, la alimentación basada en vegetales y el contacto con espacios verdes, que benefician a la salud y al planeta.",
+      "Identificar a personas vulnerables al calor y planificar contactos de seguimiento durante los episodios de alerta."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Llevar a la farmacia los medicamentos caducados o que ya no usa, sin tirarlos a la basura ni al desagüe.",
+      "Preguntar si todos sus tratamientos siguen siendo necesarios.",
+      "Si usa inhaladores, aprender bien la técnica y consultar antes de cambiar de dispositivo por su cuenta.",
+      "Durante las olas de calor: beber agua con frecuencia, buscar lugares frescos y vigilar a familiares o vecinos que vivan solos.",
+      "Caminar o ir en bicicleta cuando sea posible: es bueno para su salud y para el entorno."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería, medicina, farmacia de atención primaria y administración pueden crear un pequeño grupo de sostenibilidad que revise consumos y proponga cambios. La farmacia de atención primaria ayuda a identificar oportunidades de deprescripción y de elección de inhaladores. El trabajo comunitario permite colaborar con ayuntamientos en planes de calor, refugios climáticos y entornos saludables.",
+      "Es importante que la sostenibilidad nunca justifique negar una atención necesaria: el objetivo es eliminar desperdicio, no prestaciones."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si su enfermedad crónica empeora con el calor o si toma medicamentos que pueden afectar a la hidratación (por ejemplo, diuréticos) y tiene dudas sobre qué hacer en verano.",
+      "Consulte antes de cambiar de inhalador o de suspender un tratamiento.",
+      "Llame al 112 ante un golpe de calor: piel muy caliente, confusión, desmayo, vómitos o temperatura corporal muy alta.",
+      "Llame al 112 si aparece dificultad respiratoria grave que no mejora con su medicación de rescate."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la sostenibilidad es un tema ajeno a la medicina. Realidad: el clima y el medio ambiente son determinantes de salud reconocidos por las organizaciones médicas internacionales.",
+      "Mito: ser sostenible significa dar peor atención. Realidad: evitar lo innecesario mejora a la vez la calidad y la huella ambiental.",
+      "Mito: cambiar de inhalador por motivos ambientales es siempre buena idea. Realidad: solo si es clínicamente adecuado y la persona sabe usar el nuevo dispositivo; un mal control del asma o la EPOC genera más daño y más recursos."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Me cambiarán el inhalador por motivos ambientales?",
+     "a": "No debería hacerse sin hablarlo con usted. Si hay opciones con eficacia equivalente, su equipo puede proponerle una de menor huella, comprobando que sabe usarla y que su enfermedad sigue bien controlada."
+    },
+    {
+     "q": "¿Qué hago con los medicamentos que me sobran?",
+     "a": "Llévelos a la farmacia, donde existen puntos de recogida específicos. No los tire a la basura ni por el desagüe."
+    },
+    {
+     "q": "¿Cómo me afecta el calor si tengo una enfermedad crónica?",
+     "a": "El calor puede descompensar enfermedades del corazón, riñón o respiratorias y potenciar efectos de algunos fármacos. Pregunte a su equipo un plan para el verano adaptado a su caso."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Environmental sustainability",
+   "resumen": "Primary care and planetary health: reducing the environmental footprint of care and protecting people from the health effects of climate change.",
+   "lead": "Healthcare consumes energy, materials and medicines, and generates waste and emissions. Primary care can reduce that impact without compromising quality and, at the same time, help people protect themselves from the effects of climate on their health.",
+   "claves": [
+    "WONCA Europe’s 2023 definition of family medicine incorporates planetary health, the One Health approach and the Sustainable Development Goals.",
+    "The most sustainable care usually coincides with the highest-quality care: prevention, avoiding unnecessary tests and medicines, and resolving problems close to home.",
+    "Some pressurised metered-dose inhalers have a much larger carbon footprint than dry powder inhalers; the choice must always be clinical and shared.",
+    "Heatwaves and other climate events hit older people, those with long-term conditions and people living in poverty hardest.",
+    "Spain’s Climate Change Law 7/2021 calls for climate risks to be built into public health policy."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Environmental sustainability in healthcare means providing good-quality care while using resources responsibly and reducing harm to the environment: greenhouse gas emissions, waste, water and energy use, and pollution from medicines. It is linked to the concept of planetary health, which recognises that human health depends on healthy ecosystems, and to the One Health approach, which connects human, animal and environmental health.",
+      "In 2023 WONCA Europe revised the European definition of general practice/family medicine to highlight precisely these challenges: planetary health, One Health and the Sustainable Development Goals as part of the family doctor’s responsibility."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The health sector is a significant source of emissions, mainly through its supply chain (medicines, materials, equipment), building energy use and travel. Strong primary care that prevents illness, resolves problems close to home and avoids unnecessary admissions and tests is, by definition, care with a smaller footprint.",
+      "Primary care teams also see the effects of climate first-hand: older people deteriorating during heatwaves, longer allergy seasons, or mental health problems after extreme events. Spain’s Law 7/2021 on climate change and energy transition provides for improving knowledge of the effects of climate change on public health and how to prevent them."
+     ]
+    },
+    {
+     "h": "How it is approached at the health centre",
+     "ul": [
+      "Avoiding what adds no value: following do-not-do recommendations reduces both harm to the person and resource use.",
+      "Reviewing and deprescribing unnecessary medicines and handling leftover medicines properly (in Spain, SIGRE collection points in pharmacies).",
+      "Discussing with each person the most suitable inhaler; where options are clinically equivalent, considering those with a lower footprint.",
+      "Using remote consultations when appropriate, saving journeys without compromising safety.",
+      "Reducing energy use, paper and single-use materials at the centre, and separating waste correctly.",
+      "Promoting active travel, plant-rich diets and contact with green spaces, which benefit both health and the planet.",
+      "Identifying people vulnerable to heat and planning follow-up contacts during heat alerts."
+     ]
+    },
+    {
+     "h": "What people can do",
+     "ul": [
+      "Take expired or unused medicines back to the pharmacy rather than putting them in the bin or down the drain.",
+      "Ask whether all your treatments are still needed.",
+      "If you use inhalers, learn the technique well and talk to your team before switching devices on your own.",
+      "During heatwaves: drink water regularly, seek cool places and check on relatives or neighbours who live alone.",
+      "Walk or cycle when possible: it is good for your health and for the environment."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Nurses, doctors, primary care pharmacists and administrative staff can form a small sustainability group to review consumption and propose changes. The primary care pharmacist helps identify opportunities for deprescribing and inhaler choice. Community work allows collaboration with local councils on heat plans, cool shelters and healthy environments.",
+      "Sustainability must never be used to justify withholding necessary care: the aim is to eliminate waste, not services."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if your long-term condition worsens in the heat or if you take medicines that can affect hydration (for example, diuretics) and are unsure what to do in summer.",
+      "Talk to your team before changing inhaler or stopping a treatment.",
+      "Call your local emergency number (112 in Europe) for heatstroke: very hot skin, confusion, fainting, vomiting or a very high body temperature.",
+      "Call your local emergency number (112 in Europe) for severe breathing difficulty that does not improve with your reliever medication."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: sustainability has nothing to do with medicine. Fact: climate and the environment are determinants of health recognised by international medical organisations.",
+      "Myth: being sustainable means giving worse care. Fact: avoiding what is unnecessary improves both quality and environmental footprint.",
+      "Myth: switching inhalers for environmental reasons is always a good idea. Fact: only if it is clinically appropriate and the person can use the new device; poor asthma or COPD control causes more harm and uses more resources."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Will my inhaler be changed for environmental reasons?",
+     "a": "It should not be done without discussing it with you. If there are options with equivalent effectiveness, your team may suggest one with a lower footprint, checking that you can use it and that your condition remains well controlled."
+    },
+    {
+     "q": "What should I do with leftover medicines?",
+     "a": "Take them to a pharmacy, where there are dedicated collection points. Do not put them in the bin or down the drain."
+    },
+    {
+     "q": "How does heat affect me if I have a long-term condition?",
+     "a": "Heat can destabilise heart, kidney or lung conditions and enhance the effects of some medicines. Ask your team for a summer plan tailored to you."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "The European Definition of General Practice / Family Medicine. WONCA Europe 2023 Edition",
+    "org": "WONCA Europe",
+    "year": 2023,
+    "url": "https://www.woncaeurope.org/kb/european-definition-gp-fm-2023"
+   },
+   {
+    "t": "2023 revision of the definition of general practice/family medicine",
+    "org": "WONCA Europe",
+    "year": 2023,
+    "url": "https://www.woncaeurope.org/news/view/2023-revision-of-the-definition-of-general-practice-family-medicine"
+   },
+   {
+    "t": "Ley 7/2021, de 20 de mayo, de cambio climático y transición energética",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2021,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8447"
+   },
+   {
+    "t": "Recomendaciones de las sociedades científicas. Compromiso por la Calidad de las Sociedades Científicas en España",
+    "org": "Ministerio de Sanidad / Portal de Salud de Castilla y León",
+    "year": 2013,
+    "url": "https://www.saludcastillayleon.es/profesionales/en/compromiso-calidad-sociedades-cientificas-espana/recomendaciones-sociedades-cientificas"
+   },
+   {
+    "t": "Primary health care measurement framework and indicators: monitoring health systems through a primary health care lens",
+    "org": "Organización Mundial de la Salud (OMS) y UNICEF",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240044210"
+   }
+  ],
+  "relacionadas": [
+   "recomendaciones-no-hacer",
+   "polifarmacia-y-deprescripcion",
+   "vivienda-entorno-y-salud",
+   "enfermedad-respiratoria-cronica",
+   "prevencion-de-la-sobremedicalizacion"
+  ]
+ },
+ {
+  "slug_es": "participacion-en-la-gestion",
+  "img_query": "community meeting health",
+  "es": {
+   "titulo": "Participación en la gestión",
+   "resumen": "Cómo equipos, pacientes y comunidad pueden participar en la organización de la atención primaria: consejos de salud, comisiones y gestión clínica.",
+   "lead": "Los servicios funcionan mejor cuando quienes los usan y quienes trabajan en ellos participan en las decisiones sobre cómo se organizan. En atención primaria, esa participación tiene una base legal en España desde los años ochenta y es uno de los pilares de la atención primaria según la OMS.",
+   "claves": [
+    "La Ley General de Sanidad de 1986 prevé consejos de salud de área como órganos de participación comunitaria en la gestión.",
+    "La OMS sitúa a las personas y comunidades empoderadas como uno de los tres componentes de la atención primaria de salud.",
+    "La participación de los profesionales en la gestión (autonomía de gestión, comisiones, liderazgo clínico) mejora la adecuación de las decisiones.",
+    "Participar no es solo opinar: implica información accesible, capacidad real de influir y devolución de resultados.",
+    "Hay que incluir de forma activa a quienes tienen menos voz: jóvenes, personas migrantes, cuidadoras y personas con discapacidad."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La participación en la gestión es la implicación de la comunidad, los pacientes y los propios profesionales en la planificación, organización y evaluación de los servicios sanitarios. Puede ir desde la consulta (preguntar opiniones) hasta la codecisión (decidir juntos prioridades o cambios) y la acción conjunta (desarrollar proyectos con asociaciones, escuelas o ayuntamientos).",
+      "Tiene dos dimensiones complementarias: la participación comunitaria, a través de órganos como los consejos de salud, y la participación profesional, por la que los equipos tienen voz y cierta autonomía en la organización de su trabajo."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La Declaración de Astana (2018) y el marco de medición de la atención primaria de la OMS y UNICEF (2022) describen la atención primaria apoyada en tres componentes: políticas y acción multisectorial, personas y comunidades empoderadas, y atención primaria y funciones esenciales de salud pública como núcleo de los servicios integrados. Sin participación, el segundo pilar queda vacío.",
+      "En España, la Ley General de Sanidad de 1986 establece que los servicios públicos de salud se organizarán para articular la participación comunitaria, y crea los consejos de salud de área. El Real Decreto 137/1984 definió la zona básica de salud y el equipo de atención primaria como marco territorial y profesional de esta atención, lo que facilita la participación de proximidad."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "ul": [
+      "Consejos de salud de zona o de área, con representantes vecinales, municipales, de asociaciones y del equipo.",
+      "Comisiones de participación ciudadana y escuelas o redes de pacientes en los servicios de salud autonómicos.",
+      "Mesas o redes de salud comunitaria que unen centro de salud, servicios sociales, educación y tejido asociativo.",
+      "Participación de los profesionales en comisiones clínicas, unidades de gestión clínica y acuerdos de objetivos.",
+      "Procesos abiertos de priorización, por ejemplo al elaborar un diagnóstico de salud comunitario.",
+      "Herramientas digitales de consulta, siempre complementadas con vías presenciales para no excluir a nadie."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Poder informarse de cómo se organiza su centro, qué servicios ofrece y cómo se toman las decisiones.",
+      "Tener cauces para opinar, proponer y reclamar, y recibir respuesta.",
+      "Ser invitada a participar en actividades comunitarias o grupos de pacientes.",
+      "Que las decisiones relevantes, como cambios de horarios o de ubicación de servicios, se expliquen con antelación."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "Muchos consejos de salud existen en la norma pero tienen poca actividad o una representación poco diversa. La participación exige tiempo, formación y recursos, tanto para la comunidad como para los equipos. También es frecuente que la participación sea solo consultiva y que las decisiones importantes se tomen lejos del centro, lo que genera desconfianza.",
+      "En el caso de los profesionales, la escasa autonomía de gestión y la sobrecarga asistencial dificultan que los equipos se impliquen en rediseñar su organización. Las experiencias más sólidas combinan apoyo directivo, datos compartidos y espacios protegidos para reunirse."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Un consejo de salud de zona prioriza la soledad no deseada en personas mayores y se crea un proyecto con el ayuntamiento y asociaciones vecinales.",
+      "Un grupo de pacientes con enfermedades crónicas revisa el circuito de renovación de recetas y propone mejoras.",
+      "El equipo reorganiza su agenda tras una reunión abierta con representantes de la comunidad sobre problemas de acceso telefónico.",
+      "Una unidad de gestión clínica decide, con datos propios, reforzar la consulta de enfermería a demanda."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la participación ralentiza la gestión. Realidad: puede requerir más tiempo al inicio, pero mejora la adecuación y la aceptación de los cambios.",
+      "Mito: a la gente no le interesa participar. Realidad: participa más cuando ve que sus aportaciones tienen efecto y cuando se facilita el acceso.",
+      "Mito: participar es solo rellenar encuestas. Realidad: las encuestas son una parte; la participación plena incluye decidir y actuar juntos."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Existe un consejo de salud en mi zona?",
+     "a": "Depende de la comunidad autónoma y de la zona. Puede preguntar en su centro de salud o en su ayuntamiento; muchas asociaciones vecinales forman parte de ellos."
+    },
+    {
+     "q": "¿Cómo puedo participar si no tengo tiempo para reuniones?",
+     "a": "Respondiendo encuestas, enviando sugerencias, participando en actividades puntuales o a través de asociaciones de pacientes o vecinales que le representen."
+    },
+    {
+     "q": "¿Los profesionales del centro pueden decidir cómo se organizan?",
+     "a": "En parte. Los servicios de salud fijan el marco, pero muchos equipos tienen margen para organizar agendas, circuitos y proyectos, y cada vez más se impulsa la gestión clínica con participación de los profesionales."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Participation in service planning",
+   "resumen": "How teams, patients and communities can take part in organising primary care: health councils, committees and clinical management.",
+   "lead": "Services work better when those who use them and those who work in them take part in decisions about how they are organised. In primary care, this participation has had a legal basis in Spain since the 1980s and is one of the pillars of primary health care according to WHO.",
+   "claves": [
+    "Spain’s 1986 General Health Law provides for area health councils as bodies for community participation in management.",
+    "WHO places empowered people and communities as one of the three components of primary health care.",
+    "Professional involvement in management (management autonomy, committees, clinical leadership) improves the appropriateness of decisions.",
+    "Participation is not just giving opinions: it requires accessible information, real ability to influence and feedback on results.",
+    "Those with less voice must be actively included: young people, migrants, carers and people with disabilities."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Participation in service planning means involving communities, patients and professionals themselves in planning, organising and evaluating health services. It can range from consultation (asking for views) to co-decision (agreeing priorities or changes together) and joint action (developing projects with associations, schools or local councils).",
+      "It has two complementary dimensions: community participation, through bodies such as health councils, and professional participation, through which teams have a voice and some autonomy in organising their work."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The Declaration of Astana (2018) and the WHO and UNICEF primary health care measurement framework (2022) describe primary health care as resting on three components: multisectoral policy and action, empowered people and communities, and primary care and essential public health functions at the core of integrated services. Without participation, the second pillar is empty.",
+      "In Spain, the 1986 General Health Law states that public health services shall be organised to enable community participation and creates area health councils. Royal Decree 137/1984 defined the basic health zone and the primary care team as the territorial and professional framework for this care, which supports participation at local level."
+     ]
+    },
+    {
+     "h": "How it works",
+     "ul": [
+      "Local or area health councils, with representatives from residents, the municipality, associations and the team.",
+      "Citizen participation committees and patient schools or networks within regional health services.",
+      "Community health networks bringing together the health centre, social services, education and local associations.",
+      "Professional participation in clinical committees, clinical management units and target agreements.",
+      "Open prioritisation processes, for example when preparing a community health assessment.",
+      "Digital consultation tools, always complemented by face-to-face channels so that no one is excluded."
+     ]
+    },
+    {
+     "h": "What people can expect",
+     "ul": [
+      "To be able to find out how their practice is organised, which services it offers and how decisions are made.",
+      "Channels to give opinions, make proposals and complain, and to receive a reply.",
+      "Invitations to take part in community activities or patient groups.",
+      "Advance explanation of significant decisions, such as changes to opening hours or service locations."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "Many health councils exist on paper but have little activity or limited diversity. Participation requires time, training and resources for both communities and teams. Participation is also often merely consultative, with important decisions taken far from the health centre, which breeds mistrust.",
+      "For professionals, limited management autonomy and heavy workloads make it hard for teams to engage in redesigning their organisation. The strongest experiences combine management support, shared data and protected time to meet."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "A local health council prioritises loneliness among older people, and a project is set up with the council and residents’ associations.",
+      "A group of patients with long-term conditions reviews the prescription renewal pathway and proposes improvements.",
+      "The team reorganises its schedule after an open meeting with community representatives about telephone access problems.",
+      "A clinical management unit decides, based on its own data, to strengthen same-day nurse appointments."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: participation slows management down. Fact: it may take more time at first, but it improves the appropriateness and acceptance of change.",
+      "Myth: people are not interested in taking part. Fact: they participate more when they see their input has an effect and when access is made easy.",
+      "Myth: participating just means filling in surveys. Fact: surveys are one part; full participation includes deciding and acting together."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is there a health council in my area?",
+     "a": "It depends on the region and area. You can ask at your health centre or town hall; many residents’ associations are members."
+    },
+    {
+     "q": "How can I take part if I don’t have time for meetings?",
+     "a": "By answering surveys, sending suggestions, joining one-off activities, or through patient or residents’ associations that represent you."
+    },
+    {
+     "q": "Can practice staff decide how they are organised?",
+     "a": "Partly. Health services set the framework, but many teams have room to organise schedules, pathways and projects, and clinical management with professional involvement is increasingly encouraged."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Ley 14/1986, de 25 de abril, General de Sanidad",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 1986,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499"
+   },
+   {
+    "t": "Real Decreto 137/1984, de 11 de enero, sobre estructuras básicas de salud",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 1984,
+    "url": "https://www.boe.es/eli/es/rd/1984/01/11/137"
+   },
+   {
+    "t": "Primary health care measurement framework and indicators: monitoring health systems through a primary health care lens",
+    "org": "Organización Mundial de la Salud (OMS) y UNICEF",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240044210"
+   },
+   {
+    "t": "The European Definition of General Practice / Family Medicine. WONCA Europe 2023 Edition",
+    "org": "WONCA Europe",
+    "year": 2023,
+    "url": "https://www.woncaeurope.org/kb/european-definition-gp-fm-2023"
+   }
+  ],
+  "relacionadas": [
+   "participacion-comunitaria",
+   "experiencia-de-las-personas",
+   "diagnostico-comunitario",
+   "trabajo-en-equipo-y-liderazgo",
+   "activos-para-la-salud"
+  ]
+ },
+ {
+  "slug_es": "variabilidad-de-la-practica",
+  "img_query": "map of Spain health data",
+  "es": {
+   "titulo": "Variabilidad de la práctica",
+   "resumen": "Por qué la atención varía entre centros y profesionales, qué variaciones están justificadas y cómo el Atlas VPM ayuda a detectarlas.",
+   "lead": "Dos personas con el mismo problema pueden recibir una atención distinta según dónde vivan o quién las atienda. Parte de esa variación es legítima, porque responde a necesidades y preferencias diferentes; otra parte no lo es y señala sobreuso, infrauso o problemas de calidad.",
+   "claves": [
+    "La variación injustificada es la que no se explica por diferencias en la necesidad, la evidencia o las preferencias informadas de las personas.",
+    "El Atlas de Variaciones en la Práctica Médica (Atlas VPM) analiza desde principios de los años 2000 la variabilidad en el Sistema Nacional de Salud.",
+    "Se distinguen variaciones en cuidados efectivos (infrauso), cuidados sensibles a las preferencias y cuidados sensibles a la oferta de recursos.",
+    "Medir la variabilidad no sirve para señalar a profesionales, sino para hacer preguntas sobre la organización y la adecuación.",
+    "Las guías, las recomendaciones «no hacer» y las decisiones compartidas son herramientas para reducir la variación injustificada."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La variabilidad de la práctica clínica son las diferencias en el uso de pruebas, tratamientos, derivaciones u hospitalizaciones entre poblaciones, centros o profesionales que atienden problemas similares. Los estudios pioneros de John Wennberg en Estados Unidos mostraron que estas diferencias podían ser muy grandes entre regiones vecinas y dieron lugar al Dartmouth Atlas.",
+      "En España, el Atlas VPM, impulsado desde el Instituto Aragonés de Ciencias de la Salud, sigue esta línea y mide de forma sistemática las variaciones geográficas en el SNS. Clasifica las variaciones injustificadas en varias categorías, entre ellas el infrauso de servicios muy efectivos y la prestación de atención de baja calidad o insegura."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria es la puerta de entrada al sistema y decide a diario sobre prescripciones, pruebas y derivaciones. Pequeñas diferencias de criterio, multiplicadas por miles de consultas, se convierten en grandes diferencias de uso de recursos y de resultados. Por ejemplo, en la prescripción de antibióticos, en la petición de pruebas de imagen para el dolor lumbar o en la tasa de hospitalizaciones por problemas que podrían controlarse en el centro de salud.",
+      "Para la persona, la variación injustificada puede significar recibir algo que no necesita (con sus riesgos) o no recibir algo que sí le beneficiaría. Para el sistema, supone una brecha de equidad y de eficiencia. La Ley 16/2003 de cohesión y calidad del SNS busca precisamente garantizar una atención homogénea y de calidad en todo el territorio."
+     ]
+    },
+    {
+     "h": "Cómo se analiza",
+     "ul": [
+      "Cuidados efectivos: intervenciones con beneficio claro (por ejemplo, ciertos tratamientos tras un infarto). Aquí la variación suele indicar infrauso.",
+      "Cuidados sensibles a las preferencias: hay varias opciones razonables y la decisión depende de los valores de la persona. La variación es aceptable si las decisiones están bien informadas.",
+      "Cuidados sensibles a la oferta: el uso depende de la disponibilidad de recursos (camas, especialistas, equipos), más que de la necesidad.",
+      "Se usan tasas estandarizadas por edad y sexo, y estadísticos que distinguen la variación real del azar.",
+      "Los resultados se presentan en mapas y tablas por áreas de salud para facilitar el debate."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Que su equipo siga recomendaciones basadas en la evidencia, adaptadas a su situación.",
+      "Que, cuando haya varias opciones razonables, se le expliquen beneficios y riesgos para decidir juntos.",
+      "Que pueda preguntar por qué se le propone una prueba o un tratamiento y qué pasaría si no se hiciera.",
+      "Que la atención no dependa del código postal en lo que se refiere a cuidados de eficacia probada."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "Interpretar la variabilidad exige prudencia. Parte de las diferencias se deben a la calidad de los registros, a diferencias reales de morbilidad no captadas por los ajustes o a las preferencias de las personas. Usar los datos como ranking para premiar o castigar puede generar defensividad en lugar de aprendizaje.",
+      "Otro reto es pasar del diagnóstico a la acción. Los atlas son útiles cuando los equipos y gestores los usan para preguntarse qué explica sus diferencias y qué pueden cambiar, por ejemplo revisando circuitos de derivación o reforzando la formación en un problema concreto."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Un área detecta mayor tasa de resonancias por lumbalgia y revisa con radiología y traumatología los criterios de petición.",
+      "Un equipo compara su prescripción de antibióticos en infecciones respiratorias con la media de su área y organiza una sesión sobre uso prudente.",
+      "Se observa menor uso de un tratamiento muy efectivo en una zona rural y se analizan las barreras de acceso.",
+      "En decisiones sensibles a preferencias, como algunos cribados, se introducen herramientas de ayuda a la decisión."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: toda variación es mala. Realidad: la variación que responde a necesidades y preferencias informadas es deseable; la que preocupa es la injustificada.",
+      "Mito: más intervenciones significan mejor atención. Realidad: las zonas con más uso no siempre tienen mejores resultados, y a veces tienen más efectos adversos.",
+      "Mito: la variabilidad se explica por profesionales poco cuidadosos. Realidad: la oferta de recursos, la organización y los incentivos influyen mucho más."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Por qué a mi vecino le hicieron una prueba y a mí no?",
+     "a": "Puede deberse a diferencias en el problema de salud, en los antecedentes o en las preferencias de cada uno. Si tiene dudas, pregunte a su profesional por qué no la considera necesaria en su caso."
+    },
+    {
+     "q": "¿Dónde puedo ver los datos del Atlas VPM?",
+     "a": "El Atlas VPM publica sus análisis y mapas en abierto, incluidos artículos científicos que resumen dos décadas de trabajo sobre variaciones injustificadas en España."
+    },
+    {
+     "q": "¿La variabilidad afecta a mi salud?",
+     "a": "Puede hacerlo si supone recibir intervenciones innecesarias o no recibir otras efectivas. Por eso es útil que los servicios la midan y la reduzcan cuando no está justificada."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Practice variation",
+   "resumen": "Why care varies between practices and clinicians, which variation is justified and how Spain’s Atlas VPM helps detect it.",
+   "lead": "Two people with the same problem may receive different care depending on where they live or who sees them. Some of that variation is legitimate, reflecting different needs and preferences; some is not, and points to overuse, underuse or quality problems.",
+   "claves": [
+    "Unwarranted variation is variation not explained by differences in need, evidence or people’s informed preferences.",
+    "Spain’s Atlas of Variations in Medical Practice (Atlas VPM) has analysed variation across the National Health System since the early 2000s.",
+    "A distinction is made between variation in effective care (underuse), preference-sensitive care and supply-sensitive care.",
+    "Measuring variation is not about pointing fingers at clinicians but about asking questions on organisation and appropriateness.",
+    "Guidelines, do-not-do recommendations and shared decision-making are tools to reduce unwarranted variation."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Practice variation refers to differences in the use of tests, treatments, referrals or hospital admissions between populations, practices or clinicians dealing with similar problems. John Wennberg’s pioneering studies in the United States showed that these differences could be very large between neighbouring regions and gave rise to the Dartmouth Atlas.",
+      "In Spain, the Atlas VPM, led from the Aragon Institute of Health Sciences, follows this tradition and systematically measures geographical variation within the National Health System. It classifies unwarranted variation into several categories, including underuse of highly effective services and the provision of low-quality or unsafe care."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care is the gateway to the system and makes daily decisions on prescribing, tests and referrals. Small differences in judgement, multiplied across thousands of consultations, become large differences in resource use and outcomes. Examples include antibiotic prescribing, imaging requests for low back pain, or admission rates for conditions that could be managed at the health centre.",
+      "For the individual, unwarranted variation may mean receiving something they do not need (with its risks) or missing something that would benefit them. For the system, it represents a gap in equity and efficiency. Spanish Law 16/2003 on the cohesion and quality of the National Health System aims precisely to guarantee consistent, high-quality care across the country."
+     ]
+    },
+    {
+     "h": "How it is analysed",
+     "ul": [
+      "Effective care: interventions with clear benefit (for example, certain treatments after a heart attack). Here variation usually signals underuse.",
+      "Preference-sensitive care: several reasonable options exist and the choice depends on the person’s values. Variation is acceptable if decisions are well informed.",
+      "Supply-sensitive care: use depends on the availability of resources (beds, specialists, equipment) rather than on need.",
+      "Age- and sex-standardised rates are used, along with statistics that separate real variation from chance.",
+      "Results are presented as maps and tables by health area to support discussion."
+     ]
+    },
+    {
+     "h": "What people can expect",
+     "ul": [
+      "That their team follows evidence-based recommendations tailored to their situation.",
+      "That, when several reasonable options exist, benefits and risks are explained so they can decide together.",
+      "That they can ask why a test or treatment is suggested and what would happen if it were not done.",
+      "That access to care of proven effectiveness does not depend on their postcode."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "Interpreting variation requires caution. Some differences reflect recording quality, real differences in illness not captured by adjustment, or people’s preferences. Using the data as league tables to reward or punish can breed defensiveness rather than learning.",
+      "Another challenge is moving from diagnosis to action. Atlases are useful when teams and managers use them to ask what explains their differences and what they can change, for example by reviewing referral pathways or strengthening training on a specific problem."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "An area finds a higher rate of MRI scans for low back pain and reviews request criteria with radiology and orthopaedics.",
+      "A team compares its antibiotic prescribing for respiratory infections with the area average and organises a session on prudent use.",
+      "Lower use of a highly effective treatment is observed in a rural area, and access barriers are analysed.",
+      "For preference-sensitive decisions, such as some screening tests, decision aids are introduced."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: all variation is bad. Fact: variation that reflects need and informed preferences is desirable; the concern is unwarranted variation.",
+      "Myth: more interventions mean better care. Fact: areas with higher use do not always have better outcomes and sometimes have more adverse effects.",
+      "Myth: variation is explained by careless clinicians. Fact: resource supply, organisation and incentives have far more influence."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why did my neighbour get a test and I didn’t?",
+     "a": "It may be due to differences in your health problems, history or preferences. If in doubt, ask your clinician why they do not consider it necessary in your case."
+    },
+    {
+     "q": "Where can I see Atlas VPM data?",
+     "a": "The Atlas VPM publishes its analyses and maps openly, including scientific articles summarising two decades of work on unwarranted variation in Spain."
+    },
+    {
+     "q": "Does variation affect my health?",
+     "a": "It can, if it means receiving unnecessary interventions or missing effective ones. That is why it is useful for services to measure it and reduce it where it is unwarranted."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Atlas VPM: two decades informing on unwarranted variations in health care in Spain",
+    "org": "Atlas de Variaciones en la Práctica Médica (Instituto Aragonés de Ciencias de la Salud)",
+    "year": 2024,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11264760/"
+   },
+   {
+    "t": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2003,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715"
+   },
+   {
+    "t": "Recomendaciones de las sociedades científicas. Compromiso por la Calidad de las Sociedades Científicas en España",
+    "org": "Ministerio de Sanidad / Portal de Salud de Castilla y León",
+    "year": 2013,
+    "url": "https://www.saludcastillayleon.es/profesionales/en/compromiso-calidad-sociedades-cientificas-espana/recomendaciones-sociedades-cientificas"
+   },
+   {
+    "t": "Primary health care measurement framework and indicators: monitoring health systems through a primary health care lens",
+    "org": "Organización Mundial de la Salud (OMS) y UNICEF",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240044210"
+   }
+  ],
+  "relacionadas": [
+   "recomendaciones-no-hacer",
+   "indicadores-con-contexto",
+   "decisiones-compartidas",
+   "antibioticos-con-prudencia",
+   "pruebas-con-una-pregunta"
+  ]
+ },
+ {
+  "slug_es": "recomendaciones-no-hacer",
+  "img_query": "doctor explaining to patient",
+  "es": {
+   "titulo": "Recomendaciones «no hacer»",
+   "resumen": "Qué son las recomendaciones «no hacer», de Choosing Wisely al Compromiso por la Calidad, y cómo ayudan a evitar pruebas y tratamientos sin valor.",
+   "lead": "No todo lo que se puede hacer en medicina conviene hacerlo. Las recomendaciones «no hacer» señalan pruebas, tratamientos o procedimientos frecuentes que no aportan beneficio, o cuyo riesgo supera al beneficio, en situaciones concretas. Ayudan a proteger a las personas de daños innecesarios y a usar mejor los recursos.",
+   "claves": [
+    "La atención de bajo valor es la que no mejora la salud o lo hace menos de lo que daña o cuesta.",
+    "La campaña Choosing Wisely nació en Estados Unidos en 2012 y se ha extendido a muchos países, como Canadá desde 2014.",
+    "En España, el Ministerio de Sanidad lanzó en 2013 el proyecto Compromiso por la Calidad de las Sociedades Científicas, con recomendaciones «no hacer» de cada sociedad.",
+    "La semFYC es una de las sociedades que más recomendaciones de este tipo ha elaborado para la medicina de familia.",
+    "Son recomendaciones para situaciones concretas, no prohibiciones: la decisión se adapta siempre a la persona."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Las recomendaciones «no hacer» son listas breves, elaboradas por sociedades científicas y organismos de evaluación, que identifican prácticas habituales de bajo valor. Cada recomendación indica en qué situación no está indicada una intervención: por ejemplo, no pedir pruebas de imagen en el dolor lumbar sin signos de alarma durante las primeras semanas, o no prescribir antibióticos en infecciones respiratorias que suelen ser víricas.",
+      "El movimiento se popularizó con la campaña Choosing Wisely, impulsada en 2012 por la ABIM Foundation en Estados Unidos, en la que cada sociedad de especialistas propuso cinco prácticas que médicos y pacientes deberían cuestionar. Canadá lanzó su versión en 2014 y hoy existen iniciativas similares en numerosos países europeos y de otros continentes."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria toma cada día muchas decisiones sobre pruebas, fármacos y derivaciones. Las intervenciones innecesarias generan efectos adversos, hallazgos casuales que llevan a más pruebas (la llamada cascada diagnóstica), ansiedad, sobrediagnóstico y consumo de tiempo y recursos que podrían dedicarse a lo que sí aporta.",
+      "En España, el Ministerio de Sanidad puso en marcha en abril de 2013 el proyecto Compromiso por la Calidad de las Sociedades Científicas, en el marco de la Red de Agencias de Evaluación de Tecnologías Sanitarias, para reducir intervenciones sin eficacia demostrada, de efectividad escasa o dudosa, o no prioritarias. La semFYC publicó en 2014 un primer documento con 15 recomendaciones dirigidas a la medicina de familia y ha seguido ampliándolas en ediciones posteriores, también para la atención urgente."
+     ]
+    },
+    {
+     "h": "Cómo se aplica en el centro de salud",
+     "ul": [
+      "Conocer las recomendaciones de la propia especialidad y de las sociedades relacionadas (enfermería, pediatría, farmacia).",
+      "Explicar a la persona por qué no se propone una prueba o un fármaco, qué alternativas hay y qué señales harían reconsiderarlo.",
+      "Usar la espera vigilante y la red de seguridad: revisar si la evolución no es la esperada.",
+      "Revisar periódicamente tratamientos crónicos para detectar medicamentos que ya no aportan beneficio.",
+      "Incorporar avisos en la historia clínica electrónica y analizar en equipo los datos de petición y prescripción.",
+      "Evitar cribados en personas o edades en que no han demostrado beneficio."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar: ¿necesito realmente esta prueba o tratamiento?, ¿qué riesgos tiene?, ¿hay opciones más sencillas?, ¿qué pasa si no hago nada por ahora?",
+      "Compartir sus expectativas y preocupaciones; a veces lo que se busca es tranquilidad, que puede lograrse con una buena explicación.",
+      "Entender que una prueba normal no siempre tranquiliza y que un hallazgo casual puede llevar a más pruebas.",
+      "Volver a consultar si los síntomas cambian o empeoran: no hacer ahora no significa no hacer nunca."
+     ]
+    },
+    {
+     "h": "Ejemplos habituales en atención primaria",
+     "ul": [
+      "No prescribir antibióticos en la sinusitis aguda no complicada, salvo situaciones concretas.",
+      "No realizar el antígeno prostático específico (PSA) de forma sistemática en hombres sin síntomas ni antecedentes familiares, sin una decisión informada.",
+      "No solicitar radiografía o resonancia en el dolor lumbar inespecífico sin signos de alarma durante las primeras semanas.",
+      "No mantener indefinidamente inhibidores de la bomba de protones sin una indicación que lo justifique.",
+      "No hacer analíticas de control sistemáticas en personas sanas sin un objetivo definido."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte de nuevo si un síntoma no mejora en el plazo que se le indicó o cambia de características.",
+      "Consulte si aparecen síntomas nuevos como fiebre persistente, pérdida de peso sin explicación o dolor nocturno intenso.",
+      "Llame al 112 si presenta dolor en el pecho, dificultad para respirar, debilidad brusca de un lado del cuerpo, dificultad para hablar o pérdida de conocimiento."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si no me hacen la prueba es para ahorrar. Realidad: el motivo principal es evitar daños y molestias sin beneficio; el ahorro es una consecuencia.",
+      "Mito: más pruebas significan una medicina más segura. Realidad: las pruebas innecesarias generan falsos positivos, sobrediagnóstico y riesgos.",
+      "Mito: las recomendaciones «no hacer» son normas rígidas. Realidad: se aplican a situaciones concretas y siempre se valoran las circunstancias de cada persona."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Quién elabora las recomendaciones «no hacer»?",
+     "a": "Sociedades científicas, con el apoyo de agencias de evaluación de tecnologías sanitarias. En España se impulsaron a través del proyecto Compromiso por la Calidad del Ministerio de Sanidad, y en otros países mediante campañas como Choosing Wisely."
+    },
+    {
+     "q": "¿Y si yo quiero hacerme la prueba igualmente?",
+     "a": "Puede comentarlo con su profesional. Una buena conversación sobre beneficios, riesgos y alternativas suele aclarar la decisión, que debe ser compartida."
+    },
+    {
+     "q": "¿Estas recomendaciones cambian con el tiempo?",
+     "a": "Sí. Se revisan cuando aparece nueva evidencia y las sociedades científicas publican nuevas ediciones periódicamente."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Low-value care: do-not-do recommendations",
+   "resumen": "What do-not-do recommendations are, from Choosing Wisely to Spain’s Commitment to Quality, and how they help avoid tests and treatments without value.",
+   "lead": "Not everything that can be done in medicine should be done. Do-not-do recommendations identify common tests, treatments or procedures that bring no benefit, or whose risks outweigh the benefits, in specific situations. They help protect people from unnecessary harm and make better use of resources.",
+   "claves": [
+    "Low-value care is care that does not improve health, or does so less than the harm or cost it causes.",
+    "The Choosing Wisely campaign began in the United States in 2012 and has spread to many countries, including Canada since 2014.",
+    "In Spain, the Ministry of Health launched the Commitment to Quality of Scientific Societies project in 2013, with do-not-do recommendations from each society.",
+    "semFYC, the Spanish Society of Family and Community Medicine, is one of the societies that has produced the most recommendations of this kind for family medicine.",
+    "They are recommendations for specific situations, not bans: decisions are always tailored to the person."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Do-not-do recommendations are short lists, produced by professional societies and health technology assessment bodies, that identify common low-value practices. Each recommendation states the situation in which an intervention is not indicated: for example, not requesting imaging for low back pain without red flags during the first few weeks, or not prescribing antibiotics for respiratory infections that are usually viral.",
+      "The movement became widely known through the Choosing Wisely campaign, launched in 2012 by the ABIM Foundation in the United States, in which each specialty society proposed five practices that doctors and patients should question. Canada launched its version in 2014, and similar initiatives now exist in many European countries and beyond."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care makes many decisions every day about tests, medicines and referrals. Unnecessary interventions cause adverse effects, incidental findings that lead to more tests (the so-called diagnostic cascade), anxiety, overdiagnosis and use of time and resources that could be devoted to what really helps.",
+      "In Spain, the Ministry of Health launched the Commitment to Quality of Scientific Societies project in April 2013, within the Spanish Network of Health Technology Assessment Agencies, to reduce interventions without proven efficacy, of little or doubtful effectiveness, or of low priority. semFYC published a first document with 15 recommendations for family medicine in 2014 and has continued to extend them in later editions, including for urgent care."
+     ]
+    },
+    {
+     "h": "How it is applied at the health centre",
+     "ul": [
+      "Knowing the recommendations of one’s own specialty and related societies (nursing, paediatrics, pharmacy).",
+      "Explaining to the person why a test or medicine is not being offered, what the alternatives are and which signs would prompt reconsideration.",
+      "Using watchful waiting and safety-netting: reviewing if progress is not as expected.",
+      "Regularly reviewing long-term treatments to identify medicines that no longer bring benefit.",
+      "Building prompts into the electronic record and analysing request and prescribing data as a team.",
+      "Avoiding screening in people or age groups where it has not shown benefit."
+     ]
+    },
+    {
+     "h": "What people can do",
+     "ul": [
+      "Ask: do I really need this test or treatment? What are the risks? Are there simpler options? What happens if I do nothing for now?",
+      "Share your expectations and concerns; sometimes what is sought is reassurance, which a good explanation can provide.",
+      "Understand that a normal test does not always reassure and that an incidental finding can lead to more tests.",
+      "Come back if symptoms change or get worse: not doing something now does not mean never doing it."
+     ]
+    },
+    {
+     "h": "Common examples in primary care",
+     "ul": [
+      "Not prescribing antibiotics for uncomplicated acute sinusitis, except in specific situations.",
+      "Not routinely testing prostate-specific antigen (PSA) in men without symptoms or family history, without an informed decision.",
+      "Not requesting X-rays or MRI for non-specific low back pain without red flags during the first few weeks.",
+      "Not continuing proton pump inhibitors indefinitely without a justifying indication.",
+      "Not carrying out routine blood tests in healthy people without a defined purpose."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice again if a symptom does not improve within the time you were given or changes in character.",
+      "Seek advice if new symptoms appear, such as persistent fever, unexplained weight loss or severe night pain.",
+      "Call your local emergency number (112 in Europe) for chest pain, difficulty breathing, sudden weakness on one side of the body, difficulty speaking or loss of consciousness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if they won’t do the test, it’s to save money. Fact: the main reason is to avoid harm and discomfort without benefit; savings are a by-product.",
+      "Myth: more tests mean safer medicine. Fact: unnecessary tests produce false positives, overdiagnosis and risks.",
+      "Myth: do-not-do recommendations are rigid rules. Fact: they apply to specific situations and each person’s circumstances are always considered."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who writes do-not-do recommendations?",
+     "a": "Professional societies, supported by health technology assessment agencies. In Spain they were promoted through the Ministry of Health’s Commitment to Quality project, and in other countries through campaigns such as Choosing Wisely."
+    },
+    {
+     "q": "What if I want the test anyway?",
+     "a": "You can discuss it with your clinician. A good conversation about benefits, risks and alternatives usually clarifies the decision, which should be shared."
+    },
+    {
+     "q": "Do these recommendations change over time?",
+     "a": "Yes. They are reviewed when new evidence emerges, and professional societies publish new editions periodically."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Recomendaciones de las sociedades científicas. Compromiso por la Calidad de las Sociedades Científicas en España",
+    "org": "Ministerio de Sanidad / Portal de Salud de Castilla y León",
+    "year": 2013,
+    "url": "https://www.saludcastillayleon.es/profesionales/en/compromiso-calidad-sociedades-cientificas-espana/recomendaciones-sociedades-cientificas"
+   },
+   {
+    "t": "Choosing Wisely: More Good Clinical Recommendations to Improve Health Care Quality and Reduce Harm",
+    "org": "American Family Physician (AAFP)",
+    "year": 2013,
+    "url": "https://www.aafp.org/pubs/afp/issues/2013/0801/p164.html"
+   },
+   {
+    "t": "Choosing Wisely Canada",
+    "org": "Choosing Wisely Canada (Unity Health Toronto / Canadian Medical Association)",
+    "year": 2014,
+    "url": "https://choosingwiselycanada.org/"
+   },
+   {
+    "t": "Atlas VPM: two decades informing on unwarranted variations in health care in Spain",
+    "org": "Atlas de Variaciones en la Práctica Médica (Instituto Aragonés de Ciencias de la Salud)",
+    "year": 2024,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11264760/"
+   },
+   {
+    "t": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2003,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715"
+   }
+  ],
+  "relacionadas": [
+   "prevencion-de-la-sobremedicalizacion",
+   "pruebas-con-una-pregunta",
+   "variabilidad-de-la-practica",
+   "antibioticos-con-prudencia",
+   "cribados-con-criterio"
+  ]
+ }
+]

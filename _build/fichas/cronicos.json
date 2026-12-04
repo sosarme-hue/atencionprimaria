@@ -1,0 +1,1850 @@
+[
+ {
+  "slug_es": "riesgo-cardiovascular",
+  "img_query": "blood pressure measurement",
+  "es": {
+   "titulo": "Riesgo cardiovascular",
+   "resumen": "Qué es el riesgo cardiovascular, cómo se calcula en el centro de salud y cómo reducirlo con un plan que tenga en cuenta tu vida y tus preferencias.",
+   "lead": "Las enfermedades del corazón y de las arterias, como el infarto o el ictus, siguen siendo una de las principales causas de muerte, pero en gran parte se pueden prevenir. Más que cada factor por separado, importa el riesgo global de cada persona y lo que esté dispuesta y pueda cambiar.",
+   "claves": [
+    "El riesgo cardiovascular es la probabilidad de sufrir un infarto, un ictus u otro evento vascular en los próximos años.",
+    "Se estima combinando edad, sexo, tabaco, presión arterial, colesterol y otras condiciones como la diabetes o la enfermedad renal.",
+    "Las guías europeas utilizan escalas como SCORE2 y SCORE2-OP para personas sin enfermedad cardiovascular conocida.",
+    "Dejar de fumar, moverse más, comer mejor y controlar la presión arterial son las medidas con más impacto.",
+    "Las decisiones sobre medicación se toman de forma compartida, valorando beneficios, efectos adversos y preferencias."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El riesgo cardiovascular es la probabilidad de tener un episodio cardiovascular (infarto de miocardio, ictus, enfermedad arterial periférica o muerte de causa cardiovascular) en un periodo determinado, normalmente diez años. Se calcula con escalas que combinan varios factores de riesgo, porque estos se potencian entre sí: una presión algo elevada pesa mucho más en una persona fumadora con diabetes que en otra sin otros factores.",
+      "Algunas personas no necesitan escalas porque ya tienen un riesgo alto o muy alto: quienes han tenido un infarto o un ictus, quienes tienen enfermedad renal crónica moderada o grave, diabetes con lesión de órganos, o hipercolesterolemia familiar."
+     ],
+     "ul": [
+      "Factores no modificables: edad, sexo, antecedentes familiares de enfermedad cardiovascular precoz.",
+      "Factores modificables: tabaco, presión arterial, colesterol, glucosa, peso, actividad física, alimentación y alcohol.",
+      "Modificadores: situación socioeconómica, contaminación, enfermedades inflamatorias crónicas, complicaciones del embarazo como la preeclampsia."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La prevención cardiovascular se hace sobre todo en el centro de salud, donde se mide la presión arterial, se piden análisis, se calcula el riesgo y se acompaña a la persona durante años. El Programa de Actividades Preventivas y de Promoción de la Salud (PAPPS) de la semFYC actualizó en 2024 sus recomendaciones preventivas cardiovasculares, y la Sociedad Europea de Cardiología (ESC) publicó en 2024 su guía de presión arterial elevada e hipertensión, que integra el riesgo global en las decisiones de tratamiento.",
+      "La continuidad es clave: un único valor alto no define el riesgo, y las metas deben revisarse según cambian la salud, la edad y las prioridades de la persona."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El equipo recoge la historia (tabaco, antecedentes, síntomas), mide bien la presión arterial, el peso y el perímetro de la cintura, y solicita un análisis con perfil lipídico y glucosa, y cuando procede función renal y albúmina en orina. Con estos datos calcula el riesgo y lo explica en términos comprensibles, por ejemplo «de cada 100 personas como tú, unas X tendrían un episodio en diez años»."
+     ],
+     "ul": [
+      "Escalas validadas en Europa: SCORE2 (de 40 a 69 años) y SCORE2-OP (70 años o más); en algunas comunidades se ha utilizado también REGICOR.",
+      "Plan de estilo de vida acordado: tabaco, actividad física, alimentación, alcohol, sueño.",
+      "Valoración de tratamiento para el colesterol o la presión arterial según el riesgo global y las preferencias.",
+      "Revisiones periódicas para ajustar el plan y reforzar la adherencia.",
+      "Uso de herramientas de ayuda a la decisión para visualizar beneficios absolutos."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Dejar de fumar es la medida individual más eficaz: pide ayuda si la necesitas.",
+      "Moverse cada día y reducir el tiempo sentado.",
+      "Seguir un patrón de alimentación mediterráneo con poca sal y pocos ultraprocesados.",
+      "Conocer sus cifras (presión, colesterol, glucosa) y preguntar qué significan.",
+      "Tomar la medicación tal como se acordó y comentar los efectos adversos en lugar de abandonarla.",
+      "Cuidar el sueño y buscar apoyo para el estrés."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería de familia suele liderar el seguimiento: mediciones, educación, apoyo al cambio de hábitos y control de la adherencia. Medicina de familia valora el riesgo global, decide los tratamientos de forma compartida y coordina con otros especialistas cuando es necesario. Farmacia comunitaria, fisioterapia, nutrición y los recursos comunitarios refuerzan el plan."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta para valorar tu riesgo si tienes más de 40 años y no lo has revisado, o antes si tienes antecedentes familiares de enfermedad cardiovascular precoz.",
+      "Consulta si tienes dolor en las piernas al caminar que cede al parar, o cansancio desproporcionado con el esfuerzo.",
+      "Llama al 112 ante dolor u opresión en el pecho de más de unos minutos, sobre todo si se extiende al brazo, cuello o mandíbula o se acompaña de sudor o falta de aire.",
+      "Llama al 112 ante pérdida brusca de fuerza o sensibilidad en un lado del cuerpo, dificultad para hablar, desviación de la boca o pérdida brusca de visión: puede ser un ictus y cada minuto cuenta."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: el infarto es cosa de hombres. Realidad: la enfermedad cardiovascular es una de las principales causas de muerte en mujeres, y sus síntomas pueden ser menos típicos.",
+      "Mito: si tomo pastillas para el colesterol, puedo comer lo que quiera. Realidad: la medicación complementa, pero no sustituye, los hábitos saludables.",
+      "Mito: con el colesterol un poco alto ya hay que tratar. Realidad: la decisión depende del riesgo global, no de una cifra aislada.",
+      "Mito: si me encuentro bien, mi riesgo es bajo. Realidad: los factores de riesgo suelen ser silenciosos hasta que causan un episodio."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cada cuánto debo calcular mi riesgo cardiovascular?",
+     "a": "Depende de tu edad y de tus factores de riesgo. En personas con riesgo bajo puede revisarse cada varios años; si hay factores de riesgo, se hace con más frecuencia. Tu equipo te indicará el intervalo adecuado."
+    },
+    {
+     "q": "¿Qué es SCORE2?",
+     "a": "Es una escala europea que estima el riesgo a diez años de infarto o ictus, mortales y no mortales, en personas sin enfermedad cardiovascular previa, ajustada por regiones de riesgo."
+    },
+    {
+     "q": "¿Tomar aspirina previene el infarto en personas sanas?",
+     "a": "En personas sin enfermedad cardiovascular previa no se recomienda de forma general, porque el riesgo de sangrado puede superar el beneficio. No la tomes sin consultarlo."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Cardiovascular risk",
+   "resumen": "What cardiovascular risk is, how it is calculated at the health centre and how to reduce it with a plan that fits your life and preferences.",
+   "lead": "Diseases of the heart and arteries, such as heart attack and stroke, remain leading causes of death, but they are largely preventable. More than each factor on its own, what matters is each person’s overall risk and what they are willing and able to change.",
+   "claves": [
+    "Cardiovascular risk is the likelihood of having a heart attack, stroke or other vascular event in the coming years.",
+    "It is estimated by combining age, sex, smoking, blood pressure, cholesterol and other conditions such as diabetes or kidney disease.",
+    "European guidelines use scores such as SCORE2 and SCORE2-OP for people without known cardiovascular disease.",
+    "Stopping smoking, moving more, eating better and controlling blood pressure are the measures with the greatest impact.",
+    "Decisions about medication are shared, weighing benefits, side effects and preferences."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Cardiovascular risk is the probability of a cardiovascular event (heart attack, stroke, peripheral arterial disease or cardiovascular death) over a given period, usually ten years. It is calculated with scores that combine several risk factors, because they amplify each other: slightly raised blood pressure weighs much more in a smoker with diabetes than in someone without other factors.",
+      "Some people do not need scores because they are already at high or very high risk: those who have had a heart attack or stroke, people with moderate or severe chronic kidney disease, diabetes with organ damage, or familial hypercholesterolaemia."
+     ],
+     "ul": [
+      "Non-modifiable factors: age, sex, family history of premature cardiovascular disease.",
+      "Modifiable factors: smoking, blood pressure, cholesterol, glucose, weight, physical activity, diet and alcohol.",
+      "Modifiers: socioeconomic status, air pollution, chronic inflammatory diseases, pregnancy complications such as pre-eclampsia."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Cardiovascular prevention happens mainly at the health centre, where blood pressure is measured, blood tests are ordered, risk is calculated and the person is supported over years. The semFYC PAPPS programme updated its cardiovascular prevention recommendations in 2024, and the European Society of Cardiology (ESC) published its 2024 guideline on elevated blood pressure and hypertension, which integrates overall risk into treatment decisions.",
+      "Continuity is key: a single high reading does not define risk, and goals should be reviewed as health, age and the person’s priorities change."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "The team takes a history (smoking, family history, symptoms), measures blood pressure, weight and waist circumference properly, and orders blood tests with a lipid profile and glucose, plus kidney function and urine albumin when appropriate. With these data the team calculates risk and explains it understandably, for example ‘out of 100 people like you, about X would have an event in ten years’."
+     ],
+     "ul": [
+      "Scores validated in Europe: SCORE2 (ages 40 to 69) and SCORE2-OP (70 and over); some Spanish regions have also used REGICOR.",
+      "An agreed lifestyle plan: smoking, physical activity, diet, alcohol, sleep.",
+      "Considering treatment for cholesterol or blood pressure according to overall risk and preferences.",
+      "Regular reviews to adjust the plan and support adherence.",
+      "Decision aids to visualise absolute benefits."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Stopping smoking is the most effective single measure: ask for help if you need it.",
+      "Move every day and reduce time spent sitting.",
+      "Follow a Mediterranean-style eating pattern with little salt and few ultra-processed foods.",
+      "Know your numbers (blood pressure, cholesterol, glucose) and ask what they mean.",
+      "Take medication as agreed and discuss side effects rather than stopping it.",
+      "Look after your sleep and seek support for stress."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family nurses usually lead follow-up: measurements, education, support for lifestyle change and adherence. Family doctors assess overall risk, make shared treatment decisions and coordinate with other specialists when needed. Community pharmacy, physiotherapy, nutrition services and community resources reinforce the plan."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Ask for a risk assessment if you are over 40 and have not had one, or earlier if you have a family history of premature cardiovascular disease.",
+      "Seek advice if you have leg pain on walking that eases when you stop, or disproportionate tiredness on exertion.",
+      "Call your local emergency number (112 in Europe) for chest pain or tightness lasting more than a few minutes, especially if it spreads to the arm, neck or jaw or comes with sweating or breathlessness.",
+      "Call your local emergency number (112 in Europe) for sudden weakness or numbness on one side of the body, difficulty speaking, a drooping mouth or sudden loss of vision: it may be a stroke and every minute counts."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: heart attacks are a male problem. Fact: cardiovascular disease is a leading cause of death in women, and their symptoms may be less typical.",
+      "Myth: if I take cholesterol tablets, I can eat what I like. Fact: medication complements but does not replace healthy habits.",
+      "Myth: slightly high cholesterol always needs treatment. Fact: the decision depends on overall risk, not a single number.",
+      "Myth: if I feel well, my risk is low. Fact: risk factors are usually silent until they cause an event."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How often should my cardiovascular risk be calculated?",
+     "a": "It depends on your age and risk factors. In low-risk people it may be reviewed every few years; with risk factors, more often. Your team will advise the right interval."
+    },
+    {
+     "q": "What is SCORE2?",
+     "a": "It is a European score that estimates the ten-year risk of fatal and non-fatal heart attack or stroke in people without previous cardiovascular disease, adjusted for regional risk."
+    },
+    {
+     "q": "Does aspirin prevent heart attacks in healthy people?",
+     "a": "In people without previous cardiovascular disease it is not generally recommended, because the bleeding risk may outweigh the benefit. Don’t take it without advice."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Recomendaciones preventivas cardiovasculares. Actualización PAPPS 2024",
+    "org": "semFYC – PAPPS (Atención Primaria 2024;56:103123)",
+    "year": 2024,
+    "url": "https://sms.carm.es/ricsmur/handle/123456789/23057?show=full"
+   },
+   {
+    "t": "2024 ESC Guidelines for the Management of Elevated Blood Pressure and Hypertension",
+    "org": "European Society of Cardiology (ESC)",
+    "year": 2024,
+    "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension"
+   },
+   {
+    "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+    "org": "semFYC – PAPPS (Atención Primaria 2024;56 Supl 1:103133)",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+   },
+   {
+    "t": "A & B Recommendations",
+    "org": "US Preventive Services Task Force (USPSTF)",
+    "year": 2025,
+    "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations"
+   },
+   {
+    "t": "WHO report on the global tobacco epidemic, 2025: warning about the dangers of tobacco",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/publications/i/item/9789240112063"
+   }
+  ],
+  "relacionadas": [
+   "hipertension-arterial",
+   "diabetes-y-salud-metabolica",
+   "tabaco-y-otras-adicciones",
+   "actividad-fisica-y-alimentacion",
+   "decisiones-compartidas"
+  ]
+ },
+ {
+  "slug_es": "diabetes-y-salud-metabolica",
+  "img_query": "blood glucose meter",
+  "es": {
+   "titulo": "Diabetes y salud metabólica",
+   "resumen": "Diabetes tipo 2, prediabetes y obesidad en atención primaria: objetivos personalizados, autocuidado, prevención de complicaciones y carga del tratamiento.",
+   "lead": "La diabetes tipo 2 es una de las enfermedades crónicas más frecuentes y se atiende sobre todo en el centro de salud. Vivir bien con ella depende de objetivos realistas, de un buen autocuidado y de un tratamiento que proteja el corazón y los riñones sin convertirse en una carga excesiva.",
+   "claves": [
+    "La diabetes tipo 2 suele avanzar sin síntomas durante años, por eso se busca en personas con factores de riesgo.",
+    "Los objetivos de control, como la hemoglobina glucosilada (HbA1c), se personalizan según la edad, la fragilidad, el riesgo de hipoglucemias y las preferencias.",
+    "Los Standards of Care de la American Diabetes Association de 2026 refuerzan la protección cardiovascular y renal y el uso de la tecnología.",
+    "El cribado de complicaciones (ojos, riñón, pies) forma parte del seguimiento anual.",
+    "La alimentación, la actividad física y el sueño son parte del tratamiento, no un complemento."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La diabetes es un grupo de enfermedades en las que la glucosa en sangre está elevada de forma mantenida, porque el cuerpo no produce suficiente insulina o no la utiliza bien. La diabetes tipo 2, la más frecuente en personas adultas, se relaciona con la herencia, la edad, el exceso de peso abdominal, el sedentarismo y la alimentación. La diabetes tipo 1 es autoinmune y requiere insulina desde el diagnóstico.",
+      "La prediabetes describe valores de glucosa por encima de lo normal pero sin llegar a diabetes; es una oportunidad para intervenir con cambios en el estilo de vida. La «salud metabólica» engloba también la obesidad, la esteatosis hepática asociada a disfunción metabólica, la hipertensión y las alteraciones del colesterol, que a menudo aparecen juntas."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La mayoría de las personas con diabetes tipo 2 se diagnostican y siguen en atención primaria, que coordina además la detección de complicaciones y la relación con endocrinología, oftalmología, nefrología o podología. La diabetes aumenta el riesgo de infarto, ictus, enfermedad renal, pérdida de visión y amputaciones, pero un buen seguimiento reduce mucho estas complicaciones.",
+      "Los Standards of Care in Diabetes 2026 de la ADA, publicados como suplemento de Diabetes Care, recomiendan, entre otras novedades, ofrecer monitorización continua de glucosa desde el diagnóstico a las personas tratadas con insulina u otros fármacos que pueden causar hipoglucemias. Las guías KDIGO de 2024 sobre enfermedad renal crónica y las recomendaciones cardiovasculares del PAPPS de 2024 refuerzan la valoración conjunta del riesgo cardiorrenal."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Tras el diagnóstico, el equipo valora la situación global de la persona y acuerda un plan. Para muchas personas adultas el objetivo de HbA1c se sitúa alrededor del 7 %, pero puede ser más estricto en personas jóvenes sin riesgo de hipoglucemias y más flexible en personas mayores frágiles o con muchas enfermedades. La elección del tratamiento tiene en cuenta si hay enfermedad cardiovascular, renal o insuficiencia cardiaca, el peso, el riesgo de hipoglucemias, el coste y la preferencia de la persona."
+     ],
+     "ul": [
+      "Análisis periódico de HbA1c, perfil lipídico, función renal (filtrado glomerular) y cociente albúmina/creatinina en orina.",
+      "Cribado de retinopatía, a menudo con retinografía en el propio centro de salud.",
+      "Exploración de los pies: sensibilidad con monofilamento, pulsos, piel y uñas.",
+      "Educación terapéutica en autocontrol, alimentación, actividad física, manejo de hipoglucemias y cuidado de los pies.",
+      "Revisión de la vacunación (gripe, neumococo, hepatitis B según el caso) y de la salud bucodental."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Aprender sobre su diabetes: entender qué mide cada análisis y qué significan sus objetivos.",
+      "Seguir un patrón de alimentación saludable, con atención a la cantidad y el tipo de hidratos de carbono.",
+      "Moverse cada día y añadir ejercicios de fuerza; reducir el tiempo sentado.",
+      "Revisar sus pies a diario y usar calzado adecuado.",
+      "Si usa medicamentos que pueden causar hipoglucemia, saber reconocerla y cómo actuar.",
+      "Contar en consulta cómo le afecta el tratamiento: la carga del tratamiento también importa."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería de familia lidera la educación terapéutica y el seguimiento; medicina de familia ajusta el plan y coordina con otros niveles; podología, oftalmología, nefrología y endocrinología intervienen cuando es necesario. La farmacia ayuda con la adherencia y la técnica de los dispositivos, y los programas de pacientes expertos y los grupos educativos aportan apoyo entre iguales."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta si tienes mucha sed, orinas con frecuencia, pierdes peso sin motivo o te notas muy cansado.",
+      "Consulta si tienes hipoglucemias repetidas o glucemias muy altas de forma mantenida.",
+      "Consulta pronto ante cualquier herida, ampolla, cambio de color o dolor en los pies.",
+      "Llama al 112 si una persona con diabetes está confusa, muy somnolienta o inconsciente, tiene una hipoglucemia que no mejora o presenta vómitos, respiración rápida y gran malestar.",
+      "Llama al 112 ante dolor torácico, síntomas de ictus o pérdida brusca de visión."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: tener diabetes significa no poder comer nunca nada dulce. Realidad: lo importante es el patrón global y la cantidad; se puede planificar con el equipo.",
+      "Mito: empezar con insulina significa que he fracasado. Realidad: la diabetes tipo 2 evoluciona y la insulina es una herramienta más.",
+      "Mito: la diabetes tipo 2 es una diabetes leve. Realidad: puede causar complicaciones graves si no se controla.",
+      "Mito: si me encuentro bien, no hace falta ir a las revisiones. Realidad: muchas complicaciones se detectan antes de dar síntomas."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Se puede revertir la diabetes tipo 2?",
+     "a": "En algunas personas, una pérdida de peso importante y mantenida puede llevar a la remisión, es decir, a cifras normales sin medicación. No ocurre en todos los casos y requiere seguimiento continuado."
+    },
+    {
+     "q": "¿Necesito un sensor de glucosa?",
+     "a": "Depende de tu tratamiento y de tu situación. Las guías recomiendan la monitorización continua especialmente en personas tratadas con insulina. Habla con tu equipo sobre los criterios de financiación de tu comunidad."
+    },
+    {
+     "q": "¿Cada cuánto debo hacerme el fondo de ojo?",
+     "a": "La periodicidad depende de los resultados previos y del control de la diabetes; con frecuencia se realiza cada uno o dos años. Tu equipo te citará según tu caso."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Diabetes and metabolic health",
+   "resumen": "Type 2 diabetes, prediabetes and obesity in primary care: personalised goals, self-management, preventing complications and treatment burden.",
+   "lead": "Type 2 diabetes is one of the most common long-term conditions and is managed mainly at the health centre. Living well with it depends on realistic goals, good self-management and treatment that protects the heart and kidneys without becoming an excessive burden.",
+   "claves": [
+    "Type 2 diabetes often progresses without symptoms for years, so it is looked for in people with risk factors.",
+    "Control targets such as glycated haemoglobin (HbA1c) are personalised according to age, frailty, risk of hypoglycaemia and preferences.",
+    "The American Diabetes Association’s 2026 Standards of Care strengthen cardiovascular and kidney protection and the use of technology.",
+    "Screening for complications (eyes, kidneys, feet) is part of the annual review.",
+    "Diet, physical activity and sleep are part of treatment, not an add-on."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Diabetes is a group of conditions in which blood glucose is persistently raised, because the body does not produce enough insulin or does not use it well. Type 2 diabetes, the most common form in adults, is linked to genetics, age, excess abdominal weight, inactivity and diet. Type 1 diabetes is autoimmune and requires insulin from diagnosis.",
+      "Prediabetes describes glucose levels above normal but below the diabetes threshold; it is an opportunity to act through lifestyle change. ‘Metabolic health’ also covers obesity, metabolic dysfunction-associated fatty liver disease, high blood pressure and cholesterol disorders, which often occur together."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most people with type 2 diabetes are diagnosed and followed up in primary care, which also coordinates screening for complications and links with endocrinology, ophthalmology, nephrology and podiatry. Diabetes increases the risk of heart attack, stroke, kidney disease, sight loss and amputation, but good follow-up greatly reduces these complications.",
+      "The ADA Standards of Care in Diabetes 2026, published as a supplement to Diabetes Care, recommend among other updates offering continuous glucose monitoring from diagnosis to people treated with insulin or other medicines that can cause hypoglycaemia. The 2024 KDIGO chronic kidney disease guideline and the 2024 PAPPS cardiovascular recommendations reinforce joint assessment of cardiorenal risk."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "After diagnosis, the team assesses the person’s overall situation and agrees a plan. For many adults the HbA1c target is around 7%, but it may be tighter in younger people without hypoglycaemia risk and more relaxed in frail older people or those with many conditions. Treatment choice takes into account cardiovascular disease, kidney disease or heart failure, weight, hypoglycaemia risk, cost and the person’s preference."
+     ],
+     "ul": [
+      "Regular HbA1c, lipid profile, kidney function (glomerular filtration rate) and urine albumin-to-creatinine ratio.",
+      "Retinopathy screening, often with retinal photography at the health centre.",
+      "Foot examination: monofilament sensation, pulses, skin and nails.",
+      "Therapeutic education on self-monitoring, diet, physical activity, managing hypoglycaemia and foot care.",
+      "Reviewing vaccinations (flu, pneumococcus, hepatitis B where indicated) and oral health."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Learn about your diabetes: understand what each test measures and what your targets mean.",
+      "Follow a healthy eating pattern, paying attention to the amount and type of carbohydrates.",
+      "Move every day and add strength exercises; reduce sitting time.",
+      "Check your feet daily and wear suitable footwear.",
+      "If you take medicines that can cause hypoglycaemia, learn to recognise it and what to do.",
+      "Tell your team how treatment affects you: treatment burden matters too."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family nurses lead therapeutic education and follow-up; family doctors adjust the plan and coordinate with other services; podiatry, ophthalmology, nephrology and endocrinology are involved when needed. Pharmacists help with adherence and device technique, and expert patient programmes and education groups provide peer support."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you are very thirsty, pass urine frequently, lose weight without reason or feel very tired.",
+      "Seek advice if you have repeated hypoglycaemia or persistently very high glucose readings.",
+      "Seek advice promptly for any wound, blister, colour change or pain in your feet.",
+      "Call your local emergency number (112 in Europe) if a person with diabetes is confused, very drowsy or unconscious, has hypoglycaemia that does not improve, or has vomiting, rapid breathing and feels very unwell.",
+      "Call your local emergency number (112 in Europe) for chest pain, stroke symptoms or sudden loss of vision."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: having diabetes means never eating anything sweet. Fact: what matters is the overall pattern and quantity; it can be planned with your team.",
+      "Myth: starting insulin means I have failed. Fact: type 2 diabetes changes over time and insulin is one more tool.",
+      "Myth: type 2 diabetes is a mild diabetes. Fact: it can cause serious complications if not controlled.",
+      "Myth: if I feel well, I don’t need check-ups. Fact: many complications are detected before they cause symptoms."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can type 2 diabetes be reversed?",
+     "a": "In some people, substantial and sustained weight loss can lead to remission, meaning normal levels without medication. It does not happen in every case and needs ongoing follow-up."
+    },
+    {
+     "q": "Do I need a glucose sensor?",
+     "a": "It depends on your treatment and situation. Guidelines recommend continuous monitoring especially for people treated with insulin. Ask your team about funding criteria in your region."
+    },
+    {
+     "q": "How often should I have my eyes checked?",
+     "a": "It depends on previous results and diabetes control; it is often every one or two years. Your team will arrange it according to your case."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Standards of Care in Diabetes—2026",
+    "org": "American Diabetes Association (Diabetes Care 2026;49 Supl 1)",
+    "year": 2025,
+    "url": "https://diabetesjournals.org/care/issue/49/Supplement_1"
+   },
+   {
+    "t": "American Diabetes Association Releases Standards of Care in Diabetes—2026",
+    "org": "American Diabetes Association",
+    "year": 2025,
+    "url": "https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2026"
+   },
+   {
+    "t": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+    "org": "KDIGO (Kidney International 2024;105(4S))",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38490803/"
+   },
+   {
+    "t": "Recomendaciones preventivas cardiovasculares. Actualización PAPPS 2024",
+    "org": "semFYC – PAPPS (Atención Primaria 2024;56:103123)",
+    "year": 2024,
+    "url": "https://sms.carm.es/ricsmur/handle/123456789/23057?show=full"
+   },
+   {
+    "t": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+    "org": "OMS / British Journal of Sports Medicine",
+    "year": 2020,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719906/"
+   }
+  ],
+  "relacionadas": [
+   "riesgo-cardiovascular",
+   "enfermedad-renal-cronica",
+   "retinografia-y-cribado-de-retinopatia",
+   "alimentacion-y-enfermedades-cronicas",
+   "autocuidado-acompanado"
+  ]
+ },
+ {
+  "slug_es": "enfermedad-respiratoria-cronica",
+  "img_query": "asthma inhaler",
+  "es": {
+   "titulo": "Enfermedad respiratoria crónica",
+   "resumen": "EPOC y asma en el centro de salud: diagnóstico con espirometría, técnica inhalatoria, plan de acción y seguimiento para vivir con menos síntomas.",
+   "lead": "La EPOC y el asma son las enfermedades respiratorias crónicas más frecuentes. Con un diagnóstico bien hecho, una buena técnica con los inhaladores, actividad física y un plan de acción claro, la mayoría de las personas puede controlar los síntomas y prevenir crisis.",
+   "claves": [
+    "La espirometría es la prueba clave para confirmar el diagnóstico de EPOC y apoyar el de asma.",
+    "Según el informe GOLD 2026, la EPOC se confirma con un cociente FEV1/FVC menor de 0,70 tras broncodilatador.",
+    "Muchas personas usan mal sus inhaladores: revisar la técnica en cada visita es tan importante como elegir el fármaco.",
+    "La estrategia GINA desaconseja tratar el asma de adultos y adolescentes solo con broncodilatadores de rescate, sin tratamiento antiinflamatorio.",
+    "Dejar de fumar, vacunarse y mantenerse activo mejoran la evolución de ambas enfermedades."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La enfermedad pulmonar obstructiva crónica (EPOC) es una enfermedad frecuente, prevenible y tratable que causa síntomas respiratorios persistentes (falta de aire, tos, expectoración) por alteraciones de las vías aéreas o de los alvéolos. Su principal causa es el tabaco, aunque también influyen la exposición a humos de biomasa, la contaminación, el trabajo y factores del desarrollo pulmonar.",
+      "El asma es una enfermedad inflamatoria crónica de las vías respiratorias que produce síntomas variables (pitos, falta de aire, opresión en el pecho, tos) que cambian con el tiempo y en intensidad. Puede empezar a cualquier edad. Otras enfermedades respiratorias crónicas que se atienden en primaria son las bronquiectasias, la apnea del sueño y las enfermedades pulmonares intersticiales."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La EPOC está infradiagnosticada: muchas personas atribuyen la falta de aire a la edad o al tabaco y no consultan. El informe GOLD 2026 recomienda buscar activamente la enfermedad en personas con factores de riesgo y síntomas, y plantea como objetivo un estado de baja actividad de la enfermedad, priorizando el control de síntomas y la prevención de la progresión.",
+      "La estrategia GINA, que se actualiza cada año (su informe vigente es de 2026), insiste en que el asma se trate con un componente antiinflamatorio para reducir el riesgo de crisis graves. Atención primaria es el lugar del diagnóstico, del ajuste del tratamiento, de la educación y del seguimiento continuado."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El abordaje combina diagnóstico, tratamiento farmacológico y no farmacológico, educación y un plan de seguimiento. Las decisiones sobre inhaladores se toman según los síntomas, las exacerbaciones previas, la capacidad para usar cada dispositivo y las preferencias de la persona."
+     ],
+     "ul": [
+      "Espirometría con prueba broncodilatadora, realizada por personal entrenado y con control de calidad.",
+      "Cuestionarios validados: CAT o mMRC para la EPOC, ACT para el control del asma.",
+      "Revisión de la técnica inhalatoria en cada visita, con demostración práctica y elección del dispositivo más adecuado.",
+      "Plan de acción por escrito: qué hacer cuando empeoran los síntomas y cuándo pedir ayuda.",
+      "Vacunación según el calendario vigente (gripe, COVID-19, neumococo y otras indicadas).",
+      "Derivación a rehabilitación respiratoria, a neumología o a programas de oxigenoterapia cuando procede."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Dejar de fumar y evitar el humo ajeno: es la medida más importante en la EPOC.",
+      "Pedir que revisen cómo usa sus inhaladores y repetir la técnica en casa.",
+      "Mantenerse activo: caminar a diario y, si se lo indican, participar en un programa de rehabilitación respiratoria.",
+      "Conocer sus desencadenantes del asma (alérgenos, infecciones, ejercicio sin preparación, humo) y cómo evitarlos.",
+      "Tener a mano su plan de acción y saber reconocer una exacerbación.",
+      "Vacunarse cuando le corresponda."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería realiza espirometrías, enseña la técnica inhalatoria y coordina la educación; medicina de familia diagnostica, ajusta el tratamiento y valora comorbilidades; fisioterapia aporta ejercicios respiratorios y rehabilitación; la farmacia comunitaria refuerza la técnica y la adherencia. En la EPOC avanzada, la atención domiciliaria y los cuidados paliativos ayudan a controlar la falta de aire y a planificar decisiones."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta si tienes tos o falta de aire persistentes, sobre todo si fumas o has fumado.",
+      "Consulta si usas el inhalador de rescate con más frecuencia de lo habitual o te despiertas por la noche con síntomas.",
+      "Consulta si cambia el color o la cantidad del esputo, o aparece fiebre.",
+      "Llama al 112 si la falta de aire es intensa y no mejora con tu medicación de rescate, si no puedes hablar con frases completas, tienes los labios o las uñas azulados, confusión o somnolencia."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la falta de aire es normal al hacerse mayor. Realidad: puede ser un síntoma de EPOC, asma o enfermedad cardiaca, y merece consulta.",
+      "Mito: los inhaladores con corticoides son peligrosos. Realidad: a las dosis inhaladas habituales son seguros y reducen las crisis de asma.",
+      "Mito: si tengo EPOC ya no merece la pena dejar de fumar. Realidad: dejarlo frena la progresión en cualquier fase.",
+      "Mito: con asma no se puede hacer deporte. Realidad: con buen control, la mayoría de las personas con asma pueden hacer ejercicio con normalidad."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Por qué tengo que soplar tan fuerte en la espirometría?",
+     "a": "La prueba mide cuánto aire puedes expulsar y a qué velocidad. Requiere un esfuerzo máximo para que los resultados sean fiables; el personal de enfermería te guiará."
+    },
+    {
+     "q": "¿Puedo usar solo el inhalador de rescate si tengo asma?",
+     "a": "En adultos y adolescentes no se recomienda usar solo broncodilatadores de rescate sin tratamiento antiinflamatorio, porque aumenta el riesgo de crisis graves. Tu equipo te propondrá la pauta adecuada."
+    },
+    {
+     "q": "¿La EPOC tiene cura?",
+     "a": "No tiene cura, pero se puede tratar: dejar de fumar, el ejercicio, la rehabilitación y los inhaladores bien usados mejoran los síntomas y la calidad de vida."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Chronic respiratory disease",
+   "resumen": "COPD and asthma at the health centre: diagnosis with spirometry, inhaler technique, action plans and follow-up to live with fewer symptoms.",
+   "lead": "COPD and asthma are the most common chronic respiratory diseases. With an accurate diagnosis, good inhaler technique, physical activity and a clear action plan, most people can control symptoms and prevent attacks.",
+   "claves": [
+    "Spirometry is the key test to confirm a COPD diagnosis and support an asthma diagnosis.",
+    "According to the GOLD 2026 report, COPD is confirmed by a post-bronchodilator FEV1/FVC ratio below 0.70.",
+    "Many people use their inhalers incorrectly: checking technique at every visit matters as much as choosing the medicine.",
+    "The GINA strategy advises against treating asthma in adults and adolescents with reliever bronchodilators alone, without anti-inflammatory treatment.",
+    "Stopping smoking, getting vaccinated and staying active improve the course of both diseases."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Chronic obstructive pulmonary disease (COPD) is a common, preventable and treatable condition that causes persistent respiratory symptoms (breathlessness, cough, sputum) due to changes in the airways or air sacs. Its main cause is smoking, although exposure to biomass smoke, air pollution, occupational exposures and lung development factors also play a part.",
+      "Asthma is a chronic inflammatory disease of the airways that causes variable symptoms (wheeze, breathlessness, chest tightness, cough) that change over time and in intensity. It can start at any age. Other chronic respiratory conditions managed in primary care include bronchiectasis, sleep apnoea and interstitial lung diseases."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "COPD is underdiagnosed: many people attribute breathlessness to age or smoking and do not seek help. The GOLD 2026 report recommends actively looking for the disease in people with risk factors and symptoms, and sets the goal of a low disease activity state, prioritising symptom control and preventing progression.",
+      "The GINA strategy, updated every year (its current report is from 2026), stresses that asthma should be treated with an anti-inflammatory component to reduce the risk of severe attacks. Primary care is where diagnosis, treatment adjustment, education and ongoing follow-up take place."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Care combines diagnosis, medication and non-drug treatment, education and a follow-up plan. Decisions about inhalers depend on symptoms, previous exacerbations, the ability to use each device and the person’s preferences."
+     ],
+     "ul": [
+      "Spirometry with a bronchodilator test, performed by trained staff with quality control.",
+      "Validated questionnaires: CAT or mMRC for COPD, ACT for asthma control.",
+      "Checking inhaler technique at every visit, with practical demonstration and choice of the most suitable device.",
+      "A written action plan: what to do when symptoms worsen and when to seek help.",
+      "Vaccination according to the current schedule (flu, COVID-19, pneumococcus and others as indicated).",
+      "Referral to pulmonary rehabilitation, respiratory medicine or oxygen programmes when appropriate."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Stop smoking and avoid second-hand smoke: it is the most important measure in COPD.",
+      "Ask for your inhaler technique to be checked and practise it at home.",
+      "Stay active: walk every day and, if advised, join a pulmonary rehabilitation programme.",
+      "Know your asthma triggers (allergens, infections, exercise without warm-up, smoke) and how to avoid them.",
+      "Keep your action plan to hand and learn to recognise a flare-up.",
+      "Get vaccinated when you are eligible."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Nurses perform spirometry, teach inhaler technique and coordinate education; family doctors diagnose, adjust treatment and assess other conditions; physiotherapists provide breathing exercises and rehabilitation; community pharmacists reinforce technique and adherence. In advanced COPD, home care and palliative care help control breathlessness and plan decisions."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you have a persistent cough or breathlessness, especially if you smoke or used to smoke.",
+      "Seek advice if you use your reliever inhaler more than usual or wake at night with symptoms.",
+      "Seek advice if the colour or amount of your sputum changes, or you develop a fever.",
+      "Call your local emergency number (112 in Europe) if breathlessness is severe and does not improve with your reliever, if you cannot speak in full sentences, have blue lips or nails, confusion or drowsiness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: breathlessness is normal as you get older. Fact: it may be a symptom of COPD, asthma or heart disease and should be checked.",
+      "Myth: steroid inhalers are dangerous. Fact: at usual inhaled doses they are safe and reduce asthma attacks.",
+      "Myth: if I have COPD it’s not worth stopping smoking. Fact: quitting slows progression at any stage.",
+      "Myth: people with asthma can’t do sport. Fact: with good control, most people with asthma can exercise normally."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why do I have to blow so hard during spirometry?",
+     "a": "The test measures how much air you can blow out and how fast. It requires maximum effort for reliable results; the nurse will guide you."
+    },
+    {
+     "q": "Can I use only my reliever inhaler if I have asthma?",
+     "a": "For adults and adolescents, using reliever bronchodilators alone without anti-inflammatory treatment is not recommended, because it increases the risk of severe attacks. Your team will suggest the right regimen."
+    },
+    {
+     "q": "Can COPD be cured?",
+     "a": "It cannot be cured, but it can be treated: stopping smoking, exercise, rehabilitation and well-used inhalers improve symptoms and quality of life."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "2026 GOLD Report and Pocket Guide",
+    "org": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+    "year": 2025,
+    "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/"
+   },
+   {
+    "t": "2026 GINA Strategy Report",
+    "org": "Global Initiative for Asthma (GINA)",
+    "year": 2026,
+    "url": "https://ginasthma.org/2026-gina-strategy-report/"
+   },
+   {
+    "t": "WHO report on the global tobacco epidemic, 2025: warning about the dangers of tobacco",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/publications/i/item/9789240112063"
+   },
+   {
+    "t": "Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado año 2026",
+    "org": "Consejo Interterritorial del Sistema Nacional de Salud",
+    "year": 2025,
+    "url": "https://www.saludcastillayleon.es/profesionales/en/vacunaciones/calendario-comun-vacunacion-inmunizacion-largo-toda-vida-re.files/3203327-CalendarioVacunacion_Todalavida%20CISNS%202026.pdf"
+   },
+   {
+    "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+    "org": "semFYC – PAPPS (Atención Primaria 2024;56 Supl 1:103133)",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+   }
+  ],
+  "relacionadas": [
+   "espirometria",
+   "tabaco-y-otras-adicciones",
+   "tos-y-sintomas-respiratorios",
+   "autocuidado-acompanado",
+   "vacunacion-a-lo-largo-de-la-vida"
+  ]
+ },
+ {
+  "slug_es": "dolor-persistente",
+  "img_query": "physiotherapy exercise back pain",
+  "es": {
+   "titulo": "Dolor persistente",
+   "resumen": "Dolor de más de tres meses: por qué no siempre indica daño y cómo se aborda en atención primaria con objetivos funcionales y mirada biopsicosocial.",
+   "lead": "Cuando el dolor dura meses, cambia la vida: el sueño, el ánimo, el trabajo y las relaciones. El objetivo no suele ser que desaparezca por completo, sino recuperar actividades que importan. En atención primaria lo abordamos de forma integral, sin quitarle importancia y sin depender solo de pastillas o pruebas.",
+   "claves": [
+    "Se habla de dolor persistente o crónico cuando dura o reaparece durante más de tres meses.",
+    "En el dolor persistente, la intensidad del dolor no refleja necesariamente el grado de daño en los tejidos: el sistema nervioso se vuelve más sensible.",
+    "El ejercicio adaptado y mantenerse activo son pilares del tratamiento, con beneficios demostrados en muchas formas de dolor.",
+    "Los analgésicos tienen un papel limitado, y los opioides en dolor crónico no oncológico deben usarse con mucha prudencia.",
+    "Acordar objetivos funcionales («volver a caminar con mi nieta») ayuda más que perseguir un dolor cero."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El dolor agudo es una señal de alarma útil: avisa de una lesión y suele desaparecer cuando esta se cura. El dolor persistente es el que se mantiene o se repite más de tres meses. Puede asociarse a una enfermedad conocida (artrosis, diabetes, secuelas de una cirugía) o no tener una causa estructural clara, como ocurre en muchos casos de dolor lumbar, cervical o generalizado.",
+      "Con el tiempo, el sistema nervioso puede amplificar las señales de dolor (sensibilización central), de modo que estímulos normales se perciben como dolorosos. Los pensamientos, las emociones, el sueño, el estrés y el contexto social influyen en cómo se vive el dolor; reconocerlo no significa que el dolor sea «imaginario», sino que hay más vías para tratarlo."
+     ],
+     "ul": [
+      "Dolor musculoesquelético: lumbar, cervical, de hombro, artrosis.",
+      "Dolor neuropático: tras un herpes zóster, por diabetes, por compresión de nervios.",
+      "Dolor primario o nociplástico: fibromialgia, algunos dolores de cabeza, colon irritable.",
+      "Dolor asociado a otras enfermedades crónicas o a tratamientos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El dolor es uno de los motivos de consulta más frecuentes en los centros de salud. La atención primaria conoce a la persona y su contexto, puede coordinar fisioterapia, psicología, trabajo social y otros recursos, y evita las cascadas de pruebas y derivaciones que no ayudan.",
+      "Las recomendaciones «No hacer» de la semFYC y otras sociedades incluyen evitar pruebas de imagen en el dolor lumbar sin signos de alarma y usar los medicamentos con prudencia. Las directrices de la OMS sobre actividad física recuerdan que las personas con enfermedades crónicas también se benefician de mantenerse activas, adaptando el tipo y la intensidad del ejercicio."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El abordaje empieza por escuchar la historia del dolor y su impacto, descartar signos de alarma y explicar qué está ocurriendo con un lenguaje comprensible (educación en neurociencia del dolor). Después se acuerdan objetivos funcionales y un plan combinado."
+     ],
+     "ul": [
+      "Valoración del dolor y su impacto con escalas sencillas (intensidad, interferencia en actividades, sueño y ánimo).",
+      "Educación sobre el dolor y sus mecanismos, para reducir el miedo al movimiento.",
+      "Ejercicio terapéutico progresivo, a menudo con fisioterapia individual o en grupo (escuelas de espalda).",
+      "Abordaje psicológico (terapia cognitivo-conductual, aceptación y compromiso, técnicas de relajación) cuando hay malestar emocional o catastrofismo.",
+      "Revisión de la medicación: usar el menor número de fármacos útiles, evaluar beneficio y retirar lo que no ayuda.",
+      "Atención a factores sociales y laborales, y a la calidad del sueño."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Mantenerse activa dentro de sus posibilidades, aumentando poco a poco (dosificar la actividad, evitando tanto el reposo excesivo como los excesos).",
+      "Elegir una actividad física agradable y regular: caminar, nadar, taichí, yoga, bicicleta.",
+      "Cuidar el sueño y reservar momentos para actividades placenteras.",
+      "Aprender técnicas de manejo del estrés y de la respiración.",
+      "Llevar un diario de actividades y dolor para identificar patrones y avances.",
+      "Comentar en consulta qué medicamentos le ayudan de verdad y cuáles no."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia coordina el plan y revisa la medicación; enfermería acompaña el autocuidado y el seguimiento; fisioterapia diseña ejercicio y educación; psicología aborda el impacto emocional; trabajo social ayuda en dificultades laborales o económicas. Las unidades del dolor y otras especialidades intervienen en casos seleccionados, idealmente con un plan compartido."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta si el dolor dura más de unas semanas, limita tus actividades o te impide dormir.",
+      "Consulta si el dolor se acompaña de pérdida de peso sin causa, fiebre, antecedentes de cáncer o empeora claramente por la noche en reposo.",
+      "Consulta si notas que el ánimo está muy bajo o que el dolor te hace pensar en hacerte daño; tu equipo puede ayudarte.",
+      "Llama al 112 ante dolor de espalda con pérdida de fuerza en las piernas, pérdida de control de la orina o las heces o adormecimiento en la zona genital, o ante dolor torácico o abdominal intenso y súbito."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si me duele, debo hacer reposo. Realidad: en el dolor persistente, el reposo prolongado suele empeorar la función y el dolor.",
+      "Mito: la resonancia mostrará la causa de mi dolor. Realidad: muchos hallazgos de imagen son frecuentes en personas sin dolor y no explican los síntomas.",
+      "Mito: si me tratan psicológicamente es porque creen que me lo invento. Realidad: el dolor es real; el apoyo psicológico es una de las herramientas con evidencia.",
+      "Mito: un analgésico más fuerte lo resolverá. Realidad: los fármacos tienen un efecto limitado en el dolor crónico y pueden causar efectos adversos importantes."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿El dolor crónico se cura?",
+     "a": "En algunas personas mejora mucho o desaparece; en otras persiste, pero se puede reducir su impacto y recuperar actividades. El objetivo es vivir mejor, no solo reducir una cifra en una escala."
+    },
+    {
+     "q": "¿Qué tipo de ejercicio es mejor?",
+     "a": "El que puedas mantener y disfrutes. El ejercicio progresivo y regular es más importante que el tipo concreto. Fisioterapia puede ayudarte a elegir y adaptar."
+    },
+    {
+     "q": "¿Por qué mi médica quiere reducir mi medicación para el dolor?",
+     "a": "Porque algunos fármacos pierden eficacia con el tiempo o causan efectos adversos. Revisarlos y ajustarlos de forma planificada busca un mejor equilibrio entre beneficio y riesgo."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Persistent pain",
+   "resumen": "Pain lasting over three months: why it does not always mean damage, and how primary care tackles it with functional goals and a biopsychosocial approach.",
+   "lead": "When pain lasts for months it changes life: sleep, mood, work and relationships. The aim is not usually to make it disappear completely, but to regain activities that matter. In primary care we address it as a whole, without dismissing it and without relying only on tablets or tests.",
+   "claves": [
+    "Pain is called persistent or chronic when it lasts or recurs for more than three months.",
+    "In persistent pain, its intensity does not necessarily reflect the degree of tissue damage: the nervous system becomes more sensitive.",
+    "Adapted exercise and staying active are pillars of treatment, with proven benefits in many types of pain.",
+    "Painkillers have a limited role, and opioids for chronic non-cancer pain should be used with great caution.",
+    "Agreeing functional goals (‘walking with my granddaughter again’) helps more than chasing zero pain."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Acute pain is a useful warning signal: it alerts us to an injury and usually disappears as it heals. Persistent pain continues or recurs for more than three months. It may be linked to a known condition (osteoarthritis, diabetes, after surgery) or have no clear structural cause, as in many cases of low back, neck or widespread pain.",
+      "Over time, the nervous system can amplify pain signals (central sensitisation), so that normal stimuli are felt as painful. Thoughts, emotions, sleep, stress and social context influence how pain is experienced; recognising this does not mean the pain is ‘imaginary’, but that there are more ways to treat it."
+     ],
+     "ul": [
+      "Musculoskeletal pain: low back, neck, shoulder, osteoarthritis.",
+      "Neuropathic pain: after shingles, due to diabetes, nerve compression.",
+      "Primary or nociplastic pain: fibromyalgia, some headaches, irritable bowel syndrome.",
+      "Pain associated with other long-term conditions or treatments."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Pain is one of the most common reasons for consulting at health centres. Primary care knows the person and their context, can coordinate physiotherapy, psychology, social work and other resources, and avoids cascades of tests and referrals that don’t help.",
+      "The ‘do not do’ recommendations of semFYC and other societies include avoiding imaging for low back pain without warning signs and using medicines prudently. WHO physical activity guidelines point out that people with long-term conditions also benefit from staying active, adapting the type and intensity of exercise."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Care begins by listening to the story of the pain and its impact, ruling out warning signs and explaining what is happening in understandable language (pain neuroscience education). Functional goals and a combined plan are then agreed."
+     ],
+     "ul": [
+      "Assessing pain and its impact with simple scales (intensity, interference with activities, sleep and mood).",
+      "Education about pain and its mechanisms, to reduce fear of movement.",
+      "Progressive therapeutic exercise, often with individual or group physiotherapy (back schools).",
+      "Psychological approaches (cognitive behavioural therapy, acceptance and commitment therapy, relaxation techniques) when there is emotional distress or catastrophising.",
+      "Medication review: using the fewest helpful medicines, assessing benefit and stopping what doesn’t help.",
+      "Attention to social and work factors, and to sleep quality."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Stay active within your limits, building up gradually (pacing, avoiding both excessive rest and overdoing it).",
+      "Choose an enjoyable, regular physical activity: walking, swimming, tai chi, yoga, cycling.",
+      "Look after your sleep and make time for enjoyable activities.",
+      "Learn stress-management and breathing techniques.",
+      "Keep a diary of activities and pain to identify patterns and progress.",
+      "Tell your team which medicines really help and which don’t."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family doctors coordinate the plan and review medication; nurses support self-management and follow-up; physiotherapists design exercise and education; psychologists address the emotional impact; social workers help with work or financial difficulties. Pain clinics and other specialties are involved in selected cases, ideally with a shared plan."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if pain lasts more than a few weeks, limits your activities or stops you sleeping.",
+      "Seek advice if pain comes with unexplained weight loss, fever, a history of cancer or clearly worsens at night at rest.",
+      "Seek advice if your mood is very low or the pain makes you think about harming yourself; your team can help.",
+      "Call your local emergency number (112 in Europe) for back pain with leg weakness, loss of bladder or bowel control or numbness in the genital area, or for sudden severe chest or abdominal pain."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if it hurts, I should rest. Fact: in persistent pain, prolonged rest usually worsens function and pain.",
+      "Myth: an MRI will show the cause of my pain. Fact: many imaging findings are common in people without pain and don’t explain symptoms.",
+      "Myth: if they offer psychological treatment, they think I’m making it up. Fact: the pain is real; psychological support is one of the evidence-based tools.",
+      "Myth: a stronger painkiller will solve it. Fact: medicines have a limited effect in chronic pain and can cause significant side effects."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can chronic pain be cured?",
+     "a": "In some people it improves greatly or disappears; in others it persists, but its impact can be reduced and activities regained. The goal is to live better, not just lower a number on a scale."
+    },
+    {
+     "q": "What kind of exercise is best?",
+     "a": "The one you can keep up and enjoy. Regular, progressive exercise matters more than the specific type. A physiotherapist can help you choose and adapt it."
+    },
+    {
+     "q": "Why does my doctor want to reduce my pain medication?",
+     "a": "Because some medicines lose effect over time or cause side effects. Reviewing and adjusting them in a planned way aims for a better balance between benefit and risk."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+    "org": "OMS / British Journal of Sports Medicine",
+    "year": 2020,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719906/"
+   },
+   {
+    "t": "WHO Guidelines on Physical Activity and Sedentary Behaviour",
+    "org": "Organización Mundial de la Salud (NCBI Bookshelf)",
+    "year": 2020,
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK566048/"
+   },
+   {
+    "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+    "org": "semFYC – PAPPS (Atención Primaria 2024;56 Supl 1:103133)",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+   },
+   {
+    "t": "Priorización de actividades clínicas no recomendadas en Atención Primaria",
+    "org": "Anales del Sistema Sanitario de Navarra",
+    "year": 2017,
+    "url": "https://recyt.fecyt.es/index.php/ASSN/article/view/59417"
+   }
+  ],
+  "relacionadas": [
+   "dolor-de-espalda",
+   "ejercicio-terapeutico",
+   "grupos-de-espalda-y-movimiento",
+   "uso-prudente-de-medicamentos",
+   "estres-y-afrontamiento"
+  ]
+ },
+ {
+  "slug_es": "multimorbilidad",
+  "img_query": "elderly patient medication review",
+  "es": {
+   "titulo": "Multimorbilidad",
+   "resumen": "Vivir con varias enfermedades crónicas: priorizar lo que importa a la persona, reducir la carga del tratamiento y coordinar la atención.",
+   "lead": "Muchas personas conviven con varias enfermedades crónicas a la vez. Sumar las recomendaciones de cada guía por separado puede generar demasiados fármacos, citas y pruebas. En atención primaria buscamos un plan único, centrado en lo que más importa a cada persona.",
+   "claves": [
+    "Se habla de multimorbilidad cuando una persona tiene dos o más enfermedades crónicas al mismo tiempo.",
+    "Es muy frecuente a partir de la mediana edad, y también se asocia a situaciones de desventaja social.",
+    "Las guías clínicas suelen centrarse en una sola enfermedad; aplicarlas todas a la vez puede causar polifarmacia y sobrecarga.",
+    "Las propias guías recientes, como los Standards of Care de la ADA, recomiendan individualizar los objetivos en personas mayores o con muchas enfermedades.",
+    "Una revisión periódica de la medicación y de las prioridades ayuda a quitar lo que no aporta y a mantener lo que sí."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La multimorbilidad es la coexistencia de dos o más enfermedades crónicas en una misma persona, sin que ninguna sea necesariamente la principal. A diferencia de la comorbilidad, que se centra en una enfermedad «índice» y sus acompañantes, la multimorbilidad pone en el centro a la persona y al conjunto de sus problemas de salud.",
+      "Las combinaciones son muy variadas: hipertensión, diabetes, artrosis y depresión; EPOC, insuficiencia cardiaca y enfermedad renal; dolor persistente, ansiedad e insomnio. Cada combinación genera interacciones entre enfermedades, entre fármacos y entre recomendaciones."
+     ],
+     "ul": [
+      "Carga de enfermedad: síntomas, limitación funcional, impacto emocional.",
+      "Carga del tratamiento: número de fármacos, citas, pruebas, autocuidados y costes.",
+      "Fragilidad: vulnerabilidad ante estresores, frecuente cuando hay varias enfermedades.",
+      "Contexto: apoyo familiar, recursos económicos, vivienda y soledad."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria es el único nivel que ve a la persona entera y a lo largo del tiempo. Las personas con multimorbilidad tienen más visitas, más medicamentos, más riesgo de efectos adversos, de ingresos y de pérdida de autonomía, y a menudo reciben mensajes contradictorios de distintos especialistas.",
+      "Las guías por enfermedad, como la de la ESC sobre hipertensión de 2024, la de KDIGO sobre enfermedad renal crónica de 2024 o los Standards of Care de la ADA de 2026, incluyen recomendaciones para adaptar objetivos según la edad, la fragilidad y las preferencias. Las recomendaciones «No hacer» de la semFYC advierten, por ejemplo, contra el control intensivo de la glucemia en personas mayores. El médico o la médica de familia integra estas piezas en un plan coherente."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El enfoque se basa en preguntar qué es lo más importante para la persona («¿qué le gustaría poder seguir haciendo?», «¿qué le preocupa más?») y construir el plan a partir de ahí, en lugar de aplicar cada guía por separado."
+     ],
+     "ul": [
+      "Valoración integral: enfermedades, función física y cognitiva, ánimo, situación social y preferencias.",
+      "Revisión estructurada de la medicación, con herramientas como los criterios STOPP/START en personas mayores, y deprescripción planificada.",
+      "Priorización de objetivos y, cuando proceda, relajación de metas de control (presión, glucosa) para evitar daños.",
+      "Un único plan de cuidados compartido, con una persona de referencia en el equipo.",
+      "Coordinación de citas y pruebas para reducir desplazamientos.",
+      "Gestión de casos por enfermería en situaciones de alta complejidad."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Contar a su equipo lo que más le importa y lo que le resulta más pesado del tratamiento.",
+      "Llevar a cada visita la lista actualizada de medicamentos, o la «bolsa» con todos los envases.",
+      "Preguntar si algún medicamento se puede retirar o simplificar.",
+      "Pedir que se coordinen citas y pruebas cuando sea posible.",
+      "Implicar a una persona de confianza si le ayuda a recordar o decidir.",
+      "Plantear sus deseos sobre cuidados futuros (planificación anticipada)."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia coordina e integra las recomendaciones; enfermería gestiona casos complejos y acompaña el autocuidado; farmacia de atención primaria revisa la medicación; trabajo social valora recursos y apoyos; fisioterapia y terapia ocupacional preservan la función. La comunicación con el hospital y los especialistas, mediante historia clínica compartida e interconsultas no presenciales, evita duplicidades y contradicciones."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta si notas que tomas muchos medicamentos o tienes dudas sobre cómo tomarlos.",
+      "Consulta si aparecen caídas, mareos, confusión o somnolencia nuevas: pueden deberse a la medicación.",
+      "Consulta si pierdes capacidad para hacer tus actividades habituales o te cuesta cuidarte.",
+      "Llama al 112 ante dificultad respiratoria intensa, dolor torácico, síntomas de ictus, confusión brusca o una caída con pérdida de conciencia o imposibilidad de levantarse."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: cada enfermedad necesita su propio tratamiento completo. Realidad: a veces es mejor priorizar y simplificar, porque las recomendaciones pueden chocar entre sí.",
+      "Mito: retirar un medicamento es tirar la toalla. Realidad: deprescribir puede mejorar la calidad de vida y reducir riesgos.",
+      "Mito: lo importante son las cifras. Realidad: lo que importa es cómo vive la persona y qué puede hacer.",
+      "Mito: cuantos más especialistas me vean, mejor atendido estaré. Realidad: sin coordinación, más especialistas pueden significar más contradicciones y más carga."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Quién coordina mi atención si veo a varios especialistas?",
+     "a": "Tu médica o médico de familia y tu enfermera o enfermero de familia son tu referencia. Pueden integrar las recomendaciones y comunicarse con los demás profesionales."
+    },
+    {
+     "q": "¿Puedo pedir una revisión de toda mi medicación?",
+     "a": "Sí. Es especialmente recomendable si tomas cinco o más medicamentos, tras un ingreso o si notas efectos adversos. Pide una cita específica para ello."
+    },
+    {
+     "q": "¿Por qué mis objetivos de control son menos estrictos que los de otra persona?",
+     "a": "Porque en algunas situaciones los objetivos muy estrictos pueden causar más daño (hipoglucemias, caídas) que beneficio. Se adaptan a tu salud global y tus prioridades."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Multimorbidity",
+   "resumen": "Living with several long-term conditions: prioritising what matters to the person, reducing treatment burden and coordinating care.",
+   "lead": "Many people live with several long-term conditions at once. Adding up each guideline’s recommendations separately can lead to too many medicines, appointments and tests. In primary care we look for a single plan, centred on what matters most to each person.",
+   "claves": [
+    "Multimorbidity means having two or more long-term conditions at the same time.",
+    "It is very common from middle age onwards and is also associated with social disadvantage.",
+    "Clinical guidelines usually focus on a single disease; applying them all at once can cause polypharmacy and overload.",
+    "Recent guidelines themselves, such as the ADA Standards of Care, recommend individualising targets in older people or those with many conditions.",
+    "Regular review of medicines and priorities helps remove what doesn’t help and keep what does."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Multimorbidity is the coexistence of two or more long-term conditions in the same person, with none necessarily being the main one. Unlike comorbidity, which focuses on an ‘index’ disease and its companions, multimorbidity places the person and all their health problems at the centre.",
+      "Combinations vary widely: high blood pressure, diabetes, osteoarthritis and depression; COPD, heart failure and kidney disease; persistent pain, anxiety and insomnia. Each combination creates interactions between diseases, between medicines and between recommendations."
+     ],
+     "ul": [
+      "Burden of illness: symptoms, functional limitation, emotional impact.",
+      "Treatment burden: number of medicines, appointments, tests, self-care tasks and costs.",
+      "Frailty: vulnerability to stressors, common when there are several conditions.",
+      "Context: family support, finances, housing and loneliness."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care is the only level that sees the whole person over time. People with multimorbidity have more visits, more medicines, more risk of side effects, hospital admissions and loss of independence, and often receive conflicting messages from different specialists.",
+      "Disease-specific guidelines, such as the 2024 ESC hypertension guideline, the 2024 KDIGO chronic kidney disease guideline or the 2026 ADA Standards of Care, include recommendations to adapt targets according to age, frailty and preferences. semFYC’s ‘do not do’ recommendations warn, for example, against intensive glucose control in older people. The family doctor brings these pieces together into a coherent plan."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "The approach starts by asking what matters most to the person (‘what would you like to keep being able to do?’, ‘what worries you most?’) and building the plan from there, rather than applying each guideline separately."
+     ],
+     "ul": [
+      "Comprehensive assessment: conditions, physical and cognitive function, mood, social situation and preferences.",
+      "Structured medication review, with tools such as the STOPP/START criteria in older people, and planned deprescribing.",
+      "Prioritising goals and, where appropriate, relaxing control targets (blood pressure, glucose) to avoid harm.",
+      "A single shared care plan, with a named lead in the team.",
+      "Coordinating appointments and tests to reduce journeys.",
+      "Nurse-led case management in highly complex situations."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Tell your team what matters most to you and what you find most burdensome about treatment.",
+      "Bring an up-to-date medicines list to every visit, or a bag with all your packets.",
+      "Ask whether any medicine could be stopped or simplified.",
+      "Ask for appointments and tests to be coordinated where possible.",
+      "Involve someone you trust if it helps you remember or decide.",
+      "Share your wishes about future care (advance care planning)."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family doctors coordinate and integrate recommendations; nurses manage complex cases and support self-care; primary care pharmacists review medicines; social workers assess resources and support; physiotherapists and occupational therapists preserve function. Communication with hospitals and specialists, through shared health records and remote consultations between professionals, avoids duplication and contradictions."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you feel you take too many medicines or are unsure how to take them.",
+      "Seek advice if you have new falls, dizziness, confusion or drowsiness: they may be due to medication.",
+      "Seek advice if you are losing the ability to do your usual activities or look after yourself.",
+      "Call your local emergency number (112 in Europe) for severe breathing difficulty, chest pain, stroke symptoms, sudden confusion or a fall with loss of consciousness or inability to get up."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: each disease needs its own full treatment. Fact: sometimes it is better to prioritise and simplify, because recommendations can conflict.",
+      "Myth: stopping a medicine means giving up. Fact: deprescribing can improve quality of life and reduce risks.",
+      "Myth: the numbers are what matter. Fact: what matters is how the person lives and what they can do.",
+      "Myth: the more specialists I see, the better my care. Fact: without coordination, more specialists can mean more contradictions and more burden."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who coordinates my care if I see several specialists?",
+     "a": "Your family doctor and family nurse are your main point of reference. They can integrate recommendations and communicate with other professionals."
+    },
+    {
+     "q": "Can I ask for a review of all my medicines?",
+     "a": "Yes. It is especially advisable if you take five or more medicines, after a hospital stay or if you notice side effects. Ask for a dedicated appointment."
+    },
+    {
+     "q": "Why are my targets less strict than someone else’s?",
+     "a": "Because in some situations very strict targets can cause more harm (hypoglycaemia, falls) than benefit. They are adapted to your overall health and priorities."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Priorización de actividades clínicas no recomendadas en Atención Primaria",
+    "org": "Anales del Sistema Sanitario de Navarra",
+    "year": 2017,
+    "url": "https://recyt.fecyt.es/index.php/ASSN/article/view/59417"
+   },
+   {
+    "t": "Standards of Care in Diabetes—2026",
+    "org": "American Diabetes Association (Diabetes Care 2026;49 Supl 1)",
+    "year": 2025,
+    "url": "https://diabetesjournals.org/care/issue/49/Supplement_1"
+   },
+   {
+    "t": "2024 ESC Guidelines for the Management of Elevated Blood Pressure and Hypertension",
+    "org": "European Society of Cardiology (ESC)",
+    "year": 2024,
+    "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension"
+   },
+   {
+    "t": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+    "org": "KDIGO (Kidney International 2024;105(4S))",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38490803/"
+   }
+  ],
+  "relacionadas": [
+   "polifarmacia-y-deprescripcion",
+   "decisiones-compartidas",
+   "envejecimiento-y-fragilidad",
+   "gestion-de-casos",
+   "planificacion-anticipada"
+  ]
+ },
+ {
+  "slug_es": "autocuidado-acompanado",
+  "img_query": "patient education nurse",
+  "es": {
+   "titulo": "Autocuidado acompañado",
+   "resumen": "Cuidarse con apoyo: información comprensible, habilidades prácticas, planes de acción y seguimiento realista para vivir mejor con una enfermedad crónica.",
+   "lead": "Una persona con una enfermedad crónica pasa unas pocas horas al año en consulta y el resto de su vida gestionando su salud. El autocuidado es lo que ocurre entre visitas. Acompañarlo significa ofrecer información útil, enseñar habilidades y estar disponible cuando surgen dificultades.",
+   "claves": [
+    "El autocuidado no es «arreglárselas solo», sino tomar decisiones diarias sobre la propia salud con el apoyo del equipo.",
+    "La educación terapéutica estructurada mejora resultados en enfermedades como la diabetes, el asma, la EPOC o la hipertensión.",
+    "Los planes de acción por escrito ayudan a saber qué hacer cuando los síntomas cambian.",
+    "Las herramientas deben adaptarse a la alfabetización en salud, la cultura y los recursos de cada persona.",
+    "Programas como el de pacientes activos o expertos permiten aprender de otras personas con la misma enfermedad."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El autocuidado acompañado (en inglés, supported self-management) es el conjunto de apoyos que el sistema sanitario y la comunidad ofrecen para que las personas con enfermedades crónicas ganen conocimientos, habilidades y confianza para manejar su salud. Incluye entender la enfermedad, tomar la medicación correctamente, reconocer señales de alarma, hacer cambios de hábitos y manejar las emociones que acompañan a la cronicidad.",
+      "No se trata de transferir responsabilidades, sino de compartirlas. La persona aporta el conocimiento de su vida, sus prioridades y sus límites; el equipo aporta conocimiento clínico, herramientas y seguimiento."
+     ],
+     "ul": [
+      "Información: qué es la enfermedad y cómo evoluciona.",
+      "Habilidades: medir la presión o la glucosa, usar inhaladores, cuidar los pies, ajustar actividades.",
+      "Confianza (autoeficacia): sentirse capaz de hacer cambios y resolver problemas.",
+      "Apoyo: saber a quién acudir y cuándo."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria acompaña a las personas con enfermedades crónicas durante años, y la mayor parte del control depende de lo que ocurre en casa. Las guías internacionales lo reconocen: los Standards of Care de la ADA de 2026 incluyen la educación y el apoyo para el autocuidado de la diabetes como parte esencial de la atención; la estrategia GINA recomienda un plan de acción escrito para el asma; el informe GOLD destaca la educación y la rehabilitación en la EPOC; y la guía de la ESC de 2024 promueve la automedida de la presión arterial en casa.",
+      "En España, varias comunidades autónomas han desarrollado programas de pacientes activos, escuelas de pacientes o pacientes expertos, en los que personas formadas con la misma enfermedad dirigen talleres para sus iguales."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El acompañamiento empieza por conocer qué sabe y qué quiere saber la persona, qué le preocupa y qué cree que puede cambiar. Después se acuerdan objetivos pequeños y concretos y se revisan en visitas sucesivas."
+     ],
+     "ul": [
+      "Educación terapéutica individual y grupal, con lenguaje claro y comprobación de la comprensión (técnica de «enseñar de vuelta»).",
+      "Planes de acción personalizados por escrito para asma, EPOC, insuficiencia cardiaca o diabetes.",
+      "Entrenamiento práctico: técnica inhalatoria, automedida de presión arterial, autocontrol de glucosa, cuidado de los pies.",
+      "Entrevista motivacional para apoyar cambios de hábitos.",
+      "Seguimiento telefónico o digital entre visitas cuando es útil y accesible.",
+      "Recomendación de activos comunitarios y programas de pacientes activos."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar hasta entender: «¿qué significa esto para mí?» es siempre una buena pregunta.",
+      "Pedir un plan por escrito de qué hacer si empeora.",
+      "Registrar mediciones o síntomas si se lo han indicado, y llevarlos a la consulta.",
+      "Marcarse objetivos pequeños y realistas y celebrar los avances.",
+      "Buscar apoyo en familia, amistades o grupos de pacientes.",
+      "Comunicar las dificultades (económicas, emocionales, prácticas) para adaptar el plan."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería familiar y comunitaria es la principal impulsora del autocuidado, con consultas de educación, seguimiento y talleres grupales. Medicina de familia integra el plan; fisioterapia, nutrición, psicología y trabajo social aportan habilidades específicas; la farmacia comunitaria refuerza la adherencia y el uso de dispositivos. Las personas cuidadoras también necesitan formación y apoyo."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta si tu plan de acción indica que debes contactar con el equipo, o si no sabes cómo interpretar tus mediciones.",
+      "Consulta si te cuesta seguir el tratamiento o te sientes desbordado por la enfermedad.",
+      "Consulta si tus síntomas cambian de forma mantenida aunque sigas el plan.",
+      "Llama al 112 si tu plan de acción lo indica o ante síntomas graves: dificultad respiratoria intensa, dolor torácico, síntomas de ictus, confusión o pérdida de conciencia."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: el autocuidado significa que el sistema se desentiende. Realidad: el autocuidado acompañado implica más apoyo, no menos.",
+      "Mito: dar mucha información es suficiente. Realidad: hay que comprobar que se entiende y que es útil en la vida diaria.",
+      "Mito: las personas mayores no pueden aprender a manejar su enfermedad. Realidad: con apoyo adaptado, se aprende a cualquier edad.",
+      "Mito: si no sigo todas las recomendaciones, he fracasado. Realidad: los cambios pequeños y sostenidos cuentan, y el plan se ajusta a lo que es posible."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es un plan de acción?",
+     "a": "Es un documento personalizado que indica qué hacer según cómo estén tus síntomas: cuándo seguir igual, cuándo ajustar el tratamiento y cuándo pedir ayuda urgente."
+    },
+    {
+     "q": "¿Dónde puedo encontrar talleres para pacientes?",
+     "a": "Pregunta en tu centro de salud. Muchas comunidades tienen programas de pacientes activos o escuelas de pacientes, y existen asociaciones de pacientes para muchas enfermedades."
+    },
+    {
+     "q": "¿Debo medirme la presión en casa?",
+     "a": "En muchas personas con hipertensión es útil, siempre con un aparato validado y siguiendo las instrucciones que te dé tu equipo sobre cuándo y cómo medir."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Supported self-management",
+   "resumen": "Self-care with support: understandable information, practical skills, action plans and realistic follow-up to live better with a long-term condition.",
+   "lead": "A person with a long-term condition spends a few hours a year in consultations and the rest of their life managing their health. Self-management is what happens between visits. Supporting it means offering useful information, teaching skills and being available when difficulties arise.",
+   "claves": [
+    "Self-management is not ‘coping alone’, but making daily decisions about your health with the team’s support.",
+    "Structured therapeutic education improves outcomes in conditions such as diabetes, asthma, COPD and high blood pressure.",
+    "Written action plans help people know what to do when symptoms change.",
+    "Tools must be adapted to each person’s health literacy, culture and resources.",
+    "Active or expert patient programmes allow people to learn from others with the same condition."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Supported self-management is the set of supports that the health system and the community offer so that people with long-term conditions gain knowledge, skills and confidence to manage their health. It includes understanding the condition, taking medication correctly, recognising warning signs, changing habits and managing the emotions that come with chronic illness.",
+      "It is not about transferring responsibility, but sharing it. The person brings knowledge of their life, priorities and limits; the team brings clinical knowledge, tools and follow-up."
+     ],
+     "ul": [
+      "Information: what the condition is and how it develops.",
+      "Skills: measuring blood pressure or glucose, using inhalers, foot care, adapting activities.",
+      "Confidence (self-efficacy): feeling able to make changes and solve problems.",
+      "Support: knowing whom to contact and when."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care supports people with long-term conditions for years, and most of the control depends on what happens at home. International guidelines recognise this: the ADA 2026 Standards of Care include diabetes self-management education and support as an essential part of care; the GINA strategy recommends a written asthma action plan; the GOLD report highlights education and rehabilitation in COPD; and the 2024 ESC guideline promotes home blood pressure monitoring.",
+      "In Spain, several autonomous communities have developed active patient programmes, patient schools or expert patient programmes, in which trained people living with the same condition lead workshops for their peers."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Support starts by finding out what the person knows and wants to know, what worries them and what they believe they can change. Small, specific goals are then agreed and reviewed at later visits."
+     ],
+     "ul": [
+      "Individual and group therapeutic education, in plain language with checks of understanding (the ‘teach-back’ technique).",
+      "Personalised written action plans for asthma, COPD, heart failure or diabetes.",
+      "Practical training: inhaler technique, home blood pressure measurement, glucose self-monitoring, foot care.",
+      "Motivational interviewing to support habit change.",
+      "Telephone or digital follow-up between visits where useful and accessible.",
+      "Social prescribing to community assets and active patient programmes."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Ask until you understand: ‘what does this mean for me?’ is always a good question.",
+      "Ask for a written plan of what to do if things get worse.",
+      "Record measurements or symptoms if advised, and bring them to appointments.",
+      "Set small, realistic goals and celebrate progress.",
+      "Seek support from family, friends or patient groups.",
+      "Share your difficulties (financial, emotional, practical) so the plan can be adapted."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family and community nurses are the main drivers of self-management, through education appointments, follow-up and group workshops. Family doctors integrate the plan; physiotherapists, dietitians, psychologists and social workers contribute specific skills; community pharmacists reinforce adherence and device use. Carers also need training and support."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Contact your team if your action plan says so, or if you don’t know how to interpret your readings.",
+      "Seek advice if you find it hard to follow treatment or feel overwhelmed by your condition.",
+      "Seek advice if your symptoms change persistently even though you follow the plan.",
+      "Call your local emergency number (112 in Europe) if your action plan tells you to, or for serious symptoms: severe breathing difficulty, chest pain, stroke symptoms, confusion or loss of consciousness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: self-management means the health system steps back. Fact: supported self-management means more support, not less.",
+      "Myth: giving lots of information is enough. Fact: you need to check it is understood and useful in daily life.",
+      "Myth: older people can’t learn to manage their condition. Fact: with adapted support, people learn at any age.",
+      "Myth: if I don’t follow every recommendation, I have failed. Fact: small, sustained changes count, and the plan is adjusted to what is possible."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is an action plan?",
+     "a": "It is a personalised document that tells you what to do depending on your symptoms: when to carry on as usual, when to adjust treatment and when to seek urgent help."
+    },
+    {
+     "q": "Where can I find workshops for patients?",
+     "a": "Ask at your health centre. Many regions have active patient programmes or patient schools, and there are patient associations for many conditions."
+    },
+    {
+     "q": "Should I measure my blood pressure at home?",
+     "a": "For many people with high blood pressure it is useful, always with a validated device and following your team’s instructions on when and how to measure."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Standards of Care in Diabetes—2026",
+    "org": "American Diabetes Association (Diabetes Care 2026;49 Supl 1)",
+    "year": 2025,
+    "url": "https://diabetesjournals.org/care/issue/49/Supplement_1"
+   },
+   {
+    "t": "2026 GINA Strategy Report",
+    "org": "Global Initiative for Asthma (GINA)",
+    "year": 2026,
+    "url": "https://ginasthma.org/2026-gina-strategy-report/"
+   },
+   {
+    "t": "2026 GOLD Report and Pocket Guide",
+    "org": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+    "year": 2025,
+    "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/"
+   },
+   {
+    "t": "2024 ESC Guidelines for the Management of Elevated Blood Pressure and Hypertension",
+    "org": "European Society of Cardiology (ESC)",
+    "year": 2024,
+    "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension"
+   },
+   {
+    "t": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+    "org": "OMS / British Journal of Sports Medicine",
+    "year": 2020,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719906/"
+   }
+  ],
+  "relacionadas": [
+   "educacion-para-la-salud",
+   "seguimiento-enfermero",
+   "alfabetizacion-en-salud",
+   "grupos-de-apoyo-y-psicoeducacion",
+   "telemonitorizacion"
+  ]
+ },
+ {
+  "slug_es": "hipertension-arterial",
+  "img_query": "home blood pressure monitor",
+  "es": {
+   "titulo": "Hipertensión arterial",
+   "resumen": "Medir bien la presión arterial, valorar el riesgo global y acordar un plan sostenible: qué dice la guía ESC 2024 y cómo se aplica en el centro de salud.",
+   "lead": "La hipertensión es muy frecuente y casi nunca da síntomas, pero aumenta el riesgo de infarto, ictus, insuficiencia cardiaca y enfermedad renal. Diagnosticarla bien, valorar el riesgo de cada persona y acordar un plan realista es una de las tareas más importantes de la atención primaria.",
+   "claves": [
+    "La guía de la Sociedad Europea de Cardiología (ESC) de 2024 clasifica la presión en consulta como no elevada (menos de 120/70 mmHg), elevada (de 120/70 a 139/89) e hipertensión (140/90 o más).",
+    "El diagnóstico debe confirmarse con varias mediciones y, siempre que sea posible, con medidas fuera de la consulta: automedida en casa (AMPA) o monitorización ambulatoria de 24 horas (MAPA).",
+    "En la categoría de presión elevada, la decisión de tratar con fármacos depende del riesgo cardiovascular global.",
+    "Para muchas personas tratadas, la guía propone una presión sistólica de 120 a 129 mmHg si se tolera bien, con objetivos más flexibles en personas mayores frágiles.",
+    "Reducir la sal, moverse más, moderar el alcohol y controlar el peso bajan la presión y potencian la medicación."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La presión arterial es la fuerza con la que la sangre empuja las paredes de las arterias. Se expresa con dos cifras: la sistólica (la «alta», cuando el corazón se contrae) y la diastólica (la «baja», cuando se relaja). La hipertensión es una elevación mantenida de esa presión, que con los años daña las arterias y los órganos que dependen de ellas: corazón, cerebro, riñones y ojos.",
+      "En la mayoría de los casos no hay una causa única identificable (hipertensión primaria). En una minoría se debe a otras enfermedades o a fármacos (hipertensión secundaria), algo que se sospecha en personas jóvenes, en hipertensión muy grave o resistente o ante determinados hallazgos."
+     ],
+     "ul": [
+      "Hipertensión de bata blanca: alta en consulta, normal fuera de ella.",
+      "Hipertensión enmascarada: normal en consulta, alta fuera de ella.",
+      "Hipertensión resistente: no controlada pese a tres fármacos bien elegidos y tomados.",
+      "Crisis hipertensiva: elevación muy grave, urgente si se acompaña de daño en órganos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El diagnóstico, el tratamiento y el seguimiento de la hipertensión se hacen sobre todo en el centro de salud. Muchas personas desconocen que la tienen, y otras, aunque estén tratadas, no alcanzan un buen control. La guía ESC de 2024 introdujo la categoría de «presión arterial elevada» para identificar antes a quienes pueden beneficiarse de intervenciones, y propuso objetivos más ambiciosos para quienes los toleran.",
+      "Las recomendaciones preventivas cardiovasculares del PAPPS de 2024 y las guías KDIGO sobre enfermedad renal de 2024 subrayan que la presión arterial debe valorarse siempre junto con el riesgo global y el estado del riñón."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Medir bien es el primer paso: con un aparato validado, tras cinco minutos de reposo sentado, con la espalda apoyada, sin hablar, con el manguito del tamaño adecuado y repitiendo la medición. En la primera visita se mide en ambos brazos."
+     ],
+     "ul": [
+      "Confirmación con AMPA (varias mediciones en casa durante varios días) o MAPA de 24 horas.",
+      "Estudio básico: análisis con función renal, iones, glucosa y lípidos, cociente albúmina/creatinina en orina y electrocardiograma.",
+      "Cálculo del riesgo cardiovascular global con escalas como SCORE2.",
+      "Plan de estilo de vida desde el diagnóstico y, cuando está indicado, tratamiento farmacológico, a menudo con combinaciones a dosis bajas en un único comprimido.",
+      "Revisiones para ajustar el tratamiento hasta alcanzar el objetivo acordado y después seguimiento periódico.",
+      "Atención a la adherencia, los efectos adversos y la carga del tratamiento."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Reducir la sal: cocinar con menos, probar antes de salar y limitar embutidos, precocinados, snacks y pan con mucha sal.",
+      "Comer más verduras, frutas, legumbres y frutos secos sin sal.",
+      "Hacer actividad física regular, aeróbica y de fuerza.",
+      "Moderar o evitar el alcohol y dejar de fumar.",
+      "Si se lo indican, medirse la presión en casa siguiendo el protocolo y anotar los valores.",
+      "Tomar la medicación cada día, también cuando se encuentra bien, y comentar los efectos adversos."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería de familia realiza mediciones, enseña la automedida, refuerza hábitos y vigila la adherencia; medicina de familia diagnostica, valora el riesgo y ajusta el tratamiento; la farmacia comunitaria apoya con la medicación y el cribado oportunista. Cuando se sospecha hipertensión secundaria o resistente, o hay daño importante de órganos, se coordina con medicina interna, nefrología o cardiología."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta para medirte la presión si nunca lo has hecho o hace años que no la revisas.",
+      "Consulta si en casa obtienes valores altos de forma repetida.",
+      "Consulta si tienes mareos, cansancio o hinchazón de tobillos tras empezar un tratamiento.",
+      "Llama al 112 si la presión está muy alta y se acompaña de dolor en el pecho, falta de aire, dolor de cabeza intenso y súbito, confusión, alteraciones de la visión o del habla, o pérdida de fuerza en un lado del cuerpo."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si no tengo síntomas, mi presión está bien. Realidad: la hipertensión casi nunca da síntomas; solo se detecta midiendo.",
+      "Mito: cuando la presión se normaliza puedo dejar las pastillas. Realidad: suele normalizarse gracias al tratamiento; no lo retires sin hablarlo con tu equipo.",
+      "Mito: la sal marina o del Himalaya no sube la presión. Realidad: todas las sales contienen sodio, que es lo que eleva la presión.",
+      "Mito: la presión alta es normal en personas mayores. Realidad: es frecuente, pero sigue aumentando el riesgo, y tratarla también beneficia en edades avanzadas."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cómo debo medirme la presión en casa?",
+     "a": "Con un aparato de brazo validado, sentado, tras unos minutos de reposo, con el brazo apoyado a la altura del corazón. Tu equipo te indicará cuántas medidas y en qué días; anota los resultados."
+    },
+    {
+     "q": "Me sale más alta en la consulta que en casa, ¿por qué?",
+     "a": "Puede ser el efecto de bata blanca, muy frecuente. Por eso se recomienda confirmar con mediciones fuera de la consulta antes de decidir el tratamiento."
+    },
+    {
+     "q": "¿Tendré que tomar medicación toda la vida?",
+     "a": "En muchas personas sí, aunque los cambios de estilo de vida pueden reducir la necesidad de fármacos. El tratamiento se revisa periódicamente y puede ajustarse."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "High blood pressure",
+   "resumen": "Measuring blood pressure properly, assessing overall risk and agreeing a sustainable plan: the 2024 ESC guideline applied in primary care.",
+   "lead": "High blood pressure is very common and almost never causes symptoms, but it raises the risk of heart attack, stroke, heart failure and kidney disease. Diagnosing it properly, assessing each person’s risk and agreeing a realistic plan is one of primary care’s most important tasks.",
+   "claves": [
+    "The 2024 European Society of Cardiology (ESC) guideline classifies office blood pressure as non-elevated (below 120/70 mmHg), elevated (120/70 to 139/89) and hypertension (140/90 or above).",
+    "Diagnosis should be confirmed with several readings and, whenever possible, out-of-office measurements: home blood pressure monitoring or 24-hour ambulatory monitoring.",
+    "In the elevated category, the decision to use medication depends on overall cardiovascular risk.",
+    "For many treated people, the guideline proposes a systolic pressure of 120 to 129 mmHg if well tolerated, with more flexible targets in frail older people.",
+    "Cutting salt, moving more, limiting alcohol and managing weight lower blood pressure and boost the effect of medication."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Blood pressure is the force with which blood pushes against artery walls. It is expressed as two numbers: systolic (the ‘top’ number, when the heart contracts) and diastolic (the ‘bottom’ number, when it relaxes). Hypertension is a sustained rise in that pressure, which over the years damages the arteries and the organs that depend on them: heart, brain, kidneys and eyes.",
+      "In most cases there is no single identifiable cause (primary hypertension). In a minority it is due to other conditions or medicines (secondary hypertension), which is suspected in young people, in very severe or resistant hypertension or with certain findings."
+     ],
+     "ul": [
+      "White-coat hypertension: high in the clinic, normal outside it.",
+      "Masked hypertension: normal in the clinic, high outside it.",
+      "Resistant hypertension: uncontrolled despite three well-chosen medicines taken correctly.",
+      "Hypertensive crisis: a very severe rise, urgent if it comes with organ damage."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Diagnosis, treatment and follow-up of high blood pressure happen mainly at the health centre. Many people don’t know they have it, and others, even when treated, are not well controlled. The 2024 ESC guideline introduced the ‘elevated blood pressure’ category to identify earlier those who may benefit from intervention, and proposed more ambitious targets for those who tolerate them.",
+      "The 2024 PAPPS cardiovascular prevention recommendations and the 2024 KDIGO kidney disease guideline stress that blood pressure should always be assessed together with overall risk and kidney health."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Measuring properly is the first step: with a validated device, after five minutes seated at rest, back supported, without talking, with the right cuff size and repeating the reading. At the first visit both arms are measured."
+     ],
+     "ul": [
+      "Confirmation with home monitoring (several readings at home over several days) or 24-hour ambulatory monitoring.",
+      "Basic work-up: blood tests for kidney function, electrolytes, glucose and lipids, urine albumin-to-creatinine ratio and an electrocardiogram.",
+      "Overall cardiovascular risk calculation with scores such as SCORE2.",
+      "A lifestyle plan from diagnosis and, when indicated, medication, often low-dose combinations in a single pill.",
+      "Reviews to adjust treatment until the agreed target is reached, then regular follow-up.",
+      "Attention to adherence, side effects and treatment burden."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Cut down on salt: cook with less, taste before salting and limit cured meats, ready meals, snacks and salty bread.",
+      "Eat more vegetables, fruit, pulses and unsalted nuts.",
+      "Do regular aerobic and strength activity.",
+      "Limit or avoid alcohol and stop smoking.",
+      "If advised, measure your blood pressure at home following the protocol and write down the readings.",
+      "Take your medication every day, including when you feel well, and report side effects."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family nurses take measurements, teach home monitoring, reinforce habits and monitor adherence; family doctors diagnose, assess risk and adjust treatment; community pharmacists support medication use and opportunistic screening. When secondary or resistant hypertension is suspected, or there is significant organ damage, care is coordinated with internal medicine, nephrology or cardiology."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Ask for a blood pressure check if you have never had one or haven’t had one for years.",
+      "Seek advice if you get repeatedly high readings at home.",
+      "Seek advice if you have dizziness, tiredness or ankle swelling after starting treatment.",
+      "Call your local emergency number (112 in Europe) if blood pressure is very high and comes with chest pain, breathlessness, sudden severe headache, confusion, vision or speech problems, or weakness on one side of the body."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if I have no symptoms, my blood pressure is fine. Fact: high blood pressure almost never causes symptoms; it can only be detected by measuring.",
+      "Myth: once my blood pressure is normal I can stop the tablets. Fact: it is usually normal because of the treatment; don’t stop without talking to your team.",
+      "Myth: sea salt or Himalayan salt doesn’t raise blood pressure. Fact: all salts contain sodium, which is what raises blood pressure.",
+      "Myth: high blood pressure is normal in older people. Fact: it is common, but it still increases risk, and treating it also helps in later life."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How should I measure my blood pressure at home?",
+     "a": "With a validated upper-arm device, seated, after a few minutes’ rest, with your arm supported at heart level. Your team will tell you how many readings and on which days; write down the results."
+    },
+    {
+     "q": "Why is it higher at the clinic than at home?",
+     "a": "It may be the white-coat effect, which is very common. That is why confirming with out-of-office readings is recommended before deciding on treatment."
+    },
+    {
+     "q": "Will I need medication for life?",
+     "a": "Many people do, although lifestyle changes can reduce the need for medicines. Treatment is reviewed regularly and can be adjusted."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "2024 ESC Guidelines for the Management of Elevated Blood Pressure and Hypertension",
+    "org": "European Society of Cardiology (ESC)",
+    "year": 2024,
+    "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension"
+   },
+   {
+    "t": "Recomendaciones preventivas cardiovasculares. Actualización PAPPS 2024",
+    "org": "semFYC – PAPPS (Atención Primaria 2024;56:103123)",
+    "year": 2024,
+    "url": "https://sms.carm.es/ricsmur/handle/123456789/23057?show=full"
+   },
+   {
+    "t": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+    "org": "KDIGO (Kidney International 2024;105(4S))",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38490803/"
+   },
+   {
+    "t": "A & B Recommendations",
+    "org": "US Preventive Services Task Force (USPSTF)",
+    "year": 2025,
+    "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations"
+   }
+  ],
+  "relacionadas": [
+   "riesgo-cardiovascular",
+   "monitorizacion-domiciliaria",
+   "enfermedad-renal-cronica",
+   "autocuidado-acompanado",
+   "alimentacion-y-enfermedades-cronicas"
+  ]
+ },
+ {
+  "slug_es": "enfermedad-renal-cronica",
+  "img_query": "kidney function blood test",
+  "es": {
+   "titulo": "Enfermedad renal crónica",
+   "resumen": "Detectar la enfermedad renal crónica, proteger el riñón y ajustar los medicamentos: qué dice la guía KDIGO 2024 y qué se hace en el centro de salud.",
+   "lead": "La enfermedad renal crónica avanza en silencio durante años y se detecta con dos análisis sencillos: uno de sangre y otro de orina. Encontrarla a tiempo permite proteger los riñones y el corazón, y evitar medicamentos que pueden dañarlos.",
+   "claves": [
+    "La enfermedad renal crónica se define por alteraciones en la estructura o la función del riñón que duran más de tres meses y tienen consecuencias para la salud.",
+    "Se diagnostica y clasifica con el filtrado glomerular estimado (análisis de sangre) y el cociente albúmina/creatinina en orina.",
+    "La guía KDIGO 2024 clasifica la enfermedad según su causa, el filtrado y la albuminuria, y recomienda estimar el riesgo de progresión.",
+    "Controlar la presión arterial y la glucosa, y usar fármacos con beneficio renal demostrado cuando están indicados, frena la progresión.",
+    "Muchos medicamentos deben ajustarse o evitarse, como los antiinflamatorios no esteroideos de uso prolongado."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Los riñones filtran la sangre, eliminan desechos y regulan el agua, las sales, la presión arterial y la producción de glóbulos rojos. En la enfermedad renal crónica (ERC) esta función se deteriora de forma mantenida. Las causas más frecuentes son la diabetes y la hipertensión, aunque también influyen la edad, las enfermedades cardiovasculares, algunas enfermedades hereditarias o autoinmunes y ciertos fármacos.",
+      "La guía de KDIGO (Kidney Disease: Improving Global Outcomes) de 2024, que actualiza la de 2012, mantiene la definición de ERC: alteraciones de la estructura o la función renal presentes durante más de tres meses, como un filtrado glomerular estimado inferior a 60 ml/min/1,73 m² o una albuminuria de 30 mg/g o más. La clasificación combina la causa, la categoría de filtrado (de G1 a G5) y la de albuminuria (de A1 a A3)."
+     ],
+     "ul": [
+      "Filtrado glomerular estimado (FGe): indica cuánto filtran los riñones; se calcula a partir de la creatinina en sangre.",
+      "Cociente albúmina/creatinina en orina: detecta la pérdida de proteínas, una señal precoz de daño.",
+      "Ambos datos juntos predicen el riesgo de progresión y de enfermedad cardiovascular."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La mayoría de las personas con ERC no tienen síntomas hasta fases avanzadas, y muchas no saben que la tienen. La atención primaria es donde se hacen los análisis de detección a las personas con riesgo, donde se controla la presión arterial y la diabetes y donde se prescriben la mayoría de los medicamentos.",
+      "La ERC aumenta mucho el riesgo cardiovascular: muchas personas con ERC tienen más probabilidad de sufrir un infarto o un ictus que de llegar a necesitar diálisis. Por eso la guía KDIGO, los Standards of Care de la ADA de 2026 y la guía de hipertensión de la ESC de 2024 coinciden en valorar conjuntamente el riñón, el corazón y el metabolismo."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La detección se dirige a personas con diabetes, hipertensión, enfermedad cardiovascular, antecedentes familiares de enfermedad renal y otras situaciones de riesgo. Una alteración aislada se repite para confirmar que persiste más de tres meses."
+     ],
+     "ul": [
+      "Análisis de creatinina con filtrado estimado y de orina con cociente albúmina/creatinina, al menos una vez al año en personas de riesgo.",
+      "Estimación del riesgo de progresión a insuficiencia renal con ecuaciones validadas, como recomienda KDIGO 2024.",
+      "Control de la presión arterial, de la glucosa y del riesgo cardiovascular.",
+      "Valoración de fármacos con beneficio renal y cardiovascular demostrado cuando están indicados.",
+      "Revisión de toda la medicación para ajustar dosis según el filtrado y evitar fármacos nefrotóxicos.",
+      "Derivación a nefrología según criterios acordados: filtrado muy bajo, albuminuria elevada, descenso rápido de la función renal u otras alteraciones."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Conocer sus resultados de filtrado y albuminuria y preguntar qué significan.",
+      "Controlar la presión arterial y la glucosa según el plan acordado.",
+      "Reducir la sal, no fumar, mantenerse activa y mantener un peso saludable.",
+      "Evitar el uso prolongado de antiinflamatorios no esteroideos (como ibuprofeno o naproxeno) sin consultarlo.",
+      "Avisar de que tiene ERC antes de cualquier prueba con contraste o de empezar un medicamento nuevo, incluidos productos de herbolario.",
+      "Preguntar qué hacer con su medicación si tiene vómitos, diarrea o fiebre que le impiden beber con normalidad."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia detecta, clasifica y coordina; enfermería realiza el seguimiento, la educación y el control de factores de riesgo; la farmacia de atención primaria y comunitaria revisa dosis e interacciones; nutrición orienta la alimentación en fases avanzadas. Nefrología interviene según criterios de derivación compartidos, y en fases avanzadas se planifican de forma conjunta las opciones de tratamiento renal sustitutivo o de tratamiento conservador."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta para hacerte los análisis de función renal si tienes diabetes, hipertensión o enfermedad cardiovascular.",
+      "Consulta si notas hinchazón de piernas o párpados, orina espumosa, cambios en la cantidad de orina o cansancio persistente.",
+      "Consulta si tienes ERC y vas a empezar un medicamento o una prueba con contraste.",
+      "Llama al 112 si apenas orinas, tienes falta de aire intensa, dolor torácico, confusión, palpitaciones con debilidad muscular importante o pérdida de conciencia."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si orino bien, mis riñones están sanos. Realidad: se puede orinar con normalidad y tener una ERC avanzada.",
+      "Mito: beber muchísima agua cura los riñones. Realidad: hay que beber lo necesario según la sed y las indicaciones médicas; el exceso no protege el riñón.",
+      "Mito: la ERC siempre termina en diálisis. Realidad: la mayoría de las personas no llegan a necesitarla, sobre todo con un buen control.",
+      "Mito: los antiinflamatorios de farmacia son inofensivos. Realidad: su uso prolongado puede dañar el riñón, sobre todo en personas mayores o con ERC."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué significa mi filtrado glomerular?",
+     "a": "Es una estimación de cuánta sangre filtran tus riñones por minuto. Un valor por debajo de 60 mantenido más de tres meses indica ERC; tu equipo te explicará qué significa junto con tu albuminuria."
+    },
+    {
+     "q": "¿Tengo que hacer una dieta especial?",
+     "a": "En las primeras fases suele bastar con una alimentación saludable y baja en sal. En fases avanzadas puede ser necesario ajustar proteínas, potasio o fósforo con orientación profesional."
+    },
+    {
+     "q": "¿Por qué me cambian la dosis de algunos medicamentos?",
+     "a": "Porque muchos fármacos se eliminan por el riñón. Si filtra menos, pueden acumularse y causar efectos adversos, por lo que se ajusta la dosis o se elige otra opción."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Chronic kidney disease",
+   "resumen": "Detecting chronic kidney disease, protecting the kidneys and adjusting medicines: what the KDIGO 2024 guideline says and what happens at the health centre.",
+   "lead": "Chronic kidney disease progresses silently for years and is detected with two simple tests: one of blood and one of urine. Finding it in time makes it possible to protect the kidneys and heart, and to avoid medicines that can harm them.",
+   "claves": [
+    "Chronic kidney disease is defined by abnormalities of kidney structure or function lasting more than three months, with implications for health.",
+    "It is diagnosed and staged with the estimated glomerular filtration rate (a blood test) and the urine albumin-to-creatinine ratio.",
+    "The KDIGO 2024 guideline classifies the disease by cause, filtration rate and albuminuria, and recommends estimating the risk of progression.",
+    "Controlling blood pressure and glucose, and using medicines with proven kidney benefit when indicated, slows progression.",
+    "Many medicines need adjusting or avoiding, such as long-term non-steroidal anti-inflammatory drugs."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "The kidneys filter the blood, remove waste and regulate water, salts, blood pressure and red blood cell production. In chronic kidney disease (CKD) this function deteriorates persistently. The most common causes are diabetes and high blood pressure, although age, cardiovascular disease, some hereditary or autoimmune diseases and certain medicines also play a part.",
+      "The 2024 KDIGO (Kidney Disease: Improving Global Outcomes) guideline, which updates the 2012 version, keeps the definition of CKD: abnormalities of kidney structure or function present for more than three months, such as an estimated glomerular filtration rate below 60 ml/min/1.73 m² or albuminuria of 30 mg/g or more. Classification combines the cause, the filtration category (G1 to G5) and the albuminuria category (A1 to A3)."
+     ],
+     "ul": [
+      "Estimated glomerular filtration rate (eGFR): shows how well the kidneys filter; it is calculated from blood creatinine.",
+      "Urine albumin-to-creatinine ratio: detects protein leakage, an early sign of damage.",
+      "Together, both predict the risk of progression and of cardiovascular disease."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most people with CKD have no symptoms until advanced stages, and many don’t know they have it. Primary care is where detection tests are done in people at risk, where blood pressure and diabetes are managed and where most medicines are prescribed.",
+      "CKD greatly increases cardiovascular risk: many people with CKD are more likely to have a heart attack or stroke than to need dialysis. That is why the KDIGO guideline, the ADA 2026 Standards of Care and the 2024 ESC hypertension guideline agree on assessing kidney, heart and metabolism together."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Detection is aimed at people with diabetes, high blood pressure, cardiovascular disease, a family history of kidney disease and other risk situations. An isolated abnormal result is repeated to confirm it persists for more than three months."
+     ],
+     "ul": [
+      "Creatinine with estimated filtration rate and urine albumin-to-creatinine ratio, at least once a year in people at risk.",
+      "Estimating the risk of progression to kidney failure with validated equations, as recommended by KDIGO 2024.",
+      "Controlling blood pressure, glucose and cardiovascular risk.",
+      "Considering medicines with proven kidney and cardiovascular benefit when indicated.",
+      "Reviewing all medication to adjust doses to kidney function and avoid nephrotoxic drugs.",
+      "Referral to nephrology according to agreed criteria: very low filtration, high albuminuria, rapid decline in kidney function or other abnormalities."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Know your filtration and albuminuria results and ask what they mean.",
+      "Control your blood pressure and glucose according to the agreed plan.",
+      "Cut down on salt, don’t smoke, stay active and keep a healthy weight.",
+      "Avoid long-term use of non-steroidal anti-inflammatories (such as ibuprofen or naproxen) without advice.",
+      "Mention that you have CKD before any contrast scan or before starting a new medicine, including herbal products.",
+      "Ask what to do with your medicines if you have vomiting, diarrhoea or fever that stop you drinking normally."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family doctors detect, classify and coordinate; nurses provide follow-up, education and risk factor control; primary care and community pharmacists review doses and interactions; dietitians advise on diet in advanced stages. Nephrology is involved according to shared referral criteria, and in advanced stages options for kidney replacement therapy or conservative care are planned together."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Ask for kidney function tests if you have diabetes, high blood pressure or cardiovascular disease.",
+      "Seek advice if you notice swelling of the legs or eyelids, foamy urine, changes in the amount of urine or persistent tiredness.",
+      "Seek advice if you have CKD and are about to start a medicine or have a contrast scan.",
+      "Call your local emergency number (112 in Europe) if you are hardly passing urine, have severe breathlessness, chest pain, confusion, palpitations with marked muscle weakness or loss of consciousness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if I pass urine normally, my kidneys are healthy. Fact: you can pass urine normally and have advanced CKD.",
+      "Myth: drinking lots of water cures the kidneys. Fact: drink according to thirst and medical advice; excess does not protect the kidneys.",
+      "Myth: CKD always ends in dialysis. Fact: most people never need it, especially with good control.",
+      "Myth: over-the-counter anti-inflammatories are harmless. Fact: long-term use can damage the kidneys, especially in older people or those with CKD."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does my glomerular filtration rate mean?",
+     "a": "It is an estimate of how much blood your kidneys filter per minute. A value below 60 that lasts more than three months indicates CKD; your team will explain what it means together with your albuminuria."
+    },
+    {
+     "q": "Do I need a special diet?",
+     "a": "In early stages a healthy, low-salt diet is usually enough. In advanced stages it may be necessary to adjust protein, potassium or phosphate with professional guidance."
+    },
+    {
+     "q": "Why are the doses of some of my medicines being changed?",
+     "a": "Because many medicines are cleared by the kidneys. If they filter less, medicines can build up and cause side effects, so the dose is adjusted or another option is chosen."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+    "org": "KDIGO (Kidney International 2024;105(4S))",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38490803/"
+   },
+   {
+    "t": "KDIGO Announces Publication of 2024 CKD Guideline",
+    "org": "KDIGO",
+    "year": 2024,
+    "url": "https://kdigo.org/kdigo-announces-publication-of-2024-ckd-guideline/"
+   },
+   {
+    "t": "KDIGO 2024 CKD Guideline Executive Summary",
+    "org": "KDIGO",
+    "year": 2024,
+    "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf"
+   },
+   {
+    "t": "Standards of Care in Diabetes—2026",
+    "org": "American Diabetes Association (Diabetes Care 2026;49 Supl 1)",
+    "year": 2025,
+    "url": "https://diabetesjournals.org/care/issue/49/Supplement_1"
+   },
+   {
+    "t": "2024 ESC Guidelines for the Management of Elevated Blood Pressure and Hypertension",
+    "org": "European Society of Cardiology (ESC)",
+    "year": 2024,
+    "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension"
+   }
+  ],
+  "relacionadas": [
+   "hipertension-arterial",
+   "diabetes-y-salud-metabolica",
+   "uso-prudente-de-medicamentos",
+   "multimorbilidad",
+   "riesgo-cardiovascular"
+  ]
+ }
+]

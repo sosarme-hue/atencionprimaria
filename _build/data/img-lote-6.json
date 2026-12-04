@@ -1,0 +1,150 @@
+{
+"e-fisioterapia": {
+"query": "physiotherapist exercise therapy",
+"topic": ""
+},
+"e-nutricion-y-dietetica": {
+"query": "dietitian nutrition counselling",
+"topic": ""
+},
+"e-psicologia-y-bienestar-emocional": {
+"query": "psychologist counselling session",
+"topic": ""
+},
+"e-farmacia-de-atencion-primaria": {
+"query": "pharmacist medication review",
+"topic": ""
+},
+"e-odontologia-y-salud-bucodental": {
+"query": "dentist oral health check",
+"topic": ""
+},
+"a-consulta": {
+"query": "general practitioner consultation",
+"topic": ""
+},
+"a-enfermeria": {
+"query": "community nurse",
+"topic": ""
+},
+"a-infancia": {
+"query": "pediatrician child examination",
+"topic": ""
+},
+"a-motivos": {
+"query": "stethoscope doctor patient",
+"topic": ""
+},
+"a-prevencion": {
+"query": "vaccination clinic",
+"topic": ""
+},
+"a-cronicos": {
+"query": "blood pressure measurement",
+"topic": ""
+},
+"a-mental": {
+"query": "counselling session",
+"topic": ""
+},
+"a-vida": {
+"query": "elderly couple walking",
+"topic": ""
+},
+"a-domicilio": {
+"query": "home care nurse elderly",
+"topic": ""
+},
+"a-comunidad": {
+"query": "community health worker",
+"topic": ""
+},
+"a-rehabilitacion": {
+"query": "physiotherapy exercise",
+"topic": ""
+},
+"a-seguridad": {
+"query": "medication pills pharmacy",
+"topic": ""
+},
+"a-tecnicas": {
+"query": "electrocardiogram",
+"topic": ""
+},
+"a-organizacion": {
+"query": "health centre building",
+"topic": ""
+},
+"a-digital": {
+"query": "telemedicine",
+"topic": ""
+},
+"a-equidad": {
+"query": "sign language interpreter",
+"topic": ""
+},
+"a-calidad": {
+"query": "hand hygiene hospital",
+"topic": ""
+},
+"a-profesion": {
+"query": "medical students lecture",
+"topic": ""
+},
+"a-nutricion": {
+"query": "vegetables fruit market",
+"topic": ""
+},
+"a-bienestar": {
+"query": "group therapy",
+"topic": ""
+},
+"s-home-equipo": {
+"query": "primary care team meeting",
+"topic": ""
+},
+"s-home-comunidad": {
+"query": "community health walk group",
+"topic": ""
+},
+"s-casos": {
+"query": "doctor listening patient",
+"topic": ""
+},
+"s-formacion": {
+"query": "medical students studying",
+"topic": ""
+},
+"s-guias": {
+"query": "medical books library",
+"topic": ""
+},
+"s-preparar": {
+"query": "patient notes appointment",
+"topic": ""
+},
+"s-mejora": {
+"query": "healthcare team whiteboard planning",
+"topic": ""
+},
+"s-blog": {
+"query": "health news reading",
+"topic": ""
+},
+"s-glosario": {
+"query": "dictionary book",
+"topic": ""
+},
+"s-historia": {
+"query": "old doctor bag vintage",
+"topic": ""
+},
+"s-faq": {
+"query": "nurse explaining patient",
+"topic": ""
+},
+"s-quien": {
+"query": "family doctor portrait desk",
+"topic": ""
+}
+}

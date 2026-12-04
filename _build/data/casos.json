@@ -1,0 +1,1158 @@
+[
+ {
+  "slug_es": "cansancio-que-afecta-al-dia-a-dia",
+  "slug_en": "fatigue-affecting-daily-life",
+  "area": "motivos",
+  "es": {
+   "titulo": "Una nueva consulta por cansancio",
+   "resumen": "Marta, de 46 años, consulta por un cansancio que le pesa desde hace meses. El motivo abre una conversación, no una lista automática de análisis.",
+   "situacion": [
+    "Marta tiene 46 años, trabaja a turnos en un supermercado y cuida por las tardes de su madre, que vive sola. Pide cita porque lleva unos cuatro meses «sin fuerzas»: se levanta cansada, le cuesta concentrarse y ha dejado de salir a caminar con una amiga.",
+    "Llega con una lista escrita: quiere «un análisis completo» porque una compañera tuvo anemia y otra un problema de tiroides. También comenta, casi al final, que duerme mal desde que su madre empezó a necesitar más ayuda y que a veces llora sin saber por qué.",
+    "Su médica de familia la conoce desde hace años. Sabe que Marta suele minimizar sus problemas y que la última vez que consultó fue por un dolor de espalda que relacionó con la carga de cuidados."
+   ],
+   "preguntas": [
+    "¿Qué significa exactamente «cansancio» para Marta y cómo afecta a su vida diaria?",
+    "¿Hay datos que orienten a una causa física concreta, como pérdida de peso, fiebre, sangrado, ronquidos con pausas o falta de aire?",
+    "¿Qué papel juegan el sueño, la sobrecarga de cuidados y el estado de ánimo?",
+    "¿Qué pruebas aportarían información útil y cuáles solo darían una falsa tranquilidad o hallazgos irrelevantes?",
+    "¿Qué espera Marta de la consulta y qué le preocupa realmente?"
+   ],
+   "abordaje": [
+    "Explorar ideas, preocupaciones y expectativas: qué cree Marta que le pasa y qué teme.",
+    "Precisar desde cuándo ocurre, cómo evoluciona, síntomas acompañantes y signos de alarma, revisando medicación, alcohol y otros consumos.",
+    "Realizar la exploración física que la profesional considere necesaria y valorar el estado de ánimo con preguntas sencillas y, si procede, cuestionarios validados.",
+    "Acordar, si están indicadas, unas pruebas iniciales con una pregunta clara detrás, explicando qué pueden y qué no pueden responder.",
+    "Abordar la sobrecarga de cuidados: proponer valoración con enfermería y trabajo social sanitario y recursos de apoyo para su madre.",
+    "Fijar una cita de revisión y explicar cuándo volver antes: pérdida de peso sin explicación, fiebre persistente, sangrado o empeoramiento claro; ideas de hacerse daño exigen atención el mismo día."
+   ],
+   "aprendizajes": [
+    "El cansancio es uno de los motivos de consulta más frecuentes y casi siempre tiene varias causas que se entrelazan.",
+    "Una petición de «análisis completo» suele esconder una preocupación concreta que merece ser explorada.",
+    "Las pruebas sin pregunta clínica pueden generar hallazgos sin importancia que preocupan y llevan a más pruebas.",
+    "La continuidad con la misma profesional permite interpretar los síntomas en el contexto de la biografía de la persona."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "A new consultation for fatigue",
+   "resumen": "Marta, 46, comes in with tiredness that has weighed on her for months. The concern opens a conversation, not an automatic list of tests.",
+   "situacion": [
+    "Marta is 46, works shifts at a supermarket and spends her evenings looking after her mother, who lives alone. She books an appointment because for about four months she has felt ‘drained’: she wakes up tired, struggles to concentrate and has stopped going for walks with a friend.",
+    "She brings a written list: she wants ‘a full blood test’ because one colleague had anaemia and another a thyroid problem. Almost at the end, she mentions that she has slept badly since her mother started needing more help and that she sometimes cries without knowing why.",
+    "Her family doctor has known her for years. She knows Marta tends to play down her problems and that her last visit was for back pain she linked to her caring role."
+   ],
+   "preguntas": [
+    "What exactly does ‘tiredness’ mean to Marta and how does it affect her daily life?",
+    "Are there clues pointing to a specific physical cause, such as weight loss, fever, bleeding, snoring with pauses in breathing or breathlessness?",
+    "What role do sleep, caring responsibilities and mood play?",
+    "Which tests would provide useful information and which would only offer false reassurance or irrelevant findings?",
+    "What does Marta expect from the visit and what is she really worried about?"
+   ],
+   "abordaje": [
+    "Explore ideas, concerns and expectations: what Marta thinks is happening and what she fears.",
+    "Clarify onset, course, associated symptoms and red flags, reviewing medicines, alcohol and other substances.",
+    "Carry out the examination the clinician considers necessary and assess mood with simple questions and, where appropriate, validated questionnaires.",
+    "Agree initial tests if indicated, each with a clear question behind it, explaining what they can and cannot answer.",
+    "Address caring strain: offer an assessment with the nurse and the health social worker and support options for her mother.",
+    "Book a review and explain when to come back sooner: unexplained weight loss, persistent fever, bleeding or clear worsening; thoughts of self-harm need same-day help."
+   ],
+   "aprendizajes": [
+    "Fatigue is one of the most common reasons for consulting and usually has several intertwined causes.",
+    "A request for ‘a full blood test’ often hides a specific worry that deserves exploring.",
+    "Tests without a clinical question can produce trivial findings that cause anxiety and lead to further testing.",
+    "Continuity with the same clinician helps interpret symptoms in the context of the person’s life story."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "cansancio-y-malestar",
+   "entrevista-clinica",
+   "sintomas-sin-diagnostico-cerrado",
+   "pruebas-con-una-pregunta",
+   "personas-cuidadoras"
+  ]
+ },
+ {
+  "slug_es": "despues-de-un-ingreso-hospitalario",
+  "slug_en": "after-a-hospital-admission",
+  "area": "seguridad",
+  "es": {
+   "titulo": "Después de un ingreso hospitalario",
+   "resumen": "Antonio vuelve a casa tras una semana en el hospital con cambios en su medicación y varias citas. La continuidad exige ordenar el plan.",
+   "situacion": [
+    "Antonio tiene 79 años, vive con su mujer y tiene insuficiencia cardiaca, diabetes y una enfermedad renal crónica moderada. Ha estado ingresado siete días por un empeoramiento de la insuficiencia cardiaca y vuelve a casa un viernes por la tarde.",
+    "El informe de alta añade dos fármacos, cambia la dosis de un diurético y suspende otro medicamento que tomaba desde hace años. En casa conservan las cajas antiguas y las nuevas, y su hija, que vive en otra ciudad, ha pedido que alguien «revise todo».",
+    "Tiene programadas una analítica de control, una consulta con cardiología en seis semanas y la recomendación de pesarse a diario, pero en casa no tienen báscula y su mujer no ve bien la letra pequeña del informe."
+   ],
+   "preguntas": [
+    "¿Coinciden los medicamentos que toma realmente con los del informe de alta?",
+    "¿Quién hace qué en los próximos días: análisis, control de peso, revisión de síntomas?",
+    "¿Entienden Antonio y su mujer los signos que indicarían un nuevo empeoramiento?",
+    "¿Qué apoyos necesita el hogar para que el plan sea realista?"
+   ],
+   "abordaje": [
+    "Contactar con la persona en las primeras 48-72 horas laborables tras el alta, por teléfono o en domicilio, según la situación.",
+    "Conciliar la medicación: comparar lo que tomaba antes, lo que indica el alta y lo que hay realmente en casa; aclarar discrepancias con el hospital si es necesario.",
+    "Retirar del alcance las cajas suspendidas, ofrecer un plan de medicación escrito y legible y, si procede, sistemas de ayuda como pastilleros.",
+    "Enseñar los signos de alarma: aumento rápido de peso, más hinchazón, falta de aire al acostarse; y cuándo llamar al centro o al 112.",
+    "Coordinar con enfermería el seguimiento de peso y síntomas, con farmacia comunitaria la dispensación y con trabajo social los apoyos en casa.",
+    "Registrar el plan en la historia clínica compartida para que cualquier profesional que atienda a Antonio lo conozca."
+   ],
+   "aprendizajes": [
+    "Las transiciones entre hospital y domicilio son momentos de alto riesgo de errores de medicación.",
+    "Conciliar no es copiar el informe: es comparar, preguntar y decidir con la persona.",
+    "Las recomendaciones del alta deben adaptarse a los recursos reales del hogar.",
+    "Un plan escrito, sencillo y compartido protege más que muchas instrucciones verbales."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "After a hospital admission",
+   "resumen": "Antonio returns home after a week in hospital with medication changes and several appointments. Continuity requires making sense of the plan.",
+   "situacion": [
+    "Antonio is 79, lives with his wife and has heart failure, diabetes and moderate chronic kidney disease. He has spent seven days in hospital with worsening heart failure and is discharged on a Friday afternoon.",
+    "The discharge summary adds two medicines, changes the dose of a diuretic and stops another medicine he had taken for years. At home they still have both the old and the new boxes, and his daughter, who lives in another city, has asked for someone to ‘check everything’.",
+    "A follow-up blood test, a cardiology appointment in six weeks and daily weighing are planned, but they have no scales at home and his wife cannot read the small print of the summary."
+   ],
+   "preguntas": [
+    "Do the medicines he is actually taking match the discharge summary?",
+    "Who does what over the next few days: blood tests, weight checks, symptom review?",
+    "Do Antonio and his wife understand the signs of a new deterioration?",
+    "What support does the household need for the plan to be realistic?"
+   ],
+   "abordaje": [
+    "Contact the person within the first 48–72 working hours after discharge, by phone or at home depending on the situation.",
+    "Reconcile medicines: compare what he took before, what the summary says and what is actually at home; clarify discrepancies with the hospital if needed.",
+    "Remove stopped medicines from reach, provide a clear written medication plan and, where appropriate, aids such as pill organisers.",
+    "Teach warning signs: rapid weight gain, more swelling, breathlessness when lying down; and when to call the practice or 112.",
+    "Coordinate weight and symptom monitoring with the nurse, dispensing with the community pharmacy and home support with social work.",
+    "Record the plan in the shared health record so any professional seeing Antonio knows it."
+   ],
+   "aprendizajes": [
+    "Transitions from hospital to home carry a high risk of medication errors.",
+    "Reconciliation is not copying the summary: it means comparing, asking and deciding with the person.",
+    "Discharge advice must be adapted to the real resources of the household.",
+    "A simple, shared written plan protects more than many verbal instructions."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "conciliacion-de-la-medicacion",
+   "transiciones-asistenciales",
+   "conciliacion-tras-el-alta",
+   "polifarmacia-y-deprescripcion",
+   "historia-clinica-compartida"
+  ]
+ },
+ {
+  "slug_es": "cuidar-en-casa-cuidar-a-quien-cuida",
+  "slug_en": "care-at-home-support-for-the-carer",
+  "area": "domicilio",
+  "es": {
+   "titulo": "Cuidar en casa, cuidar a quien cuida",
+   "resumen": "Rosa, de 88 años, apenas sale de casa. Su hijo la cuida solo. El entorno y la red de apoyo forman parte de la atención.",
+   "situacion": [
+    "Rosa tiene 88 años, deterioro cognitivo moderado y artrosis avanzada de rodillas. Desde hace un año no sale de casa. Vive con su hijo Luis, de 60 años, que dejó su trabajo para cuidarla.",
+    "La enfermera del centro de salud acude a revisar una lesión en el talón. Observa que Rosa pasa muchas horas en el sillón, que el baño no tiene barras de apoyo y que Luis parece agotado: dice que duerme poco, que ha dejado de ver a sus amigos y que «no puede más», aunque se apresura a añadir que no quiere llevar a su madre a una residencia.",
+    "Rosa, cuando se le pregunta, dice que está bien en casa y que no quiere «molestar a nadie»."
+   ],
+   "preguntas": [
+    "¿Qué es importante para Rosa y cómo se respetan sus preferencias aunque tenga deterioro cognitivo?",
+    "¿Qué riesgos hay en el domicilio: caídas, lesiones por presión, desnutrición, medicación?",
+    "¿Cómo está Luis y qué apoyos necesita para seguir cuidando sin enfermar?",
+    "¿Se ha hablado de planificación anticipada de decisiones?"
+   ],
+   "abordaje": [
+    "Escuchar las prioridades de Rosa con tiempo y en un lenguaje adaptado; valorar su capacidad para cada decisión concreta.",
+    "Valorar función (por ejemplo, con el índice de Barthel), nutrición, piel, riesgo de caídas y medicación, y planificar la cura con objetivos claros.",
+    "Ofrecer a Luis un espacio propio, con privacidad, para hablar de su salud y su carga; valorar la sobrecarga con instrumentos como la escala de Zarit.",
+    "Coordinar con trabajo social sanitario la solicitud o revisión del grado de dependencia, ayuda a domicilio, centro de día o respiro familiar.",
+    "Proponer con fisioterapia o terapia ocupacional adaptaciones del hogar y ayudas técnicas.",
+    "Iniciar, cuando sea oportuno, una conversación de planificación anticipada y registrar los acuerdos."
+   ],
+   "aprendizajes": [
+    "El domicilio muestra información que no aparece en la consulta: barreras, rutinas y relaciones.",
+    "La persona cuidadora es también sujeto de atención, no solo un recurso.",
+    "Respetar el deseo de seguir en casa exige un plan realista y apoyos concretos.",
+    "La planificación anticipada se construye con varias conversaciones, no en un único documento."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "Care at home, support for the carer",
+   "resumen": "Rosa, 88, hardly leaves home. Her son cares for her alone. The environment and support network are part of care.",
+   "situacion": [
+    "Rosa is 88, has moderate cognitive impairment and advanced knee osteoarthritis. She has not left her home for a year. She lives with her son Luis, 60, who gave up his job to look after her.",
+    "The community nurse visits to review a sore on her heel. She notices that Rosa spends many hours in an armchair, that the bathroom has no grab rails and that Luis looks exhausted: he says he sleeps little, has stopped seeing friends and ‘can’t go on’, although he quickly adds that he does not want his mother to go into a care home.",
+    "When asked, Rosa says she is fine at home and does not want to ‘be a bother’."
+   ],
+   "preguntas": [
+    "What matters to Rosa, and how can her preferences be respected despite cognitive impairment?",
+    "What risks are there at home: falls, pressure ulcers, undernutrition, medicines?",
+    "How is Luis, and what support does he need to keep caring without becoming ill himself?",
+    "Has advance care planning been discussed?"
+   ],
+   "abordaje": [
+    "Listen to Rosa’s priorities, taking time and adapting language; assess her capacity for each specific decision.",
+    "Assess function (for example with the Barthel index), nutrition, skin, falls risk and medicines, and plan wound care with clear goals.",
+    "Offer Luis his own private space to talk about his health and strain; assess carer burden with tools such as the Zarit scale.",
+    "Coordinate with the health social worker to apply for or review dependency status, home help, day centre or respite care.",
+    "Suggest home adaptations and assistive devices with physiotherapy or occupational therapy.",
+    "Start an advance care planning conversation when appropriate and record what is agreed."
+   ],
+   "aprendizajes": [
+    "The home reveals information that does not appear in the consulting room: barriers, routines and relationships.",
+    "The carer is also someone to care for, not just a resource.",
+    "Respecting the wish to stay at home requires a realistic plan and concrete support.",
+    "Advance care planning is built over several conversations, not in a single document."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "visita-domiciliaria",
+   "personas-cuidadoras",
+   "dependencia-y-funcion",
+   "planificacion-anticipada",
+   "ulceras-por-presion-y-cuidados-de-la-piel"
+  ]
+ },
+ {
+  "slug_es": "una-cura-que-requiere-seguimiento",
+  "slug_en": "wound-care-requiring-follow-up",
+  "area": "enfermeria",
+  "es": {
+   "titulo": "Una cura que requiere seguimiento",
+   "resumen": "Julián, con diabetes, acude a enfermería por una herida en el pie que no cicatriza. La técnica se integra en un plan de cuidados.",
+   "situacion": [
+    "Julián tiene 67 años y diabetes tipo 2 desde hace quince. Hace tres semanas se hizo una rozadura con un zapato nuevo y la ha estado curando en casa con lo que tenía en el botiquín. Acude a la consulta de enfermería porque la herida «no termina de cerrar».",
+    "Fuma, vive solo y reconoce que no se mira los pies a menudo porque le cuesta agacharse. En su historia consta que la última revisión de pies fue hace más de un año.",
+    "Su principal preocupación es poder seguir yendo al huerto, que es lo que más le gusta."
+   ],
+   "preguntas": [
+    "¿Qué tipo de herida es y qué factores dificultan su cicatrización: circulación, sensibilidad, infección, control de la glucosa, tabaco?",
+    "¿Hay signos que obliguen a una valoración médica preferente o urgente?",
+    "¿Qué cuidados puede hacer Julián por sí mismo y qué apoyos necesita?",
+    "¿Qué calzado y hábitos le permitirían seguir con su huerto con seguridad?"
+   ],
+   "abordaje": [
+    "Valorar la herida (tamaño, profundidad, exudado, signos de infección) y el pie completo, incluida la sensibilidad con monofilamento y los pulsos.",
+    "Medir, si procede, el índice tobillo-brazo para valorar la circulación y consultar con medicina de familia ante signos de infección o isquemia.",
+    "Elegir el tratamiento local adecuado y descargar la zona de presión, explicando cada paso.",
+    "Acordar objetivos con Julián: autoexamen diario con un espejo o con ayuda, calzado adecuado, y ofrecer apoyo para dejar de fumar.",
+    "Programar revisiones periódicas y explicar cuándo adelantar la cita: enrojecimiento que se extiende, mal olor, fiebre o dolor creciente; si hay fiebre alta con malestar general, acudir a urgencias.",
+    "Coordinar con podología o con la unidad de pie diabético de referencia si la evolución no es favorable."
+   ],
+   "aprendizajes": [
+    "Una herida en el pie de una persona con diabetes merece valoración precoz aunque parezca pequeña.",
+    "La cura es una técnica, pero el resultado depende del plan de cuidados y del autocuidado.",
+    "Partir de lo que importa a la persona (su huerto) ayuda a acordar objetivos realistas.",
+    "La revisión periódica de los pies forma parte del seguimiento habitual de la diabetes."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "Wound care requiring follow-up",
+   "resumen": "Julián, who has diabetes, sees the nurse about a foot wound that is not healing. The procedure is part of a care plan.",
+   "situacion": [
+    "Julián is 67 and has had type 2 diabetes for fifteen years. Three weeks ago a new shoe rubbed his foot and he has been dressing it at home with whatever he had in the first-aid kit. He comes to the nurse clinic because the wound ‘won’t close’.",
+    "He smokes, lives alone and admits he rarely looks at his feet because bending down is difficult. His record shows his last foot check was more than a year ago.",
+    "His main worry is being able to keep going to his allotment, which he loves."
+   ],
+   "preguntas": [
+    "What type of wound is this and what is hindering healing: circulation, sensation, infection, glucose control, smoking?",
+    "Are there signs that need urgent or priority medical assessment?",
+    "What can Julián do himself and what support does he need?",
+    "What footwear and habits would let him keep working his allotment safely?"
+   ],
+   "abordaje": [
+    "Assess the wound (size, depth, exudate, signs of infection) and the whole foot, including sensation with a monofilament and pulses.",
+    "Measure the ankle-brachial index if appropriate to assess circulation, and consult the family doctor if there are signs of infection or ischaemia.",
+    "Choose suitable local treatment and offload pressure, explaining each step.",
+    "Agree goals with Julián: daily self-checks with a mirror or help, suitable footwear, and support to stop smoking.",
+    "Schedule regular reviews and explain when to come sooner: spreading redness, bad smell, fever or increasing pain; with high fever and feeling very unwell, go to emergency care.",
+    "Coordinate with podiatry or the local diabetic foot service if progress is poor."
+   ],
+   "aprendizajes": [
+    "A foot wound in someone with diabetes deserves early assessment, however small it looks.",
+    "Dressing a wound is a technique, but the outcome depends on the care plan and self-care.",
+    "Starting from what matters to the person (his allotment) helps agree realistic goals.",
+    "Regular foot checks are part of routine diabetes follow-up."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "curas-y-heridas",
+   "diabetes-y-salud-metabolica",
+   "seguimiento-enfermero",
+   "indice-tobillo-brazo",
+   "tabaco-y-otras-adicciones"
+  ]
+ },
+ {
+  "slug_es": "una-actividad-con-el-barrio",
+  "slug_en": "an-activity-with-the-neighbourhood",
+  "area": "comunidad",
+  "es": {
+   "titulo": "Una actividad con el barrio",
+   "resumen": "El equipo detecta que muchas personas mayores del barrio apenas salen de casa. La respuesta se diseña con la comunidad.",
+   "situacion": [
+    "En un centro de salud de un barrio con muchas personas mayores que viven solas, varias profesionales comentan en una sesión que ven cada vez más consultas relacionadas con soledad, inactividad y tristeza.",
+    "La enfermera comunitaria propone poner en marcha «un grupo de caminar». Una administrativa del centro recuerda que en el barrio hay calles con mucha pendiente, pocos bancos y que algunas personas no se atreven a salir por miedo a caerse.",
+    "En el barrio existen una asociación vecinal activa, un centro de mayores municipal y una biblioteca con actividades, pero el centro de salud apenas tiene relación con ellos."
+   ],
+   "preguntas": [
+    "¿Qué dicen las propias personas mayores sobre lo que les impide salir y relacionarse?",
+    "¿Qué activos para la salud ya existen en el barrio?",
+    "¿Quién podría quedar excluido de una actividad pensada desde el centro de salud?",
+    "¿Cómo se sabrá si la actividad es útil?"
+   ],
+   "abordaje": [
+    "Escuchar a personas mayores, familias y organizaciones del barrio mediante conversaciones, paseos o encuentros abiertos.",
+    "Mapear activos: espacios, grupos y personas que ya promueven la salud, en colaboración con el ayuntamiento y las entidades.",
+    "Codiseñar una actuación pequeña con objetivos compartidos, por ejemplo paseos cortos con paradas en puntos con bancos y acompañamiento de voluntariado.",
+    "Facilitar la recomendación de activos desde las consultas para que las profesionales puedan orientar a quien lo necesite.",
+    "Evaluar participación, accesibilidad y utilidad percibida antes de ampliar la actividad, y compartir los resultados con el barrio."
+   ],
+   "aprendizajes": [
+    "La salud comunitaria empieza por escuchar y reconocer lo que la comunidad ya hace.",
+    "Una buena idea diseñada solo desde el centro puede dejar fuera a quien más la necesita.",
+    "Las condiciones del entorno (pendientes, bancos, iluminación) también son determinantes de salud.",
+    "Empezar en pequeño y evaluar permite aprender antes de crecer."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "An activity with the neighbourhood",
+   "resumen": "The team notices that many older people in the neighbourhood barely leave home. The response is designed with the community.",
+   "situacion": [
+    "At a health centre serving a neighbourhood where many older people live alone, several professionals mention at a team meeting that they are seeing more and more consultations linked to loneliness, inactivity and low mood.",
+    "The community nurse suggests starting ‘a walking group’. A receptionist points out that the area has very steep streets and few benches, and that some people are afraid to go out in case they fall.",
+    "The neighbourhood has an active residents’ association, a council-run senior centre and a library with activities, but the health centre has little contact with them."
+   ],
+   "preguntas": [
+    "What do older people themselves say stops them going out and meeting others?",
+    "What health assets already exist in the neighbourhood?",
+    "Who might be left out of an activity designed only from the health centre?",
+    "How will we know whether the activity is useful?"
+   ],
+   "abordaje": [
+    "Listen to older people, families and local organisations through conversations, walks or open meetings.",
+    "Map assets: spaces, groups and people who already promote health, together with the council and local organisations.",
+    "Co-design a small activity with shared goals, such as short walks with stops at places with benches and volunteer companions.",
+    "Make it easy to recommend these assets from consultations so professionals can signpost those who need them.",
+    "Evaluate participation, accessibility and perceived usefulness before scaling up, and share results with the neighbourhood."
+   ],
+   "aprendizajes": [
+    "Community health begins by listening and recognising what the community already does.",
+    "A good idea designed only from the health centre can exclude those who need it most.",
+    "Environmental conditions (slopes, benches, lighting) are also determinants of health.",
+    "Starting small and evaluating allows learning before growing."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "activos-para-la-salud",
+   "participacion-comunitaria",
+   "recomendacion-de-activos-para-la-salud",
+   "soledad-y-aislamiento",
+   "diagnostico-comunitario"
+  ]
+ },
+ {
+  "slug_es": "una-adolescente-que-quiere-hablar",
+  "slug_en": "an-adolescent-who-wants-to-talk",
+  "area": "vida",
+  "es": {
+   "titulo": "Una adolescente que quiere hablar",
+   "resumen": "Lucía, de 15 años, pide cita sola por un asunto que le preocupa. La comunicación y la confianza son parte de la atención.",
+   "situacion": [
+    "Lucía tiene 15 años. Pide cita sola, un martes por la tarde, con la excusa de un dolor de cabeza. Ya en la consulta, tarda en hablar y mira con frecuencia el móvil.",
+    "Al cabo de unos minutos, cuenta que tiene pareja desde hace unos meses y que tiene dudas sobre anticoncepción. También dice que no duerme bien porque está muy pendiente de los mensajes y que su pareja se enfada si no responde enseguida.",
+    "Pregunta varias veces si su madre se va a enterar de lo que hable."
+   ],
+   "preguntas": [
+    "¿Cómo crear un espacio de confianza en el que Lucía se sienta segura?",
+    "¿Qué puede quedar en confidencialidad y cuáles son sus límites según la edad y la legislación aplicable?",
+    "¿Hay señales de control o violencia en la relación que conviene explorar con delicadeza?",
+    "¿Qué necesita Lucía hoy y qué puede esperar a otra consulta?"
+   ],
+   "abordaje": [
+    "Ofrecer escucha respetuosa, sin juicios, y adaptar el lenguaje a su edad y madurez.",
+    "Explicar desde el principio la confidencialidad y sus límites: se protege lo que cuenta, salvo situaciones de riesgo grave para ella o para otras personas.",
+    "Explorar con preguntas abiertas la relación, el bienestar emocional, el sueño, los consumos y los apoyos, usando guías de entrevista para adolescentes como HEADSSS.",
+    "Proporcionar información clara sobre anticoncepción e infecciones de transmisión sexual y valorar la madurez para tomar decisiones.",
+    "Si aparecen señales de control o violencia, nombrarlas con cuidado, ofrecer recursos y acordar un plan de seguridad; activar los protocolos de protección si hay riesgo.",
+    "Acordar una nueva cita y dejar claro que puede volver cuando lo necesite, con la posibilidad de implicar a su familia si ella lo desea."
+   ],
+   "aprendizajes": [
+    "El motivo inicial de consulta en la adolescencia suele ser una puerta de entrada a otra preocupación.",
+    "Explicar la confidencialidad al inicio facilita que la persona hable con sinceridad.",
+    "La violencia en la pareja también ocurre en la adolescencia y puede expresarse como control digital.",
+    "Una primera consulta bien cuidada aumenta la probabilidad de que la adolescente vuelva."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "An adolescent who wants to talk",
+   "resumen": "Lucía, 15, books an appointment alone about something that worries her. Communication and trust are part of care.",
+   "situacion": [
+    "Lucía is 15. She books an appointment alone on a Tuesday afternoon, giving a headache as the reason. In the room she is slow to speak and keeps glancing at her phone.",
+    "After a few minutes she says she has had a partner for a few months and has questions about contraception. She also says she sleeps badly because she is always checking messages, and that her partner gets angry if she does not reply straight away.",
+    "She asks several times whether her mother will find out what they talk about."
+   ],
+   "preguntas": [
+    "How can we create a space where Lucía feels safe?",
+    "What can remain confidential, and what are the limits depending on age and the applicable law?",
+    "Are there signs of control or abuse in the relationship that should be explored gently?",
+    "What does Lucía need today and what can wait for another visit?"
+   ],
+   "abordaje": [
+    "Offer respectful, non-judgemental listening and adapt language to her age and maturity.",
+    "Explain confidentiality and its limits from the start: what she shares is protected, except in situations of serious risk to her or others.",
+    "Explore the relationship, emotional wellbeing, sleep, substance use and support with open questions, using adolescent interview frameworks such as HEADSSS.",
+    "Give clear information about contraception and sexually transmitted infections and assess her maturity to make decisions.",
+    "If signs of control or abuse appear, name them carefully, offer resources and agree a safety plan; activate safeguarding procedures if there is risk.",
+    "Agree a follow-up and make clear she can come back whenever she needs, with the option of involving her family if she wishes."
+   ],
+   "aprendizajes": [
+    "In adolescence, the stated reason for a visit is often a doorway to another concern.",
+    "Explaining confidentiality at the start makes it easier for the person to speak openly.",
+    "Intimate partner abuse also happens in adolescence and may take the form of digital control.",
+    "A well-handled first visit makes it more likely the young person will come back."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "adolescencia",
+   "consulta-del-nino-y-adolescente",
+   "salud-sexual-y-reproductiva",
+   "violencias-y-vulnerabilidad",
+   "bienestar-emocional-en-adolescentes"
+  ]
+ },
+ {
+  "slug_es": "fiebre-de-noche-en-un-bebe",
+  "slug_en": "a-baby-with-a-fever-at-night",
+  "area": "infancia",
+  "es": {
+   "titulo": "Fiebre de noche en un bebé",
+   "resumen": "Los padres de Hugo, de 14 meses, llaman preocupados por una fiebre que empezó por la tarde. Valorar, explicar y dejar una red de seguridad.",
+   "situacion": [
+    "Hugo tiene 14 meses y va a la escuela infantil. Desde la tarde tiene fiebre de 39 °C y algo de mocos. Sus padres, primerizos, llaman a primera hora al centro de salud tras una noche sin dormir: les asusta que la fiebre «suba tanto».",
+    "Cuentan que Hugo está algo más irritable, pero que cuando le baja la fiebre juega y sonríe. Ha tomado el pecho y ha mojado pañales con normalidad. Tiene el calendario de vacunación al día.",
+    "La enfermera de pediatría que atiende la llamada valora si basta con consejo telefónico o si es necesario verle hoy."
+   ],
+   "preguntas": [
+    "¿Hay signos de alarma que requieran valoración urgente o llamar al 112?",
+    "¿Cómo está el niño entre picos de fiebre: juega, se alimenta, se le despierta con facilidad?",
+    "¿Qué saben los padres sobre la fiebre y qué les preocupa?",
+    "¿Qué deben vigilar en las próximas horas y cuándo volver a consultar?"
+   ],
+   "abordaje": [
+    "Realizar una valoración telefónica estructurada: estado general, hidratación, respiración, piel (manchas que no desaparecen al presionar), edad y duración de la fiebre.",
+    "Si hay dudas o algún signo preocupante, citar para valoración presencial el mismo día con pediatría.",
+    "Explicar que la fiebre es una respuesta defensiva y que el objetivo del tratamiento es el bienestar del niño, no bajar un número.",
+    "Ofrecer información sobre hidratación, ropa ligera y uso correcto de antitérmicos según indicación profesional, sin alternar fármacos de forma rutinaria.",
+    "Dejar una red de seguridad clara: llamar al 112 si hay dificultad grave para respirar, convulsión, manchas en la piel que no desaparecen al presionar o si está muy decaído y difícil de despertar; consultar de nuevo si la fiebre dura más de lo esperado o si aparecen síntomas nuevos.",
+    "Registrar el contacto y facilitar información escrita fiable para la familia."
+   ],
+   "aprendizajes": [
+    "La mayoría de las fiebres en la infancia se deben a infecciones víricas que se resuelven solas, pero conviene saber reconocer los signos de alarma.",
+    "El estado general del niño informa más que la cifra del termómetro.",
+    "La red de seguridad (safety-netting) reduce la incertidumbre de las familias y los riesgos.",
+    "La enfermería pediátrica tiene un papel clave en la atención telefónica y la educación a las familias."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "A baby with a fever at night",
+   "resumen": "The parents of 14-month-old Hugo call, worried about a fever that started in the afternoon. Assess, explain and leave a clear safety net.",
+   "situacion": [
+    "Hugo is 14 months old and goes to nursery. Since the afternoon he has had a temperature of 39 °C and a runny nose. His first-time parents call the health centre first thing after a sleepless night: they are frightened that the fever is ‘so high’.",
+    "They say Hugo is a bit more irritable, but when the fever comes down he plays and smiles. He has breastfed and had wet nappies as usual. His vaccinations are up to date.",
+    "The paediatric nurse who takes the call assesses whether phone advice is enough or whether he needs to be seen today."
+   ],
+   "preguntas": [
+    "Are there red flags requiring urgent assessment or a call to 112?",
+    "How is the child between fever peaks: playing, feeding, easy to wake?",
+    "What do the parents know about fever and what worries them?",
+    "What should they watch for over the next hours, and when should they get back in touch?"
+   ],
+   "abordaje": [
+    "Carry out a structured telephone assessment: general state, hydration, breathing, skin (a rash that does not fade under pressure), age and duration of fever.",
+    "If in doubt or if any worrying sign is present, arrange a same-day face-to-face paediatric assessment.",
+    "Explain that fever is a defence response and that the aim of treatment is the child’s comfort, not lowering a number.",
+    "Give information on fluids, light clothing and the correct use of fever medicines as advised by a professional, without routinely alternating medicines.",
+    "Leave a clear safety net: call 112 if there is severe difficulty breathing, a seizure, a rash that does not fade under pressure, or if he is very floppy and hard to wake; get back in touch if the fever lasts longer than expected or new symptoms appear.",
+    "Record the contact and provide reliable written information for the family."
+   ],
+   "aprendizajes": [
+    "Most childhood fevers are due to viral infections that resolve on their own, but it is important to recognise warning signs.",
+    "The child’s general condition tells you more than the thermometer reading.",
+    "Safety-netting reduces families’ uncertainty and risk.",
+    "Paediatric nursing plays a key role in telephone care and family education."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "fiebre-en-la-infancia",
+   "seguimiento-y-red-de-seguridad",
+   "apoyo-a-la-crianza",
+   "consulta-presencial-y-a-distancia",
+   "prevencion-en-la-infancia"
+  ]
+ },
+ {
+  "slug_es": "caidas-y-muchos-medicamentos",
+  "slug_en": "falls-and-many-medicines",
+  "area": "rehabilitacion",
+  "es": {
+   "titulo": "Caídas y muchos medicamentos",
+   "resumen": "Carmen, de 83 años, se ha caído dos veces en tres meses. Toma once medicamentos. Prevenir la siguiente caída es tarea de todo el equipo.",
+   "situacion": [
+    "Carmen tiene 83 años, vive sola en un tercer piso sin ascensor y se ha caído dos veces en los últimos tres meses, una de ellas por la noche al ir al baño. No se rompió nada, pero ahora tiene miedo de salir a la calle.",
+    "Toma once medicamentos diferentes, prescritos en distintos momentos por varios especialistas, entre ellos uno para dormir que empezó a tomar hace años «para una temporada».",
+    "Su hija se ha enterado de la segunda caída por una vecina y pide en el centro de salud que «hagan algo»."
+   ],
+   "preguntas": [
+    "¿Por qué se cae Carmen: fuerza, equilibrio, visión, mareo al levantarse, medicamentos, entorno?",
+    "¿Todos sus medicamentos siguen siendo necesarios y seguros para ella?",
+    "¿Cómo está afectando el miedo a caer a su autonomía y a su vida social?",
+    "¿Qué quiere Carmen y qué está dispuesta a cambiar?"
+   ],
+   "abordaje": [
+    "Valorar el riesgo de caídas con pruebas sencillas de marcha y equilibrio (por ejemplo, Timed Up and Go) y explorar la tensión arterial tumbada y de pie, la visión y los pies.",
+    "Revisar la medicación completa con criterios de prescripción en personas mayores y plantear, de forma compartida y gradual, la deprescripción de los fármacos que aumentan el riesgo de caídas.",
+    "Derivar a fisioterapia de atención primaria para un programa de ejercicio de fuerza y equilibrio, individual o en grupo.",
+    "Revisar el domicilio: iluminación nocturna, alfombras, barras en el baño, calzado; valorar teleasistencia.",
+    "Abordar el miedo a caer y la soledad, y coordinar con trabajo social si necesita apoyos.",
+    "Acordar seguimiento y explicar qué hacer si vuelve a caerse: cómo levantarse con seguridad, cuándo pedir ayuda y cuándo llamar al 112 (golpe en la cabeza, no poder levantarse, dolor intenso)."
+   ],
+   "aprendizajes": [
+    "Una caída en una persona mayor es un aviso que merece una valoración multifactorial.",
+    "La polimedicación y ciertos fármacos, como los hipnóticos, aumentan el riesgo de caídas.",
+    "El ejercicio de fuerza y equilibrio es una de las intervenciones con más evidencia para prevenir caídas.",
+    "Deprescribir es una decisión clínica activa que se acuerda y se revisa con la persona."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "Falls and many medicines",
+   "resumen": "Carmen, 83, has fallen twice in three months. She takes eleven medicines. Preventing the next fall is a whole-team task.",
+   "situacion": [
+    "Carmen is 83, lives alone on the third floor of a building without a lift and has fallen twice in the past three months, once at night on the way to the bathroom. She did not break anything, but she is now afraid to go out.",
+    "She takes eleven different medicines, prescribed at different times by several specialists, including a sleeping tablet she started years ago ‘for a while’.",
+    "Her daughter heard about the second fall from a neighbour and asks the health centre to ‘do something’."
+   ],
+   "preguntas": [
+    "Why is Carmen falling: strength, balance, vision, dizziness on standing, medicines, environment?",
+    "Are all her medicines still necessary and safe for her?",
+    "How is fear of falling affecting her independence and social life?",
+    "What does Carmen want, and what is she willing to change?"
+   ],
+   "abordaje": [
+    "Assess falls risk with simple gait and balance tests (for example, Timed Up and Go) and check lying and standing blood pressure, vision and feet.",
+    "Review all medicines using prescribing criteria for older people and propose, jointly and gradually, deprescribing medicines that increase falls risk.",
+    "Refer to primary care physiotherapy for a strength and balance exercise programme, individual or in a group.",
+    "Review the home: night lighting, rugs, bathroom grab rails, footwear; consider a personal alarm service.",
+    "Address fear of falling and loneliness, and coordinate with social work if she needs support.",
+    "Agree follow-up and explain what to do if she falls again: how to get up safely, when to ask for help and when to call 112 (head injury, unable to get up, severe pain)."
+   ],
+   "aprendizajes": [
+    "A fall in an older person is a warning sign that deserves a multifactorial assessment.",
+    "Polypharmacy and certain medicines, such as hypnotics, increase falls risk.",
+    "Strength and balance exercise is one of the best-evidenced interventions for preventing falls.",
+    "Deprescribing is an active clinical decision, agreed and reviewed with the person."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "prevencion-de-caidas",
+   "polifarmacia-y-deprescripcion",
+   "ejercicio-terapeutico",
+   "envejecimiento-y-fragilidad",
+   "autonomia-y-ayudas"
+  ]
+ },
+ {
+  "slug_es": "un-diagnostico-reciente-de-diabetes",
+  "slug_en": "a-new-diagnosis-of-diabetes",
+  "area": "cronicos",
+  "es": {
+   "titulo": "Un diagnóstico reciente de diabetes",
+   "resumen": "Ahmed, de 52 años, acaba de saber que tiene diabetes tipo 2. Lo que se haga en los primeros meses marca el camino.",
+   "situacion": [
+    "Ahmed tiene 52 años, es conductor de reparto y llegó a España hace veinte años. En un análisis de empresa le detectaron la glucosa alta y su médico de familia ha confirmado el diagnóstico de diabetes tipo 2.",
+    "Está preocupado: su padre tuvo diabetes y acabó en diálisis. Trabaja muchas horas, come a menudo en la furgoneta y duerme poco. Durante el Ramadán ayuna cada año y quiere seguir haciéndolo.",
+    "Pregunta si tendrá que «pincharse insulina» y si podrá seguir conduciendo."
+   ],
+   "preguntas": [
+    "¿Qué sabe Ahmed de la diabetes y qué teme, a la luz de la experiencia de su padre?",
+    "¿Cuál es su riesgo cardiovascular global y cómo están su tensión arterial, sus lípidos y su función renal?",
+    "¿Qué cambios en alimentación y actividad son posibles con su trabajo y su cultura?",
+    "¿Cómo planificar el ayuno de forma segura?"
+   ],
+   "abordaje": [
+    "Dedicar tiempo a explicar qué es la diabetes tipo 2, desmontar miedos y transmitir que un buen control reduce mucho el riesgo de complicaciones.",
+    "Valorar el riesgo cardiovascular global, la función renal con filtrado y albuminuria, y programar la retinografía y la revisión de los pies.",
+    "Acordar objetivos individualizados y un plan de tratamiento compartido, siguiendo guías actualizadas.",
+    "Ofrecer educación terapéutica con enfermería y, si está disponible, con dietista-nutricionista, adaptada a sus horarios y a su cultura alimentaria.",
+    "Planificar el Ramadán con antelación: ajustes del tratamiento indicados por el equipo y signos de alarma de bajada de azúcar.",
+    "Informar sobre los requisitos de conducción según la normativa de tráfico y acordar un calendario de seguimiento."
+   ],
+   "aprendizajes": [
+    "El momento del diagnóstico es una oportunidad para construir una relación de confianza y autocuidado.",
+    "La diabetes se aborda dentro del riesgo cardiovascular y renal global, no solo con la glucosa.",
+    "La educación terapéutica funciona mejor cuando respeta la cultura, el trabajo y las prioridades de la persona.",
+    "Las experiencias familiares previas condicionan los miedos y conviene hablar de ellas."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "A new diagnosis of diabetes",
+   "resumen": "Ahmed, 52, has just found out he has type 2 diabetes. What happens in the first months sets the course.",
+   "situacion": [
+    "Ahmed is 52, a delivery driver, and moved to Spain twenty years ago. A workplace blood test showed high glucose and his family doctor has confirmed type 2 diabetes.",
+    "He is worried: his father had diabetes and ended up on dialysis. He works long hours, often eats in his van and sleeps little. He fasts every year during Ramadan and wants to continue.",
+    "He asks whether he will have to ‘inject insulin’ and whether he can keep driving."
+   ],
+   "preguntas": [
+    "What does Ahmed know about diabetes and what does he fear, given his father’s experience?",
+    "What is his overall cardiovascular risk and how are his blood pressure, lipids and kidney function?",
+    "What changes to eating and activity are possible with his job and culture?",
+    "How can fasting be planned safely?"
+   ],
+   "abordaje": [
+    "Take time to explain type 2 diabetes, address fears and convey that good control greatly reduces the risk of complications.",
+    "Assess overall cardiovascular risk, kidney function with eGFR and albuminuria, and arrange retinal screening and foot checks.",
+    "Agree individualised targets and a shared treatment plan based on up-to-date guidelines.",
+    "Offer structured education with the nurse and, if available, a dietitian, adapted to his working hours and food culture.",
+    "Plan for Ramadan in advance: treatment adjustments advised by the team and warning signs of low blood sugar.",
+    "Provide information on driving requirements under traffic regulations and agree a follow-up schedule."
+   ],
+   "aprendizajes": [
+    "The moment of diagnosis is an opportunity to build trust and self-management.",
+    "Diabetes is managed within overall cardiovascular and kidney risk, not just glucose.",
+    "Education works best when it respects the person’s culture, work and priorities.",
+    "Previous family experiences shape fears and are worth talking about."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "diabetes-y-salud-metabolica",
+   "riesgo-cardiovascular",
+   "educacion-para-la-salud",
+   "alimentacion-y-enfermedades-cronicas",
+   "interculturalidad-e-interpretacion"
+  ]
+ },
+ {
+  "slug_es": "un-duelo-que-pesa-demasiado",
+  "slug_en": "grief-that-weighs-too-heavily",
+  "area": "mental",
+  "es": {
+   "titulo": "Un duelo que pesa demasiado",
+   "resumen": "Fernando, de 71 años, perdió a su mujer hace cinco meses. Acude por insomnio, pero hay algo más que conviene preguntar.",
+   "situacion": [
+    "Fernando tiene 71 años y enviudó hace cinco meses tras 45 años de matrimonio. Acude a la consulta pidiendo «algo para dormir»: se despierta a las cuatro de la madrugada y ya no vuelve a conciliar el sueño.",
+    "Ha perdido peso, apenas sale y ha dejado de ir a la partida de cartas con sus amigos. Sus hijos viven fuera. Cuando su médico le pregunta cómo está, responde: «Ya no le encuentro sentido a nada; para lo que me queda…».",
+    "Tiene en casa medicación de su mujer que no ha retirado."
+   ],
+   "preguntas": [
+    "¿Se trata de un duelo esperable o hay signos de depresión o de un duelo complicado?",
+    "¿Tiene Fernando ideas de muerte o de suicidio? ¿Cómo preguntarlo?",
+    "¿Qué factores de protección y de riesgo hay: apoyos, soledad, acceso a medios, enfermedades?",
+    "¿Es un fármaco para dormir la respuesta adecuada?"
+   ],
+   "abordaje": [
+    "Escuchar el relato de la pérdida sin prisas y validar el dolor.",
+    "Preguntar de forma directa y respetuosa por ideas de muerte y de suicidio: preguntar no las provoca y permite ayudar.",
+    "Valorar el riesgo (planes, intentos previos, acceso a medios, apoyos) y acordar un plan de seguridad, incluida la retirada de la medicación sobrante del domicilio con ayuda de la familia.",
+    "Si el riesgo es alto, no dejarle solo y coordinar atención urgente; recordar la línea 024 de atención a la conducta suicida y el 112 en una emergencia.",
+    "Abordar el insomnio con medidas de higiene del sueño y técnicas psicológicas antes que con hipnóticos, y valorar la presencia de depresión.",
+    "Coordinar con enfermería, psicología o salud mental según la situación y recursos, y explorar con trabajo social y la comunidad actividades que reduzcan el aislamiento.",
+    "Citar en pocos días y mantener un seguimiento cercano."
+   ],
+   "aprendizajes": [
+    "Un motivo de consulta aparentemente sencillo, como el insomnio, puede esconder un sufrimiento profundo.",
+    "Preguntar por el suicidio de forma directa es seguro y puede salvar vidas.",
+    "El duelo no es una enfermedad, pero algunas personas necesitan más apoyo y seguimiento.",
+    "Los hombres mayores que viven solos tras una pérdida merecen especial atención."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "Grief that weighs too heavily",
+   "resumen": "Fernando, 71, lost his wife five months ago. He comes in about insomnia, but there is something else worth asking.",
+   "situacion": [
+    "Fernando is 71 and was widowed five months ago after 45 years of marriage. He comes in asking for ‘something to help me sleep’: he wakes at four in the morning and cannot get back to sleep.",
+    "He has lost weight, rarely goes out and has stopped going to play cards with his friends. His children live elsewhere. When his doctor asks how he is, he says: ‘Nothing makes sense any more; with the time I’ve got left…’.",
+    "His late wife’s medicines are still in the house."
+   ],
+   "preguntas": [
+    "Is this expected grief, or are there signs of depression or complicated grief?",
+    "Does Fernando have thoughts of death or suicide? How should we ask?",
+    "What protective and risk factors are there: support, loneliness, access to means, illnesses?",
+    "Is a sleeping tablet the right answer?"
+   ],
+   "abordaje": [
+    "Listen to the story of the loss without hurry and validate the pain.",
+    "Ask directly and respectfully about thoughts of death and suicide: asking does not cause them and makes it possible to help.",
+    "Assess risk (plans, previous attempts, access to means, support) and agree a safety plan, including removing leftover medicines from the home with the family’s help.",
+    "If risk is high, do not leave him alone and arrange urgent care; mention Spain’s 024 suicide prevention line and 112 in an emergency.",
+    "Address insomnia with sleep hygiene and psychological techniques before hypnotics, and assess for depression.",
+    "Coordinate with nursing, psychology or mental health services depending on the situation and resources, and explore activities that reduce isolation with social work and the community.",
+    "Book a follow-up within a few days and keep in close contact."
+   ],
+   "aprendizajes": [
+    "A seemingly simple reason for consulting, such as insomnia, may hide deep suffering.",
+    "Asking directly about suicide is safe and can save lives.",
+    "Grief is not an illness, but some people need more support and follow-up.",
+    "Older men living alone after a loss deserve particular attention."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "duelo-y-acontecimientos-vitales",
+   "riesgo-de-suicidio-preguntar-y-acompanar",
+   "insomnio",
+   "depresion-y-seguimiento",
+   "soledad-y-aislamiento"
+  ]
+ },
+ {
+  "slug_es": "una-consulta-con-interprete",
+  "slug_en": "a-consultation-with-an-interpreter",
+  "area": "equidad",
+  "es": {
+   "titulo": "Una consulta con intérprete",
+   "resumen": "Amina, recién llegada y embarazada, acude con su hijo de 10 años para traducir. La comunicación es parte de la calidad y de la seguridad.",
+   "situacion": [
+    "Amina tiene 29 años, llegó a España hace tres semanas y está embarazada de unas 20 semanas. No ha tenido ningún control del embarazo. Habla tigriña y algo de árabe, pero no español.",
+    "Acude al centro de salud acompañada de su hijo de 10 años, que habla algo de español y hace de traductor. En el mostrador no saben si tiene derecho a la atención porque aún no tiene tarjeta sanitaria.",
+    "Durante la consulta, el niño parece incómodo al traducir preguntas sobre el embarazo y su madre responde con monosílabos."
+   ],
+   "preguntas": [
+    "¿Qué derecho tiene Amina a la atención sanitaria y cómo se tramita su acceso?",
+    "¿Es adecuado que un niño haga de intérprete en una consulta clínica?",
+    "¿Qué recursos de interpretación profesional o mediación intercultural hay disponibles?",
+    "¿Qué necesita Amina de forma prioritaria para el seguimiento de su embarazo?"
+   ],
+   "abordaje": [
+    "Desde la unidad de atención a la ciudadanía, orientar sobre el procedimiento de acceso y no demorar la atención sanitaria por trámites; el embarazo es una situación con atención garantizada.",
+    "Evitar que menores o familiares actúen como intérpretes en temas clínicos; utilizar servicios de interpretación telefónica o presencial, o mediación intercultural.",
+    "Con intérprete, explorar su historia, su estado de salud, sus experiencias previas, posibles violencias o traumas y sus preferencias.",
+    "Coordinar con la matrona el inicio del seguimiento del embarazo, con las pruebas y vacunas recomendadas.",
+    "Implicar a trabajo social sanitario para valorar vivienda, recursos y red de apoyo.",
+    "Explicar con intérprete cómo pedir cita, cómo contactar fuera de horario y cuándo llamar al 112 (sangrado, dolor intenso, pérdida de líquido, disminución de movimientos fetales)."
+   ],
+   "aprendizajes": [
+    "Las barreras idiomáticas son un riesgo para la seguridad del paciente, no solo una incomodidad.",
+    "Los menores no deben hacer de intérpretes en consultas clínicas.",
+    "La primera atención no debe esperar a que se resuelvan los trámites administrativos.",
+    "La mediación intercultural ayuda a comprender también el contexto, no solo las palabras."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "A consultation with an interpreter",
+   "resumen": "Amina, newly arrived and pregnant, comes with her 10-year-old son to translate. Communication is part of quality and safety.",
+   "situacion": [
+    "Amina is 29, arrived in Spain three weeks ago and is about 20 weeks pregnant. She has had no antenatal care. She speaks Tigrinya and some Arabic, but no Spanish.",
+    "She comes to the health centre with her 10-year-old son, who speaks some Spanish and translates. At reception, staff are unsure whether she is entitled to care because she does not yet have a health card.",
+    "During the consultation the boy seems uncomfortable translating questions about the pregnancy, and his mother answers in single words."
+   ],
+   "preguntas": [
+    "What right does Amina have to health care and how is her access arranged?",
+    "Is it appropriate for a child to interpret in a clinical consultation?",
+    "What professional interpreting or intercultural mediation resources are available?",
+    "What does Amina need as a priority for her antenatal care?"
+   ],
+   "abordaje": [
+    "Reception and the patient services unit explain the access procedure without delaying health care for paperwork; pregnancy is a situation with guaranteed care.",
+    "Avoid children or relatives interpreting on clinical matters; use telephone or face-to-face interpreting services, or intercultural mediation.",
+    "With an interpreter, explore her history, health, previous experiences, possible violence or trauma, and her preferences.",
+    "Coordinate with the midwife to start antenatal care, including recommended tests and vaccines.",
+    "Involve the health social worker to assess housing, resources and support network.",
+    "Explain, with an interpreter, how to book appointments, how to get help out of hours and when to call 112 (bleeding, severe pain, leaking fluid, reduced fetal movements)."
+   ],
+   "aprendizajes": [
+    "Language barriers are a patient safety risk, not just an inconvenience.",
+    "Children should not act as interpreters in clinical consultations.",
+    "First contact care should not wait for paperwork to be resolved.",
+    "Intercultural mediation helps understand context, not just words."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "interculturalidad-e-interpretacion",
+   "personas-migrantes",
+   "embarazo-y-atencion-primaria",
+   "acceso-y-barreras",
+   "administracion-sanitaria"
+  ]
+ },
+ {
+  "slug_es": "una-llamada-que-necesita-ver-a-la-persona",
+  "slug_en": "a-phone-call-that-needs-a-face-to-face-visit",
+  "area": "digital",
+  "es": {
+   "titulo": "Una llamada que necesita ver a la persona",
+   "resumen": "Pilar pide una consulta telefónica por un dolor de tripa. El canal se elige según la necesidad, no según la agenda.",
+   "situacion": [
+    "Pilar tiene 58 años y pide una consulta telefónica porque desde el día anterior tiene dolor en la parte baja derecha del abdomen y algo de náuseas. Cree que será «algo que ha comido» y solo quiere saber qué tomar.",
+    "La llamada se produce en una mañana con mucha demanda. La conexión es mala y Pilar está en el trabajo, rodeada de compañeros, por lo que habla en voz baja.",
+    "En la historia clínica figura que vive sola y que hace años tuvo una operación de vesícula."
+   ],
+   "preguntas": [
+    "¿Se puede valorar este problema con seguridad por teléfono?",
+    "¿Qué datos harían necesaria una exploración presencial hoy o una derivación urgente?",
+    "¿Hay condiciones de privacidad suficientes para la conversación?",
+    "¿Cómo documentar la decisión y la información dada?"
+   ],
+   "abordaje": [
+    "Confirmar la identidad y preguntar si puede hablar con privacidad o prefiere que se le llame en otro momento.",
+    "Recoger los datos clave: localización y evolución del dolor, fiebre, vómitos, tránsito intestinal, síntomas urinarios y posibilidad de embarazo si procede.",
+    "Reconocer los límites de la valoración a distancia: un dolor abdominal localizado y persistente requiere exploración física.",
+    "Ofrecer una cita presencial el mismo día y explicar por qué es importante, evitando que la persona lo viva como una molestia.",
+    "Dar indicaciones claras de cuándo acudir a urgencias o llamar al 112 (dolor muy intenso, fiebre alta, vómitos persistentes, desmayo).",
+    "Registrar en la historia el canal utilizado, la información obtenida, la decisión y la red de seguridad acordada."
+   ],
+   "aprendizajes": [
+    "La consulta no presencial es útil para muchos motivos, pero tiene límites que hay que reconocer.",
+    "Elegir el canal depende de la necesidad clínica, la accesibilidad y la privacidad de la persona.",
+    "Pasar de lo telefónico a lo presencial es una decisión de seguridad, no un fracaso.",
+    "Una buena documentación protege a la persona y a la profesional."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "A phone call that needs a face-to-face visit",
+   "resumen": "Pilar asks for a phone consultation about tummy pain. The channel is chosen according to need, not the schedule.",
+   "situacion": [
+    "Pilar is 58 and asks for a phone consultation because since yesterday she has had pain in the lower right side of her abdomen and some nausea. She thinks it is ‘something she ate’ and just wants to know what to take.",
+    "The call happens on a very busy morning. The line is poor and Pilar is at work, surrounded by colleagues, so she speaks quietly.",
+    "Her record shows she lives alone and had her gallbladder removed years ago."
+   ],
+   "preguntas": [
+    "Can this problem be safely assessed by phone?",
+    "Which findings would require a same-day face-to-face examination or urgent referral?",
+    "Is there enough privacy for the conversation?",
+    "How should the decision and the information given be documented?"
+   ],
+   "abordaje": [
+    "Confirm identity and ask whether she can talk privately or would prefer a call back at another time.",
+    "Gather key information: location and course of the pain, fever, vomiting, bowel habit, urinary symptoms and possible pregnancy where relevant.",
+    "Recognise the limits of remote assessment: localised, persistent abdominal pain needs a physical examination.",
+    "Offer a same-day face-to-face appointment and explain why it matters, so the person does not feel she is being a nuisance.",
+    "Give clear advice on when to go to emergency care or call 112 (very severe pain, high fever, persistent vomiting, fainting).",
+    "Record the channel used, the information obtained, the decision and the agreed safety net."
+   ],
+   "aprendizajes": [
+    "Remote consultations are useful for many concerns but have limits that must be recognised.",
+    "Choosing the channel depends on clinical need, accessibility and the person’s privacy.",
+    "Switching from phone to face-to-face is a safety decision, not a failure.",
+    "Good documentation protects both the person and the clinician."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "consulta-no-presencial",
+   "consulta-presencial-y-a-distancia",
+   "sintomas-digestivos",
+   "seguimiento-y-red-de-seguridad",
+   "privacidad-y-uso-de-datos"
+  ]
+ },
+ {
+  "slug_es": "hablar-del-peso-sin-culpa",
+  "slug_en": "talking-about-weight-without-blame",
+  "area": "nutricion",
+  "es": {
+   "titulo": "Hablar del peso sin culpa",
+   "resumen": "Sonia, de 38 años, evita ir al médico porque siempre «le hablan del peso». Una atención sin estigma cambia la conversación.",
+   "situacion": [
+    "Sonia tiene 38 años, obesidad desde la adolescencia y dolor en las rodillas. Hace tres años que no acude al centro de salud: en las últimas consultas, dijera lo que dijera, la respuesta era «tiene que adelgazar».",
+    "Ha hecho muchas dietas, ha perdido y recuperado peso varias veces y se siente culpable. Ahora consulta porque su hermana ha tenido un infarto y quiere saber «cómo está».",
+    "Trabaja en limpieza con horarios partidos y cuida de dos hijos."
+   ],
+   "preguntas": [
+    "¿Cómo pedir permiso para hablar del peso y hacerlo sin culpabilizar?",
+    "¿Qué le preocupa a Sonia y qué objetivos tiene ella?",
+    "¿Cómo está su salud cardiovascular y metabólica más allá del número de la báscula?",
+    "¿Qué apoyos reales puede ofrecer el equipo?"
+   ],
+   "abordaje": [
+    "Empezar por su motivo de consulta y su preocupación por la salud cardiovascular; pedir permiso antes de hablar del peso.",
+    "Usar un lenguaje centrado en la persona («persona con obesidad»), evitar juicios y reconocer que la obesidad es una enfermedad crónica con múltiples causas.",
+    "Valorar riesgo cardiovascular, tensión arterial, glucosa, lípidos, apnea del sueño, estado de ánimo y dolor de rodillas.",
+    "Acordar objetivos centrados en la salud y la función (moverse sin dolor, dormir mejor, energía), no solo en el peso.",
+    "Ofrecer apoyo de enfermería y, si existe, de dietista-nutricionista, y de fisioterapia para el dolor de rodillas; informar de las opciones de tratamiento según guías actuales.",
+    "Revisar que el centro tenga material adecuado: tallas de manguito, básculas y sillas apropiadas."
+   ],
+   "aprendizajes": [
+    "El estigma por el peso aleja a las personas del sistema sanitario y empeora su salud.",
+    "Pedir permiso y escuchar los objetivos de la persona mejora la relación y los resultados.",
+    "La salud se valora con muchos indicadores, no solo con el peso.",
+    "La accesibilidad incluye también el mobiliario y el material clínico."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "Talking about weight without blame",
+   "resumen": "Sonia, 38, avoids seeing the doctor because ‘they always talk about my weight’. Stigma-free care changes the conversation.",
+   "situacion": [
+    "Sonia is 38, has lived with obesity since adolescence and has knee pain. She has not been to the health centre for three years: at her last visits, whatever she said, the answer was ‘you need to lose weight’.",
+    "She has tried many diets, lost and regained weight several times and feels guilty. She now comes in because her sister has had a heart attack and she wants to know ‘how she is doing’.",
+    "She works as a cleaner on split shifts and looks after two children."
+   ],
+   "preguntas": [
+    "How can we ask permission to talk about weight and do so without blame?",
+    "What worries Sonia and what are her own goals?",
+    "How is her cardiovascular and metabolic health beyond the number on the scales?",
+    "What real support can the team offer?"
+   ],
+   "abordaje": [
+    "Start with her reason for coming and her cardiovascular concern; ask permission before raising weight.",
+    "Use person-first language (‘person living with obesity’), avoid judgement and acknowledge that obesity is a chronic disease with many causes.",
+    "Assess cardiovascular risk, blood pressure, glucose, lipids, sleep apnoea, mood and knee pain.",
+    "Agree goals centred on health and function (moving without pain, sleeping better, energy), not just weight.",
+    "Offer support from nursing and, where available, a dietitian, and physiotherapy for knee pain; explain treatment options according to current guidelines.",
+    "Check that the practice has suitable equipment: cuff sizes, scales and chairs."
+   ],
+   "aprendizajes": [
+    "Weight stigma drives people away from health care and worsens their health.",
+    "Asking permission and listening to the person’s goals improves the relationship and outcomes.",
+    "Health is assessed with many indicators, not just weight.",
+    "Accessibility also includes furniture and clinical equipment."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "obesidad-sin-estigma",
+   "riesgo-cardiovascular",
+   "valoracion-alimentaria-y-nutricional",
+   "actividad-fisica-y-alimentacion",
+   "dolor-y-limitacion-funcional"
+  ]
+ },
+ {
+  "slug_es": "estres-que-no-deja-respirar",
+  "slug_en": "stress-that-leaves-no-room-to-breathe",
+  "area": "bienestar",
+  "es": {
+   "titulo": "Estrés que no deja respirar",
+   "resumen": "Daniel, de 29 años, acude por palpitaciones y opresión en el pecho. Tras descartar urgencias, el foco se pone en el estrés y el afrontamiento.",
+   "situacion": [
+    "Daniel tiene 29 años, trabaja como teleoperador con objetivos de ventas exigentes y comparte piso. En el último mes ha tenido varios episodios de palpitaciones, sensación de ahogo y hormigueo en las manos, sobre todo los domingos por la noche.",
+    "Uno de los episodios le asustó tanto que fue a urgencias del hospital, donde le hicieron un electrocardiograma y un análisis normales y le dijeron que era «ansiedad». Se fue con la sensación de que «no le tomaron en serio».",
+    "Duerme mal, toma varias bebidas energéticas al día y ha dejado de jugar al fútbol con sus amigos."
+   ],
+   "preguntas": [
+    "¿Hay algún dato que obligue a descartar de nuevo una causa física?",
+    "¿Cómo explicar la ansiedad de forma que Daniel se sienta comprendido?",
+    "¿Qué factores la mantienen: trabajo, sueño, cafeína, falta de actividad?",
+    "¿Qué intervenciones de baja intensidad pueden ofrecerse en atención primaria?"
+   ],
+   "abordaje": [
+    "Validar la experiencia de Daniel: los síntomas son reales y asustan.",
+    "Revisar la historia y la exploración para asegurar que no hay signos de alarma; explicar cuándo acudir a urgencias o llamar al 112 (dolor torácico intenso o prolongado, desmayo, falta de aire en reposo que no cede).",
+    "Explicar de forma comprensible cómo funciona la respuesta de estrés y por qué produce síntomas físicos (psicoeducación).",
+    "Acordar cambios concretos: reducir bebidas energéticas, rutina de sueño, retomar actividad física.",
+    "Ofrecer intervenciones psicológicas de baja intensidad, individuales o grupales, con psicología en atención primaria si existe, o programas guiados; valorar con el paciente otras opciones si no mejora.",
+    "Explorar el entorno laboral y, si procede, orientar sobre los recursos de salud laboral."
+   ],
+   "aprendizajes": [
+    "Las crisis de ansiedad producen síntomas físicos intensos que merecen una explicación respetuosa.",
+    "La psicoeducación es en sí misma una intervención terapéutica.",
+    "Los modelos escalonados ofrecen primero intervenciones de baja intensidad y aumentan según necesidad.",
+    "Los determinantes laborales forman parte del abordaje del malestar emocional."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "Stress that leaves no room to breathe",
+   "resumen": "Daniel, 29, comes in with palpitations and chest tightness. Once emergencies are ruled out, the focus moves to stress and coping.",
+   "situacion": [
+    "Daniel is 29, works in a call centre with demanding sales targets and shares a flat. Over the past month he has had several episodes of palpitations, breathlessness and tingling in his hands, especially on Sunday nights.",
+    "One episode scared him so much that he went to the hospital emergency department, where an ECG and blood tests were normal and he was told it was ‘anxiety’. He left feeling he ‘wasn’t taken seriously’.",
+    "He sleeps badly, drinks several energy drinks a day and has stopped playing football with his friends."
+   ],
+   "preguntas": [
+    "Is there anything that requires ruling out a physical cause again?",
+    "How can anxiety be explained so that Daniel feels understood?",
+    "What keeps it going: work, sleep, caffeine, lack of activity?",
+    "What low-intensity interventions can primary care offer?"
+   ],
+   "abordaje": [
+    "Validate Daniel’s experience: the symptoms are real and frightening.",
+    "Review history and examination to make sure there are no red flags; explain when to go to emergency care or call 112 (severe or prolonged chest pain, fainting, breathlessness at rest that does not settle).",
+    "Explain in plain language how the stress response works and why it causes physical symptoms (psychoeducation).",
+    "Agree specific changes: cut down energy drinks, a sleep routine, getting back to physical activity.",
+    "Offer low-intensity psychological interventions, individual or group, with primary care psychology if available, or guided programmes; discuss other options with him if he does not improve.",
+    "Explore the work environment and, where relevant, signpost occupational health resources."
+   ],
+   "aprendizajes": [
+    "Panic attacks cause intense physical symptoms that deserve a respectful explanation.",
+    "Psychoeducation is itself a therapeutic intervention.",
+    "Stepped-care models offer low-intensity interventions first and step up according to need.",
+    "Work-related determinants are part of addressing emotional distress."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "estres-y-afrontamiento",
+   "ansiedad-y-sintomas-emocionales",
+   "grupos-de-apoyo-y-psicoeducacion",
+   "mindfulness-y-tecnicas-de-relajacion",
+   "coordinacion-con-salud-mental"
+  ]
+ },
+ {
+  "slug_es": "una-pregunta-sobre-el-psa",
+  "slug_en": "a-question-about-psa-testing",
+  "area": "prevencion",
+  "es": {
+   "titulo": "Una pregunta sobre el PSA",
+   "resumen": "Jorge, de 60 años, pide «el análisis de la próstata» porque a un amigo le detectaron un cáncer. Una decisión que merece ser compartida.",
+   "situacion": [
+    "Jorge tiene 60 años y no tiene síntomas urinarios. Un amigo de su edad ha sido diagnosticado de cáncer de próstata tras una prueba de PSA y Jorge pide en la consulta que se la hagan «para quedarse tranquilo».",
+    "Ha leído en internet mensajes contradictorios: unos dicen que la prueba salva vidas y otros que provoca tratamientos innecesarios.",
+    "Es fumador y no ha hecho nunca el cribado de cáncer colorrectal al que le han invitado por carta."
+   ],
+   "preguntas": [
+    "¿Qué beneficios y qué daños puede tener la prueba de PSA en una persona sin síntomas?",
+    "¿Qué sabe y qué valora Jorge: evitar un cáncer, evitar efectos de tratamientos, la tranquilidad?",
+    "¿Cómo presentar la información de forma equilibrada y comprensible?",
+    "¿Hay otras actividades preventivas con más beneficio demostrado que no está haciendo?"
+   ],
+   "abordaje": [
+    "Explorar sus motivos y preocupaciones, y la experiencia de su amigo.",
+    "Explicar que el cribado poblacional con PSA no está incluido en el programa del SNS y que, en personas sin síntomas, la decisión es individual y debe tomarse con información sobre beneficios y riesgos (falsos positivos, biopsias, sobrediagnóstico, efectos de los tratamientos).",
+    "Utilizar, si es posible, herramientas de ayuda a la decisión con información visual y adaptada.",
+    "Respetar la decisión informada de Jorge, sea cual sea, y registrarla.",
+    "Aprovechar la consulta para ofrecer actividades con beneficio claro: apoyo para dejar de fumar, cribado de cáncer colorrectal, valoración del riesgo cardiovascular y vacunas indicadas.",
+    "Explicar qué síntomas urinarios o generales deben motivar una consulta."
+   ],
+   "aprendizajes": [
+    "No todos los cribados tienen el mismo equilibrio entre beneficios y daños.",
+    "El sobrediagnóstico es un daño real, aunque invisible para quien lo sufre.",
+    "La decisión compartida exige información equilibrada y tiempo para deliberar.",
+    "Cada consulta es una oportunidad para priorizar las actividades preventivas con más beneficio."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "A question about PSA testing",
+   "resumen": "Jorge, 60, asks for ‘the prostate test’ because a friend was diagnosed with cancer. A decision that deserves to be shared.",
+   "situacion": [
+    "Jorge is 60 and has no urinary symptoms. A friend his age has been diagnosed with prostate cancer after a PSA test, and Jorge asks for the test ‘for peace of mind’.",
+    "He has read conflicting messages online: some say the test saves lives, others that it leads to unnecessary treatment.",
+    "He smokes and has never done the bowel cancer screening he has been invited to by letter."
+   ],
+   "preguntas": [
+    "What benefits and harms can PSA testing have in someone without symptoms?",
+    "What does Jorge know and value: avoiding cancer, avoiding treatment side effects, reassurance?",
+    "How can information be presented in a balanced, understandable way?",
+    "Are there other preventive activities with greater proven benefit that he is not doing?"
+   ],
+   "abordaje": [
+    "Explore his reasons and concerns, and his friend’s experience.",
+    "Explain that population PSA screening is not part of the Spanish national health system programme and that, in people without symptoms, the decision is individual and should be informed about benefits and risks (false positives, biopsies, overdiagnosis, treatment side effects).",
+    "Use decision aids with visual, tailored information where possible.",
+    "Respect Jorge’s informed decision, whatever it is, and record it.",
+    "Use the visit to offer activities with clear benefit: stop-smoking support, bowel cancer screening, cardiovascular risk assessment and indicated vaccines.",
+    "Explain which urinary or general symptoms should prompt a visit."
+   ],
+   "aprendizajes": [
+    "Not all screening tests have the same balance of benefits and harms.",
+    "Overdiagnosis is a real harm, even though it is invisible to the person affected.",
+    "Shared decision-making requires balanced information and time to deliberate.",
+    "Every consultation is an opportunity to prioritise the preventive activities with most benefit."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "cribados-con-criterio",
+   "decisiones-compartidas",
+   "prevencion-de-la-sobremedicalizacion",
+   "salud-del-hombre",
+   "tabaco-y-otras-adicciones"
+  ]
+ },
+ {
+  "slug_es": "una-noticia-dificil-en-la-consulta",
+  "slug_en": "difficult-news-in-the-consultation",
+  "area": "consulta",
+  "es": {
+   "titulo": "Una noticia difícil en la consulta",
+   "resumen": "Elena, de 64 años, vuelve a por los resultados de una prueba. Su médica de familia sabe que no son buenos. Comunicar con verdad, ritmo y acompañamiento.",
+   "situacion": [
+    "Elena tiene 64 años y se hizo una prueba de imagen por una pérdida de peso y molestias abdominales. El informe, que su médica de familia recibe antes de la cita, describe lesiones muy sugestivas de un cáncer avanzado que deberá confirmarse en el hospital.",
+    "Elena acude sola. Su marido tiene alzhéimer y ella es su cuidadora principal. Al entrar dice: «Seguro que no es nada, ¿verdad?».",
+    "Su médica la atiende desde hace quince años y conoce bien a la familia."
+   ],
+   "preguntas": [
+    "¿Qué sabe ya Elena y qué quiere saber?",
+    "¿Cómo preparar el espacio, el tiempo y la información?",
+    "¿Cómo acompañar las emociones sin dar falsas esperanzas ni quitar toda esperanza?",
+    "¿Qué ocurre con el cuidado de su marido y quién puede apoyarla?",
+    "¿Cómo coordinar la derivación rápida y el seguimiento desde atención primaria?"
+   ],
+   "abordaje": [
+    "Preparar la entrevista: espacio tranquilo, tiempo suficiente, evitar interrupciones y ofrecer la posibilidad de que la acompañe alguien.",
+    "Explorar qué sabe y qué quiere saber, y anunciar que hay noticias que no son buenas antes de darlas (protocolos como SPIKES ayudan a estructurar la conversación).",
+    "Dar la información de forma clara, sin tecnicismos, a su ritmo, y dejar espacio para el silencio y las emociones.",
+    "Explicar los próximos pasos concretos: derivación preferente, pruebas de confirmación y quién contactará con ella.",
+    "Abordar sus preocupaciones prácticas, como el cuidado de su marido, implicando a trabajo social sanitario y enfermería.",
+    "Acordar un contacto próximo, dejar claro que el equipo de atención primaria seguirá a su lado durante todo el proceso y explicar cómo contactar si empeora."
+   ],
+   "aprendizajes": [
+    "Comunicar malas noticias es una habilidad clínica que se aprende y se entrena.",
+    "Preguntar qué sabe y qué quiere saber la persona permite adaptar la información.",
+    "La atención primaria mantiene la continuidad aunque el tratamiento se realice en el hospital.",
+    "Atender las preocupaciones prácticas forma parte del acompañamiento."
+   ],
+   "nota": "Caso educativo ficticio. Cualquier parecido con personas reales es casual. Ilustra cómo se organiza la atención; no sirve para decidir qué pruebas o tratamientos necesita una persona concreta. Ante un problema de salud, consulta con tu equipo de atención primaria; en una emergencia, llama al 112."
+  },
+  "en": {
+   "titulo": "Difficult news in the consultation",
+   "resumen": "Elena, 64, returns for her test results. Her family doctor knows they are not good. Communicating truthfully, at the right pace and with support.",
+   "situacion": [
+    "Elena is 64 and had a scan because of weight loss and abdominal discomfort. The report, which her family doctor receives before the appointment, describes lesions highly suggestive of advanced cancer that will need confirmation in hospital.",
+    "Elena comes alone. Her husband has Alzheimer’s disease and she is his main carer. As she comes in she says: ‘It’s nothing, is it?’.",
+    "Her doctor has looked after her for fifteen years and knows the family well."
+   ],
+   "preguntas": [
+    "What does Elena already know and what does she want to know?",
+    "How should the space, time and information be prepared?",
+    "How can her emotions be supported without false hope or taking away all hope?",
+    "What happens with her husband’s care and who can support her?",
+    "How should fast-track referral and follow-up from primary care be coordinated?"
+   ],
+   "abordaje": [
+    "Prepare the conversation: a quiet room, enough time, no interruptions, and the option of having someone with her.",
+    "Explore what she knows and wants to know, and give a warning shot before the news (frameworks such as SPIKES help structure the conversation).",
+    "Give the information clearly, without jargon, at her pace, leaving room for silence and emotion.",
+    "Explain concrete next steps: urgent referral, confirmatory tests and who will contact her.",
+    "Address practical concerns, such as her husband’s care, involving the health social worker and nursing.",
+    "Agree the next contact, make clear the primary care team will stay alongside her throughout, and explain how to get in touch if she gets worse."
+   ],
+   "aprendizajes": [
+    "Breaking bad news is a clinical skill that can be learned and practised.",
+    "Asking what the person knows and wants to know allows information to be tailored.",
+    "Primary care maintains continuity even when treatment takes place in hospital.",
+    "Attending to practical worries is part of support."
+   ],
+   "nota": "Fictional educational scenario. Any resemblance to real people is coincidental. It illustrates how care can be organised; it cannot determine which tests or treatments an individual needs. If you have a health concern, contact your primary care team; in an emergency, call your local emergency number (112 in Europe)."
+  },
+  "relacionadas": [
+   "comunicar-malas-noticias",
+   "entrevista-clinica",
+   "derivacion-y-retorno",
+   "personas-cuidadoras",
+   "cuidados-paliativos-en-comunidad"
+  ]
+ }
+]

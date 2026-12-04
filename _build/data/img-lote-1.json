@@ -1,0 +1,154 @@
+{
+"f-promocion-del-bienestar-emocional": {
+"query": "people walking together park community",
+"topic": "Promoting emotional wellbeing"
+},
+"f-grupos-de-apoyo-y-psicoeducacion": {
+"query": "support group circle chairs",
+"topic": "Support and psychoeducation groups"
+},
+"f-estres-y-afrontamiento": {
+"query": "stressed person office window",
+"topic": "Stress and coping"
+},
+"f-vinculos-y-soledad-no-deseada": {
+"query": "older people talking bench friendship",
+"topic": "Relationships and unwanted loneliness"
+},
+"f-bienestar-emocional-en-la-comunidad": {
+"query": "community workshop neighbourhood meeting",
+"topic": "Community emotional wellbeing"
+},
+"f-coordinacion-con-salud-mental": {
+"query": "healthcare team meeting discussion",
+"topic": "Coordination with mental health care"
+},
+"f-mindfulness-y-tecnicas-de-relajacion": {
+"query": "meditation relaxation breathing",
+"topic": "Mindfulness and relaxation"
+},
+"f-bienestar-emocional-en-adolescentes": {
+"query": "teenagers talking school friends",
+"topic": "Adolescent emotional wellbeing"
+},
+"f-indicadores-con-contexto": {
+"query": "health statistics chart",
+"topic": "Indicators in context"
+},
+"f-experiencia-de-las-personas": {
+"query": "patient talking with doctor",
+"topic": "People’s experience"
+},
+"f-seguridad-del-paciente": {
+"query": "patient safety healthcare",
+"topic": "Patient safety"
+},
+"f-mejora-continua": {
+"query": "team meeting whiteboard",
+"topic": "Continuous improvement"
+},
+"f-sostenibilidad-ambiental": {
+"query": "green hospital solar panels",
+"topic": "Environmental sustainability"
+},
+"f-participacion-en-la-gestion": {
+"query": "community meeting health",
+"topic": "Participation in service planning"
+},
+"f-variabilidad-de-la-practica": {
+"query": "map of Spain health data",
+"topic": "Practice variation"
+},
+"f-recomendaciones-no-hacer": {
+"query": "doctor explaining to patient",
+"topic": "Low-value care: do-not-do recommendations"
+},
+"f-determinantes-sociales": {
+"query": "urban neighbourhood community health",
+"topic": "Social determinants"
+},
+"f-diagnostico-comunitario": {
+"query": "community meeting neighbourhood",
+"topic": "Community assessment"
+},
+"f-activos-para-la-salud": {
+"query": "community garden volunteers",
+"topic": "Health assets"
+},
+"f-participacion-comunitaria": {
+"query": "community participation workshop",
+"topic": "Community participation"
+},
+"f-acceso-y-barreras": {
+"query": "health centre waiting room accessibility",
+"topic": "Access and barriers"
+},
+"f-salud-publica-desde-la-consulta": {
+"query": "public health surveillance epidemiology",
+"topic": "Public health in the consultation"
+},
+"f-recomendacion-de-activos-para-la-salud": {
+"query": "social prescribing walking group",
+"topic": "Social prescribing"
+},
+"f-vivienda-entorno-y-salud": {
+"query": "housing neighbourhood green space",
+"topic": "Housing, environment and health"
+},
+"f-entrevista-clinica": {
+"query": "doctor patient conversation",
+"topic": "Clinical interviewing"
+},
+"f-sintomas-sin-diagnostico-cerrado": {
+"query": "general practitioner listening patient",
+"topic": "Undifferentiated symptoms"
+},
+"f-exploracion-orientada": {
+"query": "physical examination stethoscope",
+"topic": "Focused examination"
+},
+"f-decisiones-compartidas": {
+"query": "doctor patient shared decision making",
+"topic": "Shared decisions"
+},
+"f-seguimiento-y-red-de-seguridad": {
+"query": "doctor explaining patient follow-up",
+"topic": "Follow-up and safety-netting"
+},
+"f-consulta-presencial-y-a-distancia": {
+"query": "telemedicine video consultation doctor",
+"topic": "In-person and remote care"
+},
+"f-comunicar-malas-noticias": {
+"query": "doctor comforting patient",
+"topic": "Breaking bad news"
+},
+"f-consulta-con-acompanantes-y-familia": {
+"query": "elderly patient with family doctor",
+"topic": "Consultations with companions and family"
+},
+"f-riesgo-cardiovascular": {
+"query": "blood pressure measurement",
+"topic": "Cardiovascular risk"
+},
+"f-diabetes-y-salud-metabolica": {
+"query": "blood glucose meter",
+"topic": "Diabetes and metabolic health"
+},
+"f-enfermedad-respiratoria-cronica": {
+"query": "asthma inhaler",
+"topic": "Chronic respiratory disease"
+},
+"f-dolor-persistente": {
+"query": "physiotherapy exercise back pain",
+"topic": "Persistent pain"
+},
+"f-multimorbilidad": {
+"query": "elderly patient medication review",
+"topic": "Multimorbidity"
+},
+"f-autocuidado-acompanado": {
+"query": "patient education nurse",
+"topic": "Supported self-management"
+}
+}

@@ -1,0 +1,1502 @@
+[
+ {
+  "area": "consulta",
+  "es": {
+   "q": "¿Qué aporta la continuidad asistencial?",
+   "opts": [
+    "Conocer la trayectoria de la persona y adaptar las decisiones a lo largo del tiempo",
+    "Evitar cualquier derivación al hospital",
+    "Repetir siempre las mismas pruebas para comparar",
+    "Que la persona no pueda cambiar de profesional"
+   ],
+   "ok": 0,
+   "exp": "Conocer la trayectoria ayuda a integrar problemas y preferencias. La continuidad puede mantenerse también cuando participan otros profesionales."
+  },
+  "en": {
+   "q": "What does continuity of care contribute?",
+   "opts": [
+    "Knowing the person’s journey and adapting decisions over time",
+    "Avoiding every hospital referral",
+    "Always repeating the same tests to compare",
+    "Preventing the person from changing clinician"
+   ],
+   "ok": 0,
+   "exp": "Knowing the person’s journey helps integrate concerns and preferences. Continuity can be maintained even when other professionals are involved."
+  }
+ },
+ {
+  "area": "consulta",
+  "es": {
+   "q": "¿Qué caracteriza una decisión compartida?",
+   "opts": [
+    "Dar una lista de opciones sin explicarlas",
+    "Explicar opciones, beneficios y riesgos y tener en cuenta lo que importa a la persona",
+    "Elegir siempre la intervención más intensa",
+    "Dejar que la persona decida sola sin acompañamiento"
+   ],
+   "ok": 1,
+   "exp": "Compartir la decisión implica información comprensible, preferencias, contexto y deliberación, no dejar sola a la persona ante las opciones."
+  },
+  "en": {
+   "q": "What characterises a shared decision?",
+   "opts": [
+    "Giving a list of options without explanation",
+    "Explaining options, benefits and risks and considering what matters to the person",
+    "Always choosing the most intensive intervention",
+    "Leaving the person to decide alone without support"
+   ],
+   "ok": 1,
+   "exp": "Sharing a decision involves understandable information, preferences, context and deliberation, not leaving someone alone with the options."
+  }
+ },
+ {
+  "area": "consulta",
+  "es": {
+   "q": "Si un problema no tiene diagnóstico cerrado en la primera visita…",
+   "opts": [
+    "Significa siempre que no existe enfermedad",
+    "Hay que pedir todas las pruebas disponibles",
+    "Puede ser necesario un seguimiento acordado y una red de seguridad",
+    "Debe derivarse siempre al hospital"
+   ],
+   "ok": 2,
+   "exp": "La incertidumbre se gestiona con valoración, decisiones proporcionadas, seguimiento y criterios claros de reevaluación."
+  },
+  "en": {
+   "q": "If a concern has no definitive diagnosis at the first visit…",
+   "opts": [
+    "It always means there is no illness",
+    "Every available test must be ordered",
+    "Agreed follow-up and safety-netting may be needed",
+    "It must always be referred to hospital"
+   ],
+   "ok": 2,
+   "exp": "Uncertainty is managed through assessment, proportionate decisions, follow-up and clear reassessment criteria."
+  }
+ },
+ {
+  "area": "enfermeria",
+  "es": {
+   "q": "¿Cómo debe entenderse la enfermería en un equipo de atención primaria?",
+   "opts": [
+    "Como una actividad sin valoración propia",
+    "Como un sustituto de la administración",
+    "Como un apoyo solo para técnicas",
+    "Como una profesión con competencias propias y coordinación con el equipo"
+   ],
+   "ok": 3,
+   "exp": "El trabajo compartido reconoce competencias y responsabilidades complementarias, no reduce unas profesiones a ejecutar tareas de otras."
+  },
+  "en": {
+   "q": "How should nursing be understood in a primary care team?",
+   "opts": [
+    "As an activity without its own assessment",
+    "As a replacement for administration",
+    "As support for procedures only",
+    "As a profession with its own competencies, coordinated with the team"
+   ],
+   "ok": 3,
+   "exp": "Shared work recognises complementary competencies and responsibilities rather than reducing professions to carrying out others’ tasks."
+  }
+ },
+ {
+  "area": "enfermeria",
+  "es": {
+   "q": "¿Cuánto dura la residencia de la especialidad de Enfermería Familiar y Comunitaria en España?",
+   "opts": [
+    "Dos años",
+    "Un año",
+    "Tres años",
+    "Cuatro años"
+   ],
+   "ok": 0,
+   "exp": "El programa formativo aprobado por la Orden SAS/1729/2010 establece dos años de formación por el sistema de residencia (EIR)."
+  },
+  "en": {
+   "q": "How long is the Family and Community Nursing residency in Spain?",
+   "opts": [
+    "Two years",
+    "One year",
+    "Three years",
+    "Four years"
+   ],
+   "ok": 0,
+   "exp": "The training programme approved by Order SAS/1729/2010 sets two years of residency training (EIR)."
+  }
+ },
+ {
+  "area": "enfermeria",
+  "es": {
+   "q": "¿Qué es la enfermera gestora de casos?",
+   "opts": [
+    "Una enfermera que solo hace tareas administrativas",
+    "Una profesional que coordina la atención de personas con necesidades complejas",
+    "La responsable de la farmacia del centro",
+    "Una enfermera que trabaja solo en el hospital"
+   ],
+   "ok": 1,
+   "exp": "La gestión de casos coordina recursos, profesionales y niveles asistenciales para personas con alta complejidad y sus personas cuidadoras."
+  },
+  "en": {
+   "q": "What is a case manager nurse?",
+   "opts": [
+    "A nurse who only does administrative tasks",
+    "A professional who coordinates care for people with complex needs",
+    "The person in charge of the practice pharmacy",
+    "A nurse who works only in hospital"
+   ],
+   "ok": 1,
+   "exp": "Case management coordinates resources, professionals and care levels for people with high complexity and their carers."
+  }
+ },
+ {
+  "area": "infancia",
+  "es": {
+   "q": "En un niño con fiebre, ¿qué orienta más sobre la gravedad?",
+   "opts": [
+    "La cifra exacta del termómetro",
+    "Si la fiebre baja con un antitérmico",
+    "El estado general: si juega, come, respira bien y se despierta con facilidad",
+    "La hora del día en que aparece"
+   ],
+   "ok": 2,
+   "exp": "El estado general y los signos de alarma informan más que el número. La respuesta a un antitérmico no distingue por sí sola infecciones leves de graves."
+  },
+  "en": {
+   "q": "In a child with fever, what best indicates severity?",
+   "opts": [
+    "The exact thermometer reading",
+    "Whether the fever comes down with medicine",
+    "General condition: playing, feeding, breathing well and easy to wake",
+    "The time of day it appears"
+   ],
+   "ok": 2,
+   "exp": "General condition and warning signs tell you more than the number. Response to fever medicine alone does not distinguish mild from serious infections."
+  }
+ },
+ {
+  "area": "infancia",
+  "es": {
+   "q": "¿Cuál de estos signos en un niño con fiebre requiere llamar al 112?",
+   "opts": [
+    "Mocos abundantes",
+    "Pérdida de apetito durante un día",
+    "Fiebre de 38 °C que dura unas horas",
+    "Manchas en la piel que no desaparecen al presionar"
+   ],
+   "ok": 3,
+   "exp": "Las manchas que no desaparecen al presionar, junto con decaimiento, dificultad grave para respirar o convulsiones, son signos de alarma."
+  },
+  "en": {
+   "q": "Which of these signs in a feverish child requires calling 112?",
+   "opts": [
+    "A very runny nose",
+    "Poor appetite for a day",
+    "A 38 °C fever lasting a few hours",
+    "A rash that does not fade when pressed"
+   ],
+   "ok": 3,
+   "exp": "A rash that does not fade under pressure, along with floppiness, severe breathing difficulty or seizures, are warning signs."
+  }
+ },
+ {
+  "area": "infancia",
+  "es": {
+   "q": "¿Qué incluye el programa de salud infantil en atención primaria?",
+   "opts": [
+    "Revisiones de crecimiento y desarrollo, prevención, vacunas y apoyo a la crianza",
+    "Solo las vacunas",
+    "Solo la atención de enfermedades agudas",
+    "Únicamente pruebas analíticas periódicas"
+   ],
+   "ok": 0,
+   "exp": "El programa de salud infantil combina detección precoz, prevención, vacunación y acompañamiento a las familias."
+  },
+  "en": {
+   "q": "What does the child health programme in primary care include?",
+   "opts": [
+    "Growth and development checks, prevention, vaccines and parenting support",
+    "Vaccines only",
+    "Acute illness care only",
+    "Only periodic blood tests"
+   ],
+   "ok": 0,
+   "exp": "The child health programme combines early detection, prevention, vaccination and family support."
+  }
+ },
+ {
+  "area": "motivos",
+  "es": {
+   "q": "Ante un dolor de espalda inespecífico reciente, ¿qué suele recomendarse?",
+   "opts": [
+    "Reposo absoluto en cama durante semanas",
+    "Mantenerse activo dentro de lo posible",
+    "Una resonancia magnética inmediata",
+    "Evitar cualquier movimiento hasta que desaparezca"
+   ],
+   "ok": 1,
+   "exp": "La mayoría de los episodios mejoran en semanas; mantenerse activo favorece la recuperación. Las pruebas de imagen se reservan para signos de alarma."
+  },
+  "en": {
+   "q": "For recent non-specific low back pain, what is usually recommended?",
+   "opts": [
+    "Strict bed rest for weeks",
+    "Staying as active as possible",
+    "An immediate MRI scan",
+    "Avoiding all movement until it goes"
+   ],
+   "ok": 1,
+   "exp": "Most episodes improve within weeks; staying active helps recovery. Imaging is reserved for red flags."
+  }
+ },
+ {
+  "area": "motivos",
+  "es": {
+   "q": "¿Cuál de estos datos es un signo de alarma en el dolor de espalda?",
+   "opts": [
+    "Dolor que mejora al caminar",
+    "Dolor tras cargar peso",
+    "Pérdida de fuerza en las piernas o alteraciones al orinar",
+    "Rigidez matutina breve"
+   ],
+   "ok": 2,
+   "exp": "La pérdida de fuerza, las alteraciones de esfínteres o la pérdida de sensibilidad en la zona genital requieren valoración urgente."
+  },
+  "en": {
+   "q": "Which of these is a red flag in back pain?",
+   "opts": [
+    "Pain that improves when walking",
+    "Pain after lifting",
+    "Leg weakness or problems passing urine",
+    "Brief morning stiffness"
+   ],
+   "ok": 2,
+   "exp": "Weakness, bladder or bowel disturbance or numbness around the genitals require urgent assessment."
+  }
+ },
+ {
+  "area": "motivos",
+  "es": {
+   "q": "En una consulta por cansancio, ¿qué enfoque es más adecuado?",
+   "opts": [
+    "Pedir siempre un análisis completo sin más",
+    "Atribuirlo directamente al estrés",
+    "Recetar un suplemento vitamínico",
+    "Explorar evolución, repercusión, sueño, ánimo y contexto, y pedir pruebas con una pregunta clara"
+   ],
+   "ok": 3,
+   "exp": "El cansancio suele tener causas múltiples. Una buena entrevista orienta qué pruebas aportan información útil."
+  },
+  "en": {
+   "q": "In a consultation for fatigue, what approach is most appropriate?",
+   "opts": [
+    "Always order a full blood test and nothing more",
+    "Attribute it directly to stress",
+    "Prescribe a vitamin supplement",
+    "Explore course, impact, sleep, mood and context, and order tests with a clear question"
+   ],
+   "ok": 3,
+   "exp": "Fatigue usually has multiple causes. A good history guides which tests provide useful information."
+  }
+ },
+ {
+  "area": "prevencion",
+  "es": {
+   "q": "¿Qué es la prevención cuaternaria?",
+   "opts": [
+    "Evitar daños por intervenciones sanitarias innecesarias",
+    "Vacunar a la cuarta dosis",
+    "Prevenir en personas mayores de 80 años",
+    "Tratar complicaciones de una enfermedad"
+   ],
+   "ok": 0,
+   "exp": "La prevención cuaternaria busca proteger a las personas del sobrediagnóstico, el sobretratamiento y la medicalización innecesaria."
+  },
+  "en": {
+   "q": "What is quaternary prevention?",
+   "opts": [
+    "Avoiding harm from unnecessary health interventions",
+    "Giving a fourth vaccine dose",
+    "Prevention in people over 80",
+    "Treating complications of a disease"
+   ],
+   "ok": 0,
+   "exp": "Quaternary prevention aims to protect people from overdiagnosis, overtreatment and unnecessary medicalisation."
+  }
+ },
+ {
+  "area": "prevencion",
+  "es": {
+   "q": "¿Qué es el sobrediagnóstico?",
+   "opts": [
+    "Un diagnóstico erróneo",
+    "Diagnosticar una enfermedad que nunca habría causado síntomas ni daño a lo largo de la vida",
+    "Diagnosticar demasiado tarde",
+    "Hacer el mismo diagnóstico dos veces"
+   ],
+   "ok": 1,
+   "exp": "El sobrediagnóstico es un daño real de algunos cribados: lleva a tratamientos que no aportan beneficio a la persona."
+  },
+  "en": {
+   "q": "What is overdiagnosis?",
+   "opts": [
+    "A wrong diagnosis",
+    "Diagnosing a disease that would never have caused symptoms or harm in the person’s lifetime",
+    "Diagnosing too late",
+    "Making the same diagnosis twice"
+   ],
+   "ok": 1,
+   "exp": "Overdiagnosis is a real harm of some screening: it leads to treatment that offers the person no benefit."
+  }
+ },
+ {
+  "area": "prevencion",
+  "es": {
+   "q": "¿Cuál de estos cribados de cáncer forma parte de la cartera común de servicios del SNS?",
+   "opts": [
+    "PSA de próstata en todos los hombres",
+    "Radiografía de tórax anual",
+    "Cáncer colorrectal",
+    "Marcadores tumorales en sangre"
+   ],
+   "ok": 2,
+   "exp": "El SNS incluye cribados poblacionales de cáncer de mama, cuello uterino y colorrectal. El PSA no se ofrece como cribado poblacional."
+  },
+  "en": {
+   "q": "Which of these cancer screening programmes is part of Spain’s national health system common portfolio?",
+   "opts": [
+    "PSA testing for all men",
+    "An annual chest X-ray",
+    "Bowel (colorectal) cancer",
+    "Blood tumour markers"
+   ],
+   "ok": 2,
+   "exp": "The Spanish system includes population screening for breast, cervical and colorectal cancer. PSA is not offered as population screening."
+  }
+ },
+ {
+  "area": "cronicos",
+  "es": {
+   "q": "¿Qué es la multimorbilidad?",
+   "opts": [
+    "Tener una enfermedad grave",
+    "Tomar más de cinco medicamentos",
+    "Ser atendido por muchos profesionales",
+    "La coexistencia de dos o más enfermedades crónicas en una misma persona"
+   ],
+   "ok": 3,
+   "exp": "La multimorbilidad es frecuente con la edad y exige una atención integrada que priorice según los objetivos de la persona."
+  },
+  "en": {
+   "q": "What is multimorbidity?",
+   "opts": [
+    "Having one serious disease",
+    "Taking more than five medicines",
+    "Being seen by many professionals",
+    "Two or more long-term conditions in the same person"
+   ],
+   "ok": 3,
+   "exp": "Multimorbidity is common with age and requires integrated care prioritised according to the person’s goals."
+  }
+ },
+ {
+  "area": "cronicos",
+  "es": {
+   "q": "Para estimar el riesgo cardiovascular en Europa se utilizan escalas como…",
+   "opts": [
+    "SCORE2",
+    "Apgar",
+    "Glasgow",
+    "Barthel"
+   ],
+   "ok": 0,
+   "exp": "SCORE2 y SCORE2-OP estiman el riesgo cardiovascular a 10 años; Apgar valora al recién nacido, Glasgow el nivel de conciencia y Barthel la dependencia."
+  },
+  "en": {
+   "q": "To estimate cardiovascular risk in Europe, scores such as… are used",
+   "opts": [
+    "SCORE2",
+    "Apgar",
+    "Glasgow",
+    "Barthel"
+   ],
+   "ok": 0,
+   "exp": "SCORE2 and SCORE2-OP estimate 10-year cardiovascular risk; Apgar assesses newborns, Glasgow consciousness and Barthel dependency."
+  }
+ },
+ {
+  "area": "cronicos",
+  "es": {
+   "q": "¿Qué dos pruebas sirven para valorar la enfermedad renal crónica?",
+   "opts": [
+    "Glucemia y colesterol",
+    "Filtrado glomerular estimado y albuminuria",
+    "Hemograma y ferritina",
+    "Radiografía y ecografía cardiaca"
+   ],
+   "ok": 1,
+   "exp": "Las guías KDIGO clasifican la enfermedad renal crónica por el filtrado glomerular y el cociente albúmina/creatinina en orina."
+  },
+  "en": {
+   "q": "Which two tests are used to assess chronic kidney disease?",
+   "opts": [
+    "Blood glucose and cholesterol",
+    "Estimated glomerular filtration rate and albuminuria",
+    "Full blood count and ferritin",
+    "X-ray and echocardiogram"
+   ],
+   "ok": 1,
+   "exp": "KDIGO guidelines classify chronic kidney disease by glomerular filtration rate and urine albumin-to-creatinine ratio."
+  }
+ },
+ {
+  "area": "mental",
+  "es": {
+   "q": "¿Preguntar directamente a una persona si piensa en el suicidio aumenta el riesgo?",
+   "opts": [
+    "Sí, siempre",
+    "Solo si es adolescente",
+    "No; preguntar con respeto no lo aumenta y permite ofrecer ayuda",
+    "Depende del día"
+   ],
+   "ok": 2,
+   "exp": "La evidencia indica que preguntar no induce ideas suicidas. En España, la línea 024 ofrece atención gratuita y confidencial las 24 horas."
+  },
+  "en": {
+   "q": "Does asking someone directly whether they are thinking of suicide increase the risk?",
+   "opts": [
+    "Yes, always",
+    "Only in adolescents",
+    "No; asking respectfully does not increase it and makes it possible to help",
+    "It depends on the day"
+   ],
+   "ok": 2,
+   "exp": "Evidence shows asking does not induce suicidal thoughts. In Spain, the 024 line provides free, confidential support 24 hours a day."
+  }
+ },
+ {
+  "area": "mental",
+  "es": {
+   "q": "¿Cuál es el tratamiento de primera línea recomendado para el insomnio crónico en adultos?",
+   "opts": [
+    "Hipnóticos de forma indefinida",
+    "Alcohol antes de dormir",
+    "Dormir siestas largas",
+    "La terapia cognitivo-conductual para el insomnio"
+   ],
+   "ok": 3,
+   "exp": "Las guías recomiendan la terapia cognitivo-conductual como primera opción; los hipnóticos, si se usan, deben ser a corto plazo."
+  },
+  "en": {
+   "q": "What is the recommended first-line treatment for chronic insomnia in adults?",
+   "opts": [
+    "Long-term sleeping tablets",
+    "Alcohol before bed",
+    "Long daytime naps",
+    "Cognitive behavioural therapy for insomnia"
+   ],
+   "ok": 3,
+   "exp": "Guidelines recommend CBT for insomnia first; hypnotics, if used, should be short term."
+  }
+ },
+ {
+  "area": "mental",
+  "es": {
+   "q": "El duelo tras la pérdida de un ser querido…",
+   "opts": [
+    "Es una respuesta natural; algunas personas necesitan más apoyo",
+    "Es siempre una enfermedad que requiere fármacos",
+    "Debe superarse en dos semanas",
+    "No debe hablarse en la consulta"
+   ],
+   "ok": 0,
+   "exp": "El duelo no es una enfermedad. Conviene acompañar y detectar señales de duelo complicado, depresión o riesgo de suicidio."
+  },
+  "en": {
+   "q": "Grief after losing a loved one…",
+   "opts": [
+    "Is a natural response; some people need more support",
+    "Is always an illness requiring medication",
+    "Should be over within two weeks",
+    "Should not be discussed in the consultation"
+   ],
+   "ok": 0,
+   "exp": "Grief is not an illness. It is worth supporting the person and watching for complicated grief, depression or suicide risk."
+  }
+ },
+ {
+  "area": "vida",
+  "es": {
+   "q": "En la consulta con adolescentes, explicar la confidencialidad al inicio…",
+   "opts": [
+    "Es innecesario",
+    "Facilita la confianza, aclarando también sus límites",
+    "Solo se hace si vienen los padres",
+    "Impide implicar a la familia"
+   ],
+   "ok": 1,
+   "exp": "Explicar qué se protege y en qué situaciones de riesgo habría que compartir información favorece una conversación sincera."
+  },
+  "en": {
+   "q": "In consultations with adolescents, explaining confidentiality at the start…",
+   "opts": [
+    "Is unnecessary",
+    "Builds trust while also clarifying its limits",
+    "Is only done if parents attend",
+    "Prevents involving the family"
+   ],
+   "ok": 1,
+   "exp": "Explaining what is protected and when information would need to be shared in risk situations encourages an honest conversation."
+  }
+ },
+ {
+  "area": "vida",
+  "es": {
+   "q": "¿Qué es la fragilidad en las personas mayores?",
+   "opts": [
+    "Un sinónimo de envejecer",
+    "Tener una enfermedad terminal",
+    "Un estado de vulnerabilidad con menor reserva ante situaciones de estrés, potencialmente reversible",
+    "Vivir en una residencia"
+   ],
+   "ok": 2,
+   "exp": "La fragilidad se puede detectar y, en parte, revertir con ejercicio, nutrición y revisión de la medicación."
+  },
+  "en": {
+   "q": "What is frailty in older people?",
+   "opts": [
+    "A synonym for ageing",
+    "Having a terminal illness",
+    "A state of vulnerability with reduced reserve to cope with stressors, potentially reversible",
+    "Living in a care home"
+   ],
+   "ok": 2,
+   "exp": "Frailty can be detected and partly reversed with exercise, nutrition and medication review."
+  }
+ },
+ {
+  "area": "vida",
+  "es": {
+   "q": "Los cuidados paliativos…",
+   "opts": [
+    "Solo se ofrecen en los últimos días de vida",
+    "Solo son para personas con cáncer",
+    "Implican abandonar cualquier tratamiento",
+    "Buscan aliviar el sufrimiento y mejorar la calidad de vida desde fases tempranas de una enfermedad avanzada"
+   ],
+   "ok": 3,
+   "exp": "Pueden iniciarse precozmente y combinarse con otros tratamientos; atienden necesidades físicas, emocionales, sociales y espirituales."
+  },
+  "en": {
+   "q": "Palliative care…",
+   "opts": [
+    "Is only offered in the last days of life",
+    "Is only for people with cancer",
+    "Means stopping all treatment",
+    "Aims to relieve suffering and improve quality of life from early stages of advanced illness"
+   ],
+   "ok": 3,
+   "exp": "It can start early and be combined with other treatments; it addresses physical, emotional, social and spiritual needs."
+  }
+ },
+ {
+  "area": "domicilio",
+  "es": {
+   "q": "¿Qué valora la escala de Barthel?",
+   "opts": [
+    "La independencia en actividades básicas de la vida diaria",
+    "El riesgo cardiovascular",
+    "La sobrecarga de la persona cuidadora",
+    "El estado nutricional"
+   ],
+   "ok": 0,
+   "exp": "El índice de Barthel mide la capacidad para comer, asearse, vestirse, desplazarse o controlar esfínteres, entre otras actividades."
+  },
+  "en": {
+   "q": "What does the Barthel index assess?",
+   "opts": [
+    "Independence in basic activities of daily living",
+    "Cardiovascular risk",
+    "Carer burden",
+    "Nutritional status"
+   ],
+   "ok": 0,
+   "exp": "The Barthel index measures ability to eat, wash, dress, move around or maintain continence, among other activities."
+  }
+ },
+ {
+  "area": "domicilio",
+  "es": {
+   "q": "¿Qué valora habitualmente la escala de Zarit?",
+   "opts": [
+    "El dolor",
+    "La sobrecarga de la persona cuidadora",
+    "El riesgo de caídas",
+    "La función renal"
+   ],
+   "ok": 1,
+   "exp": "La escala de Zarit ayuda a detectar la sobrecarga en quien cuida, para ofrecer apoyos a tiempo."
+  },
+  "en": {
+   "q": "What does the Zarit scale usually assess?",
+   "opts": [
+    "Pain",
+    "Carer burden",
+    "Falls risk",
+    "Kidney function"
+   ],
+   "ok": 1,
+   "exp": "The Zarit scale helps detect strain in carers so support can be offered in time."
+  }
+ },
+ {
+  "area": "domicilio",
+  "es": {
+   "q": "La planificación anticipada de decisiones…",
+   "opts": [
+    "Es un único documento firmado una vez",
+    "Solo la hace la familia",
+    "Es un proceso de conversaciones sobre valores y preferencias de cuidados futuros",
+    "Solo es posible en el hospital"
+   ],
+   "ok": 2,
+   "exp": "Es un proceso que puede incluir el documento de instrucciones previas, pero va más allá: se revisa y se comparte con el equipo."
+  },
+  "en": {
+   "q": "Advance care planning…",
+   "opts": [
+    "Is a single document signed once",
+    "Is done only by the family",
+    "Is a process of conversations about values and preferences for future care",
+    "Is only possible in hospital"
+   ],
+   "ok": 2,
+   "exp": "It is a process that may include an advance directive but goes beyond it: it is reviewed and shared with the team."
+  }
+ },
+ {
+  "area": "comunidad",
+  "es": {
+   "q": "¿Qué son los activos para la salud?",
+   "opts": [
+    "Los presupuestos del centro de salud",
+    "Los medicamentos más eficaces",
+    "Las pruebas diagnósticas disponibles",
+    "Recursos de la comunidad que ayudan a las personas a mantener y mejorar su salud"
+   ],
+   "ok": 3,
+   "exp": "Parques, asociaciones, grupos, espacios culturales o personas del barrio pueden ser activos que generan salud y bienestar."
+  },
+  "en": {
+   "q": "What are health assets?",
+   "opts": [
+    "The health centre’s budget",
+    "The most effective medicines",
+    "The available diagnostic tests",
+    "Community resources that help people maintain and improve their health"
+   ],
+   "ok": 3,
+   "exp": "Parks, associations, groups, cultural spaces or local people can be assets that create health and wellbeing."
+  }
+ },
+ {
+  "area": "comunidad",
+  "es": {
+   "q": "Los determinantes sociales de la salud son…",
+   "opts": [
+    "Las condiciones en que las personas nacen, crecen, viven, trabajan y envejecen",
+    "Solo los genes",
+    "Las decisiones individuales sobre el estilo de vida",
+    "Los servicios hospitalarios"
+   ],
+   "ok": 0,
+   "exp": "La OMS define así los determinantes sociales; explican gran parte de las desigualdades en salud."
+  },
+  "en": {
+   "q": "The social determinants of health are…",
+   "opts": [
+    "The conditions in which people are born, grow, live, work and age",
+    "Genes alone",
+    "Individual lifestyle choices",
+    "Hospital services"
+   ],
+   "ok": 0,
+   "exp": "This is how WHO defines social determinants; they explain much of the inequality in health."
+  }
+ },
+ {
+  "area": "comunidad",
+  "es": {
+   "q": "Al diseñar una actividad comunitaria, ¿qué conviene evitar?",
+   "opts": [
+    "Escuchar a las personas del barrio",
+    "Que solo participen los grupos más accesibles",
+    "Evaluar la actividad",
+    "Colaborar con otras entidades"
+   ],
+   "ok": 1,
+   "exp": "La participación debe buscar activamente a quienes tienen más barreras, para no aumentar las desigualdades."
+  },
+  "en": {
+   "q": "When designing a community activity, what should be avoided?",
+   "opts": [
+    "Listening to local people",
+    "Involving only the easiest-to-reach groups",
+    "Evaluating the activity",
+    "Working with other organisations"
+   ],
+   "ok": 1,
+   "exp": "Participation should actively seek out those facing most barriers, so as not to widen inequalities."
+  }
+ },
+ {
+  "area": "rehabilitacion",
+  "es": {
+   "q": "¿Qué intervención tiene más evidencia para prevenir caídas en personas mayores que viven en la comunidad?",
+   "opts": [
+    "Reposo",
+    "Suplementos sin indicación",
+    "Programas de ejercicio de fuerza y equilibrio",
+    "Evitar salir de casa"
+   ],
+   "ok": 2,
+   "exp": "El ejercicio que combina fuerza y equilibrio reduce las caídas; se complementa con revisión de medicación y del entorno."
+  },
+  "en": {
+   "q": "Which intervention has the strongest evidence for preventing falls in older people living in the community?",
+   "opts": [
+    "Rest",
+    "Supplements without an indication",
+    "Strength and balance exercise programmes",
+    "Avoiding going out"
+   ],
+   "ok": 2,
+   "exp": "Exercise combining strength and balance reduces falls; it is complemented by medication and home reviews."
+  }
+ },
+ {
+  "area": "rehabilitacion",
+  "es": {
+   "q": "El ejercicio terapéutico en el dolor persistente…",
+   "opts": [
+    "Está contraindicado",
+    "Solo sirve en jóvenes",
+    "Sustituye siempre a cualquier otra intervención",
+    "Es una herramienta central, adaptada y progresiva"
+   ],
+   "ok": 3,
+   "exp": "El ejercicio adaptado mejora la función y el dolor en muchos problemas musculoesqueléticos y se combina con educación y autocuidado."
+  },
+  "en": {
+   "q": "Therapeutic exercise in persistent pain…",
+   "opts": [
+    "Is contraindicated",
+    "Only works in young people",
+    "Always replaces every other intervention",
+    "Is a central, tailored and progressive tool"
+   ],
+   "ok": 3,
+   "exp": "Tailored exercise improves function and pain in many musculoskeletal problems and is combined with education and self-management."
+  }
+ },
+ {
+  "area": "rehabilitacion",
+  "es": {
+   "q": "¿Qué prueba sencilla se usa para valorar la marcha y el riesgo de caídas?",
+   "opts": [
+    "Timed Up and Go",
+    "Espirometría",
+    "Electrocardiograma",
+    "Índice tobillo-brazo"
+   ],
+   "ok": 0,
+   "exp": "La prueba Timed Up and Go mide el tiempo que se tarda en levantarse, caminar tres metros, girar y volver a sentarse."
+  },
+  "en": {
+   "q": "Which simple test is used to assess gait and falls risk?",
+   "opts": [
+    "Timed Up and Go",
+    "Spirometry",
+    "Electrocardiogram",
+    "Ankle-brachial index"
+   ],
+   "ok": 0,
+   "exp": "The Timed Up and Go test measures the time taken to stand, walk three metres, turn and sit back down."
+  }
+ },
+ {
+  "area": "seguridad",
+  "es": {
+   "q": "Tras un alta hospitalaria, ¿qué favorece la seguridad de la medicación?",
+   "opts": [
+    "Sumar todas las recetas sin revisar",
+    "Conciliar los tratamientos y aclarar discrepancias",
+    "Suponer que no ha habido cambios",
+    "Esperar a la próxima revisión anual"
+   ],
+   "ok": 1,
+   "exp": "Conciliar significa comparar tratamientos, identificar cambios y aclarar el plan con los profesionales responsables y con la persona."
+  },
+  "en": {
+   "q": "After discharge, what supports medication safety?",
+   "opts": [
+    "Adding all prescriptions without review",
+    "Reconciling medicines and clarifying discrepancies",
+    "Assuming nothing has changed",
+    "Waiting for the next annual review"
+   ],
+   "ok": 1,
+   "exp": "Reconciliation means comparing medicines, identifying changes and clarifying the plan with the responsible professionals and the person."
+  }
+ },
+ {
+  "area": "seguridad",
+  "es": {
+   "q": "¿Qué es deprescribir?",
+   "opts": [
+    "Dejar de recetar cualquier medicamento",
+    "Cambiar a medicamentos más caros",
+    "Retirar o reducir de forma planificada y supervisada medicamentos cuyo riesgo supera al beneficio",
+    "Suspender la medicación por cuenta propia"
+   ],
+   "ok": 2,
+   "exp": "La deprescripción es una decisión clínica compartida, gradual y con seguimiento; nunca debe hacerse sin consultar al equipo."
+  },
+  "en": {
+   "q": "What is deprescribing?",
+   "opts": [
+    "Stopping prescribing any medicine",
+    "Switching to more expensive medicines",
+    "Planned, supervised reduction or withdrawal of medicines whose risks outweigh benefits",
+    "Stopping medication on your own"
+   ],
+   "ok": 2,
+   "exp": "Deprescribing is a shared, gradual clinical decision with follow-up; it should never be done without consulting the team."
+  }
+ },
+ {
+  "area": "seguridad",
+  "es": {
+   "q": "¿Por qué es importante el uso prudente de antibióticos?",
+   "opts": [
+    "Porque son caros",
+    "Porque no funcionan nunca",
+    "Porque solo se usan en el hospital",
+    "Para limitar efectos adversos y la resistencia a los antimicrobianos"
+   ],
+   "ok": 3,
+   "exp": "Usarlos solo cuando están indicados, a la dosis y duración adecuadas, protege a la persona y a la comunidad frente a las resistencias."
+  },
+  "en": {
+   "q": "Why is prudent antibiotic use important?",
+   "opts": [
+    "Because they are expensive",
+    "Because they never work",
+    "Because they are only used in hospital",
+    "To limit side effects and antimicrobial resistance"
+   ],
+   "ok": 3,
+   "exp": "Using them only when indicated, at the right dose and duration, protects the person and the community against resistance."
+  }
+ },
+ {
+  "area": "tecnicas",
+  "es": {
+   "q": "¿Para qué se usa principalmente la espirometría en atención primaria?",
+   "opts": [
+    "Para diagnosticar y seguir enfermedades como la EPOC y el asma",
+    "Para medir la tensión arterial",
+    "Para valorar el corazón",
+    "Para medir la glucosa"
+   ],
+   "ok": 0,
+   "exp": "La espirometría mide los volúmenes y flujos de aire; es necesaria para confirmar la EPOC según GOLD y útil en el asma."
+  },
+  "en": {
+   "q": "What is spirometry mainly used for in primary care?",
+   "opts": [
+    "Diagnosing and monitoring conditions such as COPD and asthma",
+    "Measuring blood pressure",
+    "Assessing the heart",
+    "Measuring glucose"
+   ],
+   "ok": 0,
+   "exp": "Spirometry measures air volumes and flows; it is required to confirm COPD according to GOLD and useful in asthma."
+  }
+ },
+ {
+  "area": "tecnicas",
+  "es": {
+   "q": "El índice tobillo-brazo sirve para detectar…",
+   "opts": [
+    "Arritmias",
+    "Enfermedad arterial periférica",
+    "Insuficiencia renal",
+    "Anemia"
+   ],
+   "ok": 1,
+   "exp": "Compara la presión arterial en tobillo y brazo; un valor bajo sugiere enfermedad arterial periférica."
+  },
+  "en": {
+   "q": "The ankle-brachial index is used to detect…",
+   "opts": [
+    "Arrhythmias",
+    "Peripheral arterial disease",
+    "Kidney failure",
+    "Anaemia"
+   ],
+   "ok": 1,
+   "exp": "It compares blood pressure at the ankle and arm; a low value suggests peripheral arterial disease."
+  }
+ },
+ {
+  "area": "tecnicas",
+  "es": {
+   "q": "La retinografía en personas con diabetes se realiza para…",
+   "opts": [
+    "Graduar la vista",
+    "Detectar cataratas únicamente",
+    "Cribar la retinopatía diabética",
+    "Medir la presión intraocular"
+   ],
+   "ok": 2,
+   "exp": "Permite detectar precozmente lesiones de la retina y derivar a oftalmología cuando es necesario."
+  },
+  "en": {
+   "q": "Retinal photography in people with diabetes is done to…",
+   "opts": [
+    "Test eyesight for glasses",
+    "Detect cataracts only",
+    "Screen for diabetic retinopathy",
+    "Measure eye pressure"
+   ],
+   "ok": 2,
+   "exp": "It allows early detection of retinal damage and referral to ophthalmology when needed."
+  }
+ },
+ {
+  "area": "organizacion",
+  "es": {
+   "q": "¿Qué es la cartera de servicios de atención primaria?",
+   "opts": [
+    "El horario del centro",
+    "El listado de profesionales",
+    "Las tarifas de los servicios",
+    "El conjunto de prestaciones y actividades que el sistema garantiza en este nivel"
+   ],
+   "ok": 3,
+   "exp": "En España, la cartera común se define a nivel estatal y las comunidades autónomas pueden ampliarla."
+  },
+  "en": {
+   "q": "What is the primary care service portfolio?",
+   "opts": [
+    "The opening hours",
+    "The list of professionals",
+    "The service fees",
+    "The set of services and activities the system guarantees at this level"
+   ],
+   "ok": 3,
+   "exp": "In Spain, the common portfolio is set nationally and regions can extend it."
+  }
+ },
+ {
+  "area": "organizacion",
+  "es": {
+   "q": "La gestión de la demanda en el centro de salud busca…",
+   "opts": [
+    "Que cada necesidad llegue al profesional y al canal más adecuados",
+    "Reducir el número de consultas a cualquier precio",
+    "Que todo lo atienda medicina de familia",
+    "Eliminar las citas presenciales"
+   ],
+   "ok": 0,
+   "exp": "Implica a administración, enfermería y medicina, con protocolos que priorizan la seguridad y la accesibilidad."
+  },
+  "en": {
+   "q": "Demand management in the health centre aims…",
+   "opts": [
+    "For each need to reach the most appropriate professional and channel",
+    "To cut consultations at any cost",
+    "For family medicine to handle everything",
+    "To abolish face-to-face appointments"
+   ],
+   "ok": 0,
+   "exp": "It involves administrative staff, nursing and medicine, with protocols that prioritise safety and access."
+  }
+ },
+ {
+  "area": "organizacion",
+  "es": {
+   "q": "¿Qué figura impulsa el Plan de Acción de Atención Primaria y Comunitaria 2025-2027 para liberar tiempo clínico?",
+   "opts": [
+    "El médico de guardia",
+    "El administrativo en salud",
+    "El celador de planta",
+    "El técnico de radiología"
+   ],
+   "ok": 1,
+   "exp": "El Plan, aprobado en diciembre de 2024, introduce el «administrativo en salud» para descargar a los profesionales sanitarios de tareas administrativas."
+  },
+  "en": {
+   "q": "Which role does Spain’s Primary and Community Care Action Plan 2025–2027 promote to free up clinical time?",
+   "opts": [
+    "The on-call doctor",
+    "The health administrator",
+    "The ward porter",
+    "The radiographer"
+   ],
+   "ok": 1,
+   "exp": "The Plan, approved in December 2024, introduces the ‘health administrator’ to relieve clinicians of administrative tasks."
+  }
+ },
+ {
+  "area": "digital",
+  "es": {
+   "q": "Si un canal digital excluye a parte de la población, ¿qué conviene revisar?",
+   "opts": [
+    "Solo el número de mensajes enviados",
+    "La edad como criterio para negar el acceso",
+    "Alternativas accesibles y apoyos para participar",
+    "Nada, es inevitable"
+   ],
+   "ok": 2,
+   "exp": "La accesibilidad exige considerar barreras y mantener formas adecuadas de atención para quienes no pueden usar un canal."
+  },
+  "en": {
+   "q": "If a digital channel excludes part of the population, what should be reviewed?",
+   "opts": [
+    "Only the number of messages sent",
+    "Age as a criterion for denying access",
+    "Accessible alternatives and support to participate",
+    "Nothing, it is inevitable"
+   ],
+   "ok": 2,
+   "exp": "Access requires considering barriers and maintaining appropriate care options for people who cannot use a channel."
+  }
+ },
+ {
+  "area": "digital",
+  "es": {
+   "q": "¿Cuándo es preferible una consulta presencial en lugar de telefónica?",
+   "opts": [
+    "Nunca",
+    "Solo para renovar recetas",
+    "Solo si la persona tiene más de 80 años",
+    "Cuando la valoración requiere exploración física o la privacidad o la comunicación a distancia no son adecuadas"
+   ],
+   "ok": 3,
+   "exp": "El canal se elige según la necesidad clínica, la accesibilidad y la privacidad; cambiar a presencial es una decisión de seguridad."
+  },
+  "en": {
+   "q": "When is a face-to-face consultation preferable to a phone call?",
+   "opts": [
+    "Never",
+    "Only for repeat prescriptions",
+    "Only if the person is over 80",
+    "When assessment needs a physical examination or privacy or remote communication are inadequate"
+   ],
+   "ok": 3,
+   "exp": "The channel is chosen according to clinical need, access and privacy; switching to face-to-face is a safety decision."
+  }
+ },
+ {
+  "area": "digital",
+  "es": {
+   "q": "Al usar herramientas de inteligencia artificial en la consulta, ¿qué principio es esencial?",
+   "opts": [
+    "La supervisión profesional, la protección de datos y la transparencia con la persona",
+    "Aceptar siempre su resultado",
+    "Sustituir la entrevista clínica",
+    "Introducir datos identificables en cualquier aplicación"
+   ],
+   "ok": 0,
+   "exp": "La IA puede apoyar tareas, pero la responsabilidad clínica es del profesional y deben respetarse la normativa de protección de datos y la del uso de IA."
+  },
+  "en": {
+   "q": "When using artificial intelligence tools in consultations, which principle is essential?",
+   "opts": [
+    "Professional oversight, data protection and transparency with the person",
+    "Always accept their output",
+    "Replacing the clinical interview",
+    "Entering identifiable data into any app"
+   ],
+   "ok": 0,
+   "exp": "AI can support tasks, but clinical responsibility remains with the professional, and data protection and AI regulations must be respected."
+  }
+ },
+ {
+  "area": "equidad",
+  "es": {
+   "q": "¿Es adecuado que un niño haga de intérprete en una consulta clínica de su madre?",
+   "opts": [
+    "Sí, es la mejor opción",
+    "No; deben usarse intérpretes profesionales o mediación intercultural",
+    "Sí, si el tema es delicado",
+    "Solo si el niño tiene más de 8 años"
+   ],
+   "ok": 1,
+   "exp": "Los menores no deben interpretar en consultas clínicas: compromete la exactitud, la confidencialidad y su bienestar."
+  },
+  "en": {
+   "q": "Is it appropriate for a child to interpret in their mother’s clinical consultation?",
+   "opts": [
+    "Yes, it is the best option",
+    "No; professional interpreters or intercultural mediation should be used",
+    "Yes, if the topic is sensitive",
+    "Only if the child is over 8"
+   ],
+   "ok": 1,
+   "exp": "Children should not interpret in clinical consultations: it compromises accuracy, confidentiality and their wellbeing."
+  }
+ },
+ {
+  "area": "equidad",
+  "es": {
+   "q": "La alfabetización en salud se refiere a…",
+   "opts": [
+    "Saber leer y escribir",
+    "El nivel de estudios universitarios",
+    "La capacidad de obtener, comprender, valorar y usar información de salud para tomar decisiones",
+    "Conocer términos médicos en latín"
+   ],
+   "ok": 2,
+   "exp": "Una baja alfabetización en salud es frecuente; técnicas como el «teach-back» ayudan a comprobar que la información se ha entendido."
+  },
+  "en": {
+   "q": "Health literacy refers to…",
+   "opts": [
+    "Being able to read and write",
+    "University education level",
+    "The ability to obtain, understand, appraise and use health information to make decisions",
+    "Knowing medical terms in Latin"
+   ],
+   "ok": 2,
+   "exp": "Low health literacy is common; techniques such as teach-back help check that information has been understood."
+  }
+ },
+ {
+  "area": "equidad",
+  "es": {
+   "q": "¿Qué establece en España la Ley 41/2002 de autonomía del paciente?",
+   "opts": [
+    "Que el médico decide siempre por la persona",
+    "Que las familias deciden por las personas mayores",
+    "Que la historia clínica es propiedad exclusiva del hospital",
+    "El derecho a la información, al consentimiento informado y a la confidencialidad, entre otros"
+   ],
+   "ok": 3,
+   "exp": "La ley regula la autonomía del paciente, el consentimiento informado, la historia clínica y las instrucciones previas."
+  },
+  "en": {
+   "q": "What does Spain’s Law 41/2002 on patient autonomy establish?",
+   "opts": [
+    "That the doctor always decides for the person",
+    "That families decide for older people",
+    "That the health record belongs only to the hospital",
+    "Rights to information, informed consent and confidentiality, among others"
+   ],
+   "ok": 3,
+   "exp": "The law regulates patient autonomy, informed consent, health records and advance directives."
+  }
+ },
+ {
+  "area": "calidad",
+  "es": {
+   "q": "Antes de comparar un indicador entre centros, hay que…",
+   "opts": [
+    "Definir población, numerador, denominador y contexto",
+    "Comparar únicamente el valor más alto",
+    "Ignorar quién queda fuera de los datos",
+    "Publicar el ranking"
+   ],
+   "ok": 0,
+   "exp": "Una cifra necesita definiciones homogéneas y contexto; no representa por sí sola toda la calidad de la atención."
+  },
+  "en": {
+   "q": "Before comparing an indicator between practices, you should…",
+   "opts": [
+    "Define population, numerator, denominator and context",
+    "Compare only the highest value",
+    "Ignore who is missing from the data",
+    "Publish the ranking"
+   ],
+   "ok": 0,
+   "exp": "A figure needs consistent definitions and context; it does not by itself represent the whole quality of care."
+  }
+ },
+ {
+  "area": "calidad",
+  "es": {
+   "q": "¿Qué es el ciclo PDSA en mejora continua?",
+   "opts": [
+    "Un tipo de auditoría externa",
+    "Planificar, hacer, estudiar y actuar: probar cambios pequeños y aprender de ellos",
+    "Un indicador de satisfacción",
+    "Una escala de riesgo"
+   ],
+   "ok": 1,
+   "exp": "Los ciclos PDSA permiten probar cambios a pequeña escala, medir su efecto y ajustarlos antes de extenderlos."
+  },
+  "en": {
+   "q": "What is the PDSA cycle in continuous improvement?",
+   "opts": [
+    "A type of external audit",
+    "Plan, do, study, act: testing small changes and learning from them",
+    "A satisfaction indicator",
+    "A risk score"
+   ],
+   "ok": 1,
+   "exp": "PDSA cycles allow small-scale testing of changes, measuring their effect and adjusting before scaling up."
+  }
+ },
+ {
+  "area": "calidad",
+  "es": {
+   "q": "Notificar un incidente de seguridad sin daño sirve para…",
+   "opts": [
+    "Buscar culpables",
+    "Sancionar al profesional",
+    "Aprender y prevenir que se repita o cause daño en el futuro",
+    "Nada, si no hubo daño"
+   ],
+   "ok": 2,
+   "exp": "Los sistemas de notificación, como SiNASP, se basan en el aprendizaje, la confidencialidad y la ausencia de culpabilización."
+  },
+  "en": {
+   "q": "Reporting a no-harm safety incident is useful to…",
+   "opts": [
+    "Find someone to blame",
+    "Sanction the professional",
+    "Learn and prevent it recurring or causing harm in the future",
+    "Nothing, if there was no harm"
+   ],
+   "ok": 2,
+   "exp": "Reporting systems such as Spain’s SiNASP are based on learning, confidentiality and a no-blame culture."
+  }
+ },
+ {
+  "area": "profesion",
+  "es": {
+   "q": "¿Cuántos años dura la residencia de Medicina Familiar y Comunitaria según el programa aprobado en 2024?",
+   "opts": [
+    "Tres",
+    "Cinco",
+    "Seis",
+    "Cuatro"
+   ],
+   "ok": 3,
+   "exp": "La Orden PJC/798/2024 aprueba el programa formativo de la especialidad con una duración de cuatro años por el sistema de residencia."
+  },
+  "en": {
+   "q": "How many years is the Family and Community Medicine residency under the programme approved in 2024?",
+   "opts": [
+    "Three",
+    "Five",
+    "Six",
+    "Four"
+   ],
+   "ok": 3,
+   "exp": "Order PJC/798/2024 approves the specialty training programme with a four-year residency."
+  }
+ },
+ {
+  "area": "profesion",
+  "es": {
+   "q": "¿La atención primaria de salud depende solo del médico de familia?",
+   "opts": [
+    "No, requiere distintas profesiones y participación comunitaria",
+    "Sí, el resto del equipo solo ejecuta indicaciones",
+    "Sí, excepto en el hospital",
+    "Solo en las zonas rurales"
+   ],
+   "ok": 0,
+   "exp": "La medicina de familia forma parte de una atención primaria de salud más amplia, con competencias complementarias y trabajo compartido."
+  },
+  "en": {
+   "q": "Does primary health care depend only on the family physician?",
+   "opts": [
+    "No, it requires different professions and community participation",
+    "Yes, the rest of the team only follows orders",
+    "Yes, except in hospital",
+    "Only in rural areas"
+   ],
+   "ok": 0,
+   "exp": "Family medicine is part of broader primary health care, with complementary competencies and shared work."
+  }
+ },
+ {
+  "area": "profesion",
+  "es": {
+   "q": "En lectura crítica, ¿qué tipo de estudio aporta la mejor evidencia para evaluar la eficacia de un tratamiento?",
+   "opts": [
+    "Una opinión de experto",
+    "Una revisión sistemática de ensayos clínicos aleatorizados de buena calidad",
+    "Un caso clínico",
+    "Una encuesta de opinión"
+   ],
+   "ok": 1,
+   "exp": "Las revisiones sistemáticas de ensayos bien diseñados, como las de Cochrane, ocupan el nivel más alto para preguntas de tratamiento."
+  },
+  "en": {
+   "q": "In critical appraisal, which type of study provides the best evidence on treatment effectiveness?",
+   "opts": [
+    "An expert opinion",
+    "A systematic review of good-quality randomised controlled trials",
+    "A case report",
+    "An opinion survey"
+   ],
+   "ok": 1,
+   "exp": "Systematic reviews of well-designed trials, such as Cochrane reviews, rank highest for treatment questions."
+  }
+ },
+ {
+  "area": "nutricion",
+  "es": {
+   "q": "Al hablar del peso en la consulta, ¿qué enfoque es más adecuado?",
+   "opts": [
+    "Culpabilizar para motivar",
+    "Evitar siempre el tema",
+    "Pedir permiso, usar lenguaje centrado en la persona y acordar objetivos de salud",
+    "Atribuir cualquier síntoma al peso"
+   ],
+   "ok": 2,
+   "exp": "El estigma por el peso aleja a las personas de la atención; un enfoque respetuoso mejora la relación y los resultados."
+  },
+  "en": {
+   "q": "When discussing weight in a consultation, which approach is most appropriate?",
+   "opts": [
+    "Blaming to motivate",
+    "Always avoiding the topic",
+    "Asking permission, using person-first language and agreeing health goals",
+    "Attributing every symptom to weight"
+   ],
+   "ok": 2,
+   "exp": "Weight stigma drives people away from care; a respectful approach improves the relationship and outcomes."
+  }
+ },
+ {
+  "area": "nutricion",
+  "es": {
+   "q": "La desnutrición en personas mayores…",
+   "opts": [
+    "Es rara y no merece cribado",
+    "Solo afecta a personas delgadas",
+    "Es una consecuencia normal de la edad",
+    "Es frecuente, especialmente en personas frágiles o institucionalizadas, y puede detectarse con herramientas sencillas"
+   ],
+   "ok": 3,
+   "exp": "Herramientas validadas como MNA permiten detectarla; se asocia a caídas, infecciones y pérdida de autonomía."
+  },
+  "en": {
+   "q": "Undernutrition in older people…",
+   "opts": [
+    "Is rare and not worth screening for",
+    "Only affects thin people",
+    "Is a normal consequence of ageing",
+    "Is common, especially in frail or institutionalised people, and can be detected with simple tools"
+   ],
+   "ok": 3,
+   "exp": "Validated tools such as the MNA help detect it; it is linked to falls, infections and loss of independence."
+  }
+ },
+ {
+  "area": "nutricion",
+  "es": {
+   "q": "¿Qué título habilita en España para la profesión de dietista-nutricionista?",
+   "opts": [
+    "El grado en Nutrición Humana y Dietética",
+    "Un curso online de nutrición",
+    "Cualquier grado sanitario",
+    "Un ciclo de cocina"
+   ],
+   "ok": 0,
+   "exp": "La Orden CIN/730/2009 establece los requisitos del grado (240 créditos ECTS) que habilita para la profesión."
+  },
+  "en": {
+   "q": "Which qualification entitles someone to practise as a dietitian in Spain?",
+   "opts": [
+    "The degree in Human Nutrition and Dietetics",
+    "An online nutrition course",
+    "Any health degree",
+    "A cookery qualification"
+   ],
+   "ok": 0,
+   "exp": "Order CIN/730/2009 sets the requirements for the degree (240 ECTS credits) that qualifies for the profession."
+  }
+ },
+ {
+  "area": "bienestar",
+  "es": {
+   "q": "En un modelo de atención escalonada para la ansiedad o la depresión leve…",
+   "opts": [
+    "Se empieza siempre por el tratamiento más intensivo",
+    "Se ofrecen primero intervenciones de baja intensidad y se intensifica según la respuesta",
+    "No se ofrece ningún apoyo",
+    "Solo se usan fármacos"
+   ],
+   "ok": 1,
+   "exp": "Guías como las de NICE proponen intervenciones de baja intensidad, como la autoayuda guiada o los grupos, antes de opciones más intensivas."
+  },
+  "en": {
+   "q": "In a stepped-care model for anxiety or mild depression…",
+   "opts": [
+    "The most intensive treatment always comes first",
+    "Low-intensity interventions are offered first and stepped up according to response",
+    "No support is offered",
+    "Only medication is used"
+   ],
+   "ok": 1,
+   "exp": "Guidelines such as NICE’s recommend low-intensity interventions, like guided self-help or groups, before more intensive options."
+  }
+ },
+ {
+  "area": "bienestar",
+  "es": {
+   "q": "¿Qué es la psicoeducación?",
+   "opts": [
+    "Una terapia exclusivamente farmacológica",
+    "Un test de inteligencia",
+    "Ofrecer información comprensible sobre un problema y su manejo para favorecer el afrontamiento",
+    "Un tipo de hipnosis"
+   ],
+   "ok": 2,
+   "exp": "Comprender qué ocurre y por qué reduce el miedo y favorece la participación activa en el cuidado."
+  },
+  "en": {
+   "q": "What is psychoeducation?",
+   "opts": [
+    "An exclusively drug-based therapy",
+    "An intelligence test",
+    "Providing understandable information about a problem and how to manage it to support coping",
+    "A type of hypnosis"
+   ],
+   "ok": 2,
+   "exp": "Understanding what is happening and why reduces fear and supports active participation in care."
+  }
+ },
+ {
+  "area": "bienestar",
+  "es": {
+   "q": "¿Qué número gratuito atiende en España a personas con pensamientos o conductas suicidas?",
+   "opts": [
+    "010",
+    "060",
+    "091",
+    "024"
+   ],
+   "ok": 3,
+   "exp": "La línea 024 es gratuita, confidencial y está disponible las 24 horas; en peligro inmediato, llama al 112."
+  },
+  "en": {
+   "q": "Which free number in Spain supports people with suicidal thoughts or behaviours?",
+   "opts": [
+    "010",
+    "060",
+    "091",
+    "024"
+   ],
+   "ok": 3,
+   "exp": "The 024 line is free, confidential and available 24 hours a day; in immediate danger, call 112."
+  }
+ }
+]

@@ -1,0 +1,1688 @@
+[
+ {
+  "slug_es": "acceso-y-demanda",
+  "img_query": "health centre waiting room",
+  "es": {
+   "titulo": "Acceso y demanda",
+   "resumen": "Cómo se organiza el acceso a atención primaria: distinguir necesidades, reducir barreras y ajustar la respuesta del equipo a la demanda real.",
+   "lead": "Conseguir cita en el centro de salud cuando se necesita es una de las preocupaciones más frecuentes de la población y uno de los grandes retos del sistema. Mejorar el acceso no consiste solo en dar más citas, sino en entender qué necesita cada persona, quién del equipo puede resolverlo mejor y qué barreras impiden llegar.",
+   "claves": [
+    "La accesibilidad es uno de los atributos esenciales de la atención primaria, junto con la longitudinalidad, la integralidad y la coordinación.",
+    "La demanda no es lo mismo que la necesidad: hay necesidades que no se expresan y demandas que podrían resolverse por otras vías.",
+    "El Plan de Acción de Atención Primaria y Comunitaria 2025-2027 incluye entre sus líneas la capacidad de resolución y la gestión de la demanda, así como la accesibilidad.",
+    "La gestión de la demanda reparte las consultas entre profesionales según el motivo, sin perder la continuidad.",
+    "Las barreras de acceso (horarios, idioma, brecha digital, discapacidad, precariedad) afectan más a quienes más necesitan la atención."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El acceso es la posibilidad real de obtener atención sanitaria adecuada cuando se necesita. Incluye aspectos geográficos (distancia, transporte), temporales (horarios, tiempo de espera), económicos, culturales y organizativos (cómo se pide cita, por qué canales, con qué profesional). La demanda es el conjunto de peticiones que recibe el centro: consultas por síntomas, seguimiento de enfermedades, trámites, recetas, informes, dudas.",
+      "Una idea central en atención primaria es que demanda y necesidad no coinciden. Hay personas con necesidades importantes que apenas consultan (por ejemplo, personas mayores solas, personas en situación de exclusión o con problemas de salud mental) y demandas que no requieren una consulta médica, como muchos trámites administrativos o problemas que pueden resolverse con información o con otro profesional."
+     ]
+    },
+    {
+     "h": "Por qué importa",
+     "p": [
+      "Un acceso deficiente retrasa diagnósticos, desplaza a la población hacia las urgencias hospitalarias y genera frustración en pacientes y profesionales. El Marco Estratégico para la Atención Primaria y Comunitaria, presentado al Consejo Interterritorial en 2019, señaló la necesidad de mejorar la capacidad de resolución y la accesibilidad. El Plan de Acción de Atención Primaria y Comunitaria 2025-2027, aprobado por el Consejo Interterritorial del Sistema Nacional de Salud en diciembre de 2024, organiza sus medidas en nueve líneas que incluyen, entre otras, la ampliación de los equipos, la capacidad de resolución y la gestión de la demanda, y la accesibilidad.",
+      "Además, la presión de la demanda sin organizar erosiona la continuidad: si cada vez se ve a un profesional distinto, se pierde el conocimiento acumulado sobre la persona, que es uno de los principales valores de la atención primaria."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "p": [
+      "Los centros de salud combinan diferentes herramientas para ajustar la respuesta a la demanda. No existe un modelo único: cada equipo adapta las estrategias a su población y sus recursos."
+     ],
+     "ul": [
+      "Varios canales de cita: presencial, telefónica, web o aplicación, manteniendo siempre una vía accesible para quien no usa medios digitales.",
+      "Gestión de la demanda: el personal administrativo y de enfermería orienta cada petición hacia el profesional más adecuado (enfermería, medicina, trabajo social, fisioterapia) o hacia una respuesta no presencial cuando es posible.",
+      "Consulta de enfermería a demanda con protocolos para problemas frecuentes y leves.",
+      "Huecos reservados para problemas del día y para seguimiento programado, de forma que lo urgente no desplace siempre a lo importante.",
+      "Reducción de la burocracia: recetas de larga duración, informes automatizados, simplificación de trámites como la incapacidad temporal.",
+      "Búsqueda activa de quienes no consultan pero lo necesitan, en coordinación con servicios sociales y recursos comunitarios."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Que se le pregunte brevemente el motivo al pedir cita: no es un filtro para negarle atención, sino para orientarla mejor.",
+      "Que en ocasiones le atienda enfermería u otro profesional en lugar de su médico o médica, cuando es lo más adecuado para su problema.",
+      "Que pueda elegir el canal de contacto según sus posibilidades, y pedir ayuda si tiene dificultades con la cita digital.",
+      "Que se respeten plazos razonables según la necesidad, y que se le ofrezca una alternativa si no hay cita disponible.",
+      "Que pueda solicitar intérprete, adaptaciones por discapacidad o acompañamiento cuando lo necesite."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "Los principales retos son la falta de profesionales en algunas zonas, la carga burocrática, la creciente complejidad de la población envejecida y la brecha digital. Ampliar canales digitales puede mejorar el acceso de algunas personas y empeorar el de otras si no se mantienen vías alternativas. También es un reto medir el acceso con indicadores que reflejen no solo el tiempo hasta la cita, sino si las personas con más necesidad están recibiendo atención. El Ministerio de Sanidad ha publicado un manual de evaluación y seguimiento del Plan de Acción con indicadores para las comunidades autónomas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Llame al 112 ante dolor en el pecho, dificultad para respirar, pérdida de fuerza o del habla, pérdida de conocimiento, hemorragia importante o cualquier situación que amenace la vida.",
+      "Si el centro de salud está cerrado y el problema no puede esperar, utilice el servicio de atención continuada o urgencias de atención primaria de su comunidad.",
+      "Pida cita en el día si tiene un problema nuevo que le preocupa o empeora.",
+      "Para trámites, recetas o resultados, consulte en el centro qué vías no presenciales existen."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si me atiende enfermería es porque no quieren que vea al médico. Realidad: enfermería resuelve muchos problemas frecuentes con protocolos y competencia propia, y deriva cuando es necesario.",
+      "Mito: más citas siempre significa mejor acceso. Realidad: también importa que la cita sea con el profesional adecuado y mantenga la continuidad.",
+      "Mito: preguntar el motivo al pedir cita es una intromisión. Realidad: ayuda a priorizar y orientar, y se trata con confidencialidad.",
+      "Mito: quien más consulta es quien más lo necesita. Realidad: a menudo las personas más vulnerables son las que menos acceden."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Por qué me preguntan el motivo al pedir cita?",
+     "a": "Para orientar su consulta al profesional y al momento más adecuados. El personal está sujeto a confidencialidad y puede decir que prefiere comentarlo solo con su profesional sanitario."
+    },
+    {
+     "q": "¿Qué hago si no consigo cita y el problema no puede esperar?",
+     "a": "Explíquelo al pedir cita para que valoren la prioridad. Si el centro está cerrado, use la atención continuada o urgencias de atención primaria, y si hay riesgo vital llame al 112."
+    },
+    {
+     "q": "¿Puedo pedir siempre a mi médico o enfermera de referencia?",
+     "a": "Sí, y es recomendable para mantener la continuidad. En problemas que no pueden esperar, a veces le atenderá otro miembro del equipo."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Access and demand",
+   "resumen": "How access to primary care is organised: telling needs apart, reducing barriers and matching the team's response to real demand.",
+   "lead": "Getting an appointment at the health centre when needed is one of the public's most common concerns and one of the system's biggest challenges. Improving access is not just about offering more appointments, but about understanding what each person needs, who in the team can best help and what barriers stand in the way.",
+   "claves": [
+    "Accessibility is one of the core attributes of primary care, together with longitudinal care, comprehensiveness and coordination.",
+    "Demand is not the same as need: some needs go unexpressed and some demands could be met in other ways.",
+    "Spain's Primary and Community Care Action Plan 2025-2027 includes problem-solving capacity, demand management and accessibility among its lines of action.",
+    "Demand management distributes consultations among professionals according to the reason, without losing continuity.",
+    "Barriers to access (opening hours, language, digital divide, disability, poverty) affect most those who most need care."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Access is the real possibility of obtaining appropriate health care when it is needed. It includes geographical aspects (distance, transport), time (opening hours, waiting), cost, culture and organisation (how appointments are booked, through which channels, with which professional). Demand is the set of requests the practice receives: consultations for symptoms, follow-up of conditions, paperwork, prescriptions, reports, queries.",
+      "A central idea in primary care is that demand and need do not coincide. Some people with significant needs rarely consult (for example, older people living alone, people facing social exclusion or with mental health problems), while some demands do not need a medical consultation, such as much administrative paperwork or problems that can be resolved with information or by another professional."
+     ]
+    },
+    {
+     "h": "Why it matters",
+     "p": [
+      "Poor access delays diagnosis, pushes people towards hospital emergency departments and causes frustration for patients and staff. Spain's Strategic Framework for Primary and Community Care, presented to the Interterritorial Council in 2019, highlighted the need to improve problem-solving capacity and accessibility. The Primary and Community Care Action Plan 2025-2027, approved by the Interterritorial Council of the National Health System in December 2024, organises its measures into nine lines that include, among others, expanding teams, problem-solving capacity and demand management, and accessibility.",
+      "Moreover, unmanaged pressure of demand erodes continuity: if a different professional is seen each time, the accumulated knowledge about the person, one of primary care's main strengths, is lost."
+     ]
+    },
+    {
+     "h": "How it works",
+     "p": [
+      "Health centres combine different tools to match their response to demand. There is no single model: each team adapts strategies to its population and resources."
+     ],
+     "ul": [
+      "Several booking channels: in person, telephone, web or app, always keeping an accessible route for those who do not use digital tools.",
+      "Demand management: reception and nursing staff direct each request to the most appropriate professional (nurse, doctor, social worker, physiotherapist) or to a remote response where possible.",
+      "Nurse-led same-day clinics with protocols for common minor problems.",
+      "Slots reserved for same-day problems and for planned follow-up, so that the urgent does not always displace the important.",
+      "Reducing bureaucracy: long-term repeat prescriptions, automated reports, simpler procedures such as sick-leave certification.",
+      "Actively reaching people who need care but do not seek it, in coordination with social services and community resources."
+     ]
+    },
+    {
+     "h": "What the person can expect",
+     "ul": [
+      "To be briefly asked the reason when booking: it is not a filter to refuse care but a way to direct it better.",
+      "To be seen sometimes by a nurse or another professional rather than your doctor, when that is the best fit for your problem.",
+      "To choose the contact channel that suits you, and to ask for help if you struggle with online booking.",
+      "Reasonable waiting times according to need, and an alternative if no appointment is available.",
+      "To be able to request an interpreter, disability adjustments or a companion when needed."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "The main challenges are staff shortages in some areas, administrative burden, the growing complexity of an ageing population and the digital divide. Expanding digital channels can improve access for some people and worsen it for others if alternatives are not maintained. Another challenge is measuring access with indicators that reflect not only time to appointment but whether those with the greatest need are receiving care. Spain's Ministry of Health has published an evaluation and monitoring manual for the Action Plan with indicators for the regions."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Call your local emergency number (112 in Europe) for chest pain, difficulty breathing, weakness or loss of speech, loss of consciousness, heavy bleeding or any life-threatening situation.",
+      "If the health centre is closed and the problem cannot wait, use your area's out-of-hours or urgent primary care service.",
+      "Ask for a same-day appointment for a new problem that worries you or is getting worse.",
+      "For paperwork, prescriptions or results, ask what remote options your practice offers."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if a nurse sees me, it is because they don't want me to see the doctor. Fact: nurses resolve many common problems with protocols and their own competence, and refer when needed.",
+      "Myth: more appointments always means better access. Fact: it also matters that the appointment is with the right professional and preserves continuity.",
+      "Myth: being asked the reason when booking is intrusive. Fact: it helps prioritise and direct care, and is handled confidentially.",
+      "Myth: those who consult most are those who need it most. Fact: the most vulnerable people are often those with least access."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why am I asked the reason when booking?",
+     "a": "To direct your consultation to the most suitable professional and time. Staff are bound by confidentiality and you can say you prefer to discuss it only with your clinician."
+    },
+    {
+     "q": "What if I cannot get an appointment and the problem cannot wait?",
+     "a": "Explain this when booking so priority can be assessed. If the practice is closed, use out-of-hours or urgent primary care, and if life is at risk call your local emergency number (112 in Europe)."
+    },
+    {
+     "q": "Can I always ask for my usual doctor or nurse?",
+     "a": "Yes, and it is advisable for continuity. For problems that cannot wait, another team member may sometimes see you."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Manual de evaluación y seguimiento del Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Manual_de_evaluacion_y_seguimiento_del_PAPYC2025-2027.pdf"
+   },
+   {
+    "t": "Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad, Consumo y Bienestar Social",
+    "year": 2019,
+    "url": "https://vsf-iwsold-pro-01.mscbs.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Marco_Estrategico_APS_25Abril_2019.pdf"
+   },
+   {
+    "t": "Nota de prensa: el CISNS aprueba el Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "La Moncloa. Gobierno de España",
+    "year": 2024,
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2024/161224-plan-atencion-primaria-comunitaria.aspx"
+   }
+  ],
+  "relacionadas": [
+   "agendas-y-continuidad",
+   "administracion-sanitaria",
+   "consulta-de-enfermeria-a-demanda",
+   "acceso-y-barreras",
+   "brecha-digital"
+  ]
+ },
+ {
+  "slug_es": "agendas-y-continuidad",
+  "img_query": "family doctor patient continuity",
+  "es": {
+   "titulo": "Agendas y continuidad",
+   "resumen": "Cómo organizar las agendas del centro de salud para atender lo nuevo sin perder la continuidad con el profesional y el equipo de referencia.",
+   "lead": "La agenda es la herramienta que traduce la organización del centro de salud en tiempo real para cada persona. De cómo se diseñe depende que haya hueco para un problema del día, que el seguimiento de una enfermedad crónica no se retrase y que cada persona pueda ver, la mayoría de las veces, a los mismos profesionales.",
+   "claves": [
+    "La continuidad (longitudinalidad) significa una relación sostenida en el tiempo entre la persona y su equipo de referencia.",
+    "Mantener la continuidad se asocia en la literatura con mejor experiencia, mayor confianza y un uso más adecuado de los servicios.",
+    "Las agendas eficaces combinan huecos para demanda del día, seguimiento programado, actividad no presencial, domicilios y tiempo comunitario.",
+    "La gestión de la demanda debe dirigir cada consulta al profesional adecuado sin fragmentar la atención.",
+    "El cupo de población asignada y la estabilidad de las plantillas son condiciones básicas para la continuidad."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "En atención primaria cada persona tiene asignados un médico o médica de familia (o pediatra) y una enfermera o enfermero de referencia, que forman una unidad básica dentro del equipo. La agenda de cada profesional distribuye su tiempo entre distintos tipos de actividad: consulta a demanda, consulta programada para seguimiento, atención telefónica o telemática, visitas a domicilio, técnicas, actividades comunitarias, formación y gestión.",
+      "La continuidad tiene varias dimensiones: relacional (ver al mismo profesional y que este conozca a la persona), informativa (que la información esté disponible para todo el equipo y entre niveles) y de gestión (que los planes se coordinen y no se contradigan). La longitudinalidad, entendida como la relación sostenida a lo largo de los años, es uno de los atributos que definen la atención primaria."
+     ]
+    },
+    {
+     "h": "Por qué importa",
+     "p": [
+      "Conocer a la persona, su historia, su familia y sus preferencias permite decisiones más ajustadas, evita pruebas repetidas y facilita detectar cambios sutiles. Diversos estudios internacionales han asociado una mayor continuidad con el médico de cabecera a menos ingresos y visitas a urgencias y a mejores resultados de salud, aunque la relación es compleja y depende del contexto.",
+      "El Marco Estratégico para la Atención Primaria y Comunitaria y el Plan de Acción de Atención Primaria y Comunitaria 2025-2027 del Ministerio de Sanidad sitúan la longitudinalidad entre los valores que hay que proteger, a la vez que piden mejorar la capacidad de resolución y la gestión de la demanda. Equilibrar ambas cosas es justamente el reto de las agendas."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "p": [
+      "No existe una agenda perfecta, pero sí principios que los equipos aplican y revisan periódicamente según su población y sus datos de actividad."
+     ],
+     "ul": [
+      "Bloques diferenciados: tiempo para problemas del día, para seguimiento programado y para actividad no presencial (llamadas, revisión de resultados, consultas electrónicas).",
+      "Duración de las consultas adaptada a la complejidad, en lugar de bloques idénticos para todo.",
+      "Reserva de tiempo para visitas a domicilio, coordinación con otros profesionales y actividades comunitarias.",
+      "Citación preferente con el profesional de referencia, y cobertura cruzada dentro de una misma unidad o microequipo cuando falta.",
+      "Seguimiento proactivo de personas con enfermedades crónicas o complejas, en lugar de esperar a que pidan cita.",
+      "Análisis periódico de datos: demanda por días y horas, citas perdidas, porcentaje de consultas con el profesional propio."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Poder pedir cita con su médico, médica, enfermera o enfermero de referencia, y que se le ofrezca prioritariamente con ellos.",
+      "Que, si su problema no puede esperar y su profesional no está, le atienda otra persona del equipo con acceso a su historia.",
+      "Que se le cite para seguimiento desde la propia consulta, sin tener que recordar pedirlo.",
+      "Que se le ofrezcan alternativas no presenciales cuando sean adecuadas y no le supongan una barrera.",
+      "Que pueda cambiar de profesional asignado si lo desea, según la normativa de su comunidad."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "La falta de profesionales y las plazas de difícil cobertura, la rotación de sustitutos, los cupos sobredimensionados y la presión de la demanda aguda son las principales amenazas para la continuidad. También lo son las agendas rígidas, que no se adaptan a la estacionalidad (por ejemplo, las epidemias de invierno), y la fragmentación cuando cada problema lo atiende un profesional distinto. El Plan de Acción incluye entre sus líneas la retención y captación de profesionales y la ampliación de los equipos, condiciones necesarias para agendas sostenibles."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Un equipo analiza que los lunes concentran la demanda aguda y redistribuye las consultas programadas a otros días.",
+      "Una unidad médico-enfermera comparte agenda de seguimiento de personas con diabetes, alternando visitas y revisando juntas los casos complejos.",
+      "El centro identifica a las personas mayores frágiles y les asigna citas de seguimiento proactivo con su enfermera de referencia.",
+      "Se reserva un bloque diario para revisar resultados y contestar consultas no presenciales, en vez de hacerlo fuera de horario."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Llame al 112 ante cualquier síntoma que amenace la vida: dolor torácico, dificultad para respirar, pérdida de fuerza o del habla, pérdida de conocimiento.",
+      "Pida cita en el día si tiene un problema nuevo que empeora o le preocupa.",
+      "Para seguimiento de una enfermedad crónica, acuda a las citas programadas y avise si no puede asistir para que otra persona use el hueco.",
+      "Si nota que siempre le atiende un profesional distinto y esto le dificulta el seguimiento, coméntelo en el centro."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Por qué no siempre puedo ver a mi médico de siempre?",
+     "a": "Puede deberse a vacaciones, formación, bajas, plazas sin cubrir o a la urgencia de su problema. Los equipos intentan que, cuando sea posible, el seguimiento se haga con su profesional de referencia."
+    },
+    {
+     "q": "¿Qué es una consulta programada?",
+     "a": "Es una cita que organiza el propio profesional para revisar una enfermedad, un tratamiento o unos resultados, con más tiempo y con objetivos definidos."
+    },
+    {
+     "q": "¿Avisar si no puedo ir a una cita sirve de algo?",
+     "a": "Sí. Liberar el hueco permite que otra persona lo aproveche y ayuda a que las agendas funcionen mejor para todos."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Scheduling and continuity",
+   "resumen": "How to organise health centre appointment schedules to meet new needs without losing continuity with the usual clinician and team.",
+   "lead": "The appointment schedule is the tool that turns a health centre's organisation into real time for each person. Its design determines whether there is room for a same-day problem, whether follow-up of a long-term condition is delayed and whether people can usually see the same professionals.",
+   "claves": [
+    "Continuity (longitudinal care) means a sustained relationship over time between the person and their usual team.",
+    "Research has associated continuity with better experience, greater trust and more appropriate use of services.",
+    "Effective schedules combine slots for same-day demand, planned follow-up, remote work, home visits and community time.",
+    "Demand management should direct each consultation to the right professional without fragmenting care.",
+    "The size of the registered list and staff stability are basic conditions for continuity."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "In Spanish primary care each person is assigned a family doctor (or paediatrician) and a named nurse, who form a basic unit within the team. Each professional's schedule divides their time between different activities: same-day consultations, planned follow-up, telephone or online contacts, home visits, procedures, community activities, training and management.",
+      "Continuity has several dimensions: relational (seeing the same professional, who knows the person), informational (information available to the whole team and across care levels) and management (plans coordinated rather than contradictory). Longitudinal care, understood as a sustained relationship over the years, is one of the defining attributes of primary care."
+     ]
+    },
+    {
+     "h": "Why it matters",
+     "p": [
+      "Knowing the person, their history, family and preferences allows better-tailored decisions, avoids repeated tests and helps spot subtle changes. International studies have linked greater continuity with the usual GP to fewer hospital admissions and emergency visits and better health outcomes, although the relationship is complex and context-dependent.",
+      "Spain's Strategic Framework for Primary and Community Care and the Ministry of Health's Primary and Community Care Action Plan 2025-2027 place longitudinal care among the values to protect, while also calling for better problem-solving capacity and demand management. Balancing both is precisely the scheduling challenge."
+     ]
+    },
+    {
+     "h": "How it works",
+     "p": [
+      "There is no perfect schedule, but there are principles that teams apply and review regularly according to their population and activity data."
+     ],
+     "ul": [
+      "Distinct blocks: time for same-day problems, planned follow-up and remote work (calls, reviewing results, e-consultations).",
+      "Appointment length adapted to complexity, rather than identical slots for everything.",
+      "Protected time for home visits, coordination with other professionals and community activities.",
+      "Booking preferably with the named clinician, with cross-cover within the same unit or micro-team when they are away.",
+      "Proactive follow-up of people with chronic or complex conditions, rather than waiting for them to book.",
+      "Regular data review: demand by day and hour, missed appointments, proportion of consultations with the person's own clinician."
+     ]
+    },
+    {
+     "h": "What the person can expect",
+     "ul": [
+      "To be able to request an appointment with your named doctor or nurse, and to be offered one with them as a priority.",
+      "If your problem cannot wait and your clinician is away, to be seen by another team member with access to your record.",
+      "To be booked for follow-up from the consultation itself, without having to remember to ask.",
+      "To be offered remote options when appropriate and when they do not create a barrier for you.",
+      "To be able to change your assigned clinician if you wish, according to your region's rules."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "Staff shortages and hard-to-fill posts, locum turnover, oversized lists and pressure from acute demand are the main threats to continuity. So are rigid schedules that do not adapt to seasonality (for example, winter epidemics), and fragmentation when each problem is handled by a different professional. The Action Plan includes staff retention and recruitment and team expansion among its lines, which are necessary conditions for sustainable schedules."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "A team finds that Mondays concentrate acute demand and moves planned appointments to other days.",
+      "A doctor-nurse unit shares a follow-up schedule for people with diabetes, alternating visits and reviewing complex cases together.",
+      "The practice identifies frail older people and gives them proactive follow-up appointments with their named nurse.",
+      "A daily block is reserved for reviewing results and answering remote queries, rather than doing so after hours."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Call your local emergency number (112 in Europe) for any life-threatening symptom: chest pain, difficulty breathing, weakness or loss of speech, loss of consciousness.",
+      "Ask for a same-day appointment for a new problem that is worsening or worrying you.",
+      "For follow-up of a chronic condition, attend planned appointments and cancel if you cannot go so someone else can use the slot.",
+      "If you always see a different clinician and this makes follow-up difficult, mention it to the practice."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why can't I always see my usual doctor?",
+     "a": "It may be due to leave, training, sickness, unfilled posts or the urgency of your problem. Teams try to ensure follow-up is with your named clinician whenever possible."
+    },
+    {
+     "q": "What is a planned appointment?",
+     "a": "It is an appointment arranged by the clinician to review a condition, a treatment or results, with more time and defined goals."
+    },
+    {
+     "q": "Does cancelling an appointment I can't attend help?",
+     "a": "Yes. Freeing the slot lets someone else use it and helps schedules work better for everyone."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad, Consumo y Bienestar Social",
+    "year": 2019,
+    "url": "https://vsf-iwsold-pro-01.mscbs.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Marco_Estrategico_APS_25Abril_2019.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Manual de evaluación y seguimiento del Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Manual_de_evaluacion_y_seguimiento_del_PAPYC2025-2027.pdf"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019, de la Secretaría General de Sanidad y Consumo, por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Boletín Oficial del Estado (BOE-A-2019-6761)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   }
+  ],
+  "relacionadas": [
+   "acceso-y-demanda",
+   "seguimiento-y-red-de-seguridad",
+   "trabajo-en-equipo-y-liderazgo",
+   "consulta-presencial-y-a-distancia",
+   "multimorbilidad"
+  ]
+ },
+ {
+  "slug_es": "administracion-sanitaria",
+  "img_query": "medical receptionist health centre",
+  "es": {
+   "titulo": "Administración sanitaria",
+   "resumen": "El personal administrativo del centro de salud es clave en el acceso, la información y la orientación de las personas. Su papel en el equipo de AP.",
+   "lead": "Lo primero que encuentra una persona al llegar al centro de salud, o al llamar por teléfono, suele ser el personal administrativo. Lejos de ser una tarea solo burocrática, la unidad de atención a la ciudadanía influye directamente en el acceso, la orientación, la confidencialidad y la experiencia de quienes usan el sistema.",
+   "claves": [
+    "El personal administrativo forma parte del equipo de atención primaria y es la puerta de entrada al centro.",
+    "Gestiona citas, tarjeta sanitaria, documentación, derivaciones y circuitos de información.",
+    "Con formación y protocolos, puede orientar la demanda hacia el profesional o el canal más adecuado.",
+    "El Plan de Acción de Atención Primaria y Comunitaria 2025-2027 plantea reducir la carga burocrática que recae sobre los profesionales sanitarios.",
+    "Su trabajo exige confidencialidad, trato respetuoso y atención a las barreras de acceso."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "En los centros de salud españoles, el área administrativa (conocida en muchos servicios de salud como unidad de atención al usuario o a la ciudadanía) está formada por personal de gestión y servicios que realiza funciones de recepción, información, citación y gestión documental. Trabaja en mostrador, al teléfono y, cada vez más, a través de canales digitales.",
+      "Sus tareas incluyen dar y reorganizar citas, gestionar la tarjeta sanitaria individual y la asignación de profesional, tramitar derivaciones a otros niveles y pruebas, gestionar documentación clínica y administrativa, informar sobre la cartera de servicios y los circuitos del centro, y recoger sugerencias y reclamaciones."
+     ]
+    },
+    {
+     "h": "Por qué importa",
+     "p": [
+      "Una recepción bien organizada evita desplazamientos inútiles, orienta cada demanda al lugar adecuado y libera tiempo clínico. Al contrario, una información confusa o un circuito mal diseñado generan esperas, consultas innecesarias y frustración. El personal administrativo conoce mejor que nadie los puntos de fricción del acceso y puede aportar propuestas de mejora.",
+      "El Marco Estratégico para la Atención Primaria y Comunitaria y el Plan de Acción 2025-2027 insisten en reforzar el trabajo en equipo multiprofesional y en reducir la burocracia en las consultas. En la presentación del Plan, el Ministerio de Sanidad señaló medidas para aligerar trámites como los relacionados con las bajas laborales de corta duración, algunas pendientes de negociación con otros ministerios y agentes sociales. Muchas de estas tareas pueden reorganizarse con participación del área administrativa."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "ul": [
+      "Citación y gestión de la demanda: recoger el motivo de forma breve y orientar a medicina, enfermería, trabajo social, fisioterapia u otra vía según protocolos acordados con el equipo.",
+      "Gestión de tarjeta sanitaria, altas, cambios de domicilio y asignación de profesional.",
+      "Tramitación de citas para pruebas y consultas hospitalarias, y seguimiento de las que se retrasan.",
+      "Gestión de documentación: informes, justificantes, transporte sanitario, solicitudes de historia clínica.",
+      "Información sobre horarios, servicios, canales digitales y recursos comunitarios.",
+      "Atención a sugerencias y reclamaciones, y apoyo a las actividades de mejora de la calidad."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Un trato respetuoso y una información clara sobre cómo y cuándo será atendida.",
+      "Que se le pida el motivo de consulta solo lo necesario para orientarla, y que se trate con confidencialidad.",
+      "Ayuda para usar la cita digital o una alternativa si no puede o no quiere usarla.",
+      "Información sobre cómo presentar una sugerencia o reclamación.",
+      "Apoyo en trámites como el cambio de profesional, la tarjeta sanitaria o las citas pendientes con el hospital."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "El personal administrativo soporta a menudo la tensión de una demanda que supera la oferta, con riesgo de agresiones verbales y desgaste. Necesita formación en comunicación, gestión de la demanda, protección de datos y atención a la diversidad, así como protocolos claros acordados con los profesionales sanitarios. Otro reto es su reconocimiento dentro del equipo: participar en las reuniones, en los proyectos de mejora y en el diseño de circuitos mejora la organización. La digitalización puede liberar tiempo, pero también trasladar a recepción las dificultades de quienes no se manejan con las tecnologías."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Un centro acuerda con su personal administrativo un protocolo para orientar peticiones como renovación de recetas o resultados de análisis a vías no presenciales.",
+      "El área administrativa detecta que muchas personas mayores no logran pedir cita por internet y organiza un horario telefónico preferente.",
+      "Se crea un circuito para que los informes y justificantes se soliciten sin ocupar una cita médica.",
+      "La recepción avisa a enfermería cuando alguien acude con síntomas de alarma, según una lista acordada, para valoración inmediata."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Si acude al centro con dolor en el pecho, dificultad para respirar, pérdida de fuerza o del habla, dígalo en recepción de inmediato para que le valoren sin esperar.",
+      "Fuera del centro, ante una situación que amenace la vida, llame al 112.",
+      "Para dudas sobre citas, trámites o servicios, el área administrativa es el primer punto de contacto.",
+      "Si tiene dificultades de acceso por idioma, discapacidad o brecha digital, comuníquelo para que se busquen adaptaciones."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿El personal administrativo puede ver mi historia clínica?",
+     "a": "Solo accede a la información necesaria para sus funciones, como datos de identificación y citas, y está obligado a la confidencialidad según la normativa de protección de datos."
+    },
+    {
+     "q": "¿Por qué en recepción me preguntan por qué quiero cita?",
+     "a": "Para orientarle al profesional o al canal más adecuado. Puede indicar que prefiere comentar el motivo solo con su profesional sanitario."
+    },
+    {
+     "q": "¿Dónde presento una queja o sugerencia?",
+     "a": "En el área administrativa de su centro, que le informará del procedimiento, o a través de los canales en línea de su servicio de salud."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Primary care administration",
+   "resumen": "Health centre administrative staff are key to access, information and navigation. Their role within the primary care team.",
+   "lead": "The first person someone meets on arriving at the health centre, or when phoning, is usually a member of the administrative staff. Far from being merely bureaucratic, the reception and patient services team directly affects access, navigation, confidentiality and people's experience of the system.",
+   "claves": [
+    "Administrative staff are part of the primary care team and the practice's front door.",
+    "They manage appointments, health cards, documentation, referrals and information pathways.",
+    "With training and protocols, they can direct requests to the most appropriate professional or channel.",
+    "Spain's Primary and Community Care Action Plan 2025-2027 aims to reduce the administrative burden on clinical staff.",
+    "Their work requires confidentiality, respectful treatment and attention to barriers to access."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "In Spanish health centres, the administrative area (often called the patient or citizen services unit) is staffed by management and support personnel who handle reception, information, appointments and records. They work at the front desk, on the phone and increasingly through digital channels.",
+      "Their tasks include booking and rearranging appointments, managing individual health cards and clinician assignment, processing referrals to other services and tests, handling clinical and administrative documents, informing people about the service portfolio and practice pathways, and receiving suggestions and complaints."
+     ]
+    },
+    {
+     "h": "Why it matters",
+     "p": [
+      "A well-organised reception avoids pointless journeys, directs each request to the right place and frees clinical time. Conversely, confusing information or a poorly designed pathway creates waiting, unnecessary consultations and frustration. Administrative staff know better than anyone where access breaks down and can propose improvements.",
+      "Spain's Strategic Framework for Primary and Community Care and the 2025-2027 Action Plan stress strengthening multiprofessional teamwork and reducing bureaucracy in consultations. When presenting the Plan, the Ministry of Health highlighted measures to lighten procedures such as short-term sick leave, some still to be negotiated with other ministries and social partners. Many such tasks can be reorganised with the involvement of administrative staff."
+     ]
+    },
+    {
+     "h": "How it works",
+     "ul": [
+      "Booking and demand management: briefly noting the reason and directing people to doctors, nurses, social workers, physiotherapists or another route according to protocols agreed with the team.",
+      "Managing health cards, registrations, changes of address and clinician assignment.",
+      "Arranging appointments for tests and hospital clinics, and chasing those that are delayed.",
+      "Handling documents: reports, certificates, patient transport, requests for clinical records.",
+      "Providing information on opening hours, services, digital channels and community resources.",
+      "Handling suggestions and complaints, and supporting quality improvement activities."
+     ]
+    },
+    {
+     "h": "What the person can expect",
+     "ul": [
+      "Respectful treatment and clear information about how and when you will be seen.",
+      "To be asked only as much about the reason for your visit as is needed to direct you, handled confidentially.",
+      "Help using online booking, or an alternative if you cannot or prefer not to use it.",
+      "Information on how to make a suggestion or complaint.",
+      "Support with procedures such as changing clinician, your health card or pending hospital appointments."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "Administrative staff often bear the strain of demand exceeding supply, with a risk of verbal aggression and burnout. They need training in communication, demand management, data protection and diversity, as well as clear protocols agreed with clinical staff. Another challenge is recognition within the team: taking part in meetings, improvement projects and pathway design improves organisation. Digitalisation can free up time, but can also shift onto reception the difficulties of people who struggle with technology."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "A practice agrees a protocol with its administrative staff to direct requests such as repeat prescriptions or test results to remote channels.",
+      "The administrative team notices that many older people cannot book online and sets up a priority telephone slot.",
+      "A pathway is created so reports and certificates can be requested without using a doctor's appointment.",
+      "Reception alerts the nursing team when someone arrives with warning symptoms, according to an agreed list, for immediate assessment."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "If you arrive at the health centre with chest pain, difficulty breathing, weakness or loss of speech, tell reception immediately so you are assessed without waiting.",
+      "Outside the centre, in a life-threatening situation, call your local emergency number (112 in Europe).",
+      "For questions about appointments, paperwork or services, the administrative team is the first point of contact.",
+      "If you face access difficulties due to language, disability or the digital divide, say so, so that adjustments can be made."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can administrative staff see my medical record?",
+     "a": "They only access the information needed for their role, such as identification and appointment data, and are bound by confidentiality under data protection law."
+    },
+    {
+     "q": "Why does reception ask why I want an appointment?",
+     "a": "To direct you to the most suitable professional or channel. You can say you prefer to discuss the reason only with your clinician."
+    },
+    {
+     "q": "Where can I make a complaint or suggestion?",
+     "a": "At your practice's administrative desk, which will explain the procedure, or through your health service's online channels."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Nota de prensa: el CISNS aprueba el Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "La Moncloa. Gobierno de España",
+    "year": 2024,
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2024/161224-plan-atencion-primaria-comunitaria.aspx"
+   },
+   {
+    "t": "Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad, Consumo y Bienestar Social",
+    "year": 2019,
+    "url": "https://vsf-iwsold-pro-01.mscbs.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Marco_Estrategico_APS_25Abril_2019.pdf"
+   },
+   {
+    "t": "Cartera de servicios comunes del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2022,
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "acceso-y-demanda",
+   "agendas-y-continuidad",
+   "trabajo-en-equipo-y-liderazgo",
+   "brecha-digital",
+   "experiencia-de-las-personas"
+  ]
+ },
+ {
+  "slug_es": "cartera-de-servicios",
+  "img_query": "primary health care centre Spain",
+  "es": {
+   "titulo": "Cartera de servicios",
+   "resumen": "Qué incluye la cartera de servicios de atención primaria del SNS, quién la define, cómo se concreta en cada comunidad y cómo acceder a cada servicio.",
+   "lead": "La cartera de servicios es el catálogo de prestaciones que el sistema sanitario público se compromete a ofrecer. En España existe una cartera común para todo el Sistema Nacional de Salud, que las comunidades autónomas pueden ampliar. Conocerla ayuda a saber qué se puede pedir al centro de salud, con qué recursos y por qué circuito.",
+   "claves": [
+    "La cartera de servicios comunes del SNS está regulada por el Real Decreto 1030/2006, modificado y actualizado en varias ocasiones.",
+    "Sus servicios son básicos y comunes, no mínimos: buscan garantizar equidad y accesibilidad en todo el territorio.",
+    "La atención primaria incluye atención a demanda, programada y urgente, domiciliaria, procedimientos diagnósticos y terapéuticos, prevención y promoción, atención comunitaria y rehabilitación básica, entre otros.",
+    "Las comunidades autónomas pueden aprobar carteras complementarias con servicios adicionales.",
+    "La cartera se actualiza mediante un procedimiento con evaluación de tecnologías y acuerdo en el Consejo Interterritorial."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El Real Decreto 1030/2006, de 15 de septiembre, establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización. Sus anexos describen las prestaciones de salud pública, atención primaria, atención especializada, urgencias, farmacia, ortoprótesis, productos dietéticos y transporte sanitario. Según el Ministerio de Sanidad, el objetivo es garantizar la equidad y la accesibilidad a una atención sanitaria adecuada, con servicios básicos y comunes, no mínimos.",
+      "En atención primaria, la cartera común recoge, entre otros apartados: la atención sanitaria a demanda, programada y urgente, en el centro y en el domicilio; la indicación o prescripción y la realización de procedimientos diagnósticos y terapéuticos; actividades de prevención, promoción de la salud, atención familiar y atención comunitaria; actividades de información y vigilancia en la protección de la salud; rehabilitación básica; atención específica a la infancia, la adolescencia, la mujer, las personas adultas y mayores, grupos de riesgo y enfermedades crónicas; atención paliativa a enfermos terminales; atención a la salud mental en coordinación con atención especializada, y atención a la salud bucodental."
+     ]
+    },
+    {
+     "h": "Por qué importa",
+     "p": [
+      "La cartera define derechos: lo que la población puede esperar del sistema público con independencia de dónde viva. Para los equipos, es el marco que orienta qué servicios deben organizarse y con qué estándares. Para la gestión, es la base de la planificación de recursos y de la evaluación.",
+      "El Marco Estratégico para la Atención Primaria y Comunitaria y el Plan de Acción 2025-2027 plantean aumentar la capacidad de resolución de la atención primaria, lo que en la práctica implica que más procedimientos (por ejemplo, pruebas diagnósticas, técnicas o ecografía clínica) puedan realizarse en el centro de salud cuando hay recursos y formación."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "ul": [
+      "Cartera común básica: prestaciones cubiertas de forma completa por financiación pública.",
+      "Cartera común suplementaria y de servicios accesorios: algunas prestaciones (como farmacia ambulatoria u ortoprótesis) pueden tener aportación del usuario.",
+      "Carteras complementarias autonómicas: cada comunidad puede añadir servicios con su propia financiación, por ejemplo programas específicos de salud bucodental o de cribado.",
+      "Concreción en cada centro: los servicios de salud traducen la cartera en programas, protocolos y circuitos, que pueden variar según recursos y organización.",
+      "Actualización: las nuevas técnicas o procedimientos se incorporan tras evaluación y acuerdo en el Consejo Interterritorial, mediante órdenes ministeriales que modifican los anexos."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Recibir en su centro de salud las prestaciones de la cartera común, adaptadas a su situación.",
+      "Información clara sobre qué servicios ofrece su centro, cuáles se realizan en otros centros del área y cómo acceder.",
+      "Atención en el domicilio cuando su situación lo requiera, según los criterios del servicio de salud.",
+      "Que, si un servicio no se ofrece en su centro, se le indique el circuito alternativo.",
+      "Poder consultar la cartera de su comunidad autónoma en la web de su servicio de salud."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "La cartera es igual sobre el papel, pero su aplicación varía entre comunidades, áreas e incluso centros, según recursos humanos, equipamiento y formación. Algunas prestaciones (por ejemplo, fisioterapia, salud bucodental o atención psicológica en primaria) tienen un desarrollo desigual. Otro reto es la comunicación: muchas personas desconocen qué pueden pedir en su centro de salud. Por último, mantener la cartera actualizada requiere evaluar nuevas tecnologías y retirar las que aportan poco valor."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Una persona con un problema de piel recibe en su centro cirugía menor o teledermatología, en lugar de esperar una consulta hospitalaria.",
+      "Un centro informa en su web y en carteles qué técnicas ofrece (espirometría, retinografía, ECG, cirugía menor) y cómo se accede.",
+      "Una comunidad autónoma incluye en su cartera complementaria un programa de salud bucodental infantil más amplio que la cartera común.",
+      "El equipo revisa su cartera anualmente y detecta que la atención comunitaria está poco desarrollada, proponiendo un plan de mejora."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "La atención urgente forma parte de la cartera: ante una situación que amenaza la vida, llame al 112.",
+      "Si el centro está cerrado y el problema no puede esperar, use los servicios de atención continuada o urgencias de atención primaria de su comunidad.",
+      "Si no sabe si un servicio está disponible en su centro, pregunte en el área administrativa o consulte la web de su servicio de salud.",
+      "Si cree que no ha recibido una prestación a la que tiene derecho, puede presentar una reclamación."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿La cartera es igual en toda España?",
+     "a": "La cartera común sí es la misma para todo el Sistema Nacional de Salud. Cada comunidad autónoma puede añadir servicios en su cartera complementaria, y la organización concreta varía entre territorios."
+    },
+    {
+     "q": "¿Dónde puedo consultarla?",
+     "a": "En la web del Ministerio de Sanidad (cartera de servicios comunes del SNS) y en la de su servicio de salud autonómico, que suele detallar los servicios de atención primaria."
+    },
+    {
+     "q": "¿Por qué mi centro no ofrece una técnica que sí hacen en otro?",
+     "a": "Puede depender del equipamiento, la formación de los profesionales o la organización del área. En esos casos, el servicio suele prestarse en otro centro de referencia."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Service portfolio",
+   "resumen": "What Spain's National Health System primary care service portfolio includes, who defines it, how regions apply it and how to access each service.",
+   "lead": "The service portfolio is the catalogue of benefits the public health system commits to provide. In Spain there is a common portfolio for the whole National Health System, which the regions may extend. Knowing it helps people understand what they can ask of their health centre, with what resources and through which pathway.",
+   "claves": [
+    "Spain's common service portfolio is regulated by Royal Decree 1030/2006, which has been amended and updated several times.",
+    "Its services are basic and common, not minimal: they aim to ensure equity and accessibility across the country.",
+    "Primary care includes on-demand, planned and urgent care, home care, diagnostic and therapeutic procedures, prevention and promotion, community care and basic rehabilitation, among others.",
+    "Regions may approve complementary portfolios with additional services.",
+    "The portfolio is updated through a procedure involving health technology assessment and agreement in the Interterritorial Council."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Royal Decree 1030/2006 of 15 September sets out the common service portfolio of the National Health System and the procedure for updating it. Its annexes describe benefits in public health, primary care, specialist care, emergency care, pharmacy, orthoprosthetics, dietary products and patient transport. According to the Ministry of Health, the aim is to ensure equity and accessibility to appropriate health care, with services that are basic and common, not minimal.",
+      "In primary care, the common portfolio includes, among other items: on-demand, planned and urgent care, at the health centre and at home; ordering and performing diagnostic and therapeutic procedures; prevention, health promotion, family and community care; information and surveillance activities for health protection; basic rehabilitation; specific care for children, adolescents, women, adults and older people, risk groups and chronic conditions; palliative care for people at the end of life; mental health care in coordination with specialist services; and oral health care."
+     ]
+    },
+    {
+     "h": "Why it matters",
+     "p": [
+      "The portfolio defines rights: what people can expect from the public system wherever they live. For teams, it is the framework guiding which services to organise and to what standards. For managers, it underpins resource planning and evaluation.",
+      "Spain's Strategic Framework for Primary and Community Care and the 2025-2027 Action Plan aim to increase primary care's problem-solving capacity, which in practice means more procedures (for example, diagnostic tests, techniques or point-of-care ultrasound) can be done at the health centre where resources and training allow."
+     ]
+    },
+    {
+     "h": "How it works",
+     "ul": [
+      "Basic common portfolio: benefits fully covered by public funding.",
+      "Supplementary common portfolio and ancillary services: some benefits (such as outpatient pharmacy or orthoprosthetics) may involve a user contribution.",
+      "Regional complementary portfolios: each region can add services with its own funding, for example specific oral health or screening programmes.",
+      "Implementation in each practice: health services turn the portfolio into programmes, protocols and pathways, which may vary with resources and organisation.",
+      "Updating: new techniques or procedures are added after assessment and agreement in the Interterritorial Council, through ministerial orders amending the annexes."
+     ]
+    },
+    {
+     "h": "What the person can expect",
+     "ul": [
+      "To receive the common portfolio benefits at your health centre, adapted to your situation.",
+      "Clear information on what services your practice offers, which are provided at other centres in the area and how to access them.",
+      "Home care when your situation requires it, according to health service criteria.",
+      "If a service is not offered at your practice, to be told the alternative pathway.",
+      "To be able to consult your region's portfolio on your health service's website."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "The portfolio is the same on paper, but its application varies between regions, areas and even practices, depending on staffing, equipment and training. Some benefits (for example physiotherapy, oral health or psychological care in primary care) are unevenly developed. Communication is another challenge: many people do not know what they can ask for at their health centre. Finally, keeping the portfolio up to date requires assessing new technologies and withdrawing those of little value."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "A person with a skin problem receives minor surgery or teledermatology at their practice instead of waiting for a hospital appointment.",
+      "A practice publishes on its website and noticeboards which techniques it offers (spirometry, retinal photography, ECG, minor surgery) and how to access them.",
+      "A region includes in its complementary portfolio a children's oral health programme broader than the common portfolio.",
+      "A team reviews its portfolio annually, finds community care underdeveloped and proposes an improvement plan."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Urgent care is part of the portfolio: in a life-threatening situation, call your local emergency number (112 in Europe).",
+      "If the practice is closed and the problem cannot wait, use your region's out-of-hours or urgent primary care services.",
+      "If you are unsure whether a service is available at your practice, ask at reception or check your health service's website.",
+      "If you believe you have not received a benefit you are entitled to, you can make a complaint."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is the portfolio the same throughout Spain?",
+     "a": "The common portfolio is the same across the National Health System. Each region can add services in its complementary portfolio, and practical organisation varies between areas."
+    },
+    {
+     "q": "Where can I look it up?",
+     "a": "On the Ministry of Health website (common service portfolio of the National Health System) and on your regional health service's website, which usually details primary care services."
+    },
+    {
+     "q": "Why doesn't my practice offer a test that another one does?",
+     "a": "It may depend on equipment, staff training or how the area is organised. In such cases the service is usually provided at another reference centre."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Cartera de servicios comunes del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2022,
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm"
+   },
+   {
+    "t": "Cartera de Servicios Comunes del Sistema Nacional de Salud (documento)",
+    "org": "Ministerio de Sanidad",
+    "year": 2006,
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/publicaciones/docs/carteraServicios.pdf"
+   },
+   {
+    "t": "Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad, Consumo y Bienestar Social",
+    "year": 2019,
+    "url": "https://vsf-iwsold-pro-01.mscbs.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Marco_Estrategico_APS_25Abril_2019.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   }
+  ],
+  "relacionadas": [
+   "acceso-y-demanda",
+   "cirugia-menor",
+   "administracion-sanitaria",
+   "atencion-continuada-y-urgencias",
+   "derivacion-y-retorno"
+  ]
+ },
+ {
+  "slug_es": "coordinacion-sociosanitaria",
+  "img_query": "social worker elderly home visit",
+  "es": {
+   "titulo": "Coordinación sociosanitaria",
+   "resumen": "La coordinación sociosanitaria conecta salud y servicios sociales para que las personas con necesidades complejas reciban un plan único y coherente.",
+   "lead": "Muchas situaciones que llegan al centro de salud no se resuelven solo con atención sanitaria: una persona mayor que vive sola y empieza a depender de otros, una familia cuidadora agotada, alguien que pierde su vivienda. La coordinación sociosanitaria busca que los sistemas sanitario y social trabajen juntos, con objetivos compartidos y responsabilidades claras.",
+   "claves": [
+    "La salud depende en gran medida de factores sociales: vivienda, ingresos, apoyo familiar, soledad.",
+    "Las personas con dependencia, enfermedades crónicas avanzadas o en exclusión social necesitan respuestas integradas.",
+    "El trabajo social sanitario en el centro de salud es una pieza clave de la coordinación.",
+    "El Plan de Acción de Atención Primaria y Comunitaria 2025-2027 incluye entre sus líneas la atención integrada y la salud comunitaria.",
+    "Coordinar no es derivar y olvidarse: requiere un plan común, comunicación fluida y seguimiento."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La coordinación sociosanitaria es el conjunto de acuerdos, circuitos y prácticas que permiten que los servicios de salud y los servicios sociales atiendan de forma conjunta a personas con necesidades que afectan a ambos ámbitos. En España, la sanidad y los servicios sociales dependen de administraciones y normativas diferentes, lo que hace imprescindible establecer puentes.",
+      "Incluye, por ejemplo, la valoración conjunta de la situación de dependencia y el acceso a las prestaciones de la Ley de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia (Ley 39/2006), la atención a personas que viven en residencias, el apoyo a personas cuidadoras, la respuesta a situaciones de violencia o desprotección, y el abordaje de la exclusión social y la soledad no deseada."
+     ]
+    },
+    {
+     "h": "Por qué importa",
+     "p": [
+      "Cuando salud y servicios sociales trabajan por separado, las personas reciben mensajes contradictorios, repiten valoraciones y trámites, y caen en los huecos entre sistemas. Esto es especialmente grave en las transiciones, como el alta hospitalaria de una persona frágil que vuelve a un domicilio sin apoyos.",
+      "El Marco Estratégico para la Atención Primaria y Comunitaria de 2019 y el Plan de Acción 2025-2027 subrayan la orientación comunitaria de la atención primaria y la necesidad de una atención integrada. La atención primaria, por su cercanía y continuidad, está en una posición privilegiada para detectar necesidades sociales y activar la coordinación."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "ul": [
+      "Detección en consulta: preguntar por la situación social, el apoyo disponible, la vivienda o los ingresos cuando influyen en la salud.",
+      "Trabajo social sanitario: valoración sociofamiliar, información sobre recursos, orientación en trámites y enlace con servicios sociales municipales.",
+      "Comisiones o mesas sociosanitarias de zona, donde profesionales de salud y servicios sociales revisan casos complejos y acuerdan planes.",
+      "Informes sociales y sanitarios compartidos para la valoración de la dependencia y el acceso a servicios (ayuda a domicilio, centro de día, teleasistencia, residencia).",
+      "Coordinación con residencias y centros sociales para la atención sanitaria de quienes viven allí.",
+      "Colaboración con recursos comunitarios y asociaciones (recomendación de activos para la salud)."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Que se le pregunte por su situación social cuando sea relevante para su salud, con respeto y confidencialidad.",
+      "Que pueda pedir cita con la trabajadora o el trabajador social del centro de salud.",
+      "Información sobre los recursos sociales y cómo solicitarlos, y apoyo en los trámites.",
+      "Que los profesionales de salud y de servicios sociales compartan la información necesaria, con su consentimiento.",
+      "Un plan con una persona de referencia a quien dirigirse si cambia la situación."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "Los sistemas de información no suelen estar conectados, lo que obliga a duplicar valoraciones y dificulta compartir datos. Los tiempos de resolución de las prestaciones de dependencia pueden ser largos. La dotación de trabajo social sanitario en atención primaria es desigual. Además, coordinar requiere tiempo protegido en las agendas y confianza entre equipos de distintas administraciones. La protección de datos debe garantizarse sin convertirse en una barrera para la colaboración."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Una enfermera detecta en una visita a domicilio que una cuidadora está agotada; la trabajadora social activa un servicio de respiro y ayuda a domicilio.",
+      "Tras el alta hospitalaria de un hombre mayor que vive solo, el centro de salud y los servicios sociales municipales coordinan visitas y comidas a domicilio.",
+      "La mesa sociosanitaria de la zona revisa mensualmente los casos de personas en riesgo de exclusión con problemas de salud complejos.",
+      "El equipo identifica a personas mayores con soledad no deseada y las conecta con un programa comunitario del barrio."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Llame al 112 ante una emergencia sanitaria o si alguien está en peligro inmediato, incluida una situación de violencia.",
+      "Consulte en su centro de salud si usted o un familiar empieza a necesitar ayuda para actividades básicas como asearse, vestirse o comer.",
+      "Pida cita con trabajo social si tiene dificultades económicas, de vivienda o de cuidados que afectan a su salud.",
+      "Si cuida de alguien y se siente desbordado o desbordada, coméntelo: cuidar a quien cuida es parte de la atención."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Hay trabajo social en mi centro de salud?",
+     "a": "La mayoría de los centros cuentan con trabajo social sanitario propio o compartido con otros centros del área. Puede preguntar en el área administrativa cómo pedir cita."
+    },
+    {
+     "q": "¿Cómo se solicita la valoración de la dependencia?",
+     "a": "Se tramita a través de los servicios sociales de su comunidad, normalmente con un informe de salud del centro de salud. Trabajo social puede orientarle en el proceso."
+    },
+    {
+     "q": "¿Comparten mis datos sin mi permiso?",
+     "a": "Los profesionales solo comparten la información necesaria para su atención, de acuerdo con la normativa de protección de datos y, en general, con su consentimiento."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Health and social care coordination",
+   "resumen": "Health and social care coordination links health and social services so people with complex needs receive a single, coherent plan.",
+   "lead": "Many situations that reach the health centre cannot be solved by health care alone: an older person living alone who begins to depend on others, an exhausted family carer, someone who loses their home. Health and social care coordination aims for both systems to work together, with shared goals and clear responsibilities.",
+   "claves": [
+    "Health depends largely on social factors: housing, income, family support, loneliness.",
+    "People with dependency, advanced chronic illness or social exclusion need integrated responses.",
+    "Health social work in the practice is a key part of coordination.",
+    "Spain's Primary and Community Care Action Plan 2025-2027 includes integrated care and community health among its lines.",
+    "Coordinating is not referring and forgetting: it requires a shared plan, good communication and follow-up."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Health and social care coordination is the set of agreements, pathways and practices that allow health services and social services to jointly support people whose needs span both. In Spain, health and social services fall under different administrations and laws, making bridges essential.",
+      "It includes, for example, joint assessment of dependency and access to benefits under the Law on the Promotion of Personal Autonomy and Care for Dependent Persons (Law 39/2006), care for people living in care homes, support for carers, responding to violence or neglect, and addressing social exclusion and unwanted loneliness."
+     ]
+    },
+    {
+     "h": "Why it matters",
+     "p": [
+      "When health and social services work separately, people receive contradictory messages, repeat assessments and paperwork, and fall through the gaps. This is especially serious at transitions, such as the hospital discharge of a frail person returning home without support.",
+      "Spain's 2019 Strategic Framework for Primary and Community Care and the 2025-2027 Action Plan emphasise primary care's community orientation and the need for integrated care. Primary care, with its proximity and continuity, is uniquely placed to detect social needs and trigger coordination."
+     ]
+    },
+    {
+     "h": "How it works",
+     "ul": [
+      "Detection in consultations: asking about social circumstances, available support, housing or income when they affect health.",
+      "Health social work: social and family assessment, information on resources, help with procedures and liaison with local social services.",
+      "Local health and social care committees, where professionals from both sectors review complex cases and agree plans.",
+      "Shared social and health reports for dependency assessment and access to services (home help, day centres, telecare, residential care).",
+      "Coordination with care homes and social centres for residents' health care.",
+      "Collaboration with community resources and associations (social prescribing of health assets)."
+     ]
+    },
+    {
+     "h": "What the person can expect",
+     "ul": [
+      "To be asked about your social situation when relevant to your health, respectfully and confidentially.",
+      "To be able to book an appointment with the practice social worker.",
+      "Information about social resources and how to apply, and support with paperwork.",
+      "Health and social care professionals sharing necessary information, with your consent.",
+      "A plan with a named contact person if your situation changes."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "Information systems are rarely connected, forcing duplicate assessments and making data sharing difficult. Dependency benefits can take a long time to be resolved. Health social work staffing in primary care is uneven. In addition, coordination needs protected time in schedules and trust between teams from different administrations. Data protection must be ensured without becoming a barrier to collaboration."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "During a home visit a nurse notices that a carer is exhausted; the social worker arranges respite and home help.",
+      "After an older man living alone is discharged from hospital, the health centre and local social services coordinate visits and meals on wheels.",
+      "The local health and social care committee reviews monthly the cases of people at risk of exclusion with complex health problems.",
+      "The team identifies older people experiencing unwanted loneliness and connects them with a neighbourhood community programme."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Call your local emergency number (112 in Europe) in a health emergency or if someone is in immediate danger, including situations of violence.",
+      "Contact your health centre if you or a relative start needing help with basic activities such as washing, dressing or eating.",
+      "Ask to see the social worker if financial, housing or caring difficulties are affecting your health.",
+      "If you care for someone and feel overwhelmed, say so: caring for carers is part of care."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is there a social worker at my health centre?",
+     "a": "Most practices have a health social worker of their own or shared with other centres in the area. Ask at reception how to book."
+    },
+    {
+     "q": "How do I apply for a dependency assessment?",
+     "a": "It is processed through your region's social services, usually with a health report from your practice. The social worker can guide you through the process."
+    },
+    {
+     "q": "Is my information shared without my permission?",
+     "a": "Professionals share only the information needed for your care, in line with data protection law and, in general, with your consent."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad, Consumo y Bienestar Social",
+    "year": 2019,
+    "url": "https://vsf-iwsold-pro-01.mscbs.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Marco_Estrategico_APS_25Abril_2019.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Cartera de servicios comunes del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2022,
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "gestion-de-casos",
+   "personas-cuidadoras",
+   "dependencia-y-funcion",
+   "determinantes-sociales",
+   "soledad-y-aislamiento"
+  ]
+ },
+ {
+  "slug_es": "gestion-de-casos",
+  "img_query": "nurse case manager patient",
+  "es": {
+   "titulo": "Gestión de casos",
+   "resumen": "La gestión de casos coordina la atención de personas con necesidades complejas mediante un profesional de referencia, objetivos compartidos y seguimiento.",
+   "lead": "Cuando una persona tiene varias enfermedades crónicas, depende de otros para su día a día y recibe atención de muchos profesionales, es fácil que se pierda la visión de conjunto. La gestión de casos asigna a un profesional, habitualmente una enfermera, la tarea de coordinar el plan, anticipar problemas y servir de punto de contacto.",
+   "claves": [
+    "Se dirige a un grupo reducido de personas con necesidades complejas, no a todas las personas con enfermedades crónicas.",
+    "La enfermera gestora de casos es la figura más extendida en los servicios de salud españoles.",
+    "Se basa en una valoración integral, un plan individualizado acordado con la persona y su familia, y seguimiento proactivo.",
+    "Trabaja en red con medicina y enfermería de familia, hospital, trabajo social y servicios sociales.",
+    "Su objetivo no es sustituir al equipo de referencia, sino reforzar la continuidad y la coordinación."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La gestión de casos es un proceso colaborativo de valoración, planificación, coordinación, seguimiento y evaluación de la atención que necesita una persona con necesidades complejas de salud y sociales. Su fin es que reciba los servicios adecuados, en el momento adecuado y de forma coordinada, evitando duplicidades y huecos.",
+      "En España, varias comunidades autónomas desarrollaron desde los años 2000 la figura de la enfermera gestora de casos o enfermera de enlace, con base en atención primaria o en el hospital. Suele atender a personas con multimorbilidad y alta complejidad, dependencia, necesidades paliativas o que han tenido ingresos repetidos, y a sus personas cuidadoras."
+     ]
+    },
+    {
+     "h": "Por qué importa",
+     "p": [
+      "Un número relativamente pequeño de personas con necesidades muy complejas concentra una gran parte de la atención sanitaria y social, y es también el grupo que más sufre la fragmentación: múltiples citas, tratamientos que se contradicen, informes que no llegan y transiciones mal preparadas. Coordinar su atención mejora la experiencia de la persona y su familia, reduce cargas evitables y facilita que el plan responda a lo que más le importa.",
+      "El Marco Estratégico para la Atención Primaria y Comunitaria y el Plan de Acción 2025-2027 del Ministerio de Sanidad sitúan la atención integrada y la coordinación entre niveles como prioridades, y reconocen el papel de enfermería familiar y comunitaria en la atención a la cronicidad y la complejidad."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "ul": [
+      "Identificación de personas candidatas: por estratificación del riesgo con datos de la historia clínica, por propuesta del equipo de referencia o tras el alta hospitalaria.",
+      "Valoración integral: salud física y mental, función, medicación, entorno, apoyo familiar y social, preferencias y valores.",
+      "Plan individualizado con objetivos acordados con la persona y su familia, incluyendo cuándo y a quién llamar si algo cambia.",
+      "Coordinación de recursos: atención domiciliaria, material y ayudas técnicas, servicios sociales, cuidados paliativos, rehabilitación.",
+      "Gestión de transiciones: preparar el alta hospitalaria, conciliar la medicación y asegurar el contacto en los primeros días en casa.",
+      "Seguimiento proactivo y revisión periódica del plan."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Conocer el nombre y la forma de contacto de su profesional gestor de casos.",
+      "Participar en la elaboración de su plan y que se respeten sus prioridades y decisiones.",
+      "Que su familia o persona cuidadora reciba información, formación y apoyo.",
+      "Menos trámites repetidos y una mejor coordinación de citas y servicios.",
+      "Que su médico y enfermera de familia sigan siendo sus profesionales de referencia."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "La dotación de profesionales gestores de casos varía mucho entre territorios y la carga de casos puede ser excesiva. La falta de interoperabilidad de los sistemas de información dificulta compartir el plan entre niveles y con servicios sociales. También hay riesgo de que la gestión de casos se perciba como un nivel más, en vez de un refuerzo del equipo de atención primaria. Evaluar su impacto requiere indicadores que reflejen no solo ingresos o urgencias, sino la experiencia de las personas y el cumplimiento de sus objetivos."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Una mujer de 84 años con insuficiencia cardiaca, diabetes y deterioro cognitivo tiene un plan con su enfermera gestora de casos, que coordina visitas, revisa su medicación con el médico de familia y apoya a su hija cuidadora.",
+      "Tras un ingreso por neumonía, la enfermera de enlace hospitalaria avisa a la gestora de casos de atención primaria, que visita a la persona en las primeras 48 horas en casa.",
+      "Un hombre con enfermedad avanzada y deseo de morir en casa recibe un plan coordinado con el equipo de cuidados paliativos domiciliarios.",
+      "El equipo de atención primaria revisa trimestralmente la lista de personas con mayor complejidad para decidir quién necesita gestión de casos."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Llame al 112 ante una emergencia: dificultad respiratoria grave, dolor torácico, pérdida de conciencia o empeoramiento brusco.",
+      "Si tiene un plan acordado, siga las indicaciones sobre a quién llamar en cada situación.",
+      "Contacte con su gestora de casos o su centro de salud si aparecen cambios en el estado de salud, la medicación o la capacidad de cuidar.",
+      "Pida valoración si cree que usted o su familiar podría beneficiarse de gestión de casos."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Quién puede tener una gestora de casos?",
+     "a": "Personas con necesidades complejas de salud y cuidados, por ejemplo con varias enfermedades crónicas avanzadas, dependencia o necesidades paliativas. Los criterios concretos los define cada servicio de salud."
+    },
+    {
+     "q": "¿Sustituye a mi médico o enfermera de familia?",
+     "a": "No. Trabaja con ellos para coordinar la atención; siguen siendo sus profesionales de referencia."
+    },
+    {
+     "q": "¿Puedo pedirla directamente?",
+     "a": "Puede comentarlo con su equipo de atención primaria, que valorará si su situación cumple los criterios y lo propondrá."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Case management",
+   "resumen": "Case management coordinates care for people with complex needs through a named professional, shared goals and follow-up.",
+   "lead": "When someone has several long-term conditions, depends on others in daily life and sees many professionals, the overall picture is easily lost. Case management gives one professional, usually a nurse, the task of coordinating the plan, anticipating problems and acting as a single point of contact.",
+   "claves": [
+    "It targets a small group of people with complex needs, not everyone with chronic conditions.",
+    "The nurse case manager is the most widespread role in Spanish health services.",
+    "It is based on comprehensive assessment, an individual plan agreed with the person and family, and proactive follow-up.",
+    "It works in a network with family doctors and nurses, hospitals, social work and social services.",
+    "Its aim is not to replace the usual team but to strengthen continuity and coordination."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Case management is a collaborative process of assessment, planning, coordination, monitoring and evaluation of the care needed by a person with complex health and social needs. Its aim is that they receive the right services, at the right time and in a coordinated way, avoiding duplication and gaps.",
+      "In Spain, several regions developed from the 2000s the role of the nurse case manager or liaison nurse, based in primary care or hospital. They usually support people with high-complexity multimorbidity, dependency, palliative needs or repeated admissions, and their carers."
+     ]
+    },
+    {
+     "h": "Why it matters",
+     "p": [
+      "A relatively small number of people with very complex needs account for a large share of health and social care, and are also the group that suffers most from fragmentation: multiple appointments, conflicting treatments, missing reports and poorly prepared transitions. Coordinating their care improves the experience of the person and family, reduces avoidable burden and helps the plan reflect what matters most to them.",
+      "Spain's Strategic Framework for Primary and Community Care and the Ministry of Health's 2025-2027 Action Plan make integrated care and coordination between levels priorities, and recognise the role of family and community nursing in chronic and complex care."
+     ]
+    },
+    {
+     "h": "How it works",
+     "ul": [
+      "Identifying candidates: through risk stratification using record data, proposals from the usual team or after hospital discharge.",
+      "Comprehensive assessment: physical and mental health, function, medicines, environment, family and social support, preferences and values.",
+      "An individual plan with goals agreed with the person and family, including when and whom to call if things change.",
+      "Coordinating resources: home care, equipment and aids, social services, palliative care, rehabilitation.",
+      "Managing transitions: preparing hospital discharge, medicines reconciliation and ensuring contact in the first days at home.",
+      "Proactive follow-up and regular review of the plan."
+     ]
+    },
+    {
+     "h": "What the person can expect",
+     "ul": [
+      "To know the name and contact details of your case manager.",
+      "To take part in drawing up your plan and have your priorities and decisions respected.",
+      "For your family or carer to receive information, training and support.",
+      "Fewer repeated procedures and better coordination of appointments and services.",
+      "For your family doctor and nurse to remain your main clinicians."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "Case manager staffing varies greatly between regions and caseloads can be excessive. Lack of interoperability between information systems makes it hard to share the plan across levels and with social services. There is also a risk that case management is seen as an extra layer rather than a reinforcement of the primary care team. Evaluating its impact requires indicators that reflect not only admissions or emergency visits but also people's experience and whether their goals are met."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "An 84-year-old woman with heart failure, diabetes and cognitive impairment has a plan with her nurse case manager, who coordinates visits, reviews her medicines with the family doctor and supports her daughter as carer.",
+      "After an admission for pneumonia, the hospital liaison nurse alerts the primary care case manager, who visits the person at home within 48 hours.",
+      "A man with advanced illness who wishes to die at home receives a plan coordinated with the home palliative care team.",
+      "The primary care team reviews its list of people with the highest complexity every quarter to decide who needs case management."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Call your local emergency number (112 in Europe) in an emergency: severe breathing difficulty, chest pain, loss of consciousness or sudden deterioration.",
+      "If you have an agreed plan, follow its guidance on whom to call in each situation.",
+      "Contact your case manager or health centre if there are changes in health, medicines or the ability to provide care.",
+      "Ask for an assessment if you think you or your relative could benefit from case management."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who can have a case manager?",
+     "a": "People with complex health and care needs, for example several advanced chronic conditions, dependency or palliative needs. Specific criteria are set by each health service."
+    },
+    {
+     "q": "Does it replace my family doctor or nurse?",
+     "a": "No. The case manager works with them to coordinate care; they remain your main clinicians."
+    },
+    {
+     "q": "Can I ask for one directly?",
+     "a": "You can raise it with your primary care team, who will assess whether your situation meets the criteria and refer you."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad, Consumo y Bienestar Social",
+    "year": 2019,
+    "url": "https://vsf-iwsold-pro-01.mscbs.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Marco_Estrategico_APS_25Abril_2019.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Manual de evaluación y seguimiento del Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Manual_de_evaluacion_y_seguimiento_del_PAPYC2025-2027.pdf"
+   }
+  ],
+  "relacionadas": [
+   "coordinacion-sociosanitaria",
+   "multimorbilidad",
+   "transiciones-asistenciales",
+   "conciliacion-tras-el-alta",
+   "enfermeria-y-cronicidad"
+  ]
+ },
+ {
+  "slug_es": "atencion-continuada-y-urgencias",
+  "img_query": "ambulance emergency medical service Spain",
+  "es": {
+   "titulo": "Atención continuada y urgencias",
+   "resumen": "Cómo se organiza la atención urgente y fuera de horario en atención primaria en España, y cuándo acudir al centro, a urgencias o llamar al 112.",
+   "lead": "Los problemas de salud no siguen el horario del centro de salud. Por eso el sistema sanitario organiza una red de atención continuada y urgente que funciona por las tardes, noches, fines de semana y festivos, coordinada con los servicios de emergencias del 112. Saber cómo funciona ayuda a usar el recurso adecuado en cada momento.",
+   "claves": [
+    "La atención urgente forma parte de la cartera de servicios comunes de atención primaria del Sistema Nacional de Salud.",
+    "Durante el horario del centro, los problemas del día se atienden en el propio centro de salud.",
+    "Fuera de horario existen puntos de atención continuada o servicios de urgencias de atención primaria, con nombres distintos según la comunidad autónoma.",
+    "El 112 es el número único de emergencias en toda la Unión Europea, gratuito y disponible las 24 horas.",
+    "Ante una situación que amenaza la vida, no hay que ir por su cuenta al centro de salud: hay que llamar al 112."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La atención continuada es la que garantiza la asistencia sanitaria fuera del horario ordinario de los centros de salud. La atención urgente es la que se presta ante problemas que requieren una respuesta rápida. En España, la cartera de servicios comunes del Sistema Nacional de Salud (Real Decreto 1030/2006) incluye la atención urgente en atención primaria, tanto en el centro como en el domicilio, durante las 24 horas.",
+      "Cada comunidad autónoma organiza esta red a su manera. Reciben nombres como puntos de atención continuada (PAC), servicios de urgencias de atención primaria (SUAP), servicios normales de urgencia (SNU) o centros de urgencias extrahospitalarias. Además, los servicios de emergencias médicas, accesibles a través del 112 o de números autonómicos como el 061, coordinan ambulancias y unidades medicalizadas."
+     ]
+    },
+    {
+     "h": "Por qué importa",
+     "p": [
+      "Una red de urgencias de atención primaria accesible y bien coordinada resuelve la mayoría de los problemas urgentes cerca del domicilio, evita esperas en urgencias hospitalarias para problemas que no las requieren y garantiza una respuesta rápida en emergencias, sobre todo en zonas rurales alejadas del hospital.",
+      "El Marco Estratégico para la Atención Primaria y Comunitaria y el Plan de Acción 2025-2027 plantean mejorar la capacidad de resolución de la atención primaria y su coordinación con otros niveles, también en la atención urgente. La información sobre lo atendido fuera de horario debe llegar al equipo de referencia para garantizar la continuidad."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "ul": [
+      "En horario del centro: el equipo de atención primaria atiende los problemas urgentes del día, con prioridad según la gravedad y, a menudo, con una primera valoración de enfermería.",
+      "Fuera de horario: los puntos de atención continuada o SUAP atienden en el centro y, cuando es necesario, en el domicilio.",
+      "Teléfonos de consejo sanitario: en muchas comunidades existe una línea de orientación telefónica atendida por profesionales.",
+      "112: recibe las llamadas de emergencia, valora la situación y activa el recurso adecuado (consejo, médico a domicilio, ambulancia o unidad medicalizada).",
+      "Coordinación con el hospital: derivación a urgencias hospitalarias cuando se necesitan pruebas o tratamientos que no están disponibles en primaria.",
+      "Comunicación al centro de salud: el informe de la atención urgente queda en la historia clínica para que el equipo de referencia haga el seguimiento."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Ser atendida según la gravedad de su problema y no por orden de llegada, mediante un sistema de clasificación o triaje.",
+      "Un informe de la atención recibida y recomendaciones claras sobre seguimiento y signos de alarma.",
+      "Que, si se necesita, se le traslade al hospital en el medio adecuado.",
+      "Atención en el domicilio cuando no pueda desplazarse y la situación lo requiera.",
+      "Que la información llegue a su centro de salud para el seguimiento."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "La saturación de las urgencias, la falta de profesionales en los servicios de atención continuada, especialmente en verano y en zonas rurales, y la variabilidad en la organización entre comunidades son retos persistentes. También lo es el uso de urgencias por problemas que podrían atenderse en el centro de salud, a menudo por dificultades de acceso en horario ordinario. Mejorar la información a la población, reforzar el acceso en el día en los centros y conectar los sistemas de información son líneas de mejora."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Llame al 112 ante: dolor u opresión en el pecho, dificultad grave para respirar, pérdida de fuerza en un lado del cuerpo, boca torcida o dificultad para hablar, pérdida de conocimiento, convulsiones, hemorragia importante, traumatismo grave, reacción alérgica con dificultad respiratoria o pensamientos de quitarse la vida con riesgo inmediato.",
+      "Acuda a urgencias de atención primaria fuera de horario para problemas que no pueden esperar al día siguiente pero no amenazan la vida: fiebre alta con malestar, dolor intenso, heridas que necesitan sutura, vómitos persistentes.",
+      "Pida cita en el día en su centro de salud para problemas nuevos que le preocupan durante el horario ordinario.",
+      "Si duda, llame al teléfono de consejo sanitario de su comunidad o al 112, que le orientarán."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: en urgencias del hospital me atenderán antes y mejor. Realidad: se atiende según gravedad; para problemas leves las esperas suelen ser largas y la atención primaria puede resolverlos.",
+      "Mito: si llamo al 112 por algo que no es grave me reñirán. Realidad: ante la duda en una situación potencialmente grave, es correcto llamar; el profesional orientará.",
+      "Mito: es mejor ir en coche propio al hospital que esperar a la ambulancia. Realidad: en emergencias como el infarto o el ictus, la ambulancia permite iniciar el tratamiento y avisar al hospital.",
+      "Mito: lo que me atiendan en urgencias no lo sabrá mi médico. Realidad: el informe debe quedar en la historia clínica; conviene llevarlo también a la siguiente consulta."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Dónde está mi punto de atención continuada?",
+     "a": "Depende de su zona. Puede consultarlo en la web de su servicio de salud, en su centro o llamando al teléfono de información sanitaria de su comunidad."
+    },
+    {
+     "q": "¿El 112 funciona en toda Europa?",
+     "a": "Sí. Es el número único de emergencias de la Unión Europea, gratuito y disponible desde cualquier teléfono, incluso sin saldo."
+    },
+    {
+     "q": "¿Qué llevo a urgencias?",
+     "a": "Su tarjeta sanitaria, la lista de medicamentos que toma, informes recientes y, si es posible, alguien que le acompañe."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Out-of-hours and urgent care",
+   "resumen": "How urgent and out-of-hours primary care is organised in Spain, and when to go to the health centre, an urgent care service or call 112.",
+   "lead": "Health problems do not keep health centre hours. That is why the health system organises a network of continuing and urgent care that operates in the evenings, at night, at weekends and on public holidays, coordinated with the 112 emergency services. Knowing how it works helps you use the right service at the right time.",
+   "claves": [
+    "Urgent care is part of the common primary care service portfolio of Spain's National Health System.",
+    "During opening hours, same-day problems are handled at the health centre itself.",
+    "Out of hours there are continuing care points or urgent primary care services, named differently in each region.",
+    "112 is the single emergency number throughout the European Union, free and available 24 hours a day.",
+    "In a life-threatening situation, do not make your own way to the health centre: call your local emergency number (112 in Europe)."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Continuing care ensures health care outside health centres' normal hours. Urgent care is provided for problems needing a rapid response. In Spain, the common service portfolio of the National Health System (Royal Decree 1030/2006) includes urgent care in primary care, both at the centre and at home, 24 hours a day.",
+      "Each region organises this network differently. Services have names such as continuing care points (PAC), urgent primary care services (SUAP), normal urgent services (SNU) or out-of-hospital urgent care centres. In addition, emergency medical services, reached through 112 or regional numbers such as 061, coordinate ambulances and medical response units."
+     ]
+    },
+    {
+     "h": "Why it matters",
+     "p": [
+      "An accessible, well-coordinated urgent primary care network resolves most urgent problems close to home, avoids waits in hospital emergency departments for problems that do not need them and ensures a rapid response in emergencies, especially in rural areas far from hospital.",
+      "Spain's Strategic Framework for Primary and Community Care and the 2025-2027 Action Plan aim to improve primary care's problem-solving capacity and its coordination with other levels, including urgent care. Information on out-of-hours care should reach the usual team to ensure continuity."
+     ]
+    },
+    {
+     "h": "How it works",
+     "ul": [
+      "During opening hours: the primary care team handles same-day urgent problems, prioritised by severity and often with an initial nursing assessment.",
+      "Out of hours: continuing care points or urgent primary care services see people at the centre and, when needed, at home.",
+      "Health advice lines: many regions have a telephone advice line staffed by clinicians.",
+      "112: receives emergency calls, assesses the situation and dispatches the right resource (advice, home visit, ambulance or medical unit).",
+      "Coordination with hospital: referral to the emergency department when tests or treatments not available in primary care are needed.",
+      "Feedback to the practice: the urgent care report is stored in the clinical record so the usual team can follow up."
+     ]
+    },
+    {
+     "h": "What the person can expect",
+     "ul": [
+      "To be seen according to the severity of your problem rather than arrival order, through a triage system.",
+      "A report of the care received and clear advice on follow-up and warning signs.",
+      "Transfer to hospital by the appropriate means if needed.",
+      "Home care when you cannot travel and the situation requires it.",
+      "For the information to reach your health centre for follow-up."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "Overcrowded emergency departments, staff shortages in continuing care services, especially in summer and rural areas, and regional variation in organisation are persistent challenges. So is the use of emergency services for problems that could be handled at the health centre, often due to difficulty accessing care during normal hours. Better public information, stronger same-day access in practices and connected information systems are areas for improvement."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Call your local emergency number (112 in Europe) for: chest pain or tightness, severe difficulty breathing, weakness on one side of the body, a drooping face or difficulty speaking, loss of consciousness, seizures, heavy bleeding, serious injury, an allergic reaction with breathing difficulty, or thoughts of ending your life with immediate risk.",
+      "Use out-of-hours urgent primary care for problems that cannot wait until the next day but are not life-threatening: high fever with feeling unwell, severe pain, wounds needing stitches, persistent vomiting.",
+      "Ask for a same-day appointment at your health centre for new worrying problems during normal hours.",
+      "If in doubt, call your region's health advice line or 112, who will guide you."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: hospital A&E will see me sooner and better. Fact: people are seen by severity; for minor problems waits are often long and primary care can resolve them.",
+      "Myth: if I call 112 for something minor I will be told off. Fact: when in doubt in a potentially serious situation, calling is right; the professional will guide you.",
+      "Myth: it is better to drive to hospital than wait for an ambulance. Fact: in emergencies such as heart attack or stroke, the ambulance can start treatment and alert the hospital.",
+      "Myth: my doctor will never know about my urgent care visit. Fact: the report should be in the clinical record; it is also wise to bring it to your next appointment."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where is my nearest out-of-hours service?",
+     "a": "It depends on where you live. Check your health service's website, ask at your practice or call your region's health information line."
+    },
+    {
+     "q": "Does 112 work throughout Europe?",
+     "a": "Yes. It is the single emergency number in the European Union, free and available from any phone, even without credit."
+    },
+    {
+     "q": "What should I take to urgent care?",
+     "a": "Your health card, a list of the medicines you take, recent reports and, if possible, someone to accompany you."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Cartera de servicios comunes del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2022,
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm"
+   },
+   {
+    "t": "Cartera de Servicios Comunes del Sistema Nacional de Salud (documento)",
+    "org": "Ministerio de Sanidad",
+    "year": 2006,
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/publicaciones/docs/carteraServicios.pdf"
+   },
+   {
+    "t": "Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad, Consumo y Bienestar Social",
+    "year": 2019,
+    "url": "https://vsf-iwsold-pro-01.mscbs.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Marco_Estrategico_APS_25Abril_2019.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   }
+  ],
+  "relacionadas": [
+   "acceso-y-demanda",
+   "cartera-de-servicios",
+   "seguimiento-y-red-de-seguridad",
+   "fiebre-en-la-infancia",
+   "transiciones-asistenciales"
+  ]
+ },
+ {
+  "slug_es": "trabajo-en-equipo-y-liderazgo",
+  "img_query": "primary care team meeting",
+  "es": {
+   "titulo": "Trabajo en equipo y liderazgo",
+   "resumen": "Roles claros, comunicación y liderazgo compartido: cómo trabaja el equipo de atención primaria y por qué importa para la calidad de la atención.",
+   "lead": "La atención primaria no es el trabajo de un solo profesional, sino de un equipo: medicina de familia, pediatría, enfermería, trabajo social, fisioterapia, matronas, odontología, técnicos y personal administrativo, entre otros. Que ese equipo funcione bien, con roles claros, buena comunicación y un liderazgo que facilite, influye directamente en la calidad y la seguridad de la atención.",
+   "claves": [
+    "El equipo de atención primaria es la unidad básica del primer nivel asistencial en España desde la reforma de los años ochenta.",
+    "Un equipo eficaz comparte objetivos, distribuye tareas según competencias y se comunica de forma estructurada.",
+    "El liderazgo en atención primaria es cada vez más compartido entre la dirección médica, la de enfermería y otros perfiles.",
+    "El Marco Estratégico y el Plan de Acción de Atención Primaria y Comunitaria 2025-2027 apuestan por ampliar y reforzar los equipos multiprofesionales y su gobernanza.",
+    "El bienestar del equipo y la seguridad del paciente están estrechamente ligados."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "En España, la atención primaria se organiza en zonas básicas de salud, cada una atendida por un equipo de atención primaria que trabaja en uno o varios centros de salud y consultorios. El modelo surgió con la reforma de la atención primaria de los años ochenta y se consolidó con la Ley General de Sanidad de 1986.",
+      "El equipo incluye profesionales sanitarios y no sanitarios con funciones complementarias. La unidad básica suele ser el binomio médico o médica de familia y enfermera o enfermero de referencia para una misma población, apoyados por trabajo social, fisioterapia, matronas, odontología, técnicos en cuidados de enfermería, celadores y área administrativa. En algunas comunidades se están incorporando nuevos perfiles como psicología clínica, nutrición o farmacia de atención primaria."
+     ]
+    },
+    {
+     "h": "Por qué importa",
+     "p": [
+      "Las necesidades de salud de una población envejecida, con más enfermedades crónicas y más complejidad social, no pueden abordarse desde una sola profesión. El trabajo en equipo permite que cada problema lo atienda la persona con las competencias más adecuadas, mejora la continuidad y facilita la atención integral.",
+      "El Marco Estratégico para la Atención Primaria y Comunitaria de 2019 y el Plan de Acción 2025-2027 del Ministerio de Sanidad incluyen entre sus prioridades la ampliación de los equipos con nuevos perfiles, la mejora de la capacidad de resolución y el refuerzo de la gobernanza y la participación de los profesionales. La literatura sobre seguridad del paciente muestra además que muchos incidentes se relacionan con fallos de comunicación y coordinación."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "ul": [
+      "Objetivos compartidos: el equipo conoce las necesidades de su población y acuerda prioridades, a menudo plasmadas en un acuerdo de gestión con su servicio de salud.",
+      "Roles y competencias claros: protocolos que definen qué hace cada profesional, por ejemplo en la consulta de enfermería a demanda o la gestión de la demanda administrativa.",
+      "Comunicación estructurada: reuniones de equipo periódicas, sesiones clínicas, herramientas como SBAR para transmitir información y canales internos para consultas rápidas.",
+      "Liderazgo: dirección del centro y responsable de enfermería, con estilos que favorecen la participación, la autonomía y la mejora continua.",
+      "Formación y docencia: muchos centros forman residentes de medicina y enfermería familiar y comunitaria, lo que refuerza la cultura de aprendizaje.",
+      "Evaluación: indicadores, análisis de incidentes y encuestas de clima laboral y de experiencia de las personas."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Que distintos profesionales del equipo le atiendan según su necesidad, compartiendo información para que no tenga que repetir su historia.",
+      "Que su médico y enfermera de referencia trabajen de forma coordinada en su seguimiento.",
+      "Que el equipo le derive internamente a trabajo social, fisioterapia u otros perfiles cuando sea útil.",
+      "Un trato coherente: mensajes y planes que no se contradicen entre profesionales.",
+      "Poder participar con sugerencias en la mejora del centro, por ejemplo a través de consejos de salud o encuestas."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "La falta de profesionales y la presión asistencial dejan poco tiempo para reuniones y coordinación. Las jerarquías rígidas, la indefinición de roles o la falta de reconocimiento de algunas profesiones dificultan la colaboración. El desgaste profesional (burnout) afecta al clima del equipo y a la calidad. El liderazgo en atención primaria requiere formación específica, tiempo protegido y capacidad real de decisión, que no siempre existen. Incorporar nuevos perfiles exige redefinir circuitos para que sumen sin fragmentar."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Un equipo dedica una reunión semanal de 30 minutos a revisar casos complejos con medicina, enfermería y trabajo social.",
+      "Enfermería y medicina acuerdan un protocolo compartido para el seguimiento de la anticoagulación, con criterios claros de consulta entre ambos.",
+      "El centro analiza un incidente de seguridad con un enfoque de aprendizaje, sin buscar culpables, y cambia el circuito de resultados de laboratorio.",
+      "La dirección del centro organiza rotaciones de liderazgo de proyectos de mejora entre distintas profesiones."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Ante una emergencia, llame al 112; en el centro de salud, avise inmediatamente a cualquier profesional del equipo.",
+      "Si no sabe a qué profesional dirigirse, pregunte en el área administrativa: le orientarán.",
+      "Si percibe falta de coordinación en su atención (información contradictoria, citas duplicadas), coméntelo a su profesional de referencia.",
+      "Para sugerencias sobre el funcionamiento del centro, utilice los canales de participación o de sugerencias."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Quién dirige un centro de salud?",
+     "a": "Habitualmente hay una dirección o coordinación médica y una responsable o coordinación de enfermería, con funciones de gestión y liderazgo. La organización concreta varía según la comunidad autónoma."
+    },
+    {
+     "q": "¿Por qué me atiende a veces un residente?",
+     "a": "Muchos centros son docentes y forman a especialistas en medicina y enfermería familiar y comunitaria, siempre bajo la supervisión de profesionales tutores."
+    },
+    {
+     "q": "¿Puedo opinar sobre cómo funciona mi centro?",
+     "a": "Sí. Muchos centros tienen consejos de salud, encuestas o buzones de sugerencias, y la participación ciudadana es una de las líneas de mejora de la atención primaria."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Teamwork and leadership",
+   "resumen": "Clear roles, communication and shared leadership: how the primary care team works and why it matters for quality of care.",
+   "lead": "Primary care is not the work of a single professional but of a team: family doctors, paediatricians, nurses, social workers, physiotherapists, midwives, dentists, healthcare assistants and administrative staff, among others. Whether that team works well, with clear roles, good communication and enabling leadership, directly affects the quality and safety of care.",
+   "claves": [
+    "The primary care team has been the basic unit of first-level care in Spain since the reform of the 1980s.",
+    "An effective team shares goals, allocates tasks according to competence and communicates in a structured way.",
+    "Leadership in primary care is increasingly shared between medical, nursing and other leads.",
+    "Spain's Strategic Framework and the Primary and Community Care Action Plan 2025-2027 aim to expand and strengthen multiprofessional teams and their governance.",
+    "Team wellbeing and patient safety are closely linked."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "In Spain, primary care is organised into basic health zones, each served by a primary care team working in one or more health centres and local clinics. The model emerged from the primary care reform of the 1980s and was consolidated by the General Health Law of 1986.",
+      "The team includes clinical and non-clinical staff with complementary roles. The basic unit is usually a family doctor and named nurse for the same population, supported by social workers, physiotherapists, midwives, dentists, healthcare assistants, porters and administrative staff. Some regions are adding new roles such as clinical psychologists, dietitians or primary care pharmacists."
+     ]
+    },
+    {
+     "h": "Why it matters",
+     "p": [
+      "The health needs of an ageing population with more chronic conditions and greater social complexity cannot be met by a single profession. Teamwork allows each problem to be handled by the person with the most appropriate skills, improves continuity and supports comprehensive care.",
+      "Spain's 2019 Strategic Framework for Primary and Community Care and the Ministry of Health's 2025-2027 Action Plan include among their priorities expanding teams with new roles, improving problem-solving capacity and strengthening governance and professional participation. Patient safety research also shows that many incidents are linked to failures in communication and coordination."
+     ]
+    },
+    {
+     "h": "How it works",
+     "ul": [
+      "Shared goals: the team knows its population's needs and agrees priorities, often set out in a management agreement with the health service.",
+      "Clear roles and competences: protocols defining what each professional does, for example in nurse-led same-day care or administrative demand management.",
+      "Structured communication: regular team meetings, clinical sessions, tools such as SBAR for handing over information and internal channels for quick queries.",
+      "Leadership: practice director and nursing lead, with styles that encourage participation, autonomy and continuous improvement.",
+      "Training and teaching: many practices train family medicine and family and community nursing residents, strengthening a learning culture.",
+      "Evaluation: indicators, incident analysis and surveys of team climate and people's experience."
+     ]
+    },
+    {
+     "h": "What the person can expect",
+     "ul": [
+      "To be seen by different team members according to your needs, with information shared so you do not have to repeat your story.",
+      "For your named doctor and nurse to work together on your follow-up.",
+      "To be referred within the team to social work, physiotherapy or other roles when useful.",
+      "Consistent care: messages and plans that do not contradict each other.",
+      "To be able to contribute suggestions to improve the practice, for example through health councils or surveys."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "Staff shortages and workload pressure leave little time for meetings and coordination. Rigid hierarchies, unclear roles or lack of recognition for some professions hinder collaboration. Burnout affects team climate and quality. Leadership in primary care requires specific training, protected time and real decision-making power, which are not always available. Adding new roles requires redesigning pathways so they add value without fragmenting care."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "A team holds a weekly 30-minute meeting to review complex cases with doctors, nurses and the social worker.",
+      "Nurses and doctors agree a shared protocol for anticoagulation monitoring, with clear criteria for consulting each other.",
+      "The practice analyses a safety incident with a learning approach, without blame, and changes the laboratory results pathway.",
+      "The practice leadership rotates leadership of improvement projects among different professions."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "In an emergency, call your local emergency number (112 in Europe); at the health centre, alert any team member immediately.",
+      "If you are unsure which professional to see, ask at reception: they will guide you.",
+      "If you notice poor coordination in your care (conflicting information, duplicate appointments), mention it to your named clinician.",
+      "For suggestions about how the practice works, use the participation or suggestion channels."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who runs a health centre?",
+     "a": "There is usually a medical director or coordinator and a nursing lead, with management and leadership responsibilities. The exact organisation varies by region."
+    },
+    {
+     "q": "Why am I sometimes seen by a resident?",
+     "a": "Many practices are training centres for specialists in family medicine and family and community nursing, always supervised by qualified tutors."
+    },
+    {
+     "q": "Can I give my opinion on how my practice works?",
+     "a": "Yes. Many practices have health councils, surveys or suggestion boxes, and public participation is one of the areas for improvement in primary care."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad, Consumo y Bienestar Social",
+    "year": 2019,
+    "url": "https://vsf-iwsold-pro-01.mscbs.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Marco_Estrategico_APS_25Abril_2019.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Manual de evaluación y seguimiento del Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Manual_de_evaluacion_y_seguimiento_del_PAPYC2025-2027.pdf"
+   },
+   {
+    "t": "Nota de prensa: el CISNS aprueba el Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "La Moncloa. Gobierno de España",
+    "year": 2024,
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2024/161224-plan-atencion-primaria-comunitaria.aspx"
+   }
+  ],
+  "relacionadas": [
+   "trabajo-con-enfermeria-y-equipo",
+   "bienestar-profesional",
+   "seguridad-del-paciente",
+   "agendas-y-continuidad",
+   "docencia-y-residencia"
+  ]
+ }
+]

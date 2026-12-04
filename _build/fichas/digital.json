@@ -1,0 +1,1776 @@
+[
+ {
+  "slug_es": "historia-clinica-compartida",
+  "img_query": "electronic health record",
+  "es": {
+   "titulo": "Historia clínica compartida",
+   "resumen": "Qué es la historia clínica compartida, qué información recoge, quién puede verla y cómo ayuda a la continuidad de la atención en el centro de salud.",
+   "lead": "La historia clínica es la memoria de la relación entre una persona y su sistema sanitario. Cuando se comparte de forma segura entre profesionales, centros y comunidades autónomas, evita repetir pruebas, reduce errores y permite que quien te atiende conozca lo esencial aunque sea la primera vez que te ve.",
+   "claves": [
+    "La historia clínica existe para tu atención: su primera finalidad es asistencial, no administrativa.",
+    "En España, la Historia Clínica Digital del SNS permite consultar informes clave desde cualquier comunidad autónoma.",
+    "Tienes derecho a acceder a tu historia y a saber quién la ha consultado, con los límites que fija la ley.",
+    "Un buen registro es breve, pertinente y comprensible para otros profesionales y para la propia persona.",
+    "El Espacio Europeo de Datos de Salud ampliará el intercambio de historias entre países de la UE de forma escalonada."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La historia clínica es el conjunto de documentos que recogen los datos, valoraciones e informaciones sobre la situación y la evolución de una persona a lo largo de su proceso asistencial. La Ley 41/2002 de autonomía del paciente establece su contenido mínimo, quién puede acceder y durante cuánto tiempo debe conservarse.",
+      "Hablamos de historia clínica compartida cuando la información está disponible, de forma controlada, para distintos profesionales y niveles asistenciales: el centro de salud, el hospital, urgencias, la farmacia o, cada vez más, otro país de la Unión Europea. En el Sistema Nacional de Salud (SNS) el proyecto de referencia es la Historia Clínica Digital del SNS (HCDSNS), impulsada por el Ministerio de Sanidad junto con las comunidades autónomas y el INGESA."
+     ],
+     "ul": [
+      "Informe clínico de alta, de urgencias y de consulta externa.",
+      "Informe clínico de atención primaria e informe de cuidados de enfermería.",
+      "Resultados de pruebas de laboratorio y de imagen.",
+      "Historia clínica resumida, con problemas activos, alergias y medicación."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria es el lugar donde se integra la información de toda la vida de una persona: lo que ocurre en el hospital, en urgencias, en salud mental o en servicios sociales vuelve, de un modo u otro, al centro de salud. Si los informes no llegan, o llegan incompletos, aumentan los riesgos: duplicar pruebas, perder un cambio de tratamiento o desconocer una alergia.",
+      "Además, la historia es una herramienta de continuidad. Cuando cambias de profesional, te desplazas a otra comunidad o te atienden en un punto de atención continuada, una historia bien cuidada permite que la nueva persona entienda en pocos minutos qué te pasa, qué se ha probado y qué te importa."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Cada comunidad autónoma tiene su propio programa de historia clínica electrónica en atención primaria. A través de la HCDSNS, los profesionales autorizados por su consejería pueden consultar documentos generados en otras comunidades, siempre con identificación digital segura y con registro de los accesos.",
+      "Un registro útil no es el que más ocupa, sino el que mejor sirve a quien lo lee después. En atención primaria se recomienda trabajar con una lista de problemas actualizada, anotar el motivo de consulta con las palabras de la persona y dejar claro el plan acordado y los criterios para volver."
+     ],
+     "ul": [
+      "Mantener actualizadas la lista de problemas, alergias y medicación activa.",
+      "Registrar lo que la persona quiere y le preocupa, no solo los hallazgos.",
+      "Escribir para otros: evitar abreviaturas ambiguas y juicios de valor.",
+      "Consultar los informes de otros niveles antes de pedir pruebas nuevas.",
+      "Respetar el principio de acceso por necesidad asistencial: mirar solo lo que hace falta."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Consultar tu historia o tus informes en la web o aplicación de salud de tu comunidad autónoma, normalmente con certificado digital, DNI electrónico o Cl@ve.",
+      "Llevar a la consulta tus informes en papel o en el móvil si te han atendido en otro sistema (privado, mutualidad u otro país).",
+      "Pedir que se corrija un dato que creas erróneo y preguntar quién ha accedido a tu historia.",
+      "Revisar con tu equipo la lista de medicamentos que tomas de verdad, incluidos los que no requieren receta.",
+      "Si lo deseas, preguntar si tu comunidad permite ocultar determinados informes y qué consecuencias tendría."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia, enfermería, pediatría, trabajo social, fisioterapia y el personal administrativo registran información diferente pero complementaria. El personal de admisión cuida los datos de identificación y contacto, que parecen menores pero son clave: un teléfono equivocado puede impedir que llegue un resultado urgente.",
+      "La enfermería aporta los planes de cuidados y la valoración funcional; el trabajo social, el contexto familiar y de recursos. Una historia realmente compartida es aquella en la que cada profesional escribe pensando en el resto del equipo y en la propia persona, que tiene derecho a leerla."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pide cita administrativa o de enfermería si ves datos incorrectos (alergias, medicación, diagnósticos) en tu historia.",
+      "Consulta si te han dado el alta hospitalaria con cambios de tratamiento: conviene revisarlos con tu equipo en los días siguientes.",
+      "Si sospechas un acceso indebido a tu historia, puedes solicitar el registro de accesos al servicio de salud y dirigirte a su delegado de protección de datos.",
+      "Ante síntomas graves (dolor en el pecho, dificultad para respirar, pérdida de fuerza o de habla) llama al 112: no esperes a que nadie revise tu historia."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: cualquier sanitario puede ver toda mi historia cuando quiera. Realidad: solo deben acceder los profesionales que intervienen en tu atención, y los accesos quedan registrados.",
+      "Mito: si me atienden en otra comunidad no sabrán nada de mí. Realidad: con la HCDSNS los profesionales autorizados pueden consultar los informes principales generados en otras comunidades.",
+      "Mito: cuanto más se escriba, mejor historia. Realidad: un registro breve, ordenado y actualizado es más seguro que uno largo y repetitivo.",
+      "Mito: la historia es del médico. Realidad: tienes derecho a acceder a ella, con excepciones limitadas como las anotaciones subjetivas de los profesionales o datos de terceros."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo ver mi historia clínica desde casa?",
+     "a": "En la mayoría de comunidades autónomas sí, a través de su carpeta de salud o aplicación, con identificación digital. El contenido disponible varía entre comunidades; si no encuentras algo, pregunta en tu centro."
+    },
+    {
+     "q": "¿Pueden ver mi historia en otro país de la Unión Europea?",
+     "a": "Ya existen servicios para compartir la historia resumida y la receta entre algunos países. El Reglamento del Espacio Europeo de Datos de Salud, en vigor desde 2025, generalizará ese intercambio de forma escalonada entre 2027 y 2034."
+    },
+    {
+     "q": "¿Cuánto tiempo se guarda mi historia?",
+     "a": "La Ley 41/2002 obliga a conservar la documentación clínica como mínimo cinco años desde el alta de cada proceso asistencial, y las comunidades pueden fijar plazos mayores. En la práctica, la historia de atención primaria suele mantenerse a lo largo de la vida."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Shared health records",
+   "resumen": "What a shared health record is, what it contains, who can see it and how it supports continuity of care in primary care.",
+   "lead": "Your health record is the memory of your relationship with the health system. When it is shared safely between professionals, services and regions, it avoids repeat tests, reduces errors and lets whoever sees you understand the essentials, even on a first meeting.",
+   "claves": [
+    "A health record exists for your care: its first purpose is clinical, not administrative.",
+    "In Spain, the National Health System Digital Health Record lets authorised staff view key reports from any region.",
+    "You have the right to access your record and to know who has viewed it, within legal limits.",
+    "A good entry is brief, relevant and understandable to other professionals and to the person themselves.",
+    "The European Health Data Space will gradually extend record sharing between EU countries."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A health record is the set of documents containing information, assessments and notes about a person’s condition and progress throughout their care. In Spain, Law 41/2002 on patient autonomy sets its minimum content, who may access it and how long it must be kept.",
+      "We speak of a shared record when information is available, under controlled conditions, to different professionals and levels of care: the health centre, hospital, emergency department, pharmacy and, increasingly, other EU countries. In the Spanish National Health System (SNS) the reference project is the SNS Digital Health Record (HCDSNS), developed by the Ministry of Health with the regional health services."
+     ],
+     "ul": [
+      "Hospital discharge, emergency and outpatient reports.",
+      "Primary care clinical reports and nursing care reports.",
+      "Laboratory and imaging results.",
+      "Patient summary with active problems, allergies and medicines."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care is where information from across a person’s life comes together: what happens in hospital, the emergency department, mental health services or social care eventually returns to the practice. If reports do not arrive, or arrive incomplete, risks rise: duplicated tests, a missed change of treatment or an unknown allergy.",
+      "A record is also a tool for continuity. When you change clinician, move region or are seen out of hours, a well-kept record lets the new person understand within minutes what is going on, what has been tried and what matters to you."
+     ]
+    },
+    {
+     "h": "How it works in the health centre",
+     "p": [
+      "Each Spanish region runs its own electronic record system in primary care. Through the HCDSNS, staff authorised by their regional health service can view documents created elsewhere, always using secure digital identification and with every access logged.",
+      "A useful record is not the longest one, but the one that best serves the next reader. Good primary care practice includes an up-to-date problem list, the reason for attending in the person’s own words, and a clear note of the agreed plan and when to come back."
+     ],
+     "ul": [
+      "Keep the problem list, allergies and current medicines up to date.",
+      "Record what the person wants and worries about, not just findings.",
+      "Write for others: avoid ambiguous abbreviations and value judgements.",
+      "Check reports from other services before ordering new tests.",
+      "Follow the need-to-know principle: look only at what is needed for care."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "View your record or reports through your regional health portal or app, usually with a digital certificate or electronic ID.",
+      "Bring paper or phone copies of reports if you were treated elsewhere (private care, insurance schemes or another country).",
+      "Ask for any information you believe is wrong to be corrected, and ask who has accessed your record.",
+      "Review with your team the medicines you actually take, including those bought without prescription.",
+      "If you wish, ask whether your region allows certain reports to be hidden and what that would mean for your care."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family doctors, nurses, paediatricians, social workers, physiotherapists and administrative staff all record different but complementary information. Reception staff look after identification and contact details, which may seem minor but are vital: a wrong phone number can stop an urgent result reaching you.",
+      "Nurses contribute care plans and functional assessment; social workers add family and resource context. A truly shared record is one where each professional writes with the rest of the team, and the person, in mind, since the person has the right to read it."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book an administrative or nurse appointment if you notice incorrect details (allergies, medicines, diagnoses) in your record.",
+      "Get in touch after a hospital discharge with treatment changes: it is worth reviewing them with your team within a few days.",
+      "If you suspect inappropriate access, you can request the access log from your health service and contact its data protection officer.",
+      "For serious symptoms (chest pain, breathing difficulty, sudden weakness or loss of speech) call your local emergency number (112 in Europe): do not wait for anyone to check your record."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: any health worker can look at my whole record whenever they like. Fact: only professionals involved in your care should access it, and every access is logged.",
+      "Myth: if I am treated in another region they will know nothing about me. Fact: through the HCDSNS, authorised staff can view the main reports produced in other regions.",
+      "Myth: the more that is written, the better the record. Fact: a short, ordered and up-to-date record is safer than a long, repetitive one.",
+      "Myth: the record belongs to the doctor. Fact: you have the right to access it, with limited exceptions such as clinicians’ personal notes or third-party information."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I see my health record from home?",
+     "a": "In most Spanish regions, yes, through the regional health portal or app, using digital identification. What is available varies by region; if you cannot find something, ask at your health centre."
+    },
+    {
+     "q": "Can my record be seen in another EU country?",
+     "a": "Services to share a patient summary and prescriptions already exist between some countries. The European Health Data Space Regulation, in force since 2025, will extend this exchange in phases between 2027 and 2034."
+    },
+    {
+     "q": "How long is my record kept?",
+     "a": "Spanish Law 41/2002 requires clinical documentation to be kept for at least five years after each episode of care, and regions may set longer periods. In practice, primary care records are usually kept throughout life."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Historia Clínica Digital del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/profesionales/hcdsns/home.htm"
+   },
+   {
+    "t": "Base legal del tratamiento de datos personales de salud (HCDSNS)",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/areas/saludDigital/historiaClinicaSNS/tratDatos.htm"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+    "org": "Boletín Oficial del Estado",
+    "year": 2002,
+    "url": "https://www.boe.es/eli/es/l/2002/11/14/41/con"
+   },
+   {
+    "t": "Espacio Europeo de Datos de Salud (EEDS)",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/areas/saludDigital/espacioEuropeoDS/home.htm"
+   },
+   {
+    "t": "Reglamento (UE) 2025/327 del Parlamento Europeo y del Consejo, de 11 de febrero de 2025, relativo al Espacio Europeo de Datos de Salud",
+    "org": "Diario Oficial de la Unión Europea",
+    "year": 2025,
+    "url": "https://boe.es/doue/2025/327/L00001-00096.pdf"
+   }
+  ],
+  "relacionadas": [
+   "privacidad-y-uso-de-datos",
+   "continuidad-de-cuidados",
+   "transiciones-asistenciales",
+   "receta-y-plan-de-medicacion",
+   "agendas-y-continuidad"
+  ]
+ },
+ {
+  "slug_es": "consulta-no-presencial",
+  "img_query": "telephone consultation doctor",
+  "es": {
+   "titulo": "Consulta no presencial",
+   "resumen": "Consulta telefónica, por vídeo o por mensaje: qué puede resolverse a distancia, qué necesita presencia y cómo hacerlo con seguridad.",
+   "lead": "La consulta no presencial (por teléfono, videollamada o mensajería segura) ya forma parte del día a día de los centros de salud. Bien utilizada ahorra desplazamientos y tiempo; mal utilizada puede retrasar una exploración necesaria o dejar fuera a quien no puede usarla.",
+   "claves": [
+    "La distancia es un canal, no un tipo de atención inferior: debe aplicar los mismos criterios clínicos que la consulta presencial.",
+    "Funciona bien para seguimientos, resultados, ajustes de plan y trámites; no sustituye la exploración cuando hace falta.",
+    "Siempre debe existir una alternativa presencial accesible.",
+    "Al final de cada contacto conviene acordar qué hacer si las cosas empeoran (red de seguridad).",
+    "La privacidad importa: busca un lugar tranquilo y confirma con quién estás hablando."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Llamamos consulta no presencial a cualquier contacto asistencial en el que la persona y el profesional no están en la misma sala: llamadas telefónicas, videoconsultas, mensajes a través de la carpeta de salud o interconsultas electrónicas entre profesionales. Puede ser a demanda de la persona o programada por el equipo.",
+      "Se extendió de forma masiva durante la pandemia de COVID-19 y se ha quedado como parte de la oferta habitual. La Estrategia de Salud Digital del SNS, aprobada por el Consejo Interterritorial en diciembre de 2021, y la estrategia mundial de salud digital de la OMS, prorrogada hasta 2027, la contemplan siempre como complemento de la atención presencial, no como sustituto."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria gestiona una gran cantidad de contactos breves: resultados normales, renovación de bajas, dudas sobre un tratamiento o seguimiento de un problema conocido. Resolverlos a distancia puede liberar tiempo presencial para quien más lo necesita y evitar desplazamientos a personas con movilidad reducida, cuidadoras o trabajadoras con horarios rígidos.",
+      "Pero tiene límites. Sin ver ni explorar se pierde información (el aspecto general, la respiración, una lesión en la piel), la comunicación no verbal se empobrece y es más difícil detectar situaciones de violencia o de riesgo. Por eso las guías de calidad, como los principios del NHS England para la videoconsulta, insisten en mantener los mismos umbrales clínicos y en pasar a una visita presencial ante cualquier duda."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La clave está en elegir bien el canal para cada motivo, y revisarlo durante la propia llamada si aparece algo inesperado."
+     ],
+     "ul": [
+      "Suele funcionar bien a distancia: comunicar y explicar resultados, revisar la evolución de un problema conocido, ajustar el plan de cuidados, resolver dudas de medicación, trámites de incapacidad temporal y seguimiento tras un alta.",
+      "Suele requerir presencia: dolor o síntomas nuevos que necesitan exploración, niños pequeños con fiebre y mal aspecto, personas con dificultades de audición, idioma o cognición, sospecha de violencia y malas noticias.",
+      "Al inicio: confirmar identidad, comprobar que la persona puede hablar con privacidad y preguntar si prefiere otro canal.",
+      "Al final: resumir el plan, comprobar que se ha entendido y acordar cuándo y cómo volver a consultar.",
+      "Registrar en la historia el canal utilizado y la red de seguridad acordada."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Al pedir cita, explica brevemente el motivo: ayuda al equipo a proponer el canal adecuado.",
+      "Ten a mano tu lista de medicación, las cifras de tensión o glucosa si te las mides, y papel para anotar.",
+      "Busca un lugar tranquilo y, si es videollamada, con buena luz y conexión.",
+      "Si prefieres o necesitas una visita presencial, dilo: es tu derecho y no es una molestia.",
+      "Si alguien te ayuda con el teléfono, decide tú qué parte de la conversación quieres que escuche."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "El personal administrativo tiene un papel decisivo al orientar la demanda, siempre con protocolos acordados con el equipo clínico y sin hacer valoraciones clínicas. Enfermería resuelve a distancia muchos seguimientos de crónicos, curas con fotografía cuando procede y educación sanitaria. Medicina de familia y pediatría valoran qué motivos pueden cerrarse a distancia y cuáles requieren cita presencial.",
+      "Trabajo social y fisioterapia también pueden hacer seguimientos telefónicos o por vídeo, especialmente para personas con dificultades para desplazarse. En todos los casos, el equipo debe vigilar que el canal digital no excluya a quienes tienen menos recursos o habilidades digitales."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Si durante una consulta telefónica tus síntomas empeoran o aparecen otros nuevos, pide que te vean en persona.",
+      "Si no recibes la llamada acordada en el plazo previsto, vuelve a contactar con tu centro.",
+      "Pide valoración presencial el mismo día ante fiebre alta persistente, dolor que no cede o un empeoramiento claro de una enfermedad crónica.",
+      "Llama al 112 ante dolor en el pecho, dificultad para respirar, desmayo, pérdida de fuerza o del habla, o sangrado abundante: no esperes a una consulta telefónica."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: una llamada es una consulta de segunda. Realidad: bien indicada es tan útil como una presencial, y aplica los mismos criterios clínicos.",
+      "Mito: si me llaman, ya no me pueden ver. Realidad: la consulta a distancia puede terminar en una cita presencial siempre que haga falta.",
+      "Mito: la videoconsulta permite explorar igual que en la consulta. Realidad: aporta información visual útil, pero no sustituye auscultar, palpar o medir.",
+      "Mito: lo digital es igual de fácil para todo el mundo. Realidad: edad, idioma, discapacidad o falta de dispositivos pueden dificultarla, y siempre debe haber alternativa."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo pedir que la consulta sea presencial?",
+     "a": "Sí. Puedes expresar tu preferencia al pedir cita o durante la llamada. El equipo valorará el motivo, pero la atención a distancia no debe imponerse a quien no puede o no quiere usarla."
+    },
+    {
+     "q": "¿Es segura una videoconsulta en cuanto a privacidad?",
+     "a": "Los servicios de salud deben usar plataformas que cumplan la normativa de protección de datos. Por tu parte, procura estar en un lugar privado y no grabes la consulta sin avisar."
+    },
+    {
+     "q": "¿Me pueden dar la baja o una receta por teléfono?",
+     "a": "En muchos casos sí, según la organización de tu comunidad y el motivo. La receta electrónica permite recoger la medicación en farmacia sin papel."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Remote consultations",
+   "resumen": "Telephone, video or message consultations: what can be handled remotely, what needs an in-person visit and how to do it safely.",
+   "lead": "Remote consultations by telephone, video or secure messaging are now part of everyday primary care. Used well, they save time and travel; used badly, they can delay a needed examination or exclude people who cannot use them.",
+   "claves": [
+    "Remote is a channel, not a lesser form of care: the same clinical thresholds apply as face to face.",
+    "It works well for follow-up, results, plan adjustments and paperwork; it does not replace examination when this is needed.",
+    "An accessible in-person alternative must always exist.",
+    "Every contact should end with an agreed plan for what to do if things get worse (safety-netting).",
+    "Privacy matters: find a quiet place and confirm who you are speaking to."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A remote consultation is any clinical contact where the person and the professional are not in the same room: phone calls, video consultations, messages through a patient portal, or electronic advice requests between professionals. It may be requested by the person or scheduled by the team.",
+      "Its use grew rapidly during the COVID-19 pandemic and has remained part of routine care. Spain’s National Health System Digital Health Strategy, approved in December 2021, and the WHO global digital health strategy, extended to 2027, both treat it as a complement to face-to-face care, not a replacement."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care handles many short contacts: normal results, sick notes, questions about treatment or follow-up of a known problem. Dealing with these remotely can free face-to-face time for those who need it most and spare journeys for people with limited mobility, carers or workers with rigid hours.",
+      "But there are limits. Without seeing or examining, information is lost (general appearance, breathing, a skin lesion), non-verbal communication is reduced and it is harder to detect abuse or risk. Quality guidance, such as NHS England’s principles for video consultations, stresses applying the same clinical thresholds and switching to an in-person visit whenever in doubt."
+     ]
+    },
+    {
+     "h": "How it works in the health centre",
+     "p": [
+      "The key is choosing the right channel for each reason, and reconsidering it during the call if something unexpected comes up."
+     ],
+     "ul": [
+      "Often suitable remotely: explaining results, reviewing a known problem, adjusting a care plan, medicine queries, sick notes and follow-up after discharge.",
+      "Often needs in-person care: new pain or symptoms requiring examination, young children with fever who seem unwell, people with hearing, language or cognitive difficulties, suspected abuse, and bad news.",
+      "At the start: confirm identity, check the person can talk privately and ask if they would prefer another channel.",
+      "At the end: summarise the plan, check understanding and agree when and how to get back in touch.",
+      "Record the channel used and the safety-netting advice in the notes."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "When booking, briefly explain the reason: it helps the team offer the right channel.",
+      "Have your medicines list, any home blood pressure or glucose readings and something to write with nearby.",
+      "Find a quiet place and, for video, good light and a stable connection.",
+      "If you prefer or need to be seen in person, say so: it is your right and not a nuisance.",
+      "If someone helps you with the phone, you decide which part of the conversation they hear."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Reception staff play a key role in directing requests, always following protocols agreed with clinicians and without making clinical judgements. Nurses handle much chronic disease follow-up remotely, review wounds by photograph where appropriate and provide health education. Family doctors and paediatricians decide which issues can be resolved remotely and which need an appointment.",
+      "Social workers and physiotherapists can also follow people up by phone or video, especially those who find travel difficult. In every case the team must make sure digital channels do not exclude people with fewer resources or digital skills."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "If your symptoms worsen or new ones appear during a phone consultation, ask to be seen in person.",
+      "If the agreed call does not come within the expected time, contact your practice again.",
+      "Ask to be seen the same day for persistent high fever, pain that does not ease or a clear worsening of a long-term condition.",
+      "Call your local emergency number (112 in Europe) for chest pain, breathing difficulty, fainting, sudden weakness or loss of speech, or heavy bleeding: do not wait for a phone consultation."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a phone call is second-class care. Fact: when appropriate, it is as useful as a face-to-face visit and uses the same clinical criteria.",
+      "Myth: if they phone me, they will not see me. Fact: a remote consultation can lead to an in-person appointment whenever needed.",
+      "Myth: video allows the same examination as the surgery. Fact: it adds useful visual information but cannot replace listening to the chest, palpation or measurement.",
+      "Myth: digital is equally easy for everyone. Fact: age, language, disability or lack of devices can make it hard, so an alternative must always be available."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I ask for a face-to-face appointment?",
+     "a": "Yes. You can state your preference when booking or during the call. The team will consider the reason, but remote care should not be imposed on someone who cannot or does not want to use it."
+    },
+    {
+     "q": "Is a video consultation private?",
+     "a": "Health services should use platforms that comply with data protection law. On your side, try to be somewhere private and do not record the consultation without saying so."
+    },
+    {
+     "q": "Can I get a sick note or prescription by phone?",
+     "a": "Often yes, depending on local arrangements and the reason. Electronic prescribing lets you collect medicines from a pharmacy without a paper prescription."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Principles for supporting high quality consultations by video in general practice during COVID-19",
+    "org": "NHS England",
+    "year": 2020,
+    "url": "https://www.england.nhs.uk/coronavirus/documents/principles-for-supporting-high-quality-consultations-by-video-in-general-practice-during-covid-19/"
+   },
+   {
+    "t": "Global strategy on digital health 2020-2027",
+    "org": "Organización Mundial de la Salud",
+    "year": 2025,
+    "url": "https://www.who.int/publications/i/item/9789240116870"
+   },
+   {
+    "t": "World Health Assembly endorses extension of the global digital health strategy to 2027",
+    "org": "Organización Mundial de la Salud",
+    "year": 2025,
+    "url": "https://www.who.int/news/item/23-05-2025-world-health-assembly-endorses-extension-of-the-global-digital-health-strategy-to-2027"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+    "org": "Boletín Oficial del Estado",
+    "year": 2002,
+    "url": "https://www.boe.es/eli/es/l/2002/11/14/41/con"
+   }
+  ],
+  "relacionadas": [
+   "consulta-presencial-y-a-distancia",
+   "seguimiento-y-red-de-seguridad",
+   "brecha-digital",
+   "acceso-y-demanda",
+   "privacidad-y-uso-de-datos"
+  ]
+ },
+ {
+  "slug_es": "receta-y-plan-de-medicacion",
+  "img_query": "pharmacy prescription medicines",
+  "es": {
+   "titulo": "Receta y plan de medicación",
+   "resumen": "Receta electrónica y plan de medicación: cómo funcionan en el SNS, por qué conciliar los tratamientos y qué puede hacer la persona.",
+   "lead": "La receta electrónica ha sustituido casi por completo al papel en el Sistema Nacional de Salud. Pero lo importante no es el formato, sino que cada persona tenga un plan de medicación único, actualizado y comprensible, compartido por todos los profesionales que la atienden.",
+   "claves": [
+    "La receta electrónica permite retirar la medicación en la farmacia con la tarjeta sanitaria, sin papel.",
+    "La receta interoperable permite recoger medicamentos en farmacias de otras comunidades autónomas.",
+    "El plan u hoja de medicación debe incluir para qué sirve cada fármaco, cómo tomarlo y hasta cuándo.",
+    "Conciliar es comparar lo que figura en la historia con lo que la persona toma realmente, sobre todo tras un alta.",
+    "Llevar una lista actualizada (incluidas plantas y productos sin receta) es una de las medidas de seguridad más eficaces."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La receta médica es el documento con el que un profesional autorizado prescribe un medicamento para que la farmacia lo dispense. En España, el Real Decreto 1718/2010 sobre receta médica y órdenes de dispensación regula sus formatos, en papel y electrónico, y su contenido. Además de medicina, enfermería puede indicar, usar y autorizar la dispensación de determinados medicamentos y productos sanitarios en las condiciones que establece la normativa.",
+      "La receta electrónica guarda las prescripciones en un sistema informático de la comunidad autónoma, de modo que la farmacia accede a ellas con la tarjeta sanitaria. Gracias al proyecto de receta electrónica interoperable del SNS, iniciado en 2015 en Canarias y Extremadura y extendido después al resto de comunidades, es posible retirar medicamentos en una farmacia de otra comunidad.",
+      "El plan de medicación (a veces llamado hoja de tratamiento activo) es el resumen, para la persona, de todos los medicamentos que debe tomar: nombre, para qué sirve, cómo y cuándo tomarlo, y hasta cuándo."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Muchas personas, sobre todo mayores o con varias enfermedades crónicas, reciben tratamientos de distintos especialistas, urgencias y hospital. Si cada uno añade fármacos sin ver el conjunto, aumentan las duplicidades, las interacciones y los efectos adversos. La atención primaria es el lugar natural para integrar todo en un único plan.",
+      "Los momentos de transición (un alta hospitalaria, un cambio de residencia, el paso a una residencia de mayores) son los de mayor riesgo de error. Por eso la conciliación de la medicación y la revisión periódica, con la posibilidad de retirar lo que ya no aporta beneficio (deprescripción), forman parte de la buena práctica en el centro de salud."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Revisar el tratamiento activo con la persona, idealmente con la técnica de «la bolsa»: traer todos los envases que se tienen en casa.",
+      "Conciliar tras cada alta o consulta especializada: qué se mantiene, qué se suspende y qué es nuevo.",
+      "Entregar un plan de medicación impreso o accesible en la carpeta de salud, en lenguaje claro.",
+      "Ajustar la duración de cada tratamiento en la receta para que no se prolongue sin revisión.",
+      "Coordinarse con la farmacia comunitaria ante dudas, desabastecimientos o problemas de adherencia.",
+      "Valorar sistemas de ayuda (pastilleros, alarmas, sistemas personalizados de dosificación) cuando hay dificultades."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Lleva una lista actualizada de tu medicación y enséñala en cada consulta, también en urgencias y en el dentista.",
+      "Incluye en la lista los medicamentos sin receta, suplementos, plantas medicinales y productos de herbolario.",
+      "Pregunta para qué sirve cada medicamento y qué hacer si olvidas una toma.",
+      "Tras un alta hospitalaria, pide cita con tu equipo para revisar los cambios de tratamiento.",
+      "No suspendas ni cambies un tratamiento por tu cuenta: comenta antes tus dudas o efectos no deseados.",
+      "Lleva los medicamentos que no uses al punto SIGRE de la farmacia."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia y pediatría prescriben y revisan; enfermería detecta problemas de adherencia, enseña técnicas (inhaladores, insulina) y participa en la indicación de medicamentos según la normativa; la farmacia comunitaria revisa la dispensación y puede alertar de interacciones; el farmacéutico de atención primaria apoya la revisión de tratamientos complejos.",
+      "Trabajo social puede ayudar cuando el coste de los medicamentos o la falta de apoyo en casa dificultan seguir el plan. El personal administrativo facilita trámites de visado y renovaciones. La comunicación entre todos se apoya en la receta electrónica y la historia clínica compartida."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta si tienes dudas sobre cómo tomar un medicamento o si crees que tomas dos con el mismo efecto.",
+      "Consulta pronto si aparece un efecto no deseado que te preocupa o que te impide seguir el tratamiento.",
+      "Pide revisión si tomas muchos medicamentos y hace más de un año que nadie revisa el conjunto.",
+      "Llama al 112 ante una reacción alérgica grave (hinchazón de cara o lengua, dificultad para respirar), sospecha de intoxicación o somnolencia extrema; ante una posible intoxicación también puedes llamar al Servicio de Información Toxicológica (91 562 04 20)."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si un medicamento me lo recetó el especialista, no se puede revisar. Realidad: todo tratamiento puede y debe revisarse en conjunto, en coordinación con quien lo indicó.",
+      "Mito: los productos naturales no interaccionan. Realidad: algunas plantas medicinales y suplementos interaccionan con medicamentos.",
+      "Mito: más medicamentos significa mejor tratamiento. Realidad: a partir de cierto número aumentan los riesgos; a veces retirar es la mejor decisión.",
+      "Mito: con la receta electrónica no hace falta llevar lista. Realidad: la lista personal sigue siendo útil, sobre todo fuera de tu comunidad o en el sistema privado."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo recoger mis medicamentos en otra comunidad autónoma?",
+     "a": "Sí. La receta electrónica es interoperable en el SNS y puedes retirar tu medicación en farmacias de otras comunidades con tu tarjeta sanitaria."
+    },
+    {
+     "q": "¿Qué es la conciliación de la medicación?",
+     "a": "Es el proceso de comparar la lista de medicamentos que figura en la historia con lo que la persona toma realmente, para detectar y corregir omisiones, duplicidades o errores, especialmente en las transiciones entre hospital y domicilio."
+    },
+    {
+     "q": "¿Puedo pedir mi plan de medicación por escrito?",
+     "a": "Sí. Pide en tu centro una hoja de tratamiento activo en lenguaje claro. En muchas comunidades también puedes consultarla en la carpeta de salud."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Prescribing and medicine plans",
+   "resumen": "Electronic prescriptions and medicine plans in Spain: how they work, why reconciliation matters and what people can do.",
+   "lead": "Electronic prescribing has almost entirely replaced paper in Spain’s National Health System. But format is not what matters most: each person should have a single, up-to-date and understandable medicine plan shared by everyone involved in their care.",
+   "claves": [
+    "Electronic prescriptions let you collect medicines at the pharmacy with your health card, without paper.",
+    "Interoperable e-prescriptions let you collect medicines in pharmacies in other Spanish regions.",
+    "A medicine plan should say what each medicine is for, how to take it and for how long.",
+    "Reconciliation means comparing what is in the record with what the person actually takes, especially after discharge.",
+    "Keeping an up-to-date list (including herbal and over-the-counter products) is one of the most effective safety measures."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A prescription is the document by which an authorised professional prescribes a medicine for a pharmacy to dispense. In Spain, Royal Decree 1718/2010 on medical prescriptions and dispensing orders regulates paper and electronic formats and their content. Besides doctors, nurses may indicate, use and authorise dispensing of certain medicines and health products under the conditions set by law.",
+      "E-prescribing stores prescriptions in a regional computer system, so the pharmacy can access them with the health card. Thanks to the SNS interoperable e-prescription project, started in 2015 in the Canary Islands and Extremadura and later extended to all regions, medicines can be collected in another region’s pharmacies.",
+      "The medicine plan (sometimes called an active treatment sheet) is the person’s summary of all the medicines they should take: name, purpose, how and when to take it, and for how long."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Many people, especially older people or those with several long-term conditions, receive treatments from different specialists, emergency departments and hospitals. If each adds medicines without seeing the whole picture, duplications, interactions and side effects increase. Primary care is the natural place to bring everything together in one plan.",
+      "Transitions (hospital discharge, moving home, entering a care home) carry the highest risk of error. Medicines reconciliation and regular review, including stopping medicines that no longer help (deprescribing), are therefore part of good primary care practice."
+     ]
+    },
+    {
+     "h": "How it works in the health centre",
+     "ul": [
+      "Review current treatment with the person, ideally using the brown-bag approach: bringing in every medicine they have at home.",
+      "Reconcile after every discharge or specialist visit: what continues, what stops and what is new.",
+      "Provide a printed medicine plan, or one available in the patient portal, in plain language.",
+      "Set the duration of each prescription so that treatment is not extended without review.",
+      "Liaise with the community pharmacy about doubts, shortages or adherence problems.",
+      "Consider aids (pill organisers, alarms, monitored dosage systems) when there are difficulties."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Keep an up-to-date list of your medicines and show it at every appointment, including emergency and dental visits.",
+      "Include over-the-counter medicines, supplements and herbal products in your list.",
+      "Ask what each medicine is for and what to do if you miss a dose.",
+      "After a hospital discharge, book an appointment with your team to review treatment changes.",
+      "Do not stop or change a treatment on your own: discuss doubts or side effects first.",
+      "Return unused medicines to the pharmacy collection point."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family doctors and paediatricians prescribe and review; nurses identify adherence problems, teach techniques (inhalers, insulin) and take part in indicating medicines as allowed by law; community pharmacists check dispensing and can flag interactions; primary care pharmacists support the review of complex regimens.",
+      "Social workers can help when the cost of medicines or lack of support at home makes the plan hard to follow. Administrative staff deal with authorisations and renewals. Communication between everyone relies on e-prescribing and the shared health record."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Get advice if you are unsure how to take a medicine or think you are taking two with the same effect.",
+      "Get in touch soon if a side effect worries you or stops you following the treatment.",
+      "Ask for a review if you take many medicines and nobody has reviewed them together for over a year.",
+      "Call your local emergency number (112 in Europe) for a severe allergic reaction (swelling of the face or tongue, difficulty breathing), suspected poisoning or extreme drowsiness; for possible poisoning in Spain you can also call the Toxicology Information Service (91 562 04 20)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if a specialist prescribed it, it cannot be reviewed. Fact: every treatment can and should be reviewed as a whole, in coordination with the prescriber.",
+      "Myth: natural products do not interact. Fact: some herbal remedies and supplements interact with medicines.",
+      "Myth: more medicines means better treatment. Fact: beyond a certain number, risks rise; sometimes stopping is the best decision.",
+      "Myth: with e-prescribing I do not need a list. Fact: a personal list is still useful, especially outside your region or in private care."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I collect my medicines in another Spanish region?",
+     "a": "Yes. E-prescriptions are interoperable across the SNS, so you can collect your medicines in other regions’ pharmacies with your health card."
+    },
+    {
+     "q": "What is medicines reconciliation?",
+     "a": "It is comparing the medicines listed in the record with what the person actually takes, to find and correct omissions, duplications or errors, especially when moving between hospital and home."
+    },
+    {
+     "q": "Can I get my medicine plan in writing?",
+     "a": "Yes. Ask your health centre for an active treatment sheet in plain language. In many regions you can also view it in the patient portal."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Real Decreto 1718/2010, de 17 de diciembre, sobre receta médica y órdenes de dispensación",
+    "org": "Boletín Oficial del Estado",
+    "year": 2010,
+    "url": "https://www.boe.es/eli/es/rd/2010/12/17/1718/con"
+   },
+   {
+    "t": "Servicios de interoperabilidad del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/fr/organizacion/sns/e_salud.htm"
+   },
+   {
+    "t": "Historia Clínica Digital del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/profesionales/hcdsns/home.htm"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+    "org": "Boletín Oficial del Estado",
+    "year": 2002,
+    "url": "https://www.boe.es/eli/es/l/2002/11/14/41/con"
+   },
+   {
+    "t": "Espacio Europeo de Datos de Salud (EEDS)",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/areas/saludDigital/espacioEuropeoDS/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "conciliacion-de-la-medicacion",
+   "polifarmacia-y-deprescripcion",
+   "uso-prudente-de-medicamentos",
+   "historia-clinica-compartida",
+   "transiciones-asistenciales"
+  ]
+ },
+ {
+  "slug_es": "brecha-digital",
+  "img_query": "older person using smartphone",
+  "es": {
+   "titulo": "Brecha digital",
+   "resumen": "La brecha digital en salud: quién se queda fuera de los canales digitales, por qué importa y cómo garantizar alternativas accesibles.",
+   "lead": "Pedir cita por una aplicación, descargar un informe o hacer una videoconsulta es sencillo para muchas personas, pero no para todas. La brecha digital no es solo tener o no tener internet: incluye habilidades, confianza, accesibilidad y apoyo, y puede convertirse en una nueva barrera para recibir atención.",
+   "claves": [
+    "En 2025, el 96,3 % de la población española de 16 a 74 años había usado internet en los últimos tres meses, según el INE.",
+    "Aun así, solo el 66,5 % de ese grupo tenía habilidades digitales básicas o avanzadas: cerca de un tercio no las alcanza.",
+    "Las personas mayores de 74 años, con discapacidad, con menos ingresos o que no dominan el idioma son las más afectadas.",
+    "Cada canal digital debe convivir con una alternativa presencial o telefónica accesible.",
+    "El centro de salud puede ayudar a adquirir habilidades, pero nunca debe condicionar la atención a ellas."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La brecha digital es la diferencia entre quienes pueden usar las tecnologías digitales con autonomía y provecho y quienes no. Se suelen distinguir tres niveles: el acceso (disponer de dispositivo y conexión), el uso (tener habilidades y confianza para manejarlos) y los resultados (obtener beneficios reales, como gestionar la propia salud).",
+      "Los datos de acceso en España son altos: según la Encuesta TIC-H 2025 del INE, el 97,4 % de los hogares dispone de banda ancha y el 96,3 % de las personas de 16 a 74 años usó internet en los últimos tres meses. Pero la misma encuesta indica que el 66,5 % tiene habilidades digitales básicas o avanzadas, lo que deja a alrededor de un tercio por debajo de ese nivel. Además, la encuesta no incluye a mayores de 74 años, precisamente el grupo que más utiliza los servicios de salud."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria ha incorporado muchos servicios digitales: cita por aplicación, carpeta de salud, receta electrónica, resultados en línea, videoconsulta y mensajería. Si estos canales se convierten en la única vía o en la vía rápida, quienes no pueden usarlos sufren más demoras y peor acceso. Es la llamada ley de cuidados inversos aplicada a lo digital: quien más necesita atención tiene a veces más difícil obtenerla.",
+      "La brecha digital se suma a otras desigualdades: edad, discapacidad, nivel educativo, ingresos, idioma, vivir en zona rural o en situación de sin hogar. La estrategia mundial de salud digital de la OMS, prorrogada hasta 2027, sitúa la equidad y la inclusión entre sus principios: la tecnología debe reducir desigualdades, no ampliarlas."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Mantener siempre una vía de acceso presencial y telefónica, con horarios razonables y sin penalizar a quien la usa.",
+      "Preguntar, de forma natural, qué canal prefiere cada persona y registrarlo en la historia.",
+      "Ofrecer ayuda puntual en el mostrador para activar la carpeta de salud o la cita en línea, sin que sea requisito para ser atendido.",
+      "Diseñar mensajes y aplicaciones con lenguaje claro, letra legible y compatibilidad con lectores de pantalla.",
+      "Colaborar con bibliotecas, asociaciones y centros cívicos que ofrecen formación digital (activos comunitarios).",
+      "Revisar periódicamente quién usa cada canal para detectar grupos que se están quedando fuera."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Si no puedes o no quieres usar la aplicación, pide cita por teléfono o en persona: tienes derecho a ello.",
+      "Pregunta en tu centro de salud, biblioteca o ayuntamiento por talleres gratuitos de competencias digitales.",
+      "Si alguien de confianza te ayuda, recuerda que tus datos de salud son tuyos: decide qué compartes.",
+      "No compartas contraseñas ni códigos de acceso con desconocidos; ningún servicio de salud te los pedirá por teléfono.",
+      "Si te cuesta entender un mensaje o un resultado en línea, pide que te lo expliquen en consulta."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "El personal administrativo suele ser la primera persona que detecta dificultades digitales y puede ofrecer alternativas. Enfermería y trabajo social pueden incorporar la valoración de competencias digitales a la valoración de necesidades, igual que se valoran otros apoyos. Medicina de familia y pediatría deben tenerlo en cuenta al proponer una consulta a distancia o un sistema de telemonitorización.",
+      "A nivel de organización, los equipos pueden participar en el diseño de los servicios digitales de su comunidad aportando la experiencia de las personas que atienden y reclamando accesibilidad desde el principio."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Si no consigues cita por la vía digital, llama o acude al centro: la falta de acceso digital no debe retrasar tu atención.",
+      "Si tienes un resultado en la aplicación que no entiendes o te preocupa, pide que te lo expliquen antes de sacar conclusiones.",
+      "Si un familiar mayor deja de recibir citas o medicación por no manejar la aplicación, coméntalo con su equipo.",
+      "Ante una urgencia vital, llama al 112: es gratuito, funciona sin saldo y no requiere aplicaciones."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: hoy todo el mundo tiene móvil, así que no hay brecha. Realidad: tener móvil no equivale a tener habilidades; según el INE, cerca de un tercio de las personas de 16 a 74 años no alcanza habilidades digitales básicas.",
+      "Mito: la brecha digital es solo cosa de personas mayores. Realidad: también afecta a personas con discapacidad, bajos ingresos, migrantes o con baja alfabetización.",
+      "Mito: lo digital siempre ahorra tiempo. Realidad: si el sistema no es accesible, traslada el esfuerzo a la persona y a sus familiares.",
+      "Mito: ofrecer alternativa presencial frena la digitalización. Realidad: la convivencia de canales es una condición de equidad y calidad."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Me pueden obligar a pedir cita por internet?",
+     "a": "No debería ser así. Los servicios de salud mantienen canales telefónicos y presenciales; si encuentras barreras, coméntalo en tu centro o presenta una reclamación."
+    },
+    {
+     "q": "¿Dónde puedo aprender a usar la carpeta de salud?",
+     "a": "Pregunta en tu centro de salud, en la biblioteca o en el ayuntamiento. Muchas comunidades y entidades sociales ofrecen formación gratuita."
+    },
+    {
+     "q": "¿Puede un familiar gestionar mis citas en línea?",
+     "a": "Algunas comunidades permiten autorizar a otra persona. Tú decides a quién y para qué, y puedes retirar esa autorización."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Digital exclusion",
+   "resumen": "Digital exclusion in health: who is left out of digital channels, why it matters and how to guarantee accessible alternatives.",
+   "lead": "Booking through an app, downloading a report or joining a video call is easy for many people, but not for everyone. Digital exclusion is not just about having internet access: it includes skills, confidence, accessibility and support, and it can become a new barrier to care.",
+   "claves": [
+    "In 2025, 96.3% of people in Spain aged 16 to 74 had used the internet in the previous three months, according to the National Statistics Institute (INE).",
+    "Yet only 66.5% of that group had basic or above-basic digital skills: around a third fall short.",
+    "People over 74, disabled people, those on low incomes and those not fluent in the language are most affected.",
+    "Every digital channel should sit alongside an accessible face-to-face or telephone alternative.",
+    "The health centre can help people build skills, but must never make care conditional on them."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Digital exclusion is the gap between people who can use digital technology independently and beneficially and those who cannot. Three levels are often described: access (having a device and connection), use (having the skills and confidence to use them) and outcomes (gaining real benefit, such as managing one’s own health).",
+      "Access in Spain is high: according to INE’s 2025 ICT household survey, 97.4% of households have broadband and 96.3% of people aged 16 to 74 used the internet in the previous three months. But the same survey shows that 66.5% have basic or above-basic digital skills, leaving around a third below that level. And the survey does not include people over 74, the very group that uses health services most."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care has adopted many digital services: app booking, patient portals, e-prescribing, online results, video consultations and messaging. If these become the only route, or the fast route, people who cannot use them face longer waits and poorer access. It is the inverse care law applied to digital: those who most need care may find it hardest to get.",
+      "Digital exclusion adds to other inequalities: age, disability, education, income, language, rural living or homelessness. The WHO global digital health strategy, extended to 2027, puts equity and inclusion among its principles: technology should reduce inequalities, not widen them."
+     ]
+    },
+    {
+     "h": "How it works in the health centre",
+     "ul": [
+      "Always keep a face-to-face and telephone route, with reasonable hours and no penalty for using it.",
+      "Ask naturally which channel each person prefers and record it in the notes.",
+      "Offer help at reception to activate the patient portal or online booking, without making it a condition of care.",
+      "Design messages and apps in plain language, with readable text and screen-reader compatibility.",
+      "Work with libraries, associations and community centres offering digital skills training (community assets).",
+      "Regularly review who uses each channel to spot groups being left behind."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "If you cannot or do not want to use the app, book by phone or in person: you are entitled to.",
+      "Ask your health centre, library or local council about free digital skills workshops.",
+      "If someone you trust helps you, remember your health data are yours: you decide what to share.",
+      "Never share passwords or access codes with strangers; no health service will ask for them by phone.",
+      "If an online message or result is hard to understand, ask for it to be explained in a consultation."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Reception staff are often the first to notice digital difficulties and can offer alternatives. Nurses and social workers can include digital skills in their needs assessment, as they would any other kind of support. Family doctors and paediatricians should take them into account before proposing remote consultations or telemonitoring.",
+      "At organisational level, teams can contribute to the design of regional digital services by sharing the experience of the people they care for and asking for accessibility from the outset."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "If you cannot get an appointment online, phone or visit the centre: lack of digital access should not delay your care.",
+      "If you see a result in the app that you do not understand or that worries you, ask for an explanation before drawing conclusions.",
+      "If an older relative stops getting appointments or medicines because they cannot use the app, tell their team.",
+      "In a life-threatening emergency, call your local emergency number (112 in Europe): it is free and needs no app."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: everyone has a smartphone now, so there is no divide. Fact: owning a phone is not the same as having skills; according to INE, around a third of people aged 16 to 74 lack basic digital skills.",
+      "Myth: digital exclusion only affects older people. Fact: it also affects disabled people, people on low incomes, migrants and people with limited literacy.",
+      "Myth: digital always saves time. Fact: if the system is not accessible, it shifts the effort onto the person and their family.",
+      "Myth: offering face-to-face alternatives holds back digitalisation. Fact: keeping several channels is a condition of equity and quality."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I be forced to book online?",
+     "a": "It should not happen. Health services keep telephone and in-person channels; if you meet barriers, raise it at your health centre or make a complaint."
+    },
+    {
+     "q": "Where can I learn to use the patient portal?",
+     "a": "Ask at your health centre, library or local council. Many regions and charities offer free training."
+    },
+    {
+     "q": "Can a relative manage my appointments online?",
+     "a": "Some regions allow you to authorise another person. You decide who and for what, and you can withdraw that permission."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Encuesta sobre Equipamiento y Uso de Tecnologías de Información y Comunicación en los Hogares (TIC-H). Año 2025",
+    "org": "Instituto Nacional de Estadística",
+    "year": 2025,
+    "url": "https://www.ine.es/dyngs/Prensa/TICH2025.htm"
+   },
+   {
+    "t": "Global strategy on digital health 2020-2027",
+    "org": "Organización Mundial de la Salud",
+    "year": 2025,
+    "url": "https://www.who.int/publications/i/item/9789240116870"
+   },
+   {
+    "t": "World Health Assembly endorses extension of the global digital health strategy to 2027",
+    "org": "Organización Mundial de la Salud",
+    "year": 2025,
+    "url": "https://www.who.int/news/item/23-05-2025-world-health-assembly-endorses-extension-of-the-global-digital-health-strategy-to-2027"
+   },
+   {
+    "t": "Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación",
+    "org": "Boletín Oficial del Estado",
+    "year": 2022,
+    "url": "https://www.boe.es/eli/es/l/2022/07/12/15/con"
+   }
+  ],
+  "relacionadas": [
+   "consulta-no-presencial",
+   "acceso-y-barreras",
+   "alfabetizacion-en-salud",
+   "discapacidad-y-accesibilidad",
+   "envejecimiento-y-fragilidad"
+  ]
+ },
+ {
+  "slug_es": "privacidad-y-uso-de-datos",
+  "img_query": "data protection padlock",
+  "es": {
+   "titulo": "Privacidad y uso de datos",
+   "resumen": "Confidencialidad y protección de datos de salud: tus derechos, quién puede acceder a tu información y para qué se pueden reutilizar los datos.",
+   "lead": "Lo que cuentas en la consulta es de lo más íntimo que compartes con alguien. La confianza en el centro de salud depende de que esa información se use solo para lo que debe, por quien debe y con garantías. Entender tus derechos te ayuda a decidir con tranquilidad.",
+   "claves": [
+    "Los datos de salud son una categoría especial de datos personales con protección reforzada en el RGPD.",
+    "El secreto profesional obliga a todo el equipo, incluido el personal administrativo.",
+    "Puedes ejercer tus derechos de acceso, rectificación y supresión, y pedir información sobre quién ha consultado tu historia.",
+    "El Espacio Europeo de Datos de Salud regula también el uso secundario de datos para investigación y salud pública, con garantías.",
+    "Proteger la privacidad es compatible con compartir la información necesaria para atenderte bien."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La privacidad en salud abarca dos ideas complementarias. La confidencialidad es el deber de los profesionales de no revelar lo que conocen de una persona por razón de su trabajo. La protección de datos es el conjunto de normas que regula cómo se recogen, guardan, usan y comparten los datos personales.",
+      "En Europa, el Reglamento General de Protección de Datos (RGPD) considera los datos relativos a la salud una categoría especial, cuyo tratamiento está prohibido salvo excepciones tasadas, como la asistencia sanitaria o la salud pública. En España se complementa con la Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales, y con la Ley 41/2002 de autonomía del paciente, que regula el acceso a la historia clínica.",
+      "En 2025 se aprobó el Reglamento (UE) 2025/327 del Espacio Europeo de Datos de Salud, que entró en vigor en marzo de 2025 y se aplicará de forma escalonada entre 2027 y 2034. Refuerza el acceso de las personas a sus datos electrónicos de salud y regula su reutilización (uso secundario) para investigación, innovación y políticas públicas mediante organismos de acceso y entornos seguros."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "En atención primaria se registra información de toda la vida: salud mental, sexualidad, consumo de sustancias, violencia, situación social. Si la persona teme que esa información se difunda, puede ocultar datos importantes o dejar de consultar, con consecuencias para su salud.",
+      "Al mismo tiempo, la continuidad exige compartir información con otros profesionales. El equilibrio está en el principio de necesidad: cada profesional accede a lo que necesita para la tarea que realiza, y queda constancia de cada acceso."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Cuidar la confidencialidad en el mostrador, en la sala de espera y al teléfono: no decir en voz alta motivos de consulta ni resultados.",
+      "Acceder a la historia solo cuando se interviene en la atención; los sistemas registran cada acceso y los servicios de salud los auditan.",
+      "Pedir permiso antes de hablar con familiares, salvo excepciones previstas en la ley, y respetar a quién quiere la persona que se informe.",
+      "No compartir datos de salud por canales no seguros (mensajería personal, correo no corporativo).",
+      "Informar de forma comprensible sobre los usos de los datos y los derechos de la persona.",
+      "Usar datos seudonimizados o agregados para auditorías, docencia e investigación, con las autorizaciones que correspondan."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Pedir acceso a tu historia clínica o copia de tus informes, normalmente a través de la carpeta de salud o del servicio de atención al paciente.",
+      "Solicitar la rectificación de datos incorrectos.",
+      "Preguntar quién ha accedido a tu historia y, si sospechas un acceso indebido, dirigirte al delegado de protección de datos de tu servicio de salud o a la Agencia Española de Protección de Datos.",
+      "Decidir a qué familiares o allegados se puede informar.",
+      "Tener cuidado con las aplicaciones de salud comerciales: lee qué datos recogen y con quién los comparten."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Todo el equipo, de medicina a administración, está sujeto al deber de secreto, que se mantiene incluso después de terminar la relación laboral. Las personas responsables de los servicios de salud deben designar un delegado de protección de datos, formar al personal y garantizar sistemas seguros.",
+      "En la consulta, la confidencialidad también se cuida con gestos sencillos: cerrar la puerta, bloquear la pantalla al salir, no dejar documentos a la vista y preguntar a la persona si prefiere hablar a solas cuando viene acompañada."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta en el servicio de atención al paciente si quieres ejercer tus derechos sobre tus datos.",
+      "Comenta con tu profesional cualquier duda sobre qué se registra y quién lo verá: puedes pedir que se anote solo lo necesario.",
+      "Si recibes llamadas o mensajes que piden tus claves o datos de salud, no respondas y avisa a tu centro: puede ser un fraude.",
+      "La protección de datos nunca debe retrasar una urgencia: en situaciones de riesgo vital llama al 112, y los profesionales podrán acceder a la información necesaria para atenderte."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la protección de datos impide que mi médico de familia vea el informe del hospital. Realidad: compartir información para tu asistencia está permitido y es necesario.",
+      "Mito: mi empresa puede saber por qué estoy de baja. Realidad: la empresa no recibe el diagnóstico de la incapacidad temporal.",
+      "Mito: si mis datos se usan para investigación, cualquiera puede identificarme. Realidad: el uso secundario exige garantías, como seudonimización, anonimización y entornos seguros.",
+      "Mito: lo que no está en internet no corre riesgo. Realidad: también hay que cuidar la confidencialidad en papel, en conversaciones y en el mostrador."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puede mi familia pedir información sobre mi salud?",
+     "a": "Como regla general, solo con tu consentimiento. Hay excepciones, por ejemplo cuando no puedes decidir por ti mismo, en las que se informa a las personas vinculadas a ti."
+    },
+    {
+     "q": "¿Puedo pedir que no se registre algo en mi historia?",
+     "a": "Puedes comentarlo con tu profesional. Hay información necesaria para tu seguridad que debe constar, pero se puede acordar cómo se registra y limitar lo innecesario."
+    },
+    {
+     "q": "¿Qué cambia con el Espacio Europeo de Datos de Salud?",
+     "a": "Facilitará que accedas a tus datos electrónicos de salud y los compartas con profesionales de otros países de la UE, y regulará con garantías su uso para investigación y salud pública. Se aplicará por fases entre 2027 y 2034."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Privacy and data use",
+   "resumen": "Confidentiality and health data protection: your rights, who can access your information and how data may be reused.",
+   "lead": "What you share in a consultation is among the most personal things you tell anyone. Trust in primary care depends on that information being used only for its proper purpose, by the right people and with safeguards. Understanding your rights helps you decide with confidence.",
+   "claves": [
+    "Health data are a special category of personal data with enhanced protection under the GDPR.",
+    "Professional confidentiality binds the whole team, including administrative staff.",
+    "You can exercise rights of access, rectification and erasure, and ask who has viewed your record.",
+    "The European Health Data Space also regulates secondary use of data for research and public health, with safeguards.",
+    "Protecting privacy is compatible with sharing the information needed to care for you well."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Privacy in healthcare involves two complementary ideas. Confidentiality is professionals’ duty not to disclose what they learn about a person through their work. Data protection is the set of rules governing how personal data are collected, stored, used and shared.",
+      "In Europe, the General Data Protection Regulation (GDPR) treats data concerning health as a special category whose processing is prohibited except in defined cases, such as healthcare or public health. In Spain it is complemented by Organic Law 3/2018 on personal data protection and digital rights, and by Law 41/2002 on patient autonomy, which regulates access to clinical records.",
+      "In 2025 the EU adopted Regulation (EU) 2025/327 on the European Health Data Space, in force since March 2025 and applying in phases between 2027 and 2034. It strengthens people’s access to their electronic health data and regulates reuse (secondary use) for research, innovation and policy through health data access bodies and secure processing environments."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care records hold information from across a lifetime: mental health, sexuality, substance use, violence and social circumstances. If people fear this will be disclosed, they may withhold important information or stop seeking care, with consequences for their health.",
+      "At the same time, continuity requires sharing information with other professionals. The balance lies in the need-to-know principle: each professional accesses what they need for the task in hand, and every access is logged."
+     ]
+    },
+    {
+     "h": "How it works in the health centre",
+     "ul": [
+      "Protect confidentiality at reception, in the waiting room and on the phone: never say reasons for attending or results out loud.",
+      "Access records only when involved in the person’s care; systems log every access and health services audit them.",
+      "Ask permission before speaking to relatives, except where the law provides otherwise, and respect who the person wants informed.",
+      "Never share health data through insecure channels (personal messaging apps, non-corporate email).",
+      "Explain clearly how data are used and what the person’s rights are.",
+      "Use pseudonymised or aggregated data for audit, teaching and research, with the necessary approvals."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Ask for access to your health record or copies of reports, usually via the patient portal or patient services.",
+      "Request correction of inaccurate data.",
+      "Ask who has accessed your record and, if you suspect improper access, contact your health service’s data protection officer or the Spanish Data Protection Agency.",
+      "Decide which relatives or friends may be given information.",
+      "Be careful with commercial health apps: check what data they collect and who they share it with."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Everyone in the team, from clinicians to administrative staff, is bound by confidentiality, which continues even after leaving the job. Health service managers must appoint a data protection officer, train staff and ensure secure systems.",
+      "In the consulting room, confidentiality is also protected through simple habits: closing the door, locking the screen when leaving, not leaving documents on view, and asking the person whether they would like to speak alone when accompanied."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Contact patient services if you want to exercise your data rights.",
+      "Discuss with your clinician any doubts about what is recorded and who will see it: you can ask for only what is necessary to be noted.",
+      "If you receive calls or messages asking for passwords or health data, do not reply and tell your health centre: it may be fraud.",
+      "Data protection should never delay emergency care: in a life-threatening situation call your local emergency number (112 in Europe), and professionals will be able to access what is needed to treat you."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: data protection stops my GP seeing my hospital report. Fact: sharing information for your care is permitted and necessary.",
+      "Myth: my employer can find out why I am on sick leave. Fact: in Spain the employer does not receive the diagnosis on sick leave certificates.",
+      "Myth: if my data are used for research, anyone can identify me. Fact: secondary use requires safeguards such as pseudonymisation, anonymisation and secure environments.",
+      "Myth: what is not online is not at risk. Fact: confidentiality must also be protected on paper, in conversation and at reception."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can my family ask about my health?",
+     "a": "As a general rule, only with your consent. There are exceptions, for example when you are unable to decide for yourself, in which case people close to you are informed."
+    },
+    {
+     "q": "Can I ask for something not to be recorded?",
+     "a": "You can discuss it with your clinician. Some information is needed for your safety and must be recorded, but you can agree how it is written and limit what is unnecessary."
+    },
+    {
+     "q": "What will the European Health Data Space change?",
+     "a": "It will make it easier to access your electronic health data and share them with professionals in other EU countries, and will regulate, with safeguards, their use for research and public health. It applies in phases between 2027 and 2034."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+    "org": "Boletín Oficial del Estado",
+    "year": 2018,
+    "url": "https://www.boe.es/eli/es/lo/2018/12/05/3/con"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+    "org": "Boletín Oficial del Estado",
+    "year": 2002,
+    "url": "https://www.boe.es/eli/es/l/2002/11/14/41/con"
+   },
+   {
+    "t": "Informe del Gabinete Jurídico 0101/2019",
+    "org": "Agencia Española de Protección de Datos",
+    "year": 2019,
+    "url": "https://www.aepd.es/documento/2019-0101.pdf"
+   },
+   {
+    "t": "Reglamento (UE) 2025/327 del Parlamento Europeo y del Consejo, de 11 de febrero de 2025, relativo al Espacio Europeo de Datos de Salud",
+    "org": "Diario Oficial de la Unión Europea",
+    "year": 2025,
+    "url": "https://boe.es/doue/2025/327/L00001-00096.pdf"
+   },
+   {
+    "t": "Espacio Europeo de Datos de Salud (EEDS)",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/areas/saludDigital/espacioEuropeoDS/home.htm"
+   },
+   {
+    "t": "Base legal del tratamiento de datos personales de salud (HCDSNS)",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/areas/saludDigital/historiaClinicaSNS/tratDatos.htm"
+   }
+  ],
+  "relacionadas": [
+   "historia-clinica-compartida",
+   "inteligencia-artificial-en-consulta",
+   "etica-clinica-en-atencion-primaria",
+   "consentimiento-y-autonomia",
+   "violencias-y-vulnerabilidad"
+  ]
+ },
+ {
+  "slug_es": "inteligencia-artificial-en-consulta",
+  "img_query": "artificial intelligence medicine",
+  "es": {
+   "titulo": "Inteligencia artificial en consulta",
+   "resumen": "IA en atención primaria: usos reales, beneficios, riesgos y garantías según el Reglamento europeo de IA y la guía ética de la OMS.",
+   "lead": "La inteligencia artificial ya está entrando en los centros de salud: ayuda a transcribir consultas, a priorizar la demanda o a leer retinografías. Puede liberar tiempo y mejorar algunas decisiones, pero también puede equivocarse, reproducir sesgos o comprometer la privacidad. La clave es usarla con un propósito claro y bajo supervisión humana.",
+   "claves": [
+    "La IA es una herramienta de apoyo: la responsabilidad de las decisiones clínicas sigue siendo de los profesionales, junto con la persona.",
+    "El Reglamento europeo de IA (2024/1689) clasifica los sistemas por nivel de riesgo y exige más garantías a los de alto riesgo, entre ellos muchos productos sanitarios con IA.",
+    "La OMS publicó en 2024 una guía ética sobre modelos multimodales de gran tamaño con más de 40 recomendaciones.",
+    "Antes de usar una herramienta conviene preguntarse: ¿para qué sirve, con qué evidencia, con qué sesgos y qué pasa con los datos?",
+    "Introducir datos de pacientes en chatbots de uso general no autorizados puede vulnerar la confidencialidad."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Llamamos inteligencia artificial (IA) a sistemas informáticos capaces de generar predicciones, recomendaciones, contenidos o decisiones a partir de datos. En salud conviven dos grandes familias: los modelos que analizan datos concretos (por ejemplo, imágenes de fondo de ojo o electrocardiogramas) y los modelos de lenguaje o multimodales de gran tamaño, capaces de conversar, resumir textos o redactar informes.",
+      "La OMS, en su guía de enero de 2024 sobre ética y gobernanza de la IA para la salud centrada en los modelos multimodales de gran tamaño, identifica cinco grandes usos: diagnóstico y atención clínica, uso guiado por el propio paciente, tareas administrativas y de documentación, formación de profesionales e investigación y desarrollo de fármacos.",
+      "En la Unión Europea, el Reglamento (UE) 2024/1689 de Inteligencia Artificial, adoptado el 13 de junio de 2024, establece normas armonizadas con un enfoque basado en el riesgo: prohíbe algunas prácticas, impone requisitos estrictos a los sistemas de alto riesgo (entre ellos los que son o forman parte de productos sanitarios sujetos a evaluación de conformidad) y obliga a informar cuando una persona interactúa con un sistema de IA. Su aplicación es escalonada y la norma ya ha tenido modificaciones."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria soporta una gran carga burocrática y una demanda creciente. Herramientas como los asistentes de documentación (que escuchan la consulta y proponen un resumen), los sistemas de ayuda a la priorización o la lectura automatizada de retinografías en el cribado de retinopatía diabética pueden ahorrar tiempo y mejorar el acceso.",
+      "Pero los riesgos son reales: errores plausibles pero falsos (las llamadas alucinaciones), sesgos que perjudican a grupos poco representados en los datos de entrenamiento, pérdida de habilidades por exceso de confianza (sesgo de automatización), falta de transparencia y uso indebido de datos sensibles. En atención primaria, donde predominan los problemas indiferenciados y el contexto pesa mucho, estos límites se notan especialmente."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Antes de incorporar una herramienta de IA, el equipo y la organización deberían responder a algunas preguntas básicas."
+     ],
+     "ul": [
+      "Propósito: ¿qué problema concreto resuelve y para quién?",
+      "Evidencia: ¿se ha evaluado en población y entornos parecidos a los nuestros, con resultados relevantes para las personas?",
+      "Seguridad y regulación: ¿tiene marcado CE como producto sanitario si se usa con fines diagnósticos o terapéuticos? ¿cumple el Reglamento de IA?",
+      "Datos: ¿dónde se procesan, quién es responsable del tratamiento y se ha hecho evaluación de impacto en protección de datos?",
+      "Equidad: ¿funciona igual en mujeres y hombres, personas mayores, distintas lenguas y orígenes?",
+      "Supervisión: ¿quién revisa los resultados, cómo se registran los errores y cómo se informa a la persona?"
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar si en tu consulta se usa alguna herramienta de IA (por ejemplo, para transcribir) y para qué.",
+      "Saber que puedes manifestar tus dudas o tu oposición, y comentarlo con el profesional.",
+      "Si usas un chatbot para informarte sobre tu salud, contrasta lo que te dice con tu equipo antes de tomar decisiones.",
+      "No introduzcas en aplicaciones de IA comerciales datos que te identifiquen si no sabes cómo se usarán.",
+      "Desconfía de herramientas que prometen diagnósticos definitivos o tratamientos sin intervención profesional."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Los profesionales mantienen la responsabilidad clínica: revisar y corregir lo que propone la herramienta, no delegar el juicio y documentar cuándo se ha usado. Necesitan formación básica en alfabetización en IA para entender qué puede y qué no puede hacer cada sistema.",
+      "La organización sanitaria debe seleccionar herramientas evaluadas, garantizar contratos y tratamientos de datos conformes al RGPD y al Reglamento de IA, vigilar su funcionamiento en la práctica y escuchar a profesionales y pacientes. Ningún profesional debería introducir datos clínicos identificables en herramientas no autorizadas por su servicio de salud."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta a tu equipo si un chatbot o aplicación te ha alarmado o tranquilizado sobre un síntoma que persiste.",
+      "Consulta si un informe generado con ayuda de IA contiene datos que no reconoces o que son incorrectos: pide que se corrijan.",
+      "No uses un chatbot para decidir si una situación es urgente: ante dolor en el pecho, dificultad para respirar, pérdida de fuerza, del habla o de conciencia, llama al 112."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la IA acabará sustituyendo al médico o a la enfermera de familia. Realidad: puede automatizar tareas, pero la relación, el contexto y la decisión compartida siguen siendo humanos.",
+      "Mito: si lo dice la IA, es objetivo. Realidad: los modelos reflejan los datos con los que se entrenaron, incluidos sus sesgos.",
+      "Mito: un chatbot general es una fuente médica fiable. Realidad: puede dar respuestas convincentes pero erróneas o desactualizadas.",
+      "Mito: la regulación europea frena toda innovación. Realidad: busca que los sistemas de alto riesgo sean seguros, transparentes y supervisados por personas."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Se graba mi consulta si se usa un asistente de documentación con IA?",
+     "a": "Depende de la herramienta y de la política de tu servicio de salud. Deben informarte de su uso, de cómo se tratan los datos y de tus opciones. Pregunta si tienes dudas."
+    },
+    {
+     "q": "¿Puede la IA hacer un diagnóstico?",
+     "a": "Algunos sistemas, como los de lectura de retinografías, están autorizados como productos sanitarios para tareas concretas. Aun así, sus resultados se integran en la valoración del profesional."
+    },
+    {
+     "q": "¿Qué dice la OMS sobre la IA en salud?",
+     "a": "Su guía de 2024 pide que gobiernos, empresas y proveedores sanitarios colaboren para garantizar transparencia, protección de datos y rendición de cuentas, e implicar a los usuarios y a todas las partes interesadas desde las primeras fases del desarrollo."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Artificial intelligence in practice",
+   "resumen": "AI in primary care: real uses, benefits, risks and safeguards under the EU AI Act and WHO ethics guidance.",
+   "lead": "Artificial intelligence is already arriving in primary care: it helps transcribe consultations, prioritise requests and read retinal images. It can free up time and improve some decisions, but it can also make mistakes, reproduce bias or compromise privacy. The key is to use it with a clear purpose and human oversight.",
+   "claves": [
+    "AI is a support tool: responsibility for clinical decisions stays with professionals, together with the person.",
+    "The EU AI Act (Regulation 2024/1689) classifies systems by risk and imposes more safeguards on high-risk ones, including many AI-based medical devices.",
+    "In 2024 WHO published ethics guidance on large multi-modal models with over 40 recommendations.",
+    "Before using a tool, ask: what is it for, what is the evidence, what biases might it have and what happens to the data?",
+    "Entering patient data into unauthorised general-purpose chatbots can breach confidentiality."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Artificial intelligence (AI) refers to computer systems that generate predictions, recommendations, content or decisions from data. In health there are two broad families: models that analyse specific data (such as retinal images or ECGs) and large language or multi-modal models, which can converse, summarise text or draft reports.",
+      "WHO’s January 2024 guidance on the ethics and governance of AI for health, focused on large multi-modal models, identifies five broad uses: diagnosis and clinical care, patient-guided use, clerical and administrative tasks, medical and nursing education, and scientific research and drug development.",
+      "In the European Union, Regulation (EU) 2024/1689, the AI Act, adopted on 13 June 2024, sets harmonised rules using a risk-based approach: it bans certain practices, imposes strict requirements on high-risk systems (including those that are, or are part of, medical devices subject to conformity assessment) and requires people to be told when they are interacting with an AI system. It applies in stages and has already been amended."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care carries a heavy administrative load and rising demand. Tools such as ambient documentation assistants (which listen to the consultation and propose a summary), triage support systems or automated reading of retinal photographs in diabetic eye screening can save time and improve access.",
+      "But the risks are real: plausible but false outputs (so-called hallucinations), bias against groups under-represented in training data, deskilling through over-reliance (automation bias), lack of transparency and misuse of sensitive data. In primary care, where problems are often undifferentiated and context matters greatly, these limits are especially relevant."
+     ]
+    },
+    {
+     "h": "How it works in the health centre",
+     "p": [
+      "Before adopting an AI tool, the team and organisation should answer some basic questions."
+     ],
+     "ul": [
+      "Purpose: what specific problem does it solve, and for whom?",
+      "Evidence: has it been evaluated in populations and settings like ours, with outcomes that matter to people?",
+      "Safety and regulation: does it carry a CE mark as a medical device if used for diagnosis or treatment? Does it comply with the AI Act?",
+      "Data: where are data processed, who is the controller, and has a data protection impact assessment been done?",
+      "Equity: does it work equally well for women and men, older people, different languages and backgrounds?",
+      "Oversight: who checks outputs, how are errors recorded and how is the person informed?"
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Ask whether any AI tool is used in your consultation (for example, for transcription) and what for.",
+      "Know that you can raise doubts or object, and discuss this with your clinician.",
+      "If you use a chatbot for health information, check what it says with your team before making decisions.",
+      "Do not enter identifying information into commercial AI apps if you do not know how it will be used.",
+      "Be wary of tools that promise definitive diagnoses or treatment without professional involvement."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Professionals keep clinical responsibility: reviewing and correcting what the tool suggests, not delegating judgement and recording when it has been used. They need basic AI literacy to understand what each system can and cannot do.",
+      "Health organisations must choose evaluated tools, ensure contracts and data processing comply with the GDPR and the AI Act, monitor performance in practice and listen to staff and patients. No professional should enter identifiable clinical data into tools not authorised by their health service."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Talk to your team if a chatbot or app has alarmed or reassured you about a symptom that persists.",
+      "Get in touch if a report produced with AI help contains information you do not recognise or that is wrong: ask for it to be corrected.",
+      "Do not use a chatbot to decide whether something is urgent: for chest pain, breathing difficulty, sudden weakness, loss of speech or consciousness, call your local emergency number (112 in Europe)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: AI will replace family doctors and nurses. Fact: it can automate tasks, but the relationship, context and shared decision-making remain human.",
+      "Myth: if AI says it, it is objective. Fact: models reflect the data they were trained on, including its biases.",
+      "Myth: a general chatbot is a reliable medical source. Fact: it can give convincing but wrong or outdated answers.",
+      "Myth: European regulation stifles all innovation. Fact: it aims to ensure high-risk systems are safe, transparent and overseen by people."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is my consultation recorded if an AI documentation assistant is used?",
+     "a": "It depends on the tool and your health service’s policy. You should be told it is being used, how data are handled and what your options are. Ask if you are unsure."
+    },
+    {
+     "q": "Can AI make a diagnosis?",
+     "a": "Some systems, such as those reading retinal images, are authorised as medical devices for specific tasks. Even so, their results are integrated into the clinician’s assessment."
+    },
+    {
+     "q": "What does WHO say about AI in health?",
+     "a": "Its 2024 guidance calls on governments, technology companies and healthcare providers to work together to ensure transparency, data protection and accountability, and to involve users and all stakeholders from the earliest stages of development."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, por el que se establecen normas armonizadas en materia de inteligencia artificial (Reglamento de Inteligencia Artificial)",
+    "org": "Unión Europea (EUR-Lex)",
+    "year": 2024,
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=es"
+   },
+   {
+    "t": "Ethics and governance of artificial intelligence for health: Guidance on large multi-modal models",
+    "org": "Organización Mundial de la Salud",
+    "year": 2024,
+    "url": "https://www.who.int/publications-detail-redirect/9789240084759"
+   },
+   {
+    "t": "WHO releases AI ethics and governance guidance for large multi-modal models",
+    "org": "Organización Mundial de la Salud",
+    "year": 2024,
+    "url": "https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models"
+   },
+   {
+    "t": "Global strategy on digital health 2020-2027",
+    "org": "Organización Mundial de la Salud",
+    "year": 2025,
+    "url": "https://www.who.int/publications/i/item/9789240116870"
+   },
+   {
+    "t": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+    "org": "Boletín Oficial del Estado",
+    "year": 2018,
+    "url": "https://www.boe.es/eli/es/lo/2018/12/05/3/con"
+   }
+  ],
+  "relacionadas": [
+   "privacidad-y-uso-de-datos",
+   "informacion-de-salud-en-internet",
+   "retinografia-y-cribado-de-retinopatia",
+   "lectura-critica",
+   "decisiones-compartidas"
+  ]
+ },
+ {
+  "slug_es": "telemonitorizacion",
+  "img_query": "home blood pressure monitor",
+  "es": {
+   "titulo": "Telemonitorización",
+   "resumen": "Telemonitorización en atención primaria: enviar datos de salud desde casa con un propósito clínico claro, quién puede beneficiarse y sus límites.",
+   "lead": "Medir la tensión, el peso o la glucosa en casa y que esos datos lleguen al equipo puede ayudar a detectar cambios a tiempo y a evitar desplazamientos. Pero más datos no significan más salud: la telemonitorización funciona cuando tiene un objetivo, alguien que mira los datos y un plan de respuesta acordado.",
+   "claves": [
+    "La telemonitorización consiste en registrar datos de salud en el domicilio y transmitirlos al equipo para su seguimiento.",
+    "La mejor evidencia procede de la insuficiencia cardiaca: el apoyo telefónico estructurado y la telemonitorización no invasiva se asocian a menos mortalidad y menos ingresos por la enfermedad.",
+    "Sin un circuito claro de revisión y respuesta, los datos acumulados no aportan beneficio y pueden generar ansiedad.",
+    "Debe adaptarse a las capacidades y preferencias de la persona y no sustituir el contacto humano.",
+    "La automedición sin transmisión (por ejemplo, la tensión en casa) ya es una forma útil de autocuidado."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La telemonitorización es el seguimiento a distancia de parámetros de salud (tensión arterial, frecuencia cardiaca, peso, saturación de oxígeno, glucosa, síntomas) que la persona mide en su domicilio con dispositivos conectados o anota en una aplicación. Los datos llegan a una plataforma que revisa el equipo sanitario, a veces con alertas automáticas cuando superan umbrales pactados.",
+      "Se diferencia de la automonitorización, en la que la persona mide y registra sus datos para comentarlos en la consulta, y del apoyo telefónico estructurado, en el que el seguimiento se hace mediante llamadas periódicas planificadas. En la práctica, los programas suelen combinar varias de estas piezas."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Muchas personas con enfermedades crónicas (insuficiencia cardiaca, EPOC, diabetes, hipertensión) viven descompensaciones que, detectadas pronto, podrían manejarse en casa o en el centro de salud. La telemonitorización promete anticiparse a esos empeoramientos.",
+      "La evidencia es más sólida en insuficiencia cardiaca. La revisión Cochrane actualizada en 2015, con 41 ensayos, encontró que el apoyo telefónico estructurado y la telemonitorización no invasiva reducían la mortalidad por todas las causas y los ingresos relacionados con la insuficiencia cardiaca, con calidad de la evidencia de baja a moderada y gran variabilidad entre programas. En otras enfermedades los resultados son más heterogéneos, y la utilidad depende mucho de cómo se organiza el programa."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Seleccionar a las personas que más pueden beneficiarse (por ejemplo, insuficiencia cardiaca con ingresos recientes) en lugar de monitorizar a todo el mundo.",
+      "Acordar qué parámetros se miden, con qué frecuencia y qué cifras activan una respuesta.",
+      "Definir quién revisa los datos, en qué horario y qué ocurre fuera de ese horario.",
+      "Enseñar a medir bien: posición, manguito adecuado, hora, registro.",
+      "Integrar los datos en la historia clínica en lugar de dejarlos en una plataforma aislada.",
+      "Revisar periódicamente si el programa sigue aportando valor a la persona."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Pregunta para qué sirve cada medición y qué debes hacer si una cifra sale fuera de lo acordado.",
+      "Usa dispositivos validados clínicamente; tu equipo te puede orientar.",
+      "Anota también síntomas y circunstancias (por ejemplo, si has olvidado una toma o has comido con más sal).",
+      "Si las mediciones te generan ansiedad o te resultan una carga, coméntalo: el plan se puede ajustar.",
+      "Recuerda que un sistema de telemonitorización no es un servicio de urgencias."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería familiar y comunitaria suele liderar la educación, la revisión de los datos y el contacto con la persona; medicina de familia ajusta el tratamiento; la gestora de casos coordina con el hospital en los pacientes complejos. Trabajo social valora si hay apoyos en casa y barreras digitales.",
+      "El equipo debe vigilar que la telemonitorización no aumente las desigualdades: quien no tiene dispositivos o habilidades digitales debe poder recibir un seguimiento equivalente por otras vías, como llamadas o visitas domiciliarias."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Contacta con tu equipo si tus cifras se salen de los márgenes acordados varias veces seguidas.",
+      "En insuficiencia cardiaca, consulta pronto si aumentas de peso rápidamente en pocos días, se te hinchan más las piernas o te ahogas al tumbarte.",
+      "Si el dispositivo falla o no sabes si los datos se están enviando, avisa al centro.",
+      "Llama al 112 ante dolor en el pecho, ahogo intenso en reposo, desmayo, confusión brusca o cifras de tensión muy altas con dolor de cabeza intenso, alteraciones de la visión o del habla: no esperes a que alguien revise la plataforma."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si me monitorizan, alguien vigila mis datos en todo momento. Realidad: la mayoría de programas revisan los datos en horario definido; las urgencias van al 112.",
+      "Mito: cuantos más parámetros se midan, mejor. Realidad: medir sin propósito genera ruido, carga y ansiedad.",
+      "Mito: la telemonitorización sustituye las visitas. Realidad: las complementa; el contacto humano sigue siendo esencial.",
+      "Mito: cualquier tensiómetro o reloj inteligente sirve. Realidad: para decisiones clínicas conviene usar dispositivos validados."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Quién puede beneficiarse de la telemonitorización?",
+     "a": "Sobre todo personas con enfermedades crónicas que se descompensan con frecuencia, como la insuficiencia cardiaca, siempre que el programa tenga un circuito de revisión y respuesta claro."
+    },
+    {
+     "q": "¿Puedo enviar los datos de mi reloj inteligente al centro de salud?",
+     "a": "Depende de tu comunidad y de si el dispositivo está validado. Coméntalo con tu equipo: a veces basta con anotar las cifras relevantes y comentarlas en consulta."
+    },
+    {
+     "q": "¿Qué pasa con mis datos?",
+     "a": "Los datos de salud recogidos en un programa público forman parte de tu historia y están protegidos por el RGPD. Si usas aplicaciones comerciales, revisa sus condiciones de privacidad."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Telemonitoring",
+   "resumen": "Telemonitoring in primary care: sending health data from home with a clear clinical purpose, who can benefit and its limits.",
+   "lead": "Measuring blood pressure, weight or glucose at home and having that data reach your team can help detect changes early and avoid journeys. But more data does not mean more health: telemonitoring works when it has a purpose, someone looking at the data and an agreed response plan.",
+   "claves": [
+    "Telemonitoring means recording health data at home and transmitting it to the team for follow-up.",
+    "The best evidence comes from heart failure: structured telephone support and non-invasive telemonitoring are associated with lower mortality and fewer heart failure admissions.",
+    "Without a clear review and response pathway, accumulated data bring no benefit and can cause anxiety.",
+    "It should fit the person’s abilities and preferences and not replace human contact.",
+    "Self-monitoring without transmission (such as home blood pressure) is already a useful form of self-care."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Telemonitoring is remote follow-up of health measures (blood pressure, heart rate, weight, oxygen saturation, glucose, symptoms) that the person measures at home with connected devices or records in an app. The data reach a platform reviewed by the care team, sometimes with automatic alerts when agreed thresholds are crossed.",
+      "It differs from self-monitoring, where people measure and record their own readings to discuss at appointments, and from structured telephone support, where follow-up happens through planned regular calls. In practice, programmes often combine several of these elements."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Many people with long-term conditions (heart failure, COPD, diabetes, hypertension) experience flare-ups that, if spotted early, could be managed at home or in primary care. Telemonitoring promises to anticipate those deteriorations.",
+      "Evidence is strongest in heart failure. The Cochrane review updated in 2015, including 41 trials, found that structured telephone support and non-invasive telemonitoring reduced all-cause mortality and heart failure-related admissions, with low to moderate quality evidence and wide variation between programmes. In other conditions results are more mixed, and usefulness depends heavily on how the programme is organised."
+     ]
+    },
+    {
+     "h": "How it works in the health centre",
+     "ul": [
+      "Select those most likely to benefit (for example, heart failure with recent admissions) rather than monitoring everyone.",
+      "Agree which measures are taken, how often and which readings trigger a response.",
+      "Define who reviews the data, when, and what happens outside those hours.",
+      "Teach correct measurement: posture, right cuff size, timing, recording.",
+      "Integrate data into the health record rather than leaving it on a separate platform.",
+      "Regularly review whether the programme still adds value for the person."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Ask what each measurement is for and what to do if a reading falls outside the agreed range.",
+      "Use clinically validated devices; your team can advise you.",
+      "Also note symptoms and circumstances (for example, a missed dose or a salty meal).",
+      "If measuring makes you anxious or feels like a burden, say so: the plan can be adjusted.",
+      "Remember a telemonitoring system is not an emergency service."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family and community nurses often lead education, data review and contact with the person; family doctors adjust treatment; case managers coordinate with hospital teams for complex patients. Social workers assess support at home and digital barriers.",
+      "The team must make sure telemonitoring does not widen inequalities: those without devices or digital skills should receive equivalent follow-up by other means, such as phone calls or home visits."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Contact your team if your readings fall outside the agreed range several times in a row.",
+      "In heart failure, get in touch promptly if you gain weight quickly over a few days, your legs swell more or you get breathless lying down.",
+      "If the device fails or you are not sure data are being sent, tell the practice.",
+      "Call your local emergency number (112 in Europe) for chest pain, severe breathlessness at rest, fainting, sudden confusion, or very high blood pressure with severe headache, visual or speech disturbance: do not wait for someone to check the platform."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if I am monitored, someone watches my data all the time. Fact: most programmes review data during set hours; emergencies go to 112.",
+      "Myth: the more measures, the better. Fact: measuring without purpose creates noise, burden and anxiety.",
+      "Myth: telemonitoring replaces visits. Fact: it complements them; human contact remains essential.",
+      "Myth: any blood pressure monitor or smartwatch will do. Fact: clinical decisions should rely on validated devices."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who can benefit from telemonitoring?",
+     "a": "Mainly people with long-term conditions that often flare up, such as heart failure, provided the programme has a clear review and response pathway."
+    },
+    {
+     "q": "Can I send my smartwatch data to my health centre?",
+     "a": "It depends on your region and whether the device is validated. Talk to your team: sometimes noting key readings and discussing them at appointments is enough."
+    },
+    {
+     "q": "What happens to my data?",
+     "a": "Health data collected in a public programme form part of your record and are protected by the GDPR. If you use commercial apps, check their privacy terms."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Structured telephone support or non-invasive telemonitoring for patients with heart failure (Cochrane Corner)",
+    "org": "Heart (BMJ) / Cochrane",
+    "year": 2017,
+    "url": "https://dx.doi.org/10.1136/heartjnl-2015-309191"
+   },
+   {
+    "t": "Telehealth can help people with heart failure avoid hospital admission",
+    "org": "NIHR Evidence",
+    "year": 2015,
+    "url": "https://evidence.nihr.ac.uk/alert/telehealth-can-help-people-with-heart-failure-avoid-hospital-admission"
+   },
+   {
+    "t": "Global strategy on digital health 2020-2027",
+    "org": "Organización Mundial de la Salud",
+    "year": 2025,
+    "url": "https://www.who.int/publications/i/item/9789240116870"
+   },
+   {
+    "t": "Espacio Europeo de Datos de Salud (EEDS)",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/areas/saludDigital/espacioEuropeoDS/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "monitorizacion-domiciliaria",
+   "autocuidado-acompanado",
+   "enfermeria-y-cronicidad",
+   "brecha-digital",
+   "hipertension-arterial"
+  ]
+ },
+ {
+  "slug_es": "informacion-de-salud-en-internet",
+  "img_query": "person searching health information laptop",
+  "es": {
+   "titulo": "Información de salud en internet",
+   "resumen": "Cómo buscar y valorar información de salud en internet, reconocer la desinformación y comentar lo que encuentras con tu equipo.",
+   "lead": "Casi todo el mundo busca en internet cuando tiene un síntoma o recibe un diagnóstico. Internet puede ayudar a entender, preparar preguntas y tomar mejores decisiones, pero también difunde bulos, promesas sin base y mensajes alarmistas. Saber distinguir y comentarlo con tu equipo marca la diferencia.",
+   "claves": [
+    "Buscar información de salud es legítimo y útil: lo importante es saber valorarla.",
+    "Pregúntate siempre quién está detrás de la web, en qué se basa, cuándo se actualizó y si quiere venderte algo.",
+    "La OMS habla de infodemia: un exceso de información, también falsa o engañosa, que dificulta tomar buenas decisiones.",
+    "Los chatbots de IA pueden dar respuestas convincentes pero erróneas: contrasta siempre.",
+    "Llevar a la consulta lo que has leído ayuda a resolver dudas y a decidir juntos."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La información de salud en internet incluye webs institucionales, portales de sociedades científicas, foros de pacientes, redes sociales, vídeos, aplicaciones y, cada vez más, asistentes de inteligencia artificial generativa. Según el INE, en 2025 el 37,9 % de las personas de 16 a 74 años en España había usado herramientas de IA generativa en los últimos tres meses.",
+      "La calidad es muy desigual. Junto a recursos rigurosos conviven contenidos patrocinados, testimonios personales presentados como pruebas y desinformación deliberada. La Oficina Regional de la OMS para Europa describe la infodemia como un exceso de información, que incluye contenidos falsos o engañosos, capaz de llevar a las personas hacia tratamientos sin eficacia demostrada y a alejarlas de medidas protectoras como las vacunas."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "En la consulta de familia es frecuente que la persona llegue con información encontrada en la red. Puede ser una oportunidad: indica qué le preocupa, qué espera y qué ha entendido. Ignorarla o despreciarla rompe la confianza; comentarla con respeto permite corregir errores y reforzar lo que es correcto.",
+      "La desinformación tiene consecuencias reales: abandono de tratamientos eficaces, rechazo de vacunas, gasto en productos sin eficacia o retraso en consultar síntomas importantes. La atención primaria, por su cercanía y continuidad, es uno de los mejores lugares para contrarrestarla."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Los equipos pueden ayudar a las personas a ser buscadoras críticas, en lugar de prohibir la búsqueda."
+     ],
+     "ul": [
+      "Preguntar con curiosidad: «¿Has leído algo sobre esto? ¿Qué te ha preocupado?».",
+      "Explicar criterios sencillos de calidad: autoría, fuentes, fecha, transparencia en la financiación, ausencia de promesas milagrosas.",
+      "Recomendar fuentes fiables: webs del Ministerio de Sanidad y de las consejerías, MedlinePlus en español, sociedades científicas y asociaciones de pacientes reconocidas.",
+      "Ofrecer material escrito en lenguaje claro tras la consulta para reducir la necesidad de buscar sin orientación.",
+      "En actividades comunitarias y escolares, trabajar la alfabetización mediática y en salud."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Comprueba quién firma la información y quién financia la web.",
+      "Busca la fecha de actualización y las referencias en que se basa.",
+      "Desconfía de curas milagrosas, de textos que piden abandonar tratamientos o de quien te vende el producto que recomienda.",
+      "Contrasta lo que leas en al menos una fuente institucional, como la Guía de MedlinePlus para una búsqueda saludable en internet.",
+      "Antes de compartir un mensaje en redes, comprueba su origen.",
+      "Anota tus dudas y llévalas a la consulta."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina, enfermería, pediatría, farmacia y el resto de profesionales pueden recomendar fuentes fiables y elaborar materiales propios en lenguaje claro. Enfermería tiene un papel destacado en la educación para la salud individual y grupal. Las bibliotecas y las asociaciones son aliadas en la formación en competencias digitales y de búsqueda.",
+      "Cuando la persona trae información errónea, conviene responder sin ridiculizar: reconocer la preocupación, explicar qué dice la evidencia y por qué, y dejar la puerta abierta para seguir hablando."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta antes de cambiar o abandonar un tratamiento por algo que has leído.",
+      "Consulta si una búsqueda te ha generado mucha preocupación sobre un síntoma que persiste.",
+      "Consulta antes de comprar suplementos o productos de salud por internet, sobre todo si tomas otros medicamentos.",
+      "No uses internet para decidir si una situación es urgente: ante dolor en el pecho, dificultad para respirar, pérdida de fuerza o del habla, o una reacción alérgica grave, llama al 112."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: a los profesionales les molesta que busque en internet. Realidad: la mayoría agradece saber qué has leído para poder comentarlo.",
+      "Mito: si aparece el primero en el buscador, es fiable. Realidad: el orden de los resultados puede depender de la publicidad o la popularidad, no de la calidad.",
+      "Mito: un testimonio en vídeo demuestra que algo funciona. Realidad: las experiencias individuales no sustituyen a los estudios bien diseñados.",
+      "Mito: lo natural no puede hacer daño. Realidad: algunos productos naturales tienen efectos adversos e interacciones."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué webs de salud son fiables?",
+     "a": "Las de organismos oficiales (Ministerio de Sanidad, consejerías, OMS), MedlinePlus en español, sociedades científicas y asociaciones de pacientes reconocidas suelen ser buenos puntos de partida. Comprueba siempre autoría y fecha."
+    },
+    {
+     "q": "¿Puedo usar un chatbot de IA para informarme?",
+     "a": "Puede ayudarte a entender términos o preparar preguntas, pero puede equivocarse con seguridad aparente. Contrasta su respuesta y no compartas datos que te identifiquen."
+    },
+    {
+     "q": "¿Qué hago si un familiar cree un bulo de salud?",
+     "a": "Escucha su preocupación, comparte una fuente fiable sin confrontar y anímale a comentarlo con su equipo de atención primaria."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Health information online",
+   "resumen": "How to find and appraise online health information, spot misinformation and discuss what you find with your care team.",
+   "lead": "Almost everyone searches online when they have a symptom or receive a diagnosis. The internet can help people understand, prepare questions and make better decisions, but it also spreads hoaxes, unfounded promises and alarmist messages. Knowing how to tell them apart, and talking it through with your team, makes a difference.",
+   "claves": [
+    "Looking for health information is legitimate and useful: what matters is knowing how to appraise it.",
+    "Always ask who is behind the website, what it is based on, when it was updated and whether it is trying to sell you something.",
+    "WHO speaks of an infodemic: too much information, including false or misleading content, that makes good decisions harder.",
+    "AI chatbots can give convincing but wrong answers: always cross-check.",
+    "Bringing what you have read to your appointment helps resolve doubts and decide together."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Online health information includes official websites, professional society portals, patient forums, social media, videos, apps and, increasingly, generative AI assistants. According to INE, in 2025 37.9% of people aged 16 to 74 in Spain had used generative AI tools in the previous three months.",
+      "Quality varies widely. Rigorous resources sit alongside sponsored content, personal testimonies presented as proof and deliberate misinformation. The WHO Regional Office for Europe describes an infodemic as an excess of information, including false or misleading content, that can push people towards unproven treatments and away from protective measures such as vaccines."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "In family practice, people often arrive with information found online. This can be an opportunity: it shows what worries them, what they expect and what they have understood. Ignoring or dismissing it damages trust; discussing it respectfully allows errors to be corrected and accurate points reinforced.",
+      "Misinformation has real consequences: stopping effective treatments, refusing vaccines, spending on ineffective products or delaying consultation for important symptoms. Primary care, with its closeness and continuity, is one of the best places to counter it."
+     ]
+    },
+    {
+     "h": "How it works in the health centre",
+     "p": [
+      "Teams can help people become critical searchers rather than discouraging searching."
+     ],
+     "ul": [
+      "Ask with curiosity: ‘Have you read anything about this? What worried you?’",
+      "Explain simple quality criteria: authorship, sources, date, funding transparency, no miracle promises.",
+      "Recommend reliable sources: health ministry and regional health service websites, MedlinePlus, professional societies and recognised patient organisations.",
+      "Provide plain-language written material after the consultation to reduce unguided searching.",
+      "In community and school activities, work on media and health literacy."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Check who wrote the information and who funds the website.",
+      "Look for the date it was updated and the references it relies on.",
+      "Be wary of miracle cures, of texts urging you to stop treatment, or of anyone selling the product they recommend.",
+      "Cross-check what you read with at least one official source, such as MedlinePlus guidance on evaluating health information.",
+      "Before sharing a message on social media, check where it came from.",
+      "Write down your questions and bring them to your appointment."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Doctors, nurses, paediatricians, pharmacists and other professionals can recommend reliable sources and produce their own plain-language materials. Nurses play a key role in individual and group health education. Libraries and community organisations are allies in teaching digital and search skills.",
+      "When someone brings inaccurate information, it is best to respond without ridicule: acknowledge the concern, explain what the evidence says and why, and keep the conversation open."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Talk to your team before changing or stopping a treatment because of something you have read.",
+      "Get in touch if a search has left you very worried about a symptom that persists.",
+      "Ask before buying supplements or health products online, especially if you take other medicines.",
+      "Do not use the internet to decide whether something is urgent: for chest pain, breathing difficulty, sudden weakness or loss of speech, or a severe allergic reaction, call your local emergency number (112 in Europe)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: professionals dislike it when I search online. Fact: most appreciate knowing what you have read so they can discuss it.",
+      "Myth: if it comes up first in the search engine, it is reliable. Fact: ranking can depend on advertising or popularity, not quality.",
+      "Myth: a video testimonial proves something works. Fact: individual experiences do not replace well-designed studies.",
+      "Myth: natural cannot hurt. Fact: some natural products have side effects and interactions."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which health websites are reliable?",
+     "a": "Official bodies (health ministries, regional health services, WHO), MedlinePlus, professional societies and recognised patient organisations are usually good starting points. Always check authorship and date."
+    },
+    {
+     "q": "Can I use an AI chatbot for information?",
+     "a": "It can help you understand terms or prepare questions, but it can be wrong while sounding confident. Cross-check its answers and do not share identifying data."
+    },
+    {
+     "q": "What should I do if a relative believes a health hoax?",
+     "a": "Listen to their concern, share a reliable source without confrontation and encourage them to discuss it with their primary care team."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "MedlinePlus en español: recursos educativos (incluye la Guía de MedlinePlus para una búsqueda saludable en Internet)",
+    "org": "National Library of Medicine (EE. UU.)",
+    "year": 2026,
+    "url": "https://medlineplus.gov/spanish/acercade/uso/educacion/"
+   },
+   {
+    "t": "Managing the infodemic",
+    "org": "OMS Europa",
+    "year": 2026,
+    "url": "https://www.who.int/europe/activities/managing-the-infodemic"
+   },
+   {
+    "t": "Encuesta sobre Equipamiento y Uso de Tecnologías de Información y Comunicación en los Hogares (TIC-H). Año 2025",
+    "org": "Instituto Nacional de Estadística",
+    "year": 2025,
+    "url": "https://www.ine.es/dyngs/Prensa/TICH2025.htm"
+   },
+   {
+    "t": "Ethics and governance of artificial intelligence for health: Guidance on large multi-modal models",
+    "org": "Organización Mundial de la Salud",
+    "year": 2024,
+    "url": "https://www.who.int/publications-detail-redirect/9789240084759"
+   }
+  ],
+  "relacionadas": [
+   "alfabetizacion-en-salud",
+   "educacion-para-la-salud",
+   "inteligencia-artificial-en-consulta",
+   "decisiones-compartidas",
+   "lectura-critica"
+  ]
+ }
+]

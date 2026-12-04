@@ -1,0 +1,1698 @@
+[
+ {
+  "slug_es": "uso-prudente-de-medicamentos",
+  "img_query": "doctor patient medication review",
+  "es": {
+   "titulo": "Uso prudente de medicamentos",
+   "resumen": "Prescribir con prudencia: revisar indicación, beneficio esperado, efectos adversos, interacciones y preferencias de la persona en cada tratamiento.",
+   "lead": "Los medicamentos son una de las herramientas más poderosas de la medicina, pero también una de las fuentes más frecuentes de daño evitable. Prescribir con prudencia significa usar el fármaco adecuado, para la persona adecuada, el tiempo necesario y con un plan de revisión.",
+   "claves": [
+    "Según la OMS, el daño relacionado con medicamentos supone casi la mitad del daño evitable en la atención sanitaria.",
+    "Cada tratamiento debe tener una indicación clara, un objetivo y un momento previsto para revisarlo.",
+    "Los medicamentos nuevos no siempre son mejores: conviene preferir fármacos con experiencia de uso y seguridad conocida, salvo que haya razones claras.",
+    "La decisión se comparte con la persona, teniendo en cuenta sus prioridades, su vida diaria y su capacidad para seguir el tratamiento.",
+    "Comunicar sospechas de reacciones adversas al Sistema Español de Farmacovigilancia (tarjeta amarilla) ayuda a todos."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La prescripción prudente es una forma de practicar la medicina que pondera cuidadosamente beneficios y riesgos antes de iniciar, mantener o cambiar un medicamento. Se basa en preguntas sencillas: ¿hay una indicación clara? ¿Hay alternativas no farmacológicas? ¿Qué beneficio cabe esperar y en cuánto tiempo? ¿Qué efectos adversos e interacciones son posibles? ¿Qué prefiere la persona?",
+      "NICE, en su guía NG5 sobre optimización de la medicación, plantea que el objetivo no es tomar más o menos fármacos, sino que cada persona obtenga el mejor resultado posible de sus medicamentos, con una toma de decisiones compartida y revisiones estructuradas."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La mayor parte de las recetas se emiten y renuevan en atención primaria, donde además se ve a la persona a lo largo del tiempo. La OMS lanzó en 2017 el reto mundial de seguridad del paciente «Medicación sin daño», con tres áreas prioritarias: polifarmacia, transiciones asistenciales y situaciones de alto riesgo. Su informe de 2023 recuerda que el daño por medicamentos supone casi la mitad del daño evitable en la atención sanitaria.",
+      "En España, la Estrategia de Seguridad del Paciente del SNS 2025-2035 mantiene el uso seguro del medicamento como una prioridad del sistema."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Partir del diagnóstico y del objetivo: tratar a la persona, no un valor analítico aislado.",
+      "Considerar primero medidas no farmacológicas cuando sean eficaces (ejercicio, cambios de hábitos, fisioterapia, psicoterapia).",
+      "Elegir medicamentos con eficacia demostrada en resultados importantes para la persona y con perfil de seguridad conocido.",
+      "Empezar con precaución en personas mayores o frágiles y revisar la respuesta.",
+      "Explicar para qué sirve, cómo tomarlo, qué efectos vigilar y cuándo se revisará.",
+      "Usar herramientas de apoyo como los criterios STOPP/START (versión 3, 2023) en personas mayores.",
+      "Notificar sospechas de reacciones adversas y estar atentos a las alertas de seguridad de la AEMPS."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar para qué es cada medicamento, cuánto tiempo debe tomarlo y qué pasa si no lo toma.",
+      "Llevar a la consulta todos sus medicamentos, incluidos los de venta sin receta, plantas medicinales y suplementos.",
+      "Contar sus preferencias y dificultades: horarios, efectos molestos, coste o dudas.",
+      "No empezar ni dejar un tratamiento por su cuenta sin comentarlo, salvo indicación expresa ante un efecto grave.",
+      "Usar una sola lista de medicación actualizada y compartirla con todos sus profesionales.",
+      "Comunicar posibles efectos adversos a su equipo; también puede notificarlos directamente en notificaRAM.es."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia prescribe y revisa; enfermería refuerza la educación, detecta dificultades de adherencia y efectos adversos y, en España, puede indicar ciertos medicamentos según la normativa; la farmacia de atención primaria apoya con revisiones, información y alertas; la farmacia comunitaria detecta problemas en la dispensación. Una comunicación fluida entre todos evita errores y duplicidades."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si cree que un medicamento le sienta mal, si tiene dudas sobre cómo tomarlo o si ha olvidado varias dosis.",
+      "Consulte si toma muchos medicamentos y nadie los ha revisado en el último año.",
+      "Llame al 112 ante una reacción alérgica grave (hinchazón de cara o garganta, dificultad para respirar), sangrado importante, confusión o somnolencia intensa tras tomar un fármaco.",
+      "Ante una posible intoxicación, llame al 112 o al Servicio de Información Toxicológica (91 562 04 20)."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si un medicamento es nuevo, será mejor. Realidad: los fármacos nuevos tienen menos experiencia de uso y su seguridad a largo plazo se conoce peor.",
+      "Mito: los productos naturales no tienen riesgos. Realidad: pueden tener efectos adversos e interacciones; conviene comentarlos.",
+      "Mito: cuantas más pastillas, mejor cuidado. Realidad: más fármacos implican más riesgo de efectos adversos e interacciones; importa que cada uno aporte beneficio.",
+      "Mito: si ya me encuentro bien, puedo dejarlo. Realidad: algunos tratamientos deben mantenerse o retirarse de forma gradual; consúltelo antes."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es una reacción adversa?",
+     "a": "Es una respuesta nociva y no deseada a un medicamento. Puede ser leve o grave. Si sospecha una, coméntela con su equipo o notifíquela en notificaRAM.es, la web del Sistema Español de Farmacovigilancia."
+    },
+    {
+     "q": "¿Por qué mi médica no me receta lo que he visto en internet?",
+     "a": "Porque la decisión tiene en cuenta su situación concreta, la evidencia disponible y los riesgos. Pregunte las razones: una buena decisión se explica y se comparte."
+    },
+    {
+     "q": "¿Cada cuánto deben revisarse mis medicamentos?",
+     "a": "Al menos una vez al año si toma tratamientos crónicos, y siempre que cambie algo importante: un ingreso, un nuevo diagnóstico o un efecto adverso."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Prudent prescribing",
+   "resumen": "Prescribing with care: reviewing indication, expected benefit, adverse effects, interactions and the person's preferences for every treatment.",
+   "lead": "Medicines are among the most powerful tools in medicine, but also one of the most common sources of avoidable harm. Prudent prescribing means using the right medicine, for the right person, for as long as needed and with a plan for review.",
+   "claves": [
+    "According to the WHO, medication-related harm accounts for nearly half of all preventable harm in health care.",
+    "Every treatment should have a clear indication, a goal and a planned review date.",
+    "Newer medicines are not always better: well-established medicines with a known safety record are usually preferable unless there is a clear reason.",
+    "Decisions are shared with the person, taking into account their priorities, daily life and ability to follow the treatment.",
+    "Reporting suspected adverse reactions (the Yellow Card scheme in Spain and the UK) benefits everyone."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Prudent prescribing is a way of practising medicine that carefully weighs benefits and risks before starting, continuing or changing a medicine. It rests on simple questions: is there a clear indication? Are there non-drug alternatives? What benefit can be expected, and how soon? Which adverse effects and interactions are possible? What does the person prefer?",
+      "In its guideline NG5 on medicines optimisation, NICE states that the aim is not to take more or fewer medicines but for each person to get the best possible outcome from their medicines, through shared decision-making and structured reviews."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most prescriptions are issued and renewed in primary care, where people are also seen over time. In 2017 the WHO launched the Global Patient Safety Challenge 'Medication Without Harm', with three priority areas: polypharmacy, transitions of care and high-risk situations. Its 2023 policy brief notes that medication-related harm accounts for nearly half of preventable harm in health care.",
+      "In Spain, the National Health System Patient Safety Strategy 2025-2035 keeps safe medication use as a system priority."
+     ]
+    },
+    {
+     "h": "How it is managed in the health centre",
+     "ul": [
+      "Start from the diagnosis and the goal: treat the person, not an isolated test result.",
+      "Consider non-drug measures first where they are effective (exercise, lifestyle change, physiotherapy, psychological therapy).",
+      "Choose medicines with proven effect on outcomes that matter to the person and a known safety profile.",
+      "Start cautiously in older or frail people and review the response.",
+      "Explain what the medicine is for, how to take it, which effects to watch for and when it will be reviewed.",
+      "Use support tools such as the STOPP/START criteria (version 3, 2023) for older people.",
+      "Report suspected adverse reactions and keep up with medicines regulator safety alerts."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask what each medicine is for, how long to take it and what happens if you do not.",
+      "Bring all your medicines to appointments, including over-the-counter products, herbal remedies and supplements.",
+      "Share your preferences and difficulties: timing, unpleasant effects, cost or doubts.",
+      "Do not start or stop a treatment on your own without discussing it, unless you have been told to do so for a serious reaction.",
+      "Keep a single, up-to-date medicines list and share it with all your health professionals.",
+      "Tell your team about possible side effects; in many countries you can also report them directly to the medicines regulator."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Family doctors prescribe and review; nurses reinforce education, spot adherence problems and side effects and, in Spain, may authorise certain medicines under specific regulations; primary care pharmacists support reviews, information and alerts; community pharmacists pick up problems at the point of dispensing. Good communication between them all prevents errors and duplication."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you think a medicine is disagreeing with you, if you are unsure how to take it or if you have missed several doses.",
+      "Ask for a review if you take many medicines and nobody has reviewed them in the past year.",
+      "Call your local emergency number (112 in Europe) for a severe allergic reaction (swelling of the face or throat, difficulty breathing), heavy bleeding, confusion or marked drowsiness after taking a medicine.",
+      "For a possible poisoning, call your local emergency number (112 in Europe) or your national poisons information service (in Spain, the Toxicology Information Service: 91 562 04 20)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a new medicine must be better. Fact: newer medicines have less experience of use and their long-term safety is less well known.",
+      "Myth: natural products carry no risk. Fact: they can cause side effects and interactions, so mention them.",
+      "Myth: more pills means better care. Fact: more medicines mean more risk of side effects and interactions; what matters is that each one adds benefit.",
+      "Myth: if I feel well, I can stop. Fact: some treatments must be continued or tapered gradually; ask first."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is an adverse drug reaction?",
+     "a": "A harmful, unintended response to a medicine. It may be mild or serious. If you suspect one, tell your team or report it through your country's pharmacovigilance system (in Spain, notificaRAM.es)."
+    },
+    {
+     "q": "Why won't my doctor prescribe what I saw online?",
+     "a": "Because the decision takes into account your particular situation, the available evidence and the risks. Ask for the reasons: a good decision is explained and shared."
+    },
+    {
+     "q": "How often should my medicines be reviewed?",
+     "a": "At least once a year if you take long-term treatment, and whenever something important changes: a hospital stay, a new diagnosis or a side effect."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes (NG5)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2015,
+    "url": "https://www.nice.org.uk/guidance/NG5/chapter/finding-more-information-and-committee-details"
+   },
+   {
+    "t": "Medication without harm: policy brief",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2023,
+    "url": "https://www.who.int/publications/i/item/9789240062764"
+   },
+   {
+    "t": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Periodo 2025-2035",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/docs/estrategia_seguridad_paciente_T25_35.pdf"
+   },
+   {
+    "t": "STOPP/START criteria for potentially inappropriate prescribing in older people: version 3",
+    "org": "European Geriatric Medicine (O'Mahony D, et al.)",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37256475/"
+   },
+   {
+    "t": "Multimorbidity: clinical assessment and management (NG56)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2016,
+    "url": "https://nice.org.uk/guidance/ng56/resources/multimorbidity-clinical-assessment-and-management-1837516654789"
+   }
+  ],
+  "relacionadas": [
+   "polifarmacia-y-deprescripcion",
+   "conciliacion-de-la-medicacion",
+   "receta-y-plan-de-medicacion",
+   "prevencion-de-la-sobremedicalizacion",
+   "decisiones-compartidas"
+  ]
+ },
+ {
+  "slug_es": "polifarmacia-y-deprescripcion",
+  "img_query": "pill organizer many medications elderly",
+  "es": {
+   "titulo": "Polifarmacia y deprescripción",
+   "resumen": "Tomar muchos medicamentos aumenta los riesgos. Cómo se revisan los tratamientos y se retiran de forma segura y supervisada los que ya no aportan.",
+   "lead": "Con la edad y las enfermedades crónicas, la lista de medicamentos tiende a crecer. Revisarla periódicamente y retirar o ajustar lo que ya no aporta beneficio, siempre de forma individualizada y supervisada, es una de las intervenciones de seguridad más útiles en atención primaria.",
+   "claves": [
+    "La polifarmacia suele definirse como tomar cinco o más medicamentos a la vez; lo importante es si cada uno sigue siendo adecuado.",
+    "La OMS incluye la polifarmacia entre las tres áreas prioritarias de su reto «Medicación sin daño».",
+    "Deprescribir es un proceso planificado y supervisado de reducir o retirar fármacos cuyo riesgo supera al beneficio, no un abandono del tratamiento.",
+    "Los criterios STOPP/START versión 3 (2023) recogen 133 criterios de medicación potencialmente inapropiada y 57 de omisiones en personas mayores.",
+    "Las prioridades y la esperanza de vida de la persona cambian qué tratamientos tienen sentido."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablamos de polifarmacia cuando una persona toma varios medicamentos de forma simultánea; el umbral de cinco o más es el más usado. No siempre es un problema: muchas personas necesitan varios tratamientos. Se habla de polifarmacia inapropiada cuando hay fármacos sin indicación clara, duplicados, con riesgo de interacción, mal tolerados o cuyo beneficio ya no compensa.",
+      "La deprescripción es el proceso de identificar esos medicamentos y reducir su dosis o retirarlos de forma gradual y supervisada, con seguimiento de lo que ocurre después. Es tan parte de la buena práctica como prescribir."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El informe técnico de la OMS sobre seguridad de la medicación en la polifarmacia (2019) relaciona el problema con el envejecimiento y la multimorbilidad y propone revisiones de la medicación centradas en la persona. Más fármacos implican más riesgo de efectos adversos, interacciones, caídas, confusión, ingresos hospitalarios y carga de tratamiento.",
+      "La guía NICE NG56 sobre multimorbilidad recomienda un enfoque específico para personas que toman muchos medicamentos, que sopese beneficios y riesgos de cada tratamiento recomendado por guías de una sola enfermedad y lo comente con la persona según sus preferencias."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Revisión estructurada: reunir todos los medicamentos (también sin receta y suplementos) y comprobar qué toma realmente la persona.",
+      "Preguntar por objetivos y prioridades: qué es lo más importante para ella ahora.",
+      "Revisar indicación, beneficio esperado, tiempo hasta el beneficio, efectos adversos e interacciones de cada fármaco.",
+      "Usar herramientas validadas: criterios STOPP/START v3, criterios de Beers o listas de medicamentos de riesgo de caídas.",
+      "Priorizar: empezar por los fármacos con más riesgo o menos beneficio, de uno en uno.",
+      "Retirar de forma gradual cuando sea necesario (por ejemplo, con hipnóticos, antidepresivos u opioides) y planificar el seguimiento.",
+      "Registrar los cambios en la historia clínica y en el plan de medicación compartido para que lo vean todos los profesionales."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Pedir una revisión de su medicación si toma muchos fármacos o si nota efectos que le preocupan.",
+      "Llevar todos los medicamentos a la consulta en una bolsa (la «revisión de la bolsa marrón»).",
+      "Explicar con sinceridad qué toma, qué no toma y por qué.",
+      "Compartir qué le importa: evitar mareos, dormir bien, mantener la cabeza clara, reducir pastillas.",
+      "No retirar medicamentos por su cuenta: algunos pueden provocar síntomas de retirada o empeoramiento si se suspenden de golpe.",
+      "Comunicar cualquier cambio en cómo se encuentra tras un ajuste."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia lidera las decisiones clínicas con la persona; la farmacia de atención primaria y la comunitaria aportan revisiones sistemáticas y detección de interacciones; enfermería detecta problemas de manejo en domicilio, adherencia y efectos adversos y apoya el seguimiento; cuando intervienen otras especialidades, la comunicación evita que una retire lo que otra ha iniciado sin acuerdo. En residencias y personas con atención domiciliaria, la revisión conjunta es especialmente valiosa."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si toma cinco o más medicamentos y no se han revisado en el último año.",
+      "Consulte si tiene mareos, caídas, somnolencia, estreñimiento, confusión o cansancio que podrían estar relacionados con la medicación.",
+      "Consulte si tras retirar un fármaco reaparecen los síntomas o aparecen otros nuevos.",
+      "Llame al 112 ante confusión brusca, somnolencia intensa, desmayo, sangrado importante o reacción alérgica grave."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si me quitan un medicamento es porque ya no me cuidan. Realidad: retirar lo que no aporta es una forma de cuidado y de seguridad.",
+      "Mito: los medicamentos crónicos son para siempre. Realidad: la necesidad cambia con el tiempo y conviene revisarla.",
+      "Mito: lo que me recetó el especialista no se puede tocar. Realidad: cualquier tratamiento puede revisarse, idealmente de forma coordinada entre profesionales.",
+      "Mito: deprescribir es dejar todo de golpe. Realidad: es un proceso gradual, priorizado y con seguimiento."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué son los criterios STOPP/START?",
+     "a": "Una herramienta europea para revisar la medicación de personas mayores. STOPP señala medicamentos potencialmente inapropiados y START tratamientos beneficiosos que podrían estar faltando. Su versión 3 se publicó en 2023."
+    },
+    {
+     "q": "¿Qué medicamentos se suelen revisar primero?",
+     "a": "Los que más riesgo tienen o menos beneficio aportan en cada caso; con frecuencia, sedantes e hipnóticos, fármacos que causan mareo o caídas, tratamientos duplicados o preventivos cuyo beneficio tarda años en llegar."
+    },
+    {
+     "q": "¿Puedo pedir yo una revisión?",
+     "a": "Sí. Pídala a su médica, médico, enfermera o farmacéutico de referencia. Llevar la lista y los envases facilita mucho la revisión."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Polypharmacy and deprescribing",
+   "resumen": "Taking many medicines increases risk. How treatments are reviewed and those that no longer help are stopped safely and under supervision.",
+   "lead": "With age and long-term conditions, medicine lists tend to grow. Reviewing them regularly and stopping or adjusting what no longer helps, always individually and under supervision, is one of the most useful safety interventions in primary care.",
+   "claves": [
+    "Polypharmacy is usually defined as taking five or more medicines at the same time; what matters is whether each one is still appropriate.",
+    "The WHO lists polypharmacy among the three priority areas of its 'Medication Without Harm' challenge.",
+    "Deprescribing is a planned, supervised process of reducing or stopping medicines whose risk outweighs their benefit, not abandoning treatment.",
+    "The STOPP/START criteria version 3 (2023) include 133 criteria for potentially inappropriate medicines and 57 for omissions in older people.",
+    "A person's priorities and life expectancy change which treatments make sense."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Polypharmacy means taking several medicines at once; five or more is the most widely used threshold. It is not always a problem: many people need several treatments. It becomes problematic polypharmacy when there are medicines without a clear indication, duplicates, risky interactions, poorly tolerated medicines or medicines whose benefit no longer justifies them.",
+      "Deprescribing is the process of identifying those medicines and reducing or stopping them gradually and under supervision, monitoring what happens next. It is as much a part of good practice as prescribing."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The WHO technical report on medication safety in polypharmacy (2019) links the problem to population ageing and multiple long-term conditions and calls for person-centred medication reviews. More medicines mean greater risk of adverse effects, interactions, falls, confusion, hospital admissions and treatment burden.",
+      "NICE guideline NG56 on multimorbidity recommends a tailored approach for people taking many medicines, weighing the benefits and risks of each treatment recommended by single-condition guidelines and discussing them with the person in light of their preferences."
+     ]
+    },
+    {
+     "h": "How it is managed in the health centre",
+     "ul": [
+      "Structured review: gather all medicines (including over-the-counter products and supplements) and check what the person actually takes.",
+      "Ask about goals and priorities: what matters most to them now.",
+      "Review the indication, expected benefit, time to benefit, adverse effects and interactions of each medicine.",
+      "Use validated tools: STOPP/START v3, the Beers criteria or lists of fall-risk-increasing drugs.",
+      "Prioritise: start with the medicines carrying most risk or least benefit, one at a time.",
+      "Taper gradually where needed (for example with sleeping tablets, antidepressants or opioids) and plan follow-up.",
+      "Record changes in the clinical record and the shared medicines plan so all professionals can see them."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask for a medicines review if you take many medicines or notice effects that worry you.",
+      "Bring all your medicines to the appointment in a bag (the 'brown bag review').",
+      "Be honest about what you take, what you do not and why.",
+      "Share what matters to you: avoiding dizziness, sleeping well, keeping a clear head, taking fewer tablets.",
+      "Do not stop medicines on your own: some can cause withdrawal symptoms or relapse if stopped suddenly.",
+      "Report any change in how you feel after an adjustment."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Family doctors lead clinical decisions with the person; primary care and community pharmacists provide systematic reviews and interaction checks; nurses identify problems with managing medicines at home, adherence and side effects and support follow-up; when other specialists are involved, communication prevents one stopping what another started without agreement. In care homes and for housebound people, joint reviews are especially valuable."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Ask for a review if you take five or more medicines and they have not been reviewed in the past year.",
+      "Seek advice if you have dizziness, falls, drowsiness, constipation, confusion or tiredness that might be linked to your medicines.",
+      "Seek advice if symptoms return or new ones appear after a medicine is stopped.",
+      "Call your local emergency number (112 in Europe) for sudden confusion, marked drowsiness, fainting, heavy bleeding or a severe allergic reaction."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if they stop a medicine, they have stopped caring for me. Fact: stopping what does not help is a form of care and safety.",
+      "Myth: long-term medicines are for life. Fact: needs change over time and are worth reviewing.",
+      "Myth: what the specialist prescribed cannot be touched. Fact: any treatment can be reviewed, ideally in coordination between professionals.",
+      "Myth: deprescribing means stopping everything at once. Fact: it is a gradual, prioritised and monitored process."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What are the STOPP/START criteria?",
+     "a": "A European tool for reviewing older people's medicines. STOPP flags potentially inappropriate medicines and START flags beneficial treatments that may be missing. Version 3 was published in 2023."
+    },
+    {
+     "q": "Which medicines are usually reviewed first?",
+     "a": "Those with the most risk or least benefit in each case; often sedatives and sleeping tablets, medicines that cause dizziness or falls, duplicated treatments, or preventive medicines whose benefit takes years to appear."
+    },
+    {
+     "q": "Can I ask for a review myself?",
+     "a": "Yes. Ask your doctor, nurse or pharmacist. Bringing your list and the packets makes the review much easier."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "STOPP/START criteria for potentially inappropriate prescribing in older people: version 3",
+    "org": "European Geriatric Medicine (O'Mahony D, et al.)",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37256475/"
+   },
+   {
+    "t": "Medication safety in polypharmacy: technical report",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2019,
+    "url": "https://www.who.int/publications/i/item/medication-safety-in-polypharmacy-technical-report"
+   },
+   {
+    "t": "Medication without harm: policy brief",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2023,
+    "url": "https://www.who.int/publications/i/item/9789240062764"
+   },
+   {
+    "t": "Multimorbidity: clinical assessment and management (NG56)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2016,
+    "url": "https://nice.org.uk/guidance/ng56/resources/multimorbidity-clinical-assessment-and-management-1837516654789"
+   },
+   {
+    "t": "Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes (NG5)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2015,
+    "url": "https://www.nice.org.uk/guidance/NG5/chapter/finding-more-information-and-committee-details"
+   }
+  ],
+  "relacionadas": [
+   "uso-prudente-de-medicamentos",
+   "multimorbilidad",
+   "prevencion-de-caidas",
+   "conciliacion-de-la-medicacion",
+   "atencion-en-residencias"
+  ]
+ },
+ {
+  "slug_es": "pruebas-con-una-pregunta",
+  "img_query": "blood test laboratory sample tubes",
+  "es": {
+   "titulo": "Pruebas con una pregunta",
+   "resumen": "Cada análisis o prueba de imagen debería responder a una pregunta clínica. Por qué más pruebas no siempre es mejor y cómo se decide en atención primaria.",
+   "lead": "Pedir una prueba parece siempre una buena idea: «por si acaso». Pero ninguna prueba es perfecta, y sus resultados solo son útiles si responden a una pregunta concreta y pueden cambiar lo que se va a hacer. En atención primaria, pedir con criterio protege a las personas de falsos positivos, ansiedad y tratamientos innecesarios.",
+   "claves": [
+    "Una buena prueba empieza por una pregunta: ¿qué quiero saber y qué haré según el resultado?",
+    "El valor de un resultado depende de la probabilidad previa de enfermedad: la misma prueba significa cosas distintas en personas distintas.",
+    "Los falsos positivos y los hallazgos casuales pueden desencadenar más pruebas, ansiedad y tratamientos innecesarios.",
+    "Guías como NICE NG59 desaconsejan, por ejemplo, la imagen rutinaria en el dolor lumbar en atención no especializada.",
+    "La espera vigilada, con una red de seguridad clara, es a veces la mejor «prueba»."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Pedir pruebas «con una pregunta» significa solicitar un análisis, una imagen u otra exploración solo cuando hay una duda clínica concreta que la prueba puede resolver y cuando la respuesta va a influir en una decisión: tratar, no tratar, derivar, tranquilizar o vigilar.",
+      "Todas las pruebas tienen límites. La sensibilidad indica cuántas personas enfermas detecta y la especificidad cuántas sanas descarta correctamente. Cuando la probabilidad previa de enfermedad es baja, incluso una prueba buena produce muchos falsos positivos. Por eso se valora primero la historia clínica y la exploración, y después se decide qué prueba aporta."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria ve muchos síntomas en fases iniciales, cuando la mayoría tienen causas benignas. Pedir pruebas sin una pregunta clara aumenta los hallazgos casuales, los resultados «límite» y la cascada de nuevas pruebas, consultas y, a veces, intervenciones con riesgos propios. También consume tiempo y recursos que otras personas necesitan.",
+      "La Estrategia de Seguridad del Paciente del SNS 2025-2035 ofrece un marco común para reforzar la seguridad clínica en todos los niveles asistenciales, también en el proceso diagnóstico, y sociedades científicas españolas, como la semFYC, han publicado recomendaciones de «no hacer» sobre pruebas innecesarias."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Escuchar y explorar bien antes de pedir: la mayoría de los diagnósticos en atención primaria se orientan con la historia clínica.",
+      "Formular la pregunta: «¿Tiene una anemia que explique el cansancio?» es mejor que «analítica completa».",
+      "Estimar la probabilidad previa y pensar qué haría con un resultado positivo y con uno negativo.",
+      "Elegir la prueba más útil, segura y accesible, no la más sofisticada.",
+      "Explicar a la persona qué se busca, qué puede salir y qué limitaciones tiene la prueba.",
+      "Dar un plan para los resultados: cómo y cuándo se comunicarán y quién los revisará.",
+      "Cuando no hace falta una prueba, ofrecer espera vigilada con señales de alarma y una nueva cita si no mejora."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar: ¿para qué es esta prueba?, ¿qué haremos según el resultado?, ¿qué pasa si no me la hago?",
+      "Contar con detalle sus síntomas y preocupaciones: a veces lo que tranquiliza es una buena explicación, no una prueba.",
+      "Preguntar cómo recibirá los resultados y no dar por hecho que «si no me llaman, está bien».",
+      "Evitar repetir pruebas recientes hechas en otro centro: lleve los informes o compruebe que están en la historia compartida.",
+      "Desconfiar de chequeos o pruebas comerciales sin indicación clara."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería de familia deciden la mayoría de las solicitudes; el laboratorio y radiología aportan consejo sobre la prueba adecuada; administración y enfermería facilitan que los resultados lleguen y se revisen. Los sistemas de alerta de resultados críticos y la revisión sistemática de pruebas pendientes forman parte de la seguridad. Las sesiones clínicas y los datos de variabilidad ayudan al equipo a revisar sus patrones de petición."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si los síntomas empeoran, cambian o no mejoran en el plazo acordado tras la espera vigilada.",
+      "Consulte si no ha recibido el resultado de una prueba en el tiempo previsto.",
+      "Llame al 112 ante dolor en el pecho, dificultad para respirar intensa, debilidad brusca de un lado del cuerpo, dificultad para hablar, desmayo o sangrado importante: en estas situaciones no hay que esperar a ninguna prueba programada."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: una analítica completa lo detecta todo. Realidad: no existe la analítica completa; cada prueba busca cosas concretas y puede dar falsos resultados.",
+      "Mito: más pruebas significan mejor medicina. Realidad: las pruebas innecesarias pueden causar daño por falsos positivos, radiación o procedimientos adicionales.",
+      "Mito: si la resonancia de la espalda muestra desgaste, eso explica mi dolor. Realidad: muchos cambios degenerativos aparecen en personas sin dolor y no orientan el tratamiento.",
+      "Mito: si el médico no pide pruebas, no me toma en serio. Realidad: decidir no pedir una prueba, con explicación y seguimiento, es también un acto clínico."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es un falso positivo?",
+     "a": "Un resultado que sugiere una enfermedad que en realidad no existe. Puede llevar a más pruebas, preocupación e incluso tratamientos innecesarios. Son más frecuentes cuando la probabilidad previa de enfermedad es baja."
+    },
+    {
+     "q": "¿Qué es un hallazgo casual?",
+     "a": "Algo que aparece en una prueba sin relación con el motivo por el que se pidió. La mayoría no tienen importancia, pero pueden generar inquietud y nuevas pruebas."
+    },
+    {
+     "q": "¿Puedo pedir una prueba aunque mi médica no la crea necesaria?",
+     "a": "Puede plantearlo y pedir que le expliquen las razones. Una decisión compartida tiene en cuenta sus preocupaciones, los beneficios y los riesgos de hacerla y de no hacerla."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Question-driven testing",
+   "resumen": "Every blood test or scan should answer a clinical question. Why more tests are not always better and how primary care decides.",
+   "lead": "Ordering a test always seems like a good idea, 'just in case'. But no test is perfect, and results are only useful if they answer a specific question and could change what happens next. In primary care, careful test ordering protects people from false positives, anxiety and unnecessary treatment.",
+   "claves": [
+    "A good test starts with a question: what do I want to know, and what will I do depending on the result?",
+    "The value of a result depends on the prior probability of disease: the same test means different things in different people.",
+    "False positives and incidental findings can trigger more tests, anxiety and unnecessary treatment.",
+    "Guidelines such as NICE NG59 advise against, for example, routine imaging for low back pain in non-specialist settings.",
+    "Watchful waiting with a clear safety net is sometimes the best 'test'."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Question-driven testing means ordering a blood test, scan or other investigation only when there is a specific clinical question the test can answer and when the answer will affect a decision: treating, not treating, referring, reassuring or monitoring.",
+      "All tests have limits. Sensitivity tells us how many people with the disease are detected, and specificity how many without it are correctly ruled out. When the prior probability of disease is low, even a good test produces many false positives. That is why history and examination come first, followed by deciding which test adds value."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care sees many symptoms at an early stage, when most have benign causes. Ordering tests without a clear question increases incidental findings, borderline results and cascades of further tests, appointments and sometimes interventions with risks of their own. It also uses time and resources that other people need.",
+      "The Spanish National Health System Patient Safety Strategy 2025-2035 provides a common framework for strengthening clinical safety at every level of care, including the diagnostic process, and Spanish scientific societies such as semFYC have published 'do not do' recommendations on unnecessary tests."
+     ]
+    },
+    {
+     "h": "How it is managed in the health centre",
+     "ul": [
+      "Listen and examine carefully before ordering: most diagnoses in primary care are guided by the history.",
+      "Frame the question: 'Is there anaemia that explains the tiredness?' is better than 'full blood work'.",
+      "Estimate the prior probability and think about what you would do with a positive and with a negative result.",
+      "Choose the most useful, safe and accessible test, not the most sophisticated.",
+      "Explain to the person what is being looked for, what might come back and the test's limitations.",
+      "Agree a plan for results: how and when they will be communicated and who will review them.",
+      "When a test is not needed, offer watchful waiting with warning signs and a follow-up appointment if things do not improve."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask: what is this test for? What will we do depending on the result? What happens if I do not have it?",
+      "Describe your symptoms and concerns in detail: sometimes a good explanation, not a test, is what reassures.",
+      "Ask how you will get the results, and do not assume that 'no news is good news'.",
+      "Avoid repeating recent tests done elsewhere: bring the reports or check they are in the shared record.",
+      "Be wary of commercial check-ups or tests without a clear reason."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Family doctors and nurses make most test requests; laboratory and radiology colleagues advise on the right test; administrative staff and nurses help make sure results arrive and are reviewed. Alerts for critical results and systematic review of pending tests are part of safety. Clinical meetings and variation data help the team review its ordering patterns."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if symptoms get worse, change or do not improve within the agreed time after watchful waiting.",
+      "Contact your practice if you have not received a test result when expected.",
+      "Call your local emergency number (112 in Europe) for chest pain, severe breathlessness, sudden weakness on one side of the body, difficulty speaking, fainting or heavy bleeding: in these situations, do not wait for any scheduled test."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a full blood test picks up everything. Fact: there is no such thing as a full blood test; each test looks for specific things and can give misleading results.",
+      "Myth: more tests mean better medicine. Fact: unnecessary tests can cause harm through false positives, radiation or further procedures.",
+      "Myth: if my back MRI shows wear and tear, that explains my pain. Fact: many degenerative changes appear in people without pain and do not guide treatment.",
+      "Myth: if the doctor does not order tests, they are not taking me seriously. Fact: deciding not to test, with an explanation and follow-up, is also a clinical act."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is a false positive?",
+     "a": "A result suggesting a disease that is not actually present. It can lead to more tests, worry and even unnecessary treatment. False positives are more common when the prior probability of disease is low."
+    },
+    {
+     "q": "What is an incidental finding?",
+     "a": "Something that shows up on a test unrelated to the reason it was ordered. Most are unimportant, but they can cause worry and further tests."
+    },
+    {
+     "q": "Can I ask for a test even if my doctor thinks it is unnecessary?",
+     "a": "You can raise it and ask for the reasons. A shared decision takes into account your concerns and the benefits and risks of testing and of not testing."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Low back pain and sciatica in over 16s: assessment and management (NG59)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2020,
+    "url": "https://www.nice.org.uk/guidance/ng59/resources/low-back-pain-and-sciatica-in-over-16s-assessment-and-management-1837521693637"
+   },
+   {
+    "t": "Multimorbidity: clinical assessment and management (NG56)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2016,
+    "url": "https://nice.org.uk/guidance/ng56/resources/multimorbidity-clinical-assessment-and-management-1837516654789"
+   },
+   {
+    "t": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Periodo 2025-2035",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/docs/estrategia_seguridad_paciente_T25_35.pdf"
+   }
+  ],
+  "relacionadas": [
+   "prevencion-de-la-sobremedicalizacion",
+   "cribados-con-criterio",
+   "recomendaciones-no-hacer",
+   "seguimiento-y-red-de-seguridad",
+   "sintomas-sin-diagnostico-cerrado"
+  ]
+ },
+ {
+  "slug_es": "derivacion-y-retorno",
+  "img_query": "doctor writing referral letter",
+  "es": {
+   "titulo": "Derivación y retorno",
+   "resumen": "Una buena derivación lleva una pregunta clara, la información relevante y un reparto de responsabilidades. Y el retorno cierra el círculo.",
+   "lead": "Cuando el equipo de atención primaria pide la opinión de otra especialidad o servicio, la calidad de esa comunicación influye en la seguridad y en el tiempo que tarda la persona en recibir respuesta. Derivar bien y recibir un buen retorno es trabajo de ambas partes.",
+   "claves": [
+    "Una derivación útil formula una pregunta concreta y explica qué se ha hecho ya.",
+    "Debe incluir la información clínica relevante, la medicación actual y las preferencias de la persona.",
+    "El informe de retorno debe responder a la pregunta, proponer un plan y aclarar quién hace cada cosa.",
+    "Las consultas electrónicas (interconsulta no presencial) permiten resolver muchas dudas sin desplazar a la persona.",
+    "La atención primaria mantiene la continuidad: la persona sigue teniendo a su equipo de referencia durante todo el proceso."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La derivación es la solicitud, desde un profesional o servicio, de la valoración o la intervención de otro: por ejemplo, de medicina de familia a cardiología, de enfermería a trabajo social o de pediatría a salud mental infantil. El retorno es la respuesta: el informe, la propuesta de tratamiento y la devolución del seguimiento al equipo que derivó.",
+      "En España, la medicina de familia actúa como puerta de entrada y coordinadora del recorrido de la persona por el sistema sanitario. La calidad de la derivación y del retorno es uno de los puntos donde se gana o se pierde información."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Cada vez que una persona pasa de un profesional o nivel asistencial a otro, hay riesgo de que se pierdan datos, se dupliquen pruebas o nadie asuma una tarea. El informe técnico de la OMS sobre seguridad de la medicación en las transiciones asistenciales (2019) señala que las discrepancias de medicación afectan a casi todas las personas que cambian de ámbito asistencial.",
+      "La guía NICE NG56 sobre multimorbilidad insiste en coordinar la atención entre servicios y en acordar con la persona quién es responsable de qué. La Estrategia de Seguridad del Paciente del SNS 2025-2035 ofrece el marco común para reforzar la seguridad en todos los niveles."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "ul": [
+      "Antes de derivar: valorar si la pregunta puede resolverse en el propio centro, con una consulta electrónica o con una sesión conjunta.",
+      "La solicitud incluye: motivo y pregunta concreta, datos relevantes de la historia y la exploración, pruebas hechas, medicación actual y alergias, preferencias de la persona y grado de prioridad.",
+      "Prioridad adecuada: ordinaria, preferente o urgente, según criterios acordados localmente (por ejemplo, circuitos de diagnóstico rápido ante sospecha de cáncer).",
+      "Información a la persona: por qué se deriva, qué puede esperar y qué hacer si empeora mientras espera.",
+      "El retorno responde a la pregunta, explica el diagnóstico y el plan, detalla cambios de medicación y define quién hace el seguimiento.",
+      "Al recibir el retorno, el equipo de atención primaria revisa, concilia la medicación y comenta el plan con la persona."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Una explicación de por qué se le deriva y qué pregunta se plantea.",
+      "Información sobre tiempos aproximados y cómo se le avisará de la cita.",
+      "Instrucciones sobre qué hacer si los síntomas empeoran mientras espera.",
+      "Que su equipo de atención primaria siga siendo su referencia y revise con usted el informe.",
+      "Que se respeten sus preferencias, incluida la de no ser derivada si así lo decide tras informarse."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "Las listas de espera, las derivaciones incompletas, los informes de retorno que no llegan o que no responden a la pregunta, y los sistemas informáticos que no se comunican siguen siendo problemas frecuentes. También ocurre que nadie asume una tarea (por ejemplo, quién pide la siguiente analítica) porque cada parte cree que la hará la otra.",
+      "Herramientas como la historia clínica compartida, las consultas electrónicas y los protocolos conjuntos entre atención primaria y hospitalaria ayudan a reducir estas brechas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Contacte con su centro de salud si sus síntomas empeoran mientras espera la cita con otra especialidad.",
+      "Contacte si no ha recibido la cita en el plazo que le indicaron o si tiene dudas sobre el informe recibido.",
+      "Llame al 112 ante síntomas graves o súbitos (dolor en el pecho, dificultad para respirar, debilidad brusca de un lado del cuerpo, sangrado importante), sin esperar a la cita programada."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Una derivación poco útil: «Valoración por cardiología». Una derivación útil: «Mujer de 68 años con disnea de esfuerzo progresiva en tres meses, ECG con fibrilación auricular nueva, analítica adjunta. ¿Precisa ecocardiograma y ajuste del tratamiento? Medicación actual y preferencias, en el informe».",
+      "Un retorno útil: responde a la pregunta, indica qué medicamentos se cambian y por qué, y especifica qué controles hará atención primaria y cuándo volver a derivar."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Por qué tengo que pasar por mi médica de familia para ir a un especialista?",
+     "a": "Porque en el Sistema Nacional de Salud la atención primaria coordina la atención, resuelve muchos problemas sin necesidad de derivar y aporta la información necesaria para que la consulta especializada sea útil."
+    },
+    {
+     "q": "¿Qué es una interconsulta electrónica?",
+     "a": "Una consulta entre profesionales a través de la historia clínica, sin que la persona tenga que desplazarse. Permite resolver dudas, orientar pruebas o priorizar mejor una cita presencial."
+    },
+    {
+     "q": "¿Quién me sigue después de ver al especialista?",
+     "a": "Lo ideal es que el informe lo aclare. En la mayoría de los casos, su equipo de atención primaria retoma el seguimiento con las recomendaciones recibidas."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Referral and feedback",
+   "resumen": "A good referral carries a clear question, the relevant information and a shared understanding of responsibilities. Feedback closes the loop.",
+   "lead": "When the primary care team asks for the opinion of another specialty or service, the quality of that communication affects safety and how long the person waits for an answer. Referring well and receiving good feedback is a job for both sides.",
+   "claves": [
+    "A useful referral asks a specific question and explains what has already been done.",
+    "It should include the relevant clinical information, current medicines and the person's preferences.",
+    "The reply should answer the question, propose a plan and make clear who does what.",
+    "Electronic consultations (advice and guidance) can resolve many queries without the person having to travel.",
+    "Primary care provides continuity: the person keeps their usual team throughout."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A referral is a request from one professional or service for another to assess or intervene: for example, from a family doctor to cardiology, from a nurse to social work, or from a paediatrician to child mental health services. Feedback is the response: the report, the proposed treatment and the handing back of follow-up to the referring team.",
+      "In Spain, family medicine acts as the gateway to, and coordinator of, the person's journey through the health system. The quality of referrals and replies is one of the points where information is gained or lost."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Every time a person moves from one professional or care setting to another, there is a risk of lost information, duplicated tests or nobody taking responsibility for a task. The WHO technical report on medication safety in transitions of care (2019) notes that medication discrepancies affect almost every patient who moves between care settings.",
+      "NICE guideline NG56 on multimorbidity stresses coordinating care across services and agreeing with the person who is responsible for what. The Spanish National Health System Patient Safety Strategy 2025-2035 provides a common framework for strengthening safety at every level."
+     ]
+    },
+    {
+     "h": "How it works",
+     "ul": [
+      "Before referring: consider whether the question can be answered within the practice, through an electronic consultation or a joint meeting.",
+      "The request includes: reason and specific question, relevant history and examination findings, tests already done, current medicines and allergies, the person's preferences and urgency.",
+      "Appropriate priority: routine, soon or urgent, according to locally agreed criteria (for example, fast-track pathways for suspected cancer).",
+      "Information for the person: why they are being referred, what to expect and what to do if they get worse while waiting.",
+      "The reply answers the question, explains the diagnosis and plan, details any medicine changes and states who will follow up.",
+      "On receiving the reply, the primary care team reviews it, reconciles medicines and discusses the plan with the person."
+     ]
+    },
+    {
+     "h": "What the person can expect",
+     "ul": [
+      "An explanation of why they are being referred and what question is being asked.",
+      "Information about approximate waiting times and how they will be told about the appointment.",
+      "Instructions on what to do if symptoms worsen while waiting.",
+      "That their primary care team remains their main point of contact and reviews the report with them.",
+      "That their preferences are respected, including choosing not to be referred after being informed."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "Waiting lists, incomplete referrals, replies that never arrive or do not answer the question, and IT systems that do not talk to each other remain common problems. Tasks also fall through the cracks (for example, who orders the next blood test) because each side assumes the other will do it.",
+      "Tools such as shared clinical records, electronic consultations and joint primary-secondary care protocols help close these gaps."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Contact your health centre if your symptoms get worse while you wait to see another specialist.",
+      "Contact them if you have not received an appointment within the time you were told, or have questions about the report.",
+      "Call your local emergency number (112 in Europe) for severe or sudden symptoms (chest pain, breathlessness, sudden weakness on one side of the body, heavy bleeding) without waiting for the scheduled appointment."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "An unhelpful referral: 'Cardiology assessment please'. A helpful referral: '68-year-old woman with progressive breathlessness on exertion over three months, ECG showing new atrial fibrillation, blood results attached. Does she need an echocardiogram and treatment adjustment? Current medicines and preferences in the letter'.",
+      "A helpful reply: answers the question, states which medicines are changed and why, and specifies which checks primary care will do and when to refer again."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why do I have to see my family doctor before seeing a specialist?",
+     "a": "Because in the Spanish National Health System, as in many others, primary care coordinates care, resolves many problems without referral and provides the information needed for the specialist appointment to be useful."
+    },
+    {
+     "q": "What is an electronic consultation?",
+     "a": "A query between professionals through the clinical record, without the person having to travel. It can resolve doubts, guide testing or help prioritise a face-to-face appointment."
+    },
+    {
+     "q": "Who looks after me after I see the specialist?",
+     "a": "Ideally the report makes this clear. In most cases, your primary care team resumes follow-up with the recommendations received."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Medication safety in transitions of care: technical report",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2019,
+    "url": "https://www.who.int/publications-detail/WHO-UHC-SDS-2019.9"
+   },
+   {
+    "t": "Multimorbidity: clinical assessment and management (NG56)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2016,
+    "url": "https://nice.org.uk/guidance/ng56/resources/multimorbidity-clinical-assessment-and-management-1837516654789"
+   },
+   {
+    "t": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Periodo 2025-2035",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/docs/estrategia_seguridad_paciente_T25_35.pdf"
+   }
+  ],
+  "relacionadas": [
+   "transiciones-asistenciales",
+   "historia-clinica-compartida",
+   "continuidad-de-cuidados",
+   "agendas-y-continuidad",
+   "seguimiento-y-red-de-seguridad"
+  ]
+ },
+ {
+  "slug_es": "trabajo-con-enfermeria-y-equipo",
+  "img_query": "primary care team meeting nurses doctors",
+  "es": {
+   "titulo": "Trabajo con enfermería y equipo",
+   "resumen": "Medicina, enfermería, trabajo social, farmacia, fisioterapia y administración: cómo se coordina el equipo de primaria en torno a un plan común.",
+   "lead": "La atención primaria es un trabajo de equipo. Cuando medicina y enfermería de familia, trabajo social, farmacia, fisioterapia, matronas, odontología y personal administrativo comparten objetivos e información, la atención es más segura, más continua y más cercana a lo que la persona necesita.",
+   "claves": [
+    "Cada profesión aporta una mirada distinta; juntas permiten abordar necesidades clínicas, de cuidados y sociales.",
+    "Un plan compartido, con objetivos y responsables claros, evita duplicidades y tareas que se quedan sin hacer.",
+    "La enfermería familiar y comunitaria tiene un papel central en la cronicidad, los cuidados, la educación para la salud y la atención domiciliaria.",
+    "La comunicación estructurada (sesiones, historia compartida, protocolos) es una herramienta de seguridad del paciente.",
+    "La persona y su familia forman parte del equipo y participan en las decisiones."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El trabajo en equipo en atención primaria consiste en que distintos profesionales coordinen sus intervenciones alrededor de una misma persona, familia o comunidad. En un centro de salud español suelen trabajar juntos medicina de familia, pediatría, enfermería familiar y comunitaria, enfermería pediátrica, matronas, fisioterapia, trabajo social, odontología, personal de administración y celadores, y cada vez más, farmacia de atención primaria, psicología clínica y otras profesiones.",
+      "No basta con compartir edificio: el trabajo en equipo requiere objetivos comunes, roles claros, confianza mutua y espacios para comunicarse."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Las personas con varias enfermedades crónicas, fragilidad o dificultades sociales necesitan cuidados que ningún profesional puede dar en solitario. La guía NICE NG56 sobre multimorbilidad recomienda acordar un plan individualizado de cuidados, identificar quién es responsable de coordinarlo y compartirlo con los demás profesionales implicados.",
+      "La guía NICE NG5 sobre optimización de la medicación propone revisiones estructuradas con participación de farmacia, y la guía NICE NG249 sobre caídas describe una valoración multifactorial en la que participan distintas profesiones. La Estrategia de Seguridad del Paciente del SNS 2025-2035 ofrece un marco común para reforzar la seguridad clínica en todos los niveles asistenciales, y la coordinación del equipo es una pieza clave para lograrlo."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "ul": [
+      "Unidades básicas de atención: cada persona tiene asignados medicina y enfermería de referencia, que trabajan en pareja.",
+      "Sesiones de equipo y de casos para revisar situaciones complejas y acordar planes.",
+      "Historia clínica compartida, con registro claro de objetivos, intervenciones y responsables.",
+      "Protocolos y circuitos: por ejemplo, gestión enfermera de la demanda, seguimiento de crónicos, atención domiciliaria o conciliación tras el alta.",
+      "Coordinación con trabajo social para necesidades sociales, dependencia o riesgo de vulnerabilidad.",
+      "Colaboración con farmacia para revisiones de la medicación y con fisioterapia para la función y el ejercicio.",
+      "Enfermería gestora de casos para personas con necesidades complejas, en las comunidades que la tienen."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Que su médica o médico y su enfermera o enfermero de referencia conozcan su situación y se comuniquen entre sí.",
+      "Que no tenga que repetir su historia cada vez que ve a un profesional distinto.",
+      "Un plan con objetivos claros y una persona de referencia a la que acudir.",
+      "Que se le derive dentro del equipo cuando otra profesión pueda ayudar mejor (por ejemplo, trabajo social o fisioterapia).",
+      "Que se cuente con usted y con su familia para decidir."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "La presión asistencial, la falta de tiempo para sesiones, la rotación de profesionales, las plantillas incompletas y los sistemas de información poco integrados dificultan el trabajo en equipo. También las jerarquías rígidas o la falta de claridad sobre quién hace qué.",
+      "Funcionan mejor los equipos que protegen tiempo para comunicarse, reconocen las competencias de cada profesión y comparten objetivos medibles."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Un hombre de 82 años con insuficiencia cardíaca, diabetes y una caída reciente: enfermería hace el seguimiento domiciliario, medicina ajusta el tratamiento, farmacia revisa la medicación, fisioterapia propone ejercicio de equilibrio y trabajo social tramita teleasistencia. Todo queda en un plan compartido.",
+      "Una persona que consulta a demanda por un catarro es atendida por enfermería según protocolo, con acceso a medicina si aparecen signos de alarma."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita con su enfermera o enfermero si necesita ayuda con el manejo de su enfermedad crónica, curas, educación o cuidados en casa.",
+      "Pida ver a trabajo social si tiene dificultades económicas, de vivienda o de cuidados.",
+      "Llame al 112 ante cualquier síntoma grave o súbito, como dolor en el pecho, dificultad para respirar, pérdida de conocimiento o signos de ictus."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo pedir cita directamente con enfermería?",
+     "a": "Sí. En los centros de salud de España puede pedir cita con su enfermera o enfermero de referencia para seguimiento de crónicos, curas, vacunas, educación para la salud y, en muchos centros, para algunos problemas de salud agudos leves."
+    },
+    {
+     "q": "¿Qué hace la trabajadora social del centro de salud?",
+     "a": "Valora necesidades sociales que influyen en la salud, informa sobre recursos (dependencia, ayudas, teleasistencia) y se coordina con los servicios sociales municipales."
+    },
+    {
+     "q": "¿Por qué me atiende a veces otra profesional distinta de la habitual?",
+     "a": "Por organización del centro o porque otra profesión puede responder mejor a su necesidad. Lo importante es que la información quede registrada y que su equipo de referencia esté al tanto."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Working with nursing and the team",
+   "resumen": "Doctors, nurses, social workers, pharmacists, physiotherapists and administrative staff: how the primary care team coordinates around a shared plan.",
+   "lead": "Primary care is teamwork. When family doctors and nurses, social workers, pharmacists, physiotherapists, midwives, dentists and administrative staff share goals and information, care is safer, more continuous and closer to what the person needs.",
+   "claves": [
+    "Each profession brings a different perspective; together they can address clinical, care and social needs.",
+    "A shared plan with clear goals and responsibilities avoids duplication and tasks falling through the cracks.",
+    "Family and community nurses play a central role in long-term conditions, care, health education and home visits.",
+    "Structured communication (meetings, shared records, protocols) is a patient safety tool.",
+    "The person and their family are part of the team and take part in decisions."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Teamwork in primary care means different professionals coordinating their work around the same person, family or community. A Spanish health centre usually brings together family doctors, paediatricians, family and community nurses, paediatric nurses, midwives, physiotherapists, social workers, dentists, administrative and support staff and, increasingly, primary care pharmacists, clinical psychologists and other professions.",
+      "Sharing a building is not enough: teamwork requires common goals, clear roles, mutual trust and opportunities to communicate."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "People with several long-term conditions, frailty or social difficulties need care that no single professional can provide alone. NICE guideline NG56 on multimorbidity recommends agreeing an individualised care plan, identifying who is responsible for coordinating it and sharing it with the other professionals involved.",
+      "NICE guideline NG5 on medicines optimisation proposes structured reviews involving pharmacists, and NICE guideline NG249 on falls describes a multifactorial assessment involving different professions. The Spanish National Health System Patient Safety Strategy 2025-2035 provides a common framework for strengthening clinical safety at every level of care, and team coordination is a key part of achieving it."
+     ]
+    },
+    {
+     "h": "How it works",
+     "ul": [
+      "Core care units: each person has a named doctor and nurse who work as a pair.",
+      "Team and case meetings to review complex situations and agree plans.",
+      "A shared clinical record with clear documentation of goals, interventions and responsibilities.",
+      "Protocols and pathways: for example, nurse-led management of same-day demand, long-term condition follow-up, home care or medicines reconciliation after discharge.",
+      "Coordination with social workers for social needs, long-term care or vulnerability.",
+      "Collaboration with pharmacists on medicines reviews and with physiotherapists on function and exercise.",
+      "Nurse case managers for people with complex needs, in regions that have them."
+     ]
+    },
+    {
+     "h": "What the person can expect",
+     "ul": [
+      "That their named doctor and nurse know their situation and talk to each other.",
+      "Not having to repeat their story every time they see a different professional.",
+      "A plan with clear goals and a named contact.",
+      "Referral within the team when another profession can help better (for example, social work or physiotherapy).",
+      "That they and their family are involved in decisions."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "Heavy workloads, lack of time for meetings, staff turnover, unfilled posts and poorly integrated information systems make teamwork harder. So do rigid hierarchies and unclear roles.",
+      "Teams work best when they protect time to communicate, recognise each profession's competencies and share measurable goals."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "An 82-year-old man with heart failure, diabetes and a recent fall: the nurse provides home follow-up, the doctor adjusts treatment, the pharmacist reviews medicines, the physiotherapist suggests balance exercise and the social worker arranges a personal alarm. Everything is recorded in a shared plan.",
+      "Someone attending on the day with a cold is seen by a nurse following a protocol, with access to a doctor if warning signs appear."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book with your nurse if you need help managing a long-term condition, wound care, education or care at home.",
+      "Ask to see the social worker if you have financial, housing or caring difficulties.",
+      "Call your local emergency number (112 in Europe) for any severe or sudden symptom, such as chest pain, breathlessness, loss of consciousness or signs of stroke."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I book directly with a nurse?",
+     "a": "Yes. In Spanish health centres you can book with your named nurse for long-term condition reviews, wound care, vaccines, health education and, in many centres, some minor acute problems."
+    },
+    {
+     "q": "What does the health centre social worker do?",
+     "a": "They assess social needs that affect health, give information about resources (long-term care, benefits, personal alarms) and coordinate with council social services."
+    },
+    {
+     "q": "Why am I sometimes seen by someone other than my usual professional?",
+     "a": "Because of how the centre is organised, or because another profession can better meet your need. What matters is that the information is recorded and your usual team is kept informed."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Multimorbidity: clinical assessment and management (NG56)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2016,
+    "url": "https://nice.org.uk/guidance/ng56/resources/multimorbidity-clinical-assessment-and-management-1837516654789"
+   },
+   {
+    "t": "Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes (NG5)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2015,
+    "url": "https://www.nice.org.uk/guidance/NG5/chapter/finding-more-information-and-committee-details"
+   },
+   {
+    "t": "Falls: assessment and prevention in older people and in people 50 and over at higher risk (NG249)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2025,
+    "url": "https://www.nice.org.uk/guidance/ng249"
+   },
+   {
+    "t": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Periodo 2025-2035",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/docs/estrategia_seguridad_paciente_T25_35.pdf"
+   }
+  ],
+  "relacionadas": [
+   "trabajo-en-equipo-y-liderazgo",
+   "gestion-de-casos",
+   "enfermeria-y-cronicidad",
+   "coordinacion-sociosanitaria",
+   "multimorbilidad"
+  ]
+ },
+ {
+  "slug_es": "transiciones-asistenciales",
+  "img_query": "hospital discharge nurse patient handover",
+  "es": {
+   "titulo": "Transiciones asistenciales",
+   "resumen": "Alta hospitalaria, ingreso en residencia, cambio de equipo: cómo evitar que se pierda información en los momentos de cambio de la atención.",
+   "lead": "Las transiciones asistenciales son los momentos en que una persona cambia de lugar o de equipo de atención: del hospital a casa, de casa a una residencia, de pediatría a medicina de familia. Son momentos de riesgo, porque es fácil que se pierda información, que cambie la medicación sin que todos lo sepan o que nadie asuma el seguimiento.",
+   "claves": [
+    "Las transiciones son una de las tres áreas prioritarias del reto mundial de la OMS «Medicación sin daño».",
+    "Según la OMS, las discrepancias de medicación afectan a casi todas las personas que cambian de ámbito asistencial.",
+    "Un buen informe de alta, la conciliación de la medicación y un contacto precoz desde atención primaria reducen errores.",
+    "La persona y su familia son una fuente clave de información y deben recibir instrucciones claras y por escrito.",
+    "Las personas mayores, frágiles o con muchos medicamentos son las que más se benefician de una transición bien planificada."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Una transición asistencial es cualquier traspaso de la responsabilidad de la atención de un profesional, equipo o lugar a otro. Ejemplos frecuentes son el alta hospitalaria, la atención en urgencias, el ingreso o salida de una residencia, el paso de la atención pediátrica a la adulta, el cambio de centro de salud por mudanza o el traslado entre servicios de un hospital.",
+      "En cada transición hay que trasladar información sobre diagnósticos, tratamientos, alergias, pruebas pendientes, preferencias de la persona y plan de seguimiento."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La OMS lanzó en 2017 el reto mundial de seguridad del paciente «Medicación sin daño», que prioriza las transiciones asistenciales junto con la polifarmacia y las situaciones de alto riesgo. Su informe técnico de 2019 sobre seguridad de la medicación en las transiciones subraya que las discrepancias de medicación son casi universales al ingreso y al alta, y propone actuar con liderazgo, procesos estructurados, formación, participación de pacientes y familias, información de calidad y medición.",
+      "La atención primaria recibe a la persona tras el alta y conoce su historia previa, por lo que es clave para detectar y corregir errores y para asegurar la continuidad."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Recepción del informe de alta y revisión por medicina y enfermería de familia.",
+      "Contacto precoz tras el alta, sobre todo en personas frágiles o con necesidades complejas (llamada, consulta o visita domiciliaria).",
+      "Conciliación de la medicación: comparar la lista previa con la del alta, aclarar cambios intencionados y corregir omisiones o duplicidades.",
+      "Revisión de pruebas y citas pendientes, y de quién es responsable de cada una.",
+      "Valoración de necesidades de cuidados, apoyo social y ayudas técnicas.",
+      "Actualización del plan de cuidados y comunicación con la persona cuidadora.",
+      "Comunicación con el hospital o la residencia cuando hay dudas o discrepancias."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Pedir el informe de alta por escrito y preguntar antes de irse qué medicamentos han cambiado y por qué.",
+      "Llevar siempre una lista actualizada de medicamentos y alergias.",
+      "Preguntar qué señales deben hacerle volver a consultar y a quién llamar.",
+      "Pedir cita con su equipo de atención primaria en los primeros días tras el alta si nadie le contacta.",
+      "Guardar los medicamentos que ya no debe tomar separados de los actuales o llevarlos a la farmacia para su eliminación (punto SIGRE).",
+      "Implicar a la persona cuidadora en las explicaciones y en el plan."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "En muchas comunidades autónomas existen enfermeras gestoras de casos o de enlace que coordinan las altas complejas entre hospital y atención primaria. La farmacia de hospital y de atención primaria colaboran en la conciliación; trabajo social prepara los apoyos necesarios en el domicilio o la residencia. La historia clínica compartida y la receta electrónica facilitan que todos vean la misma información, aunque no sustituyen la revisión y la conversación con la persona."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte en los primeros días tras el alta si tiene dudas sobre la medicación o el plan.",
+      "Consulte si empeora, aparece fiebre, aumenta el cansancio o se inflaman las piernas.",
+      "Llame al 112 ante dificultad para respirar, dolor en el pecho, confusión brusca, desmayo, sangrado importante o signos de ictus."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si el hospital ha cambiado un medicamento, ya está todo actualizado. Realidad: la información no siempre llega a todos; conviene revisarlo con su equipo.",
+      "Mito: tras el alta, todo el seguimiento es del hospital. Realidad: en la mayoría de los casos el seguimiento continúa en atención primaria.",
+      "Mito: la familia no tiene nada que aportar. Realidad: suele conocer mejor que nadie la medicación y la situación previa.",
+      "Mito: la receta electrónica evita todos los errores. Realidad: ayuda mucho, pero hace falta conciliar y comprobar qué toma realmente la persona."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es un informe de alta?",
+     "a": "Un documento que resume el motivo del ingreso, lo que se ha hecho, los diagnósticos, la medicación al alta y las recomendaciones de seguimiento. Llévelo a su centro de salud."
+    },
+    {
+     "q": "¿Qué es una enfermera gestora de casos?",
+     "a": "Una enfermera que coordina la atención de personas con necesidades complejas, especialmente en las transiciones entre hospital, domicilio y residencia. Existe en muchas comunidades autónomas."
+    },
+    {
+     "q": "¿Qué hago con los medicamentos que me han retirado?",
+     "a": "Sepárelos de los que debe tomar para evitar confusiones y llévelos al punto SIGRE de su farmacia."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Transitions of care",
+   "resumen": "Hospital discharge, moving into a care home, changing care team: how to avoid losing information when care changes hands.",
+   "lead": "Transitions of care are the moments when a person moves between places or teams: from hospital to home, from home to a care home, from paediatric to adult care. They are risky moments, because information is easily lost, medicines may change without everyone knowing, or nobody takes on follow-up.",
+   "claves": [
+    "Transitions are one of the three priority areas of the WHO global challenge 'Medication Without Harm'.",
+    "According to the WHO, medication discrepancies affect almost every patient who moves between care settings.",
+    "A good discharge summary, medicines reconciliation and early contact from primary care reduce errors.",
+    "The person and their family are a key source of information and should receive clear, written instructions.",
+    "Older, frail people and those on many medicines benefit most from a well-planned transition."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A transition of care is any handover of responsibility for care from one professional, team or setting to another. Common examples are hospital discharge, emergency department visits, moving into or out of a care home, moving from paediatric to adult services, changing health centre after a house move, or transfers between hospital departments.",
+      "At each transition, information on diagnoses, treatments, allergies, pending tests, the person's preferences and the follow-up plan needs to be passed on."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "In 2017 the WHO launched the Global Patient Safety Challenge 'Medication Without Harm', prioritising transitions of care alongside polypharmacy and high-risk situations. Its 2019 technical report on medication safety in transitions of care stresses that medication discrepancies are almost universal on admission and discharge, and calls for action through leadership, structured processes, training, patient and family involvement, good-quality information and measurement.",
+      "Primary care receives the person after discharge and knows their previous history, so it is key to spotting and correcting errors and ensuring continuity."
+     ]
+    },
+    {
+     "h": "How it is managed in the health centre",
+     "ul": [
+      "Receipt and review of the discharge summary by the family doctor and nurse.",
+      "Early contact after discharge, especially for frail people or those with complex needs (phone call, appointment or home visit).",
+      "Medicines reconciliation: compare the previous list with the discharge list, clarify intentional changes and correct omissions or duplicates.",
+      "Review of pending tests and appointments, and of who is responsible for each.",
+      "Assessment of care needs, social support and equipment.",
+      "Updating the care plan and communicating with the carer.",
+      "Contacting the hospital or care home when there are questions or discrepancies."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask for a written discharge summary and, before leaving, ask which medicines have changed and why.",
+      "Always carry an up-to-date list of medicines and allergies.",
+      "Ask which warning signs should prompt you to seek help and whom to call.",
+      "Book with your primary care team within the first few days after discharge if nobody contacts you.",
+      "Keep medicines you should no longer take separate from current ones, or return them to a pharmacy for safe disposal.",
+      "Involve your carer in explanations and in the plan."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Many Spanish regions have nurse case managers or liaison nurses who coordinate complex discharges between hospital and primary care. Hospital and primary care pharmacists help with reconciliation; social workers arrange the support needed at home or in a care home. Shared clinical records and electronic prescribing help everyone see the same information, although they do not replace review and conversation with the person."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice in the first few days after discharge if you have questions about your medicines or plan.",
+      "Seek advice if you get worse, develop a fever, feel increasingly tired or your legs swell.",
+      "Call your local emergency number (112 in Europe) for breathlessness, chest pain, sudden confusion, fainting, heavy bleeding or signs of stroke."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if the hospital changed a medicine, everything is up to date. Fact: information does not always reach everyone; check it with your team.",
+      "Myth: after discharge, all follow-up is the hospital's job. Fact: in most cases follow-up continues in primary care.",
+      "Myth: the family has nothing to contribute. Fact: they often know the medicines and the previous situation better than anyone.",
+      "Myth: electronic prescribing prevents all errors. Fact: it helps a great deal, but reconciliation and checking what the person actually takes are still needed."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is a discharge summary?",
+     "a": "A document summarising why you were admitted, what was done, your diagnoses, your medicines on discharge and follow-up recommendations. Take it to your health centre."
+    },
+    {
+     "q": "What is a nurse case manager?",
+     "a": "A nurse who coordinates care for people with complex needs, especially during transitions between hospital, home and care home. Many Spanish regions have them."
+    },
+    {
+     "q": "What should I do with medicines that have been stopped?",
+     "a": "Keep them apart from those you should take, to avoid confusion, and return them to a pharmacy for safe disposal."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Medication safety in transitions of care: technical report",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2019,
+    "url": "https://www.who.int/publications-detail/WHO-UHC-SDS-2019.9"
+   },
+   {
+    "t": "Medication without harm: policy brief",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2023,
+    "url": "https://www.who.int/publications/i/item/9789240062764"
+   },
+   {
+    "t": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Periodo 2025-2035",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/docs/estrategia_seguridad_paciente_T25_35.pdf"
+   },
+   {
+    "t": "Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes (NG5)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2015,
+    "url": "https://www.nice.org.uk/guidance/NG5/chapter/finding-more-information-and-committee-details"
+   },
+   {
+    "t": "Multimorbidity: clinical assessment and management (NG56)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2016,
+    "url": "https://nice.org.uk/guidance/ng56/resources/multimorbidity-clinical-assessment-and-management-1837516654789"
+   }
+  ],
+  "relacionadas": [
+   "conciliacion-tras-el-alta",
+   "conciliacion-de-la-medicacion",
+   "continuidad-de-cuidados",
+   "transicion-a-la-atencion-adulta",
+   "derivacion-y-retorno"
+  ]
+ },
+ {
+  "slug_es": "antibioticos-con-prudencia",
+  "img_query": "antibiotics capsules antimicrobial resistance",
+  "es": {
+   "titulo": "Antibióticos con prudencia",
+   "resumen": "Usar antibióticos solo cuando aportan beneficio protege a cada persona y frena las resistencias. Qué se hace en atención primaria y qué puede hacer usted.",
+   "lead": "Los antibióticos salvan vidas, pero solo funcionan contra bacterias y su uso innecesario favorece que dejen de ser eficaces. La mayoría de los antibióticos se recetan en atención primaria, por eso aquí se juega buena parte de la batalla contra la resistencia antimicrobiana.",
+   "claves": [
+    "Los antibióticos no sirven para infecciones causadas por virus, como el resfriado común o la mayoría de las gripes, faringitis y bronquitis agudas.",
+    "Cada uso de antibiótico, necesario o no, puede seleccionar bacterias resistentes.",
+    "España cuenta desde 2014 con el Plan Nacional frente a la Resistencia a los Antibióticos (PRAN), con enfoque «Una sola salud»; su plan vigente es el de 2025-2027.",
+    "La OMS clasifica los antibióticos en tres grupos (Acceso, Precaución y Reserva) en su sistema AWaRe para orientar su uso.",
+    "La prescripción diferida, la duración ajustada y una buena explicación son herramientas útiles en la consulta."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El uso prudente de antibióticos consiste en prescribirlos solo cuando es probable que una infección bacteriana se beneficie de ellos, eligiendo el antibiótico adecuado, durante el tiempo necesario y con la menor repercusión posible sobre las bacterias de la persona y del entorno. Es lo que en inglés se conoce como antimicrobial stewardship.",
+      "La resistencia antimicrobiana aparece cuando las bacterias cambian y dejan de responder a los antibióticos. Afecta a personas, animales y medio ambiente, por eso se aborda con el enfoque «Una sola salud» (One Health)."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La mayor parte del consumo de antibióticos en personas se produce fuera del hospital. El PRAN, coordinado por la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), organiza su trabajo en seis líneas estratégicas: vigilancia, control, prevención, investigación, formación y comunicación, e implica a las comunidades autónomas, varios ministerios y sociedades científicas. Incluye programas de optimización del uso de antibióticos (PROA) también en atención primaria.",
+      "La OMS, con su libro de antibióticos AWaRe (2022), ofrece recomendaciones para 34 infecciones frecuentes en atención primaria y hospitalaria, y promueve que la mayor parte del consumo sea de antibióticos del grupo Acceso, de espectro más reducido y menor riesgo de resistencias. NICE, en su guía NG15, describe sistemas y procesos para un uso eficaz de antimicrobianos."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Valorar con la historia y la exploración la probabilidad de infección bacteriana y la gravedad.",
+      "Usar pruebas rápidas cuando estén indicadas y disponibles (por ejemplo, para la faringitis estreptocócica) o la PCR capilar en algunas infecciones respiratorias, según protocolos locales.",
+      "Seguir guías de terapéutica antimicrobiana actualizadas y adaptadas a las resistencias locales.",
+      "Preferir antibióticos de espectro reducido del grupo Acceso cuando son adecuados.",
+      "Ajustar la duración al mínimo eficaz según las guías.",
+      "Usar la prescripción diferida en casos seleccionados: la receta se usa solo si los síntomas no mejoran o empeoran en un plazo acordado.",
+      "Explicar la evolución natural de la infección, los cuidados en casa y las señales de alarma."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "No pedir antibióticos para resfriados, gripe u otras infecciones víricas.",
+      "Tomar el antibiótico exactamente como se ha indicado y durante el tiempo indicado, ni más ni menos.",
+      "No guardar antibióticos sobrantes ni tomarlos por su cuenta; llévelos al punto SIGRE de la farmacia.",
+      "No compartir antibióticos con otras personas.",
+      "Prevenir infecciones: lavado de manos, vacunación según calendario, cubrirse al toser.",
+      "Preguntar qué esperar: cuánto suele durar la tos, la fiebre o el dolor de garganta y cuándo volver a consultar."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y pediatría de familia y, en determinados supuestos, enfermería toman las decisiones de tratamiento; la farmacia de atención primaria lidera programas PROA, proporciona datos de consumo y formación; la farmacia comunitaria refuerza el mensaje y no dispensa antibióticos sin receta; microbiología informa de las resistencias locales. Campañas como el Día Europeo para el Uso Prudente de los Antibióticos, cada 18 de noviembre, ayudan a sensibilizar a la población."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si la fiebre dura más de tres días, si los síntomas empeoran tras mejorar al principio o si no mejoran en el plazo acordado.",
+      "Consulte si tiene una enfermedad crónica importante o defensas bajas y aparecen síntomas de infección.",
+      "Llame al 112 ante dificultad para respirar, confusión, piel fría o moteada, somnolencia intensa, manchas en la piel que no desaparecen al presionar o fiebre muy alta con mal estado general: pueden ser signos de infección grave o sepsis."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: el antibiótico cura antes el resfriado. Realidad: los resfriados son víricos y los antibióticos no los acortan, pero sí pueden causar efectos adversos.",
+      "Mito: si el moco es verde, necesito antibiótico. Realidad: el color del moco no distingue entre virus y bacterias.",
+      "Mito: la resistencia es un problema del hospital. Realidad: cualquier uso de antibióticos, también en casa, contribuye.",
+      "Mito: hay que acabar siempre la caja. Realidad: hay que seguir la duración indicada por su profesional, que hoy tiende a ser más corta; no tome sobrantes."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es la prescripción diferida?",
+     "a": "Una estrategia en la que se entrega una receta de antibiótico para usar solo si los síntomas no mejoran o empeoran después de un tiempo acordado. Reduce el uso innecesario sin aumentar las complicaciones en casos seleccionados."
+    },
+    {
+     "q": "¿Qué es el PRAN?",
+     "a": "El Plan Nacional frente a la Resistencia a los Antibióticos, coordinado por la AEMPS desde 2014. Su plan 2025-2027 sigue un enfoque «Una sola salud» que abarca salud humana, sanidad animal y medio ambiente."
+    },
+    {
+     "q": "¿Qué significa AWaRe?",
+     "a": "Es la clasificación de la OMS de los antibióticos en Acceso (primera elección para infecciones comunes), Precaución (Watch, mayor riesgo de resistencias) y Reserva (último recurso para bacterias multirresistentes)."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Antibiotic stewardship",
+   "resumen": "Using antibiotics only when they help protects each person and slows resistance. What primary care does and what you can do.",
+   "lead": "Antibiotics save lives, but they only work against bacteria, and unnecessary use makes them less effective. Most antibiotics are prescribed in primary care, so much of the fight against antimicrobial resistance happens there.",
+   "claves": [
+    "Antibiotics do not work against viral infections such as the common cold or most flu, sore throats and acute bronchitis.",
+    "Every use of antibiotics, necessary or not, can select resistant bacteria.",
+    "Since 2014 Spain has had a National Plan against Antibiotic Resistance (PRAN), with a One Health approach; the current plan covers 2025-2027.",
+    "The WHO groups antibiotics into three categories (Access, Watch and Reserve) in its AWaRe system to guide their use.",
+    "Delayed prescribing, appropriate treatment length and a good explanation are useful tools in the consultation."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Antibiotic stewardship means prescribing antibiotics only when a bacterial infection is likely to benefit, choosing the right antibiotic for the shortest effective time and with the least impact on the person's own bacteria and the wider environment.",
+      "Antimicrobial resistance occurs when bacteria change and stop responding to antibiotics. It affects people, animals and the environment, which is why it is tackled through a One Health approach."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most human antibiotic use happens outside hospital. Spain's PRAN, coordinated by the Spanish Agency of Medicines and Medical Devices (AEMPS), is organised around six strategic lines: surveillance, control, prevention, research, training and communication, and involves the regions, several ministries and scientific societies. It includes antibiotic stewardship programmes (PROA) in primary care as well as hospitals.",
+      "The WHO AWaRe antibiotic book (2022) gives guidance for 34 common infections in primary and hospital care and promotes making most antibiotic use come from the Access group, which has a narrower spectrum and lower resistance risk. NICE guideline NG15 sets out systems and processes for effective antimicrobial use."
+     ]
+    },
+    {
+     "h": "How it is managed in the health centre",
+     "ul": [
+      "Use the history and examination to assess the likelihood of bacterial infection and its severity.",
+      "Use rapid tests when indicated and available (for example, for streptococcal sore throat) or point-of-care CRP in some respiratory infections, according to local protocols.",
+      "Follow up-to-date antimicrobial guidelines adapted to local resistance patterns.",
+      "Prefer narrow-spectrum Access antibiotics when appropriate.",
+      "Keep the course to the shortest effective length recommended by guidelines.",
+      "Use delayed prescribing in selected cases: the prescription is used only if symptoms do not improve or get worse within an agreed time.",
+      "Explain the natural course of the infection, self-care at home and warning signs."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Do not ask for antibiotics for colds, flu or other viral infections.",
+      "Take antibiotics exactly as prescribed and for as long as prescribed, no more and no less.",
+      "Do not keep leftover antibiotics or take them on your own; return them to a pharmacy.",
+      "Do not share antibiotics with others.",
+      "Prevent infections: wash your hands, keep up to date with vaccinations, cover coughs and sneezes.",
+      "Ask what to expect: how long a cough, fever or sore throat usually lasts and when to come back."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Family doctors and paediatricians and, in some circumstances, nurses make treatment decisions; primary care pharmacists lead stewardship programmes, provide prescribing data and training; community pharmacists reinforce the message and do not supply antibiotics without a prescription; microbiologists report local resistance patterns. Campaigns such as European Antibiotic Awareness Day, every 18 November, help raise public awareness."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if a fever lasts more than three days, if symptoms worsen after initially improving or if they do not improve within the agreed time.",
+      "Seek advice if you have a significant long-term condition or weakened immunity and develop signs of infection.",
+      "Call your local emergency number (112 in Europe) for breathlessness, confusion, cold or mottled skin, marked drowsiness, a rash that does not fade when pressed, or very high fever with feeling very unwell: these may be signs of serious infection or sepsis."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: antibiotics help a cold get better faster. Fact: colds are viral and antibiotics do not shorten them, but they can cause side effects.",
+      "Myth: green mucus means I need antibiotics. Fact: mucus colour does not distinguish between viruses and bacteria.",
+      "Myth: resistance is a hospital problem. Fact: all antibiotic use, including at home, contributes.",
+      "Myth: you must always finish the packet. Fact: follow the length of treatment your clinician recommends, which nowadays tends to be shorter, and do not take leftovers."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is delayed prescribing?",
+     "a": "A strategy in which you are given an antibiotic prescription to use only if symptoms do not improve or get worse after an agreed time. In selected cases it reduces unnecessary use without increasing complications."
+    },
+    {
+     "q": "What is the PRAN?",
+     "a": "Spain's National Plan against Antibiotic Resistance, coordinated by the AEMPS since 2014. Its 2025-2027 plan follows a One Health approach covering human health, animal health and the environment."
+    },
+    {
+     "q": "What does AWaRe mean?",
+     "a": "It is the WHO classification of antibiotics into Access (first choice for common infections), Watch (higher resistance risk) and Reserve (last resort for multidrug-resistant bacteria)."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Plan Nacional frente a la Resistencia a los Antibióticos (PRAN) 2025-2027",
+    "org": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+    "year": 2025,
+    "url": "https://resistenciaantibioticos.es/sites/default/files/2025-05/Plan%20Nacional%20frente%20a%20la%20Resistencia%20a%20los%20Antibi%C3%B3ticos%202025-2027%20%28Documento%20de%20trabajo%29.pdf"
+   },
+   {
+    "t": "The WHO AWaRe (Access, Watch, Reserve) antibiotic book",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240062382"
+   },
+   {
+    "t": "Antimicrobial stewardship: systems and processes for effective antimicrobial medicine use (NG15)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2015,
+    "url": "https://nice.org.uk/guidance/ng15/resources"
+   }
+  ],
+  "relacionadas": [
+   "tos-y-sintomas-respiratorios",
+   "molestias-urinarias",
+   "fiebre-en-la-infancia",
+   "uso-prudente-de-medicamentos",
+   "muestras-y-pruebas-rapidas"
+  ]
+ },
+ {
+  "slug_es": "conciliacion-de-la-medicacion",
+  "img_query": "medication list pharmacist review",
+  "es": {
+   "titulo": "Conciliación de la medicación",
+   "resumen": "Una lista de medicación única, actualizada y compartida: qué es la conciliación, cuándo se hace y cómo puede ayudar la persona a que sea correcta.",
+   "lead": "¿Qué medicamentos toma realmente usted hoy? Parece una pregunta sencilla, pero las listas del hospital, del centro de salud, de la farmacia y de casa no siempre coinciden. La conciliación de la medicación consiste en comparar esas fuentes y acordar una lista única y correcta.",
+   "claves": [
+    "Conciliar es comparar sistemáticamente la medicación que la persona tomaba con la que se le indica en un nuevo momento de la atención.",
+    "Es especialmente importante en el ingreso, el alta hospitalaria, los cambios de residencia y tras visitas a otras especialidades.",
+    "La OMS señala que las discrepancias de medicación afectan a casi todas las personas que cambian de ámbito asistencial.",
+    "La guía NICE NG5 recomienda procesos de conciliación con responsabilidades y plazos definidos.",
+    "La persona y su familia son la mejor fuente para saber qué se toma de verdad, incluidos productos sin receta."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La conciliación de la medicación es el proceso formal de obtener una lista completa y exacta de los medicamentos que toma una persona y compararla con los que se prescriben en un nuevo momento de su atención (al ingreso, al alta, en un traslado o tras una consulta especializada). Las diferencias se analizan y se resuelven con el prescriptor: unas son cambios intencionados y documentados; otras son errores, como omisiones, duplicidades, dosis distintas o interacciones no previstas.",
+      "El resultado debe ser una lista única, actualizada, comprendida por la persona y compartida con todos los profesionales que la atienden."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La OMS, dentro de su reto mundial «Medicación sin daño», dedica un informe técnico (2019) a la seguridad de la medicación en las transiciones asistenciales, donde subraya que las discrepancias son casi universales y que la conciliación es una de las intervenciones clave. Su informe de 2023 recuerda que el daño por medicamentos supone casi la mitad del daño evitable en la atención sanitaria.",
+      "La guía NICE NG5 recomienda que las organizaciones tengan procesos definidos de conciliación, quién los hace y en qué plazo, sobre todo tras el alta. En España, la conciliación forma parte de las prácticas seguras promovidas en el marco de la Estrategia de Seguridad del Paciente del SNS. La atención primaria es el lugar donde convergen todas las prescripciones y donde se ve a la persona a lo largo del tiempo."
+     ]
+    },
+    {
+     "h": "Cómo se hace en el centro de salud",
+     "ul": [
+      "Reunir las fuentes: informe de alta, receta electrónica, historia clínica de atención primaria, informes de otras especialidades y, sobre todo, la entrevista con la persona o su cuidadora.",
+      "Revisar los envases que tiene en casa («revisión de la bolsa»): qué toma, cómo y cuándo.",
+      "Preguntar por medicamentos sin receta, plantas medicinales, suplementos, colirios, inhaladores, parches e inyectables, que a menudo se olvidan.",
+      "Identificar discrepancias y aclarar con el prescriptor si son intencionadas.",
+      "Actualizar la receta electrónica y retirar lo que ya no se debe tomar.",
+      "Entregar a la persona un plan de medicación por escrito, claro y con horarios.",
+      "Aprovechar para valorar adherencia, efectos adversos y posibilidades de simplificar o deprescribir."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Llevar siempre una lista actualizada de medicamentos y alergias, en papel o en el móvil.",
+      "Llevar los envases a la consulta tras un ingreso o cuando haya cambios.",
+      "Preguntar, al salir del hospital o de una consulta, qué medicamentos se han añadido, retirado o cambiado.",
+      "Comprobar que lo que le dan en la farmacia coincide con lo que le han explicado.",
+      "Avisar si tiene en casa medicamentos con nombres distintos pero el mismo principio activo (por ejemplo, genérico y marca), para evitar duplicidades.",
+      "Retirar de su botiquín los medicamentos suspendidos y llevarlos al punto SIGRE."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería de familia concilian en la consulta o en el domicilio, especialmente tras el alta; la farmacia de atención primaria apoya en casos complejos y en residencias; la farmacia comunitaria detecta discrepancias en la dispensación; la farmacia hospitalaria concilia al ingreso y al alta. Las enfermeras gestoras de casos ayudan en las transiciones complejas. Todos registran los cambios en la historia compartida."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita en los primeros días tras un alta hospitalaria, sobre todo si toma varios medicamentos.",
+      "Consulte si tiene dudas sobre qué medicamentos tomar, si cree que puede estar tomando algo dos veces o si su lista no coincide con lo que le dan en la farmacia.",
+      "Llame al 112 si tras un cambio de medicación aparece somnolencia intensa, confusión, desmayo, sangrado importante o una reacción alérgica grave."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: con la receta electrónica no hace falta conciliar. Realidad: la receta electrónica no siempre refleja lo que la persona toma realmente ni los cambios recientes.",
+      "Mito: los productos naturales no cuentan como medicamentos. Realidad: pueden interaccionar y deben estar en la lista.",
+      "Mito: conciliar es cosa de los profesionales. Realidad: la información de la persona y su familia es imprescindible.",
+      "Mito: si el hospital me quitó un medicamento, ya lo sabe todo el mundo. Realidad: hay que comprobar que el cambio se ha trasladado a la receta y a la lista de casa."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es una discrepancia de medicación?",
+     "a": "Una diferencia entre dos listas de medicación de la misma persona. Puede ser un cambio intencionado o un error, como un fármaco omitido, duplicado o con una pauta distinta. Conciliar sirve para distinguirlos."
+    },
+    {
+     "q": "¿Dónde consigo mi lista de medicación actualizada?",
+     "a": "Su centro de salud puede imprimirle su plan de medicación, y en muchas comunidades autónomas puede consultarlo en la aplicación o carpeta de salud digital. Revise que coincide con lo que toma."
+    },
+    {
+     "q": "¿Quién debe hacer la conciliación tras el alta?",
+     "a": "El hospital al prepararla y, después, su equipo de atención primaria, que conoce su tratamiento previo. Pida cita si nadie le contacta en los primeros días."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Medication reconciliation",
+   "resumen": "A single, up-to-date, shared medicines list: what reconciliation is, when it is done and how people can help get it right.",
+   "lead": "Which medicines are you actually taking today? It sounds simple, but the lists held by the hospital, the health centre, the pharmacy and your own home do not always match. Medicines reconciliation means comparing these sources and agreeing a single, correct list.",
+   "claves": [
+    "Reconciliation means systematically comparing the medicines a person was taking with those prescribed at a new point in their care.",
+    "It matters most on hospital admission and discharge, when moving into a care home and after appointments with other specialists.",
+    "The WHO notes that medication discrepancies affect almost every patient who moves between care settings.",
+    "NICE guideline NG5 recommends reconciliation processes with defined responsibilities and timescales.",
+    "The person and their family are the best source of what is really being taken, including over-the-counter products."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Medicines reconciliation is the formal process of obtaining a complete, accurate list of a person's medicines and comparing it with those prescribed at a new point in their care (admission, discharge, transfer or after a specialist appointment). Differences are analysed and resolved with the prescriber: some are intentional, documented changes; others are errors such as omissions, duplicates, different doses or unforeseen interactions.",
+      "The result should be a single, up-to-date list that the person understands and that is shared with every professional involved in their care."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "As part of its global challenge 'Medication Without Harm', the WHO published a technical report (2019) on medication safety in transitions of care, stressing that discrepancies are almost universal and that reconciliation is one of the key interventions. Its 2023 policy brief notes that medication-related harm accounts for nearly half of preventable harm in health care.",
+      "NICE guideline NG5 recommends that organisations have defined reconciliation processes, specifying who does it and within what timescale, especially after discharge. In Spain, reconciliation is among the safe practices promoted under the National Health System Patient Safety Strategy. Primary care is where all prescriptions converge and where the person is seen over time."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "ul": [
+      "Gather the sources: discharge summary, electronic prescriptions, primary care record, other specialists' reports and, above all, the conversation with the person or their carer.",
+      "Look at the packets they have at home (a 'brown bag' review): what they take, how and when.",
+      "Ask about over-the-counter medicines, herbal remedies, supplements, eye drops, inhalers, patches and injections, which are often forgotten.",
+      "Identify discrepancies and check with the prescriber whether they are intentional.",
+      "Update the electronic prescription and remove what should no longer be taken.",
+      "Give the person a clear written medicines plan with times.",
+      "Use the opportunity to check adherence, side effects and scope for simplifying or deprescribing."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Always carry an up-to-date list of medicines and allergies, on paper or on your phone.",
+      "Bring your packets to the appointment after a hospital stay or whenever there are changes.",
+      "When leaving hospital or a clinic, ask which medicines have been added, stopped or changed.",
+      "Check that what the pharmacy gives you matches what you were told.",
+      "Mention if you have medicines at home with different names but the same active ingredient (for example, generic and brand), to avoid doubling up.",
+      "Remove stopped medicines from your cupboard and return them to a pharmacy."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Family doctors and nurses reconcile medicines in the surgery or at home, especially after discharge; primary care pharmacists support complex cases and care homes; community pharmacists pick up discrepancies at dispensing; hospital pharmacists reconcile on admission and discharge. Nurse case managers help with complex transitions. Everyone records changes in the shared record."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book an appointment in the first few days after hospital discharge, especially if you take several medicines.",
+      "Seek advice if you are unsure which medicines to take, think you may be taking something twice or your list does not match what the pharmacy gives you.",
+      "Call your local emergency number (112 in Europe) if after a change in medicines you develop marked drowsiness, confusion, fainting, heavy bleeding or a severe allergic reaction."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: with electronic prescribing, reconciliation is unnecessary. Fact: electronic records do not always reflect what the person actually takes or recent changes.",
+      "Myth: natural products do not count as medicines. Fact: they can interact and should be on the list.",
+      "Myth: reconciliation is the professionals' job. Fact: information from the person and their family is essential.",
+      "Myth: if the hospital stopped a medicine, everyone knows. Fact: you need to check that the change has reached the prescription and the list at home."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is a medication discrepancy?",
+     "a": "A difference between two medicine lists for the same person. It may be an intentional change or an error, such as a medicine left out, duplicated or with a different dose. Reconciliation helps tell them apart."
+    },
+    {
+     "q": "Where can I get my up-to-date medicines list?",
+     "a": "Your health centre can print your medicines plan, and in many Spanish regions you can view it in the digital health app or patient portal. Check it matches what you take."
+    },
+    {
+     "q": "Who should reconcile my medicines after discharge?",
+     "a": "The hospital when preparing the discharge and then your primary care team, who know your previous treatment. Book an appointment if nobody contacts you in the first few days."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Medication safety in transitions of care: technical report",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2019,
+    "url": "https://www.who.int/publications-detail/WHO-UHC-SDS-2019.9"
+   },
+   {
+    "t": "Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes (NG5)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2015,
+    "url": "https://www.nice.org.uk/guidance/NG5/chapter/finding-more-information-and-committee-details"
+   },
+   {
+    "t": "Medication without harm: policy brief",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2023,
+    "url": "https://www.who.int/publications/i/item/9789240062764"
+   },
+   {
+    "t": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Periodo 2025-2035",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/docs/estrategia_seguridad_paciente_T25_35.pdf"
+   }
+  ],
+  "relacionadas": [
+   "conciliacion-tras-el-alta",
+   "transiciones-asistenciales",
+   "polifarmacia-y-deprescripcion",
+   "receta-y-plan-de-medicacion",
+   "historia-clinica-compartida"
+  ]
+ }
+]

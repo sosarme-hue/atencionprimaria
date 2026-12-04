@@ -1,0 +1,1823 @@
+[
+ {
+  "slug": "papps-estilo-de-vida-2024",
+  "titulo": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+  "org": "semFYC – Grupo de expertos del PAPPS",
+  "year": 2024,
+  "tipo_es": "Recomendaciones preventivas",
+  "tipo_en": "Preventive recommendations",
+  "area": "prevencion",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/",
+  "es": {
+   "resumen": "Actualización del Programa de Actividades Preventivas y de Promoción de la Salud (PAPPS) de la semFYC sobre los hábitos de vida que más influyen en la salud. Revisa cómo abordar en la consulta el tabaco, el alcohol, la alimentación, la actividad física, la seguridad vial y los sistemas de retención infantil.",
+   "mensajes": [
+    "El consejo breve y estructurado sobre hábitos forma parte de la actividad habitual del centro de salud, no es un extra.",
+    "Preguntar de forma sistemática por el tabaco y ofrecer ayuda para dejarlo sigue siendo una de las intervenciones más rentables.",
+    "Incorpora una definición de consumo de alcohol de bajo riesgo, útil para orientar la conversación sin juicios.",
+    "Alimentación saludable y actividad física se abordan como hábitos que se pactan con la persona, adaptados a su contexto.",
+    "Incluye prevención de lesiones: seguridad vial y uso correcto de sistemas de retención infantil.",
+    "Cada recomendación se acompaña de su nivel de evidencia y fuerza de recomendación."
+   ],
+   "para_quien": "Profesionales de medicina de familia, enfermería y pediatría de atención primaria; útil también para docencia y residentes."
+  },
+  "en": {
+   "resumen": "Update of the Spanish Society of Family and Community Medicine (semFYC) preventive programme (PAPPS) on the lifestyle factors with the greatest impact on health. It reviews how to address tobacco, alcohol, diet, physical activity, road safety and child restraint systems in the consultation.",
+   "mensajes": [
+    "Brief, structured lifestyle advice is part of routine primary care work, not an optional extra.",
+    "Systematically asking about tobacco and offering help to quit remains one of the most cost-effective interventions.",
+    "It introduces a definition of low-risk alcohol use to guide a non-judgemental conversation.",
+    "Healthy eating and physical activity are treated as habits agreed with the person and adapted to their circumstances.",
+    "It covers injury prevention: road safety and correct use of child restraint systems.",
+    "Each recommendation is graded by level of evidence and strength."
+   ],
+   "para_quien": "Family doctors, nurses and paediatric teams in primary care; also useful for teaching and trainees."
+  },
+  "relacionadas": [
+   "tabaco-y-otras-adicciones",
+   "consumo-de-alcohol",
+   "actividad-fisica-y-alimentacion",
+   "educacion-para-la-salud",
+   "prevencion-en-la-infancia"
+  ]
+ },
+ {
+  "slug": "papps-prevencion-vascular-2024",
+  "titulo": "Recomendaciones preventivas vasculares. Actualización PAPPS 2024",
+  "org": "semFYC – Grupo de expertos del PAPPS",
+  "year": 2024,
+  "tipo_es": "Recomendaciones preventivas",
+  "tipo_en": "Preventive recommendations",
+  "area": "cronicos",
+  "url": "https://sms.carm.es/ricsmur/handle/123456789/23057?show=full",
+  "es": {
+   "resumen": "Capítulo del PAPPS 2024 dedicado a la prevención cardiovascular desde atención primaria. Orienta la detección y el abordaje de los factores de riesgo vascular y la estimación del riesgo global de cada persona.",
+   "mensajes": [
+    "La prevención cardiovascular se basa en el riesgo global, no en un único factor aislado.",
+    "Hipertensión, colesterol, diabetes y tabaco se valoran juntos y en el contexto de la persona.",
+    "Los cambios en el estilo de vida son la base, con o sin tratamiento farmacológico añadido.",
+    "La intensidad de las intervenciones se ajusta al nivel de riesgo y a las preferencias de la persona.",
+    "El seguimiento periódico en el centro de salud permite revisar objetivos y adherencia."
+   ],
+   "para_quien": "Equipos de atención primaria que realizan prevención y seguimiento de factores de riesgo vascular."
+  },
+  "en": {
+   "resumen": "Chapter of the 2024 PAPPS update focused on cardiovascular prevention in primary care. It guides the detection and management of vascular risk factors and the estimation of each person's overall risk.",
+   "mensajes": [
+    "Cardiovascular prevention is based on overall risk, not on a single isolated factor.",
+    "Blood pressure, cholesterol, diabetes and smoking are assessed together and in the context of the person.",
+    "Lifestyle change is the foundation, with or without added medication.",
+    "The intensity of interventions is matched to the level of risk and the person's preferences.",
+    "Regular follow-up at the health centre allows goals and adherence to be reviewed."
+   ],
+   "para_quien": "Primary care teams carrying out prevention and follow-up of vascular risk factors."
+  },
+  "relacionadas": [
+   "riesgo-cardiovascular",
+   "hipertension-arterial",
+   "diabetes-y-salud-metabolica",
+   "tabaco-y-otras-adicciones"
+  ]
+ },
+ {
+  "slug": "plan-accion-atencion-primaria-2025-2027",
+  "titulo": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+  "org": "Ministerio de Sanidad – Consejo Interterritorial del SNS",
+  "year": 2024,
+  "tipo_es": "Plan estratégico",
+  "tipo_en": "Strategic plan",
+  "area": "organizacion",
+  "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf",
+  "es": {
+   "resumen": "Plan aprobado por el Consejo Interterritorial del SNS en diciembre de 2024 para reforzar y modernizar la atención primaria en España. Se organiza en nueve líneas de acción y cuenta con un manual de indicadores para su evaluación.",
+   "mensajes": [
+    "Da continuidad al Marco Estratégico de Atención Primaria y Comunitaria de 2019.",
+    "Prioriza retener y atraer profesionales y ampliar el equipo de atención primaria.",
+    "Aborda la capacidad de resolución, la gestión de la demanda y la reducción de la carga burocrática.",
+    "Refuerza la continuidad, la atención integrada, la salud comunitaria y la accesibilidad.",
+    "Incluye líneas sobre calidad, gobernanza, rendición de cuentas e investigación e innovación.",
+    "Se elaboró con comunidades autónomas, sociedades científicas, sindicatos y organizaciones de pacientes."
+   ],
+   "para_quien": "Gestores, profesionales de todos los perfiles de atención primaria y ciudadanía interesada en el futuro del primer nivel asistencial."
+  },
+  "en": {
+   "resumen": "Plan approved by Spain's Interterritorial Council of the National Health System in December 2024 to strengthen and modernise primary care. It is organised into nine lines of action and comes with an indicator manual for evaluation.",
+   "mensajes": [
+    "It builds on the 2019 Strategic Framework for Primary and Community Care.",
+    "It prioritises retaining and attracting professionals and expanding the primary care team.",
+    "It addresses problem-solving capacity, demand management and reducing administrative burden.",
+    "It strengthens continuity, integrated care, community health and accessibility.",
+    "It includes lines on quality, governance, accountability, and research and innovation.",
+    "It was drafted with the regions, scientific societies, unions and patient organisations."
+   ],
+   "para_quien": "Managers, all primary care professionals and members of the public interested in the future of first-contact care."
+  },
+  "relacionadas": [
+   "acceso-y-demanda",
+   "agendas-y-continuidad",
+   "trabajo-en-equipo-y-liderazgo",
+   "cartera-de-servicios",
+   "participacion-comunitaria"
+  ]
+ },
+ {
+  "slug": "calendario-vacunacion-toda-la-vida-2026",
+  "titulo": "Calendario común de vacunación e inmunización a lo largo de toda la vida 2026",
+  "org": "Ministerio de Sanidad – Consejo Interterritorial del SNS",
+  "year": 2026,
+  "tipo_es": "Programa de vacunación",
+  "tipo_en": "Immunisation programme",
+  "area": "prevencion",
+  "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/",
+  "es": {
+   "resumen": "Calendario que recoge las vacunas e inmunizaciones recomendadas por edad para toda la población en España, aprobado en diciembre de 2025 para 2026. Cada comunidad autónoma lo aplica y adapta en su territorio.",
+   "mensajes": [
+    "La vacunación es un proceso de toda la vida, no solo de la infancia.",
+    "Para 2026 la vacuna frente a meningococo C a los 4 y 12 meses se sustituye por la vacuna frente a meningococo ACWY.",
+    "Se promueve la captación para vacunación frente al virus del papiloma humano de quienes no hayan recibido ninguna dosis.",
+    "El centro de salud es el lugar habitual para revisar el estado vacunal y completar pautas.",
+    "Las comunidades autónomas pueden ampliar el calendario común; conviene consultar el de cada territorio."
+   ],
+   "para_quien": "Familias, población adulta, enfermería y medicina de atención primaria, pediatría y salud pública."
+  },
+  "en": {
+   "resumen": "Schedule listing the vaccines and immunisations recommended by age for the whole population of Spain, approved in December 2025 for 2026. Each autonomous region implements and adapts it locally.",
+   "mensajes": [
+    "Vaccination is a lifelong process, not just something for childhood.",
+    "For 2026, meningococcal C vaccine at 4 and 12 months is replaced by meningococcal ACWY vaccine.",
+    "Catch-up HPV vaccination is promoted for people who have not received any dose.",
+    "The health centre is the usual place to review vaccination status and complete schedules.",
+    "Regions may extend the common schedule, so it is worth checking the local one."
+   ],
+   "para_quien": "Families, adults, primary care nurses and doctors, paediatric and public health teams."
+  },
+  "relacionadas": [
+   "vacunacion-a-lo-largo-de-la-vida",
+   "prevencion-en-la-infancia",
+   "salud-sexual-y-reproductiva",
+   "adolescencia"
+  ]
+ },
+ {
+  "slug": "gold-2026-epoc",
+  "titulo": "GOLD 2026 Report: Global Strategy for Prevention, Diagnosis and Management of COPD",
+  "org": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)",
+  "year": 2026,
+  "tipo_es": "Estrategia internacional",
+  "tipo_en": "International strategy report",
+  "area": "cronicos",
+  "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
+  "es": {
+   "resumen": "Informe anual de referencia mundial sobre la enfermedad pulmonar obstructiva crónica (EPOC), publicado en noviembre de 2025. Ofrece un marco para diagnosticar, valorar y tratar la EPOC, con guía de bolsillo y materiales docentes.",
+   "mensajes": [
+    "El diagnóstico requiere espirometría; se apoya la búsqueda activa de casos en personas con síntomas o exposición, no el cribado poblacional.",
+    "La actividad de la enfermedad, incluidas las exacerbaciones, se plantea como objetivo terapéutico.",
+    "Incluso una exacerbación moderada previa se considera señal de mayor riesgo futuro.",
+    "El cuestionario CAT pasa a llamarse CAAT, sin cambios en su contenido.",
+    "Dejar de fumar, la vacunación, la actividad física y la rehabilitación respiratoria son pilares del abordaje.",
+    "Incorpora un capítulo nuevo sobre inteligencia artificial y tecnologías emergentes."
+   ],
+   "para_quien": "Medicina de familia, enfermería, neumología y fisioterapia respiratoria."
+  },
+  "en": {
+   "resumen": "Annual global reference report on chronic obstructive pulmonary disease (COPD), published in November 2025. It provides a framework to diagnose, assess and treat COPD, with a pocket guide and teaching materials.",
+   "mensajes": [
+    "Diagnosis requires spirometry; targeted case finding in people with symptoms or exposure is supported, population screening is not.",
+    "Disease activity, including exacerbations, is framed as a treatment target.",
+    "Even one previous moderate exacerbation is regarded as a sign of higher future risk.",
+    "The CAT questionnaire is renamed CAAT, with no change in content.",
+    "Stopping smoking, vaccination, physical activity and pulmonary rehabilitation are core to care.",
+    "A new chapter covers artificial intelligence and emerging technologies."
+   ],
+   "para_quien": "Family doctors, nurses, respiratory specialists and respiratory physiotherapists."
+  },
+  "relacionadas": [
+   "enfermedad-respiratoria-cronica",
+   "espirometria",
+   "tabaco-y-otras-adicciones",
+   "tos-y-sintomas-respiratorios",
+   "fisioterapia-en-atencion-primaria"
+  ]
+ },
+ {
+  "slug": "gina-estrategia-asma",
+  "titulo": "GINA Global Strategy for Asthma Management and Prevention (2026 update)",
+  "org": "Global Initiative for Asthma (GINA)",
+  "year": 2026,
+  "tipo_es": "Estrategia internacional",
+  "tipo_en": "International strategy report",
+  "area": "cronicos",
+  "url": "https://ginasthma.org/2026-gina-strategy-report/",
+  "es": {
+   "resumen": "Estrategia mundial de referencia para el manejo y la prevención del asma, que se actualiza cada año. Organiza las recomendaciones por grupos de edad e insiste en tratar la inflamación y no solo los síntomas.",
+   "mensajes": [
+    "No se recomienda tratar el asma solo con broncodilatadores de rescate de acción corta, por el riesgo de crisis graves.",
+    "Se prefieren pautas que combinan antiinflamatorio inhalado y alivio, ajustadas a cada persona.",
+    "Las recomendaciones se separan para adultos y adolescentes, niños de 6 a 11 años y menores de 6 años.",
+    "Biomarcadores como los eosinófilos o el FeNO ayudan a identificar perfiles inflamatorios.",
+    "Un plan de acción escrito, revisar la técnica de inhalación y la adherencia son claves en el seguimiento."
+   ],
+   "para_quien": "Medicina de familia, pediatría, enfermería y farmacia comunitaria."
+  },
+  "en": {
+   "resumen": "Global reference strategy for asthma management and prevention, updated every year. It organises recommendations by age group and stresses treating airway inflammation, not just symptoms.",
+   "mensajes": [
+    "Treating asthma with short-acting reliever inhalers alone is not recommended because of the risk of severe attacks.",
+    "Regimens that combine inhaled anti-inflammatory treatment with relief, tailored to each person, are preferred.",
+    "Recommendations are split for adults and adolescents, children aged 6 to 11 and children 5 and under.",
+    "Biomarkers such as blood eosinophils and FeNO help identify inflammatory profiles.",
+    "A written action plan and checking inhaler technique and adherence are key to follow-up."
+   ],
+   "para_quien": "Family doctors, paediatric teams, nurses and community pharmacists."
+  },
+  "relacionadas": [
+   "enfermedad-respiratoria-cronica",
+   "espirometria",
+   "tos-y-sintomas-respiratorios",
+   "consulta-del-nino-y-adolescente",
+   "autocuidado-acompanado"
+  ]
+ },
+ {
+  "slug": "ada-standards-of-care-2026",
+  "titulo": "Standards of Care in Diabetes—2026",
+  "org": "American Diabetes Association (ADA)",
+  "year": 2026,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical practice guideline",
+  "area": "cronicos",
+  "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+  "es": {
+   "resumen": "Estándares anuales de la Asociación Americana de Diabetes, publicados en diciembre de 2025 como suplemento de Diabetes Care. Cubren el diagnóstico, la prevención y el tratamiento de la diabetes y de sus complicaciones, y se actualizan como documento vivo.",
+   "mensajes": [
+    "La atención a la diabetes integra el riesgo cardiovascular, renal y hepático, no solo la glucosa.",
+    "Amplía el uso de la monitorización continua de glucosa desde el diagnóstico en personas con insulina u otros fármacos con riesgo de hipoglucemia.",
+    "Incluye orientación sobre fármacos para la obesidad en personas con diabetes.",
+    "Actualiza recomendaciones sobre el cuidado del pie diabético y la atención hospitalaria.",
+    "Los objetivos y tratamientos se individualizan según preferencias, edad y situación de cada persona."
+   ],
+   "para_quien": "Medicina de familia, enfermería, endocrinología, nutrición y educación diabetológica."
+  },
+  "en": {
+   "resumen": "Annual standards from the American Diabetes Association, published in December 2025 as a Diabetes Care supplement. They cover diagnosis, prevention and treatment of diabetes and its complications, and are updated as a living document.",
+   "mensajes": [
+    "Diabetes care integrates cardiovascular, kidney and liver risk, not just glucose.",
+    "It extends continuous glucose monitoring from diagnosis to people on insulin or other drugs that can cause hypoglycaemia.",
+    "It includes guidance on obesity medicines in people with diabetes.",
+    "It updates recommendations on diabetic foot care and hospital care.",
+    "Goals and treatments are individualised to each person's preferences, age and circumstances."
+   ],
+   "para_quien": "Family doctors, nurses, endocrinologists, dietitians and diabetes educators."
+  },
+  "relacionadas": [
+   "diabetes-y-salud-metabolica",
+   "retinografia-y-cribado-de-retinopatia",
+   "alimentacion-y-enfermedades-cronicas",
+   "riesgo-cardiovascular",
+   "enfermedad-renal-cronica"
+  ]
+ },
+ {
+  "slug": "nice-ng197-decisiones-compartidas",
+  "titulo": "Shared decision making (NICE guideline NG197)",
+  "org": "NICE (National Institute for Health and Care Excellence)",
+  "year": 2021,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "consulta",
+  "url": "https://www.nice.org.uk/guidance/ng197",
+  "es": {
+   "resumen": "Guía británica que explica cómo convertir la toma de decisiones compartidas en parte de la atención diaria en cualquier ámbito sanitario. Aborda la formación de los profesionales, la comunicación de riesgos y beneficios, el uso de herramientas de ayuda a la decisión y el compromiso de las organizaciones.",
+   "mensajes": [
+    "Decidir juntos es la forma habitual de trabajar, no una técnica reservada para decisiones excepcionales.",
+    "Conviene preparar a la persona antes de la cita, por ejemplo invitándola a pensar qué le importa y qué quiere preguntar.",
+    "Los riesgos y beneficios se explican mejor con cifras absolutas, frecuencias naturales y formatos visuales que con porcentajes relativos.",
+    "Las herramientas de ayuda a la decisión deben ser de calidad y complementar la conversación, nunca sustituirla.",
+    "Las organizaciones necesitan liderazgo, tiempo y formación para que este enfoque sea real y medible.",
+    "No se aplica a emergencias vitales ni a personas adultas sin capacidad para decidir, que tienen sus propios marcos."
+   ],
+   "para_quien": "Profesionales de cualquier disciplina de atención primaria, gestores y personas usuarias y sus familias."
+  },
+  "en": {
+   "resumen": "UK guideline on making shared decision making part of everyday care in all healthcare settings. It covers staff training, communicating risks and benefits, using decision aids and organisational commitment.",
+   "mensajes": [
+    "Deciding together should be the usual way of working, not a technique saved for exceptional decisions.",
+    "It helps to prepare people before the appointment, for example by inviting them to think about what matters to them and what they want to ask.",
+    "Risks and benefits are best explained with absolute numbers, natural frequencies and visual formats rather than relative percentages.",
+    "Decision aids should be good quality and support the conversation, never replace it.",
+    "Organisations need leadership, time and training for this approach to be real and measurable.",
+    "It does not cover life-threatening emergencies or adults who lack capacity to decide, which have their own frameworks."
+   ],
+   "para_quien": "Professionals from every primary care discipline, managers, and people using services and their families."
+  },
+  "relacionadas": [
+   "decisiones-compartidas",
+   "entrevista-clinica",
+   "consentimiento-y-autonomia",
+   "alfabetizacion-en-salud",
+   "prevencion-de-la-sobremedicalizacion"
+  ]
+ },
+ {
+  "slug": "nice-cg138-experiencia-del-paciente",
+  "titulo": "Patient experience in adult NHS services: improving the experience of care for people using adult NHS services (CG138)",
+  "org": "NICE (National Institute for Health and Care Excellence)",
+  "year": 2021,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "consulta",
+  "url": "https://www.nice.org.uk/guidance/cg138",
+  "es": {
+   "resumen": "Guía publicada en 2012 y revisada en 2021 que describe los componentes de una buena experiencia de atención en personas adultas. Se centra en conocer a cada persona como individuo, adaptar los servicios, cuidar la continuidad y facilitar que la persona participe activamente.",
+   "mensajes": [
+    "Conocer a la persona más allá de su problema de salud (valores, preocupaciones, situación vital) es un requisito básico de calidad.",
+    "Dignidad, respeto, privacidad y atención al dolor y a las necesidades básicas forman parte de cualquier consulta.",
+    "La continuidad de la relación con el mismo profesional o equipo mejora la experiencia y la seguridad.",
+    "La información debe ofrecerse en formatos comprensibles y comprobar que se ha entendido.",
+    "Desde 2021, el apartado de decisiones compartidas remite a la guía NG197."
+   ],
+   "para_quien": "Todos los profesionales que atienden a personas adultas en la consulta, y equipos que evalúan la calidad percibida."
+  },
+  "en": {
+   "resumen": "Guideline published in 2012 and reviewed in 2021 setting out the components of a good experience of care for adults. It focuses on knowing each person as an individual, tailoring services, continuity and enabling active participation.",
+   "mensajes": [
+    "Knowing the person beyond their health problem (values, concerns, life circumstances) is a basic quality requirement.",
+    "Dignity, respect, privacy and attention to pain and basic needs belong in every consultation.",
+    "Continuity of relationship with the same professional or team improves experience and safety.",
+    "Information should be offered in understandable formats, checking that it has been understood.",
+    "Since 2021 its shared decision making section points to guideline NG197."
+   ],
+   "para_quien": "All professionals seeing adults in consultations, and teams assessing patient-reported quality."
+  },
+  "relacionadas": [
+   "entrevista-clinica",
+   "experiencia-de-las-personas",
+   "agendas-y-continuidad",
+   "consulta-con-acompanantes-y-familia",
+   "decisiones-compartidas"
+  ]
+ },
+ {
+  "slug": "oms-estado-enfermeria-mundial-2025",
+  "titulo": "State of the world's nursing report 2025",
+  "org": "Organización Mundial de la Salud (OMS), Consejo Internacional de Enfermeras (CIE) y socios",
+  "year": 2025,
+  "tipo_es": "Informe internacional",
+  "tipo_en": "International report",
+  "area": "enfermeria",
+  "url": "https://www.who.int/publications/i/item/9789240110236",
+  "es": {
+   "resumen": "Informe de la OMS y el CIE, presentado el Día Internacional de la Enfermería de 2025, que analiza la situación de la profesión enfermera en 194 países. Describe el crecimiento de la fuerza laboral, su distribución desigual y los retos de formación, práctica avanzada y condiciones de trabajo.",
+   "mensajes": [
+    "El número de enfermeras en el mundo ha crecido, pero se reparte de forma muy desigual entre regiones y países.",
+    "Se sigue previendo un déficit importante de enfermeras de aquí a 2030, concentrado sobre todo en África y el Mediterráneo oriental.",
+    "Incorpora nuevos indicadores sobre capacidad formativa, práctica enfermera avanzada y retribución.",
+    "Cuidar a las enfermeras (condiciones laborales, bienestar, desarrollo profesional) se presenta como una inversión en salud y economía.",
+    "Ofrece perfiles por país que permiten comparar la situación española con la de otros sistemas."
+   ],
+   "para_quien": "Enfermería familiar y comunitaria, gestores y responsables de planificación de recursos humanos; también estudiantes."
+  },
+  "en": {
+   "resumen": "WHO and International Council of Nurses report, launched on International Nurses Day 2025, analysing the nursing workforce in 194 countries. It describes workforce growth, uneven distribution and challenges in education, advanced practice and working conditions.",
+   "mensajes": [
+    "The global number of nurses has grown, but it is very unevenly distributed across regions and countries.",
+    "A significant nursing shortfall is still expected by 2030, concentrated mainly in Africa and the Eastern Mediterranean.",
+    "It adds new indicators on education capacity, advanced practice nursing and pay.",
+    "Caring for nurses (working conditions, wellbeing, career development) is framed as an investment in health and the economy.",
+    "Country profiles allow each health system to compare itself with others."
+   ],
+   "para_quien": "Community and family nurses, managers and workforce planners; also students."
+  },
+  "relacionadas": [
+   "seguimiento-enfermero",
+   "enfermeria-y-cronicidad",
+   "trabajo-con-enfermeria-y-equipo",
+   "bienestar-profesional",
+   "cuidados-comunitarios"
+  ]
+ },
+ {
+  "slug": "iwii-infeccion-heridas-2022",
+  "titulo": "IWII Wound Infection in Clinical Practice consensus document: 2022 update",
+  "org": "International Wound Infection Institute (IWII)",
+  "year": 2022,
+  "tipo_es": "Documento de consenso",
+  "tipo_en": "Consensus document",
+  "area": "enfermeria",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36475844/",
+  "es": {
+   "resumen": "Consenso internacional, publicado en el Journal of Wound Care, sobre cómo reconocer y tratar la infección de las heridas. Revisa terminología, biopelícula, limpieza, desbridamiento y uso responsable de antimicrobianos, organizados en el continuo de infección de la herida del IWII.",
+   "mensajes": [
+    "La infección de una herida es un continuo: de contaminación y colonización a infección local, que se extiende o sistémica.",
+    "La biopelícula está presente en muchas heridas crónicas y explica parte del retraso en la cicatrización.",
+    "Limpiar la herida y desbridar el tejido no viable son pasos centrales antes de pensar en antimicrobianos.",
+    "Los antisépticos tópicos tienen un papel acotado en el tiempo; los antibióticos sistémicos se reservan para infección que se extiende o sistémica.",
+    "La administración prudente de antimicrobianos también se aplica a las curas.",
+    "Está disponible gratuitamente y en varios idiomas, lo que facilita su uso en equipos de enfermería."
+   ],
+   "para_quien": "Enfermería de atención primaria y domicilio, medicina de familia y profesionales de residencias que realizan curas."
+  },
+  "en": {
+   "resumen": "International consensus, published in the Journal of Wound Care, on recognising and managing wound infection. It reviews terminology, biofilm, cleansing, debridement and antimicrobial stewardship, organised around the IWII wound infection continuum.",
+   "mensajes": [
+    "Wound infection is a continuum: from contamination and colonisation to local, spreading or systemic infection.",
+    "Biofilm is present in many chronic wounds and partly explains delayed healing.",
+    "Cleansing the wound and debriding non-viable tissue are central steps before considering antimicrobials.",
+    "Topical antiseptics have a time-limited role; systemic antibiotics are kept for spreading or systemic infection.",
+    "Antimicrobial stewardship also applies to wound care.",
+    "It is free and available in several languages, which makes it easy to use in nursing teams."
+   ],
+   "para_quien": "Primary care and community nurses, GPs and care home staff who manage wounds."
+  },
+  "relacionadas": [
+   "curas-y-heridas",
+   "ulceras-por-presion-y-cuidados-de-la-piel",
+   "antibioticos-con-prudencia",
+   "visita-domiciliaria",
+   "cirugia-menor"
+  ]
+ },
+ {
+  "slug": "previnfad-papps-infancia-adolescencia",
+  "titulo": "Recomendaciones PrevInfad/PAPPS para la infancia y la adolescencia (Resumen PAPPS Infancia y Adolescencia 2024)",
+  "org": "Grupo PrevInfad (AEPap) – Grupo de la Infancia y Adolescencia del PAPPS (semFYC)",
+  "year": 2024,
+  "tipo_es": "Recomendaciones preventivas",
+  "tipo_en": "Preventive recommendations",
+  "area": "infancia",
+  "url": "https://previnfad.aepap.org/",
+  "es": {
+   "resumen": "Conjunto de recomendaciones preventivas para la consulta pediátrica de atención primaria, elaboradas por el grupo PrevInfad y revisadas periódicamente. El resumen de 2024 incorpora la promoción de la lectura en voz alta en los primeros años y la actualización sobre el cribado de ferropenia en menores de cinco años.",
+   "mensajes": [
+    "Cada actividad del programa de salud infantil (cribados, consejos, vacunas) se revisa según la evidencia disponible.",
+    "Leer en voz alta con los niños desde pequeños se recomienda como actividad de promoción del desarrollo y del vínculo.",
+    "No todo cribado sistemático aporta beneficio: el grupo revisa qué pruebas tienen sentido y en qué niños, como en el caso de la ferropenia.",
+    "Las recomendaciones se dirigen a pediatría y enfermería pediátrica de atención primaria y se gradúan por calidad de evidencia.",
+    "Los temas abarcan desarrollo, crianza, prevención de lesiones, salud bucodental, visión, audición y salud mental, entre otros."
+   ],
+   "para_quien": "Pediatras y enfermeras de pediatría de atención primaria, medicina de familia que atiende a menores y residentes."
+  },
+  "en": {
+   "resumen": "Preventive recommendations for primary care paediatrics in Spain, produced and regularly reviewed by the PrevInfad group. The 2024 summary adds promoting reading aloud in the early years and an update on iron deficiency screening in children under five.",
+   "mensajes": [
+    "Each activity in the child health programme (screening, advice, vaccines) is reviewed against the available evidence.",
+    "Reading aloud with children from an early age is recommended to support development and bonding.",
+    "Not every routine screening test brings benefit: the group reviews which tests make sense and for which children, as with iron deficiency.",
+    "Recommendations are aimed at primary care paediatricians and paediatric nurses and graded by quality of evidence.",
+    "Topics include development, parenting, injury prevention, oral health, vision, hearing and mental health, among others."
+   ],
+   "para_quien": "Primary care paediatricians and paediatric nurses, family doctors who see children, and trainees."
+  },
+  "relacionadas": [
+   "prevencion-en-la-infancia",
+   "seguimiento-del-desarrollo",
+   "apoyo-a-la-crianza",
+   "salud-bucodental-infantil",
+   "cribados-con-criterio"
+  ]
+ },
+ {
+  "slug": "nice-ng143-fiebre-menores-5",
+  "titulo": "Fever in under 5s: assessment and initial management (NICE guideline NG143)",
+  "org": "NICE (National Institute for Health and Care Excellence)",
+  "year": 2021,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "infancia",
+  "url": "https://www.nice.org.uk/guidance/ng143",
+  "es": {
+   "resumen": "Guía de 2019, actualizada en 2021, sobre cómo valorar a menores de cinco años con fiebre y decidir el manejo inicial. Es conocida por su tabla tipo semáforo, que ayuda a identificar el riesgo de enfermedad grave a partir de signos observables.",
+   "mensajes": [
+    "La tabla semáforo clasifica signos (color, actividad, respiración, hidratación y otros) en riesgo bajo, intermedio o alto.",
+    "Ante fiebre con signos que sugieren sepsis, se debe valorar esa posibilidad y seguir la guía específica.",
+    "Recomienda métodos adecuados para medir la temperatura según la edad y desaconseja los termómetros químicos de frente.",
+    "En niños con discapacidad del aprendizaje hay que interpretar la tabla teniendo en cuenta su situación basal.",
+    "Dar a las familias instrucciones claras de vigilancia y de cuándo volver es parte esencial del manejo.",
+    "La mayoría de las fiebres infantiles se deben a infecciones leves que se resuelven solas."
+   ],
+   "para_quien": "Pediatría, medicina de familia, enfermería y servicios de urgencias que atienden a menores; útil para explicar signos de alarma a las familias."
+  },
+  "en": {
+   "resumen": "Guideline from 2019, updated in 2021, on assessing children under five with fever and deciding initial management. It is known for its traffic light table, which helps identify risk of serious illness from observable signs.",
+   "mensajes": [
+    "The traffic light table sorts signs (colour, activity, breathing, hydration and others) into low, intermediate or high risk.",
+    "When fever comes with signs suggesting sepsis, that possibility should be considered and the sepsis guideline followed.",
+    "It recommends suitable temperature measurement methods by age and advises against forehead chemical thermometers.",
+    "In children with learning disabilities the table should be interpreted in light of their baseline.",
+    "Giving families clear safety-netting advice on what to watch for and when to return is a core part of care.",
+    "Most childhood fevers are due to mild infections that settle on their own."
+   ],
+   "para_quien": "Paediatric, general practice, nursing and urgent care teams who see children; useful for explaining warning signs to families."
+  },
+  "relacionadas": [
+   "fiebre-en-la-infancia",
+   "consulta-del-nino-y-adolescente",
+   "seguimiento-y-red-de-seguridad",
+   "antibioticos-con-prudencia",
+   "apoyo-a-la-crianza"
+  ]
+ },
+ {
+  "slug": "nice-ng59-lumbalgia-ciatica",
+  "titulo": "Low back pain and sciatica in over 16s: assessment and management (NICE guideline NG59)",
+  "org": "NICE (National Institute for Health and Care Excellence)",
+  "year": 2020,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "motivos",
+  "url": "https://www.nice.org.uk/guidance/ng59",
+  "es": {
+   "resumen": "Guía publicada en 2016 y actualizada en 2020 sobre la valoración y el tratamiento del dolor lumbar y la ciática en mayores de 16 años. Prioriza la información, el autocuidado y el ejercicio, y limita pruebas de imagen y tratamientos de poco valor; NICE tiene abierta una actualización.",
+   "mensajes": [
+    "Ante un dolor lumbar sin signos de alarma, la imagen rutinaria no suele estar indicada en atención primaria.",
+    "Usar herramientas de estratificación del riesgo ayuda a decidir qué personas necesitan un abordaje más intensivo.",
+    "El ejercicio, adaptado a las preferencias de la persona, es la base del tratamiento.",
+    "Los programas combinados físicos y psicológicos son útiles cuando hay barreras importantes para recuperarse.",
+    "Desaconseja varios tratamientos de poco valor, y recomienda prudencia con los fármacos, especialmente opioides en el dolor crónico.",
+    "Mantener la actividad y explicar el buen pronóstico de la mayoría de los episodios reduce el miedo y la discapacidad."
+   ],
+   "para_quien": "Medicina de familia, fisioterapia de atención primaria, enfermería y personas con dolor de espalda que quieran entender sus opciones."
+  },
+  "en": {
+   "resumen": "Guideline published in 2016 and updated in 2020 on assessing and managing low back pain and sciatica in people aged 16 and over. It prioritises information, self-management and exercise and limits low-value imaging and treatments; NICE is currently updating it.",
+   "mensajes": [
+    "For low back pain without red flags, routine imaging is not usually indicated in primary care.",
+    "Risk stratification tools help decide who needs a more intensive approach.",
+    "Exercise, tailored to the person's preferences, is the cornerstone of treatment.",
+    "Combined physical and psychological programmes help when there are significant barriers to recovery.",
+    "It advises against several low-value treatments and urges caution with medicines, particularly opioids for chronic pain.",
+    "Staying active and explaining the good outlook for most episodes reduces fear and disability."
+   ],
+   "para_quien": "GPs, primary care physiotherapists, nurses and people with back pain who want to understand their options."
+  },
+  "relacionadas": [
+   "dolor-de-espalda",
+   "grupos-de-espalda-y-movimiento",
+   "ejercicio-terapeutico",
+   "fisioterapia-en-atencion-primaria",
+   "dolor-persistente"
+  ]
+ },
+ {
+  "slug": "nice-ng12-sospecha-cancer",
+  "titulo": "Suspected cancer: recognition and referral (NICE guideline NG12)",
+  "org": "NICE (National Institute for Health and Care Excellence)",
+  "year": 2025,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "motivos",
+  "url": "https://www.nice.org.uk/guidance/ng12",
+  "es": {
+   "resumen": "Guía de referencia para reconocer síntomas que pueden indicar cáncer y decidir pruebas o derivación rápida desde atención primaria. Se organiza por localización tumoral y por síntomas, y se está actualizando por partes desde 2024-2025 (pérdida de peso inexplicada, cáncer esofagogástrico, mieloma, endometrio, entre otros).",
+   "mensajes": [
+    "Se basa en el valor predictivo positivo de los síntomas en atención primaria, no en el hospital.",
+    "Propone derivar con sospecha de cáncer cuando el riesgo estimado alcanza un umbral explícito (en torno al 3% en muchos casos).",
+    "Puede consultarse tanto por tipo de cáncer como por síntoma de presentación, lo que encaja con la forma de trabajar en la consulta.",
+    "Las actualizaciones recientes revisan la pérdida de peso inexplicada, la vía de derivación esofagogástrica y las analíticas ante sospecha de mieloma.",
+    "Destaca la importancia de la red de seguridad: explicar qué vigilar y cuándo volver si los síntomas persisten.",
+    "Es una guía británica: los circuitos de diagnóstico rápido españoles varían por comunidad autónoma."
+   ],
+   "para_quien": "Medicina de familia, enfermería y docentes de atención primaria; útil para revisar circuitos de diagnóstico rápido."
+  },
+  "en": {
+   "resumen": "Reference guideline for recognising symptoms that may indicate cancer and deciding on tests or fast-track referral from primary care. It is organised by cancer site and by symptom, and has been updated in parts since 2024-2025 (unexplained weight loss, oesophagogastric cancer, myeloma, endometrial cancer, among others).",
+   "mensajes": [
+    "It is based on the positive predictive value of symptoms in primary care, not hospital populations.",
+    "It recommends suspected cancer referral when estimated risk reaches an explicit threshold (around 3% in many cases).",
+    "It can be searched by cancer type or by presenting symptom, which fits how consultations work.",
+    "Recent updates revisit unexplained weight loss, the oesophagogastric referral route and blood tests for suspected myeloma.",
+    "It stresses safety-netting: explaining what to watch for and when to come back if symptoms persist.",
+    "It is a UK guideline: rapid diagnostic pathways in other countries, such as Spain, differ by region."
+   ],
+   "para_quien": "GPs, nurses and primary care educators; useful for reviewing rapid diagnostic pathways."
+  },
+  "relacionadas": [
+   "sintomas-sin-diagnostico-cerrado",
+   "seguimiento-y-red-de-seguridad",
+   "derivacion-y-retorno",
+   "cansancio-y-malestar",
+   "sintomas-digestivos"
+  ]
+ },
+ {
+  "slug": "esc-2024-hipertension",
+  "titulo": "2024 ESC Guidelines for the management of elevated blood pressure and hypertension",
+  "org": "European Society of Cardiology (ESC)",
+  "year": 2024,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "cronicos",
+  "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Elevated-blood-pressure-and-hypertension",
+  "es": {
+   "resumen": "Guía europea que actualiza las recomendaciones de 2018 sobre diagnóstico, evaluación y tratamiento de la presión arterial alta. Introduce una clasificación simplificada con una nueva categoría de «presión arterial elevada» y apuesta por objetivos de control más ambiciosos cuando se toleran.",
+   "mensajes": [
+    "Simplifica la clasificación en presión no elevada, elevada e hipertensión, para orientar mejor las decisiones.",
+    "En la categoría intermedia, la decisión de tratar con fármacos depende del riesgo cardiovascular global de la persona.",
+    "Refuerza la medición fuera de la consulta (AMPA y MAPA) para confirmar el diagnóstico.",
+    "Plantea objetivos de presión más intensivos en muchas personas, siempre que se toleren y se individualicen en mayores frágiles.",
+    "Los cambios en el estilo de vida (sal, actividad física, peso, alcohol) siguen siendo la base en todas las etapas.",
+    "Por primera vez incluye recomendaciones sobre la denervación renal en casos seleccionados, un tema de ámbito hospitalario."
+   ],
+   "para_quien": "Medicina de familia, enfermería de crónicos y farmacia comunitaria; también docentes y residentes."
+  },
+  "en": {
+   "resumen": "European guideline updating the 2018 recommendations on diagnosing, assessing and treating high blood pressure. It introduces a simplified classification with a new elevated blood pressure category and favours more ambitious targets when tolerated.",
+   "mensajes": [
+    "It simplifies classification into non-elevated, elevated blood pressure and hypertension to guide decisions.",
+    "In the intermediate category, whether to start medication depends on the person's overall cardiovascular risk.",
+    "It strengthens out-of-office measurement (home and ambulatory monitoring) to confirm the diagnosis.",
+    "It proposes more intensive targets for many people, provided they are tolerated and individualised in frail older adults.",
+    "Lifestyle changes (salt, physical activity, weight, alcohol) remain the foundation at every stage.",
+    "For the first time it includes recommendations on renal denervation in selected cases, a hospital-level topic."
+   ],
+   "para_quien": "GPs, chronic disease nurses and community pharmacists; also educators and trainees."
+  },
+  "relacionadas": [
+   "hipertension-arterial",
+   "riesgo-cardiovascular",
+   "monitorizacion-domiciliaria",
+   "actividad-fisica-y-alimentacion",
+   "enfermedad-renal-cronica"
+  ]
+ },
+ {
+  "slug": "kdigo-2024-enfermedad-renal-cronica",
+  "titulo": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+  "org": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+  "year": 2024,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "cronicos",
+  "url": "https://kdigo.org/kdigo-announces-publication-of-2024-ckd-guideline/",
+  "es": {
+   "resumen": "Guía internacional que actualiza la de 2012 sobre la evaluación y el tratamiento de la enfermedad renal crónica, excluyendo diálisis y trasplante. Combina recomendaciones basadas en evidencia con «puntos de práctica» de consenso, en un momento de nuevos tratamientos que frenan la progresión.",
+   "mensajes": [
+    "La enfermedad renal crónica se clasifica por causa, filtrado glomerular y albuminuria; las dos medidas son necesarias.",
+    "Medir la albuminuria (cociente albúmina/creatinina en orina) es tan importante como estimar el filtrado.",
+    "Existen fármacos que han demostrado frenar la progresión y reducir el riesgo cardiovascular; su uso se decide de forma individual.",
+    "El control de la presión arterial, la glucosa y los lípidos forma parte del tratamiento renal.",
+    "Revisar la medicación según la función renal evita efectos adversos y nefrotoxicidad.",
+    "Incluye por primera vez una agenda de investigación y orientación sobre cuándo derivar a nefrología."
+   ],
+   "para_quien": "Medicina de familia, enfermería y farmacia de atención primaria, que detectan y siguen a la mayoría de las personas con ERC."
+  },
+  "en": {
+   "resumen": "International guideline updating the 2012 version on evaluating and managing chronic kidney disease, excluding dialysis and transplantation. It combines evidence-based recommendations with consensus practice points, at a time of new treatments that slow progression.",
+   "mensajes": [
+    "CKD is classified by cause, glomerular filtration rate and albuminuria; both measurements are needed.",
+    "Measuring albuminuria (urine albumin-to-creatinine ratio) matters as much as estimating filtration.",
+    "Some medicines have been shown to slow progression and lower cardiovascular risk; their use is decided individually.",
+    "Controlling blood pressure, glucose and lipids is part of kidney care.",
+    "Reviewing medicines against kidney function prevents adverse effects and nephrotoxicity.",
+    "For the first time it includes a research agenda and guidance on when to refer to nephrology."
+   ],
+   "para_quien": "GPs, primary care nurses and pharmacists, who detect and follow most people with CKD."
+  },
+  "relacionadas": [
+   "enfermedad-renal-cronica",
+   "diabetes-y-salud-metabolica",
+   "hipertension-arterial",
+   "uso-prudente-de-medicamentos",
+   "riesgo-cardiovascular"
+  ]
+ },
+ {
+  "slug": "oms-mhgap-guia-2023",
+  "titulo": "Mental Health Gap Action Programme (mhGAP) guideline for mental, neurological and substance use disorders",
+  "org": "Organización Mundial de la Salud (OMS)",
+  "year": 2023,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "mental",
+  "url": "https://www.who.int/publications/i/item/9789240084278",
+  "es": {
+   "resumen": "Tercera edición de la guía mhGAP de la OMS, que reúne recomendaciones para atender problemas de salud mental, neurológicos y por consumo de sustancias desde servicios no especializados. Incluye recomendaciones nuevas y actualizadas, entre ellas un módulo sobre ansiedad y apoyo psicosocial a cuidadores.",
+   "mensajes": [
+    "Parte de una idea central: gran parte de la atención en salud mental puede y debe prestarse en atención primaria.",
+    "La OMS estima que la mayoría de las personas con estos problemas no recibe la atención que necesita.",
+    "Incorpora un módulo específico sobre ansiedad y amplía las intervenciones psicológicas breves.",
+    "Recoge intervenciones de apoyo para familiares y cuidadores de personas con psicosis o trastorno bipolar.",
+    "Da peso a las intervenciones psicosociales, incluidas las de formato digital, junto a los tratamientos farmacológicos.",
+    "Aunque está pensada sobre todo para países con menos recursos, sus principios son útiles en cualquier sistema."
+   ],
+   "para_quien": "Medicina de familia, enfermería, psicología y trabajo social de atención primaria; planificadores de servicios."
+  },
+  "en": {
+   "resumen": "Third edition of WHO's mhGAP guideline, bringing together recommendations for managing mental, neurological and substance use conditions in non-specialist services. It includes new and updated recommendations, including an anxiety module and psychosocial support for carers.",
+   "mensajes": [
+    "Its core idea is that much mental health care can and should be delivered in primary care.",
+    "WHO estimates that most people with these conditions do not receive the care they need.",
+    "It adds a dedicated anxiety module and expands brief psychological interventions.",
+    "It includes support interventions for families and carers of people with psychosis or bipolar disorder.",
+    "It gives weight to psychosocial interventions, including digital formats, alongside medicines.",
+    "Although designed mainly for lower-resource countries, its principles are useful in any health system."
+   ],
+   "para_quien": "GPs, nurses, psychologists and social workers in primary care; service planners."
+  },
+  "relacionadas": [
+   "ansiedad-y-sintomas-emocionales",
+   "depresion-y-seguimiento",
+   "coordinacion-con-salud-mental",
+   "tabaco-y-otras-adicciones",
+   "grupos-de-apoyo-y-psicoeducacion"
+  ]
+ },
+ {
+  "slug": "nice-ng222-depresion-adultos",
+  "titulo": "Depression in adults: treatment and management (NICE guideline NG222)",
+  "org": "NICE (National Institute for Health and Care Excellence)",
+  "year": 2022,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "mental",
+  "url": "https://www.nice.org.uk/guidance/ng222",
+  "es": {
+   "resumen": "Guía de 2022 que sustituye a la de 2009 sobre la identificación y el tratamiento de la depresión en mayores de 18 años. Diferencia entre depresión menos grave y más grave, y da mucho peso a la elección informada entre opciones psicológicas, farmacológicas y de actividad.",
+   "mensajes": [
+    "Distingue la depresión menos grave de la más grave para ajustar la intensidad de la ayuda.",
+    "En la depresión menos grave ofrece un menú de opciones (autoayuda guiada, terapias grupales, actividad física en grupo) antes que fármacos de rutina.",
+    "Dedicar tiempo a hablar de opciones, implicar a la familia si la persona lo desea y cuidar la continuidad con un mismo profesional son recomendaciones explícitas.",
+    "Incluye orientación sobre prevención de recaídas, depresión crónica y depresión compleja.",
+    "Al suspender antidepresivos recomienda hacerlo de forma gradual y explicar posibles síntomas de retirada.",
+    "Ofrece resúmenes visuales útiles para compartir decisiones en consulta."
+   ],
+   "para_quien": "Medicina de familia, enfermería, psicología clínica en atención primaria y personas con depresión y sus familias."
+  },
+  "en": {
+   "resumen": "2022 guideline replacing the 2009 version on identifying and treating depression in people aged 18 and over. It distinguishes less severe from more severe depression and emphasises informed choice between psychological, pharmacological and activity-based options.",
+   "mensajes": [
+    "It separates less severe from more severe depression to match the intensity of help.",
+    "For less severe depression it offers a menu of options (guided self-help, group therapies, group exercise) rather than routine medication.",
+    "Taking time to discuss options, involving family if the person wishes and continuity with the same professional are explicit recommendations.",
+    "It covers relapse prevention, chronic depression and complex depression.",
+    "When stopping antidepressants it advises tapering gradually and explaining possible withdrawal symptoms.",
+    "Visual summaries support shared decisions in the consultation."
+   ],
+   "para_quien": "GPs, nurses, primary care psychologists, and people with depression and their families."
+  },
+  "relacionadas": [
+   "depresion-y-seguimiento",
+   "decisiones-compartidas",
+   "riesgo-de-suicidio-preguntar-y-acompanar",
+   "ejercicio-terapeutico",
+   "coordinacion-con-salud-mental"
+  ]
+ },
+ {
+  "slug": "nice-ng225-autolesiones",
+  "titulo": "Self-harm: assessment, management and preventing recurrence (NICE guideline NG225)",
+  "org": "NICE (National Institute for Health and Care Excellence)",
+  "year": 2022,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "mental",
+  "url": "https://www.nice.org.uk/guidance/ng225",
+  "es": {
+   "resumen": "Guía de 2022 sobre cómo valorar, atender y prevenir la repetición de las autolesiones en niños, adolescentes y adultos, en todos los ámbitos que tratan con estas personas. Sustituye guías anteriores y pone el acento en la valoración psicosocial y en la relación, no en escalas de riesgo.",
+   "mensajes": [
+    "Define la autolesión como cualquier intoxicación o lesión intencionada, sea cual sea su propósito aparente.",
+    "Desaconseja usar escalas o herramientas de riesgo para predecir futuros suicidios o decidir quién recibe atención.",
+    "La valoración se centra en necesidades, contexto, seguridad y en lo que la persona considera útil.",
+    "Pide un trato compasivo y sin juicios, y cuidar el dolor físico y las curas igual que en cualquier otra lesión.",
+    "Implica, cuando sea adecuado, a familias y cuidadores, respetando la confidencialidad y el consentimiento.",
+    "Atención primaria tiene un papel clave en el seguimiento, la coordinación y el plan de seguridad compartido."
+   ],
+   "para_quien": "Medicina de familia, pediatría, enfermería, urgencias, salud escolar y servicios sociales."
+  },
+  "en": {
+   "resumen": "2022 guideline on assessing, managing and preventing repeat self-harm in children, young people and adults, across all settings that work with them. It replaces earlier guidelines and emphasises psychosocial assessment and relationship rather than risk scales.",
+   "mensajes": [
+    "Self-harm is defined as any intentional self-poisoning or injury, whatever its apparent purpose.",
+    "It advises against using risk scales or tools to predict future suicide or decide who receives care.",
+    "Assessment focuses on needs, context, safety and what the person finds helpful.",
+    "It calls for compassionate, non-judgemental care and for treating physical pain and wounds as for any other injury.",
+    "Families and carers are involved where appropriate, respecting confidentiality and consent.",
+    "Primary care plays a key role in follow-up, coordination and a shared safety plan."
+   ],
+   "para_quien": "GPs, paediatricians, nurses, emergency teams, school health and social services."
+  },
+  "relacionadas": [
+   "riesgo-de-suicidio-preguntar-y-acompanar",
+   "bienestar-emocional-en-adolescentes",
+   "violencias-y-vulnerabilidad",
+   "coordinacion-con-salud-mental",
+   "adolescencia"
+  ]
+ },
+ {
+  "slug": "nice-ng23-menopausia",
+  "titulo": "Menopause: identification and management (NICE guideline NG23)",
+  "org": "NICE (National Institute for Health and Care Excellence)",
+  "year": 2024,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "vida",
+  "url": "https://www.nice.org.uk/guidance/ng23",
+  "es": {
+   "resumen": "Guía británica sobre el diagnóstico y el manejo de la menopausia, publicada en 2015 y actualizada parcialmente en noviembre de 2024. La actualización revisa los síntomas genitourinarios, los beneficios y riesgos a largo plazo del tratamiento hormonal y el papel de la terapia cognitivo-conductual.",
+   "mensajes": [
+    "En mayores de 45 años con síntomas típicos, el diagnóstico suele ser clínico, sin necesidad de análisis hormonales.",
+    "La información sobre beneficios y riesgos del tratamiento hormonal se presenta de forma cuantificada para facilitar decisiones compartidas.",
+    "Los síntomas genitourinarios son frecuentes, tienden a persistir y tienen opciones de tratamiento local.",
+    "La terapia cognitivo-conductual se recoge como opción para algunos síntomas, como los sofocos o el ánimo bajo.",
+    "Incluye la insuficiencia ovárica prematura, que requiere un abordaje específico.",
+    "NICE ha anunciado nuevas revisiones sobre inicio y retirada del tratamiento hormonal; conviene consultar la versión vigente."
+   ],
+   "para_quien": "Medicina de familia, matronas, enfermería y ginecología; también mujeres que quieran informarse."
+  },
+  "en": {
+   "resumen": "UK guideline on diagnosing and managing menopause, published in 2015 and partially updated in November 2024. The update reviews genitourinary symptoms, long-term benefits and risks of hormone therapy and the role of cognitive behavioural therapy.",
+   "mensajes": [
+    "In women over 45 with typical symptoms, diagnosis is usually clinical, without hormone blood tests.",
+    "Benefits and risks of hormone therapy are presented in quantified terms to support shared decisions.",
+    "Genitourinary symptoms are common, tend to persist and have local treatment options.",
+    "Cognitive behavioural therapy is included as an option for some symptoms such as hot flushes or low mood.",
+    "It covers premature ovarian insufficiency, which needs a specific approach.",
+    "NICE has announced further reviews on starting and stopping hormone therapy; check the current version."
+   ],
+   "para_quien": "GPs, midwives, nurses and gynaecologists; also women seeking information."
+  },
+  "relacionadas": [
+   "menopausia",
+   "salud-de-la-mujer",
+   "decisiones-compartidas",
+   "molestias-urinarias",
+   "insomnio"
+  ]
+ },
+ {
+  "slug": "oms-icope-atencion-integrada-mayores-2024",
+  "titulo": "Integrated care for older people (ICOPE): guidance for person-centred assessment and pathways in primary care, 2nd ed",
+  "org": "Organización Mundial de la Salud (OMS)",
+  "year": 2024,
+  "tipo_es": "Manual de implementación",
+  "tipo_en": "Implementation handbook",
+  "area": "vida",
+  "url": "https://www.who.int/publications/i/item/9789240103726",
+  "es": {
+   "resumen": "Segunda edición del manual ICOPE de la OMS para valorar y acompañar a las personas mayores desde atención primaria y la comunidad. Propone vigilar la capacidad intrínseca (movilidad, cognición, ánimo, visión, audición, nutrición) y construir un plan de cuidados personalizado.",
+   "mensajes": [
+    "El foco no es la enfermedad sino la capacidad funcional: lo que la persona mayor puede hacer y lo que valora.",
+    "El itinerario se simplifica a cuatro pasos: cribado básico con intervenciones comunitarias, valoración en profundidad, plan personalizado, y seguimiento.",
+    "El cribado básico puede realizarlo personal comunitario o no clínico y se vincula a intervenciones inmediatas y de bajo coste.",
+    "Integra las necesidades sociales y de apoyo, no solo las clínicas.",
+    "Detectar a tiempo la pérdida de movilidad, visión, audición o nutrición permite actuar antes de que aparezca dependencia.",
+    "Las herramientas propuestas buscan ser aplicables en cualquier nivel de recursos."
+   ],
+   "para_quien": "Equipos de atención primaria, enfermería comunitaria, geriatría, trabajo social y gestores de programas de envejecimiento."
+  },
+  "en": {
+   "resumen": "Second edition of WHO's ICOPE handbook for assessing and supporting older people from primary care and the community. It proposes monitoring intrinsic capacity (mobility, cognition, mood, vision, hearing, nutrition) and building a personalised care plan.",
+   "mensajes": [
+    "The focus is functional ability rather than disease: what the older person can do and what they value.",
+    "The pathway is simplified to four steps: basic screening with community interventions, in-depth assessment, personalised plan, and follow-up.",
+    "Basic screening can be done by community or non-clinical staff and is linked to immediate, low-cost interventions.",
+    "It integrates social and support needs, not just clinical ones.",
+    "Early detection of declining mobility, vision, hearing or nutrition allows action before dependency develops.",
+    "The proposed tools aim to be usable at any level of resources."
+   ],
+   "para_quien": "Primary care teams, community nurses, geriatricians, social workers and ageing programme managers."
+  },
+  "relacionadas": [
+   "envejecimiento-y-fragilidad",
+   "prevencion-de-caidas",
+   "malnutricion-en-personas-mayores",
+   "dependencia-y-funcion",
+   "actividad-funcional"
+  ]
+ },
+ {
+  "slug": "nice-ng142-final-de-vida",
+  "titulo": "End of life care for adults: service delivery (NICE guideline NG142)",
+  "org": "NICE (National Institute for Health and Care Excellence)",
+  "year": 2019,
+  "tipo_es": "Guía de organización de servicios",
+  "tipo_en": "Service delivery guideline",
+  "area": "domicilio",
+  "url": "https://www.nice.org.uk/guidance/ng142",
+  "es": {
+   "resumen": "Guía sobre cómo organizar los servicios de cuidados paliativos y de apoyo para personas adultas que se acercan al final de la vida, con cualquier enfermedad. Aborda la identificación temprana, la coordinación entre niveles y el papel de atención primaria y de los equipos especializados en la comunidad.",
+   "mensajes": [
+    "Identificar a las personas que pueden estar en su último año de vida permite planificar a tiempo.",
+    "Los cuidados paliativos no son solo para el cáncer: alcanzan a personas con insuficiencia de órganos, demencia o fragilidad.",
+    "La coordinación entre atención primaria, hospital, servicios sociales y equipos de paliativos evita ingresos y transiciones innecesarias.",
+    "Debe existir acceso a apoyo y consejo especializado las 24 horas para equipos y familias.",
+    "Las preferencias de la persona sobre el lugar de cuidados y de fallecimiento se registran y se comparten.",
+    "Se complementa con la guía de NICE sobre los cuidados en los últimos días de vida."
+   ],
+   "para_quien": "Equipos de atención primaria y domicilio, gestores de servicios, equipos de paliativos y familias."
+  },
+  "en": {
+   "resumen": "Guideline on organising palliative and supportive care services for adults approaching the end of life, with any condition. It addresses early identification, coordination across settings and the roles of primary care and specialist teams in the community.",
+   "mensajes": [
+    "Identifying people who may be in their last year of life allows timely planning.",
+    "Palliative care is not only for cancer: it reaches people with organ failure, dementia or frailty.",
+    "Coordination between primary care, hospital, social services and palliative teams avoids unnecessary admissions and transitions.",
+    "There should be 24-hour access to specialist advice for teams and families.",
+    "People's preferences on place of care and death are recorded and shared.",
+    "It is complemented by NICE's guideline on care in the last days of life."
+   ],
+   "para_quien": "Primary and community care teams, service managers, palliative teams and families."
+  },
+  "relacionadas": [
+   "cuidados-paliativos-en-comunidad",
+   "cuidados-al-final-de-la-vida",
+   "planificacion-anticipada",
+   "visita-domiciliaria",
+   "personas-cuidadoras"
+  ]
+ },
+ {
+  "slug": "guia-internacional-lesiones-por-presion-4ed",
+  "titulo": "International Guideline: Prevention and treatment of pressure ulcers/injuries (4th edition)",
+  "org": "EPUAP, NPIAP y PPPIA",
+  "year": 2025,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "domicilio",
+  "url": "https://internationalguideline.com/2025",
+  "es": {
+   "resumen": "Cuarta edición de la guía internacional sobre prevención y tratamiento de las úlceras o lesiones por presión, impulsada por los paneles europeo, norteamericano y de Asia-Pacífico. Revisa miles de estudios publicados desde la edición anterior con metodología GRADE y se presenta por capítulos a partir de 2025.",
+   "mensajes": [
+    "La mayoría de las lesiones por presión se pueden prevenir con valoración del riesgo, cuidado de la piel y cambios de posición.",
+    "La valoración del riesgo combina el juicio clínico con escalas, sin depender solo de una puntuación.",
+    "Las superficies de apoyo adecuadas y la redistribución de la presión son pilares de la prevención en domicilio y residencias.",
+    "La nutrición, la hidratación y el manejo de la humedad forman parte del plan de cuidados.",
+    "En el tratamiento se valora la lesión de forma estructurada, se controla el dolor y se vigila la infección.",
+    "Implicar a la persona y a sus cuidadores en la prevención es una recomendación transversal."
+   ],
+   "para_quien": "Enfermería de atención primaria y domicilio, profesionales de residencias, fisioterapia y personas cuidadoras."
+  },
+  "en": {
+   "resumen": "Fourth edition of the international guideline on preventing and treating pressure ulcers or injuries, led by the European, US and Pan Pacific advisory panels. It reviews thousands of studies published since the previous edition using GRADE methodology and is being released by chapter from 2025.",
+   "mensajes": [
+    "Most pressure injuries can be prevented through risk assessment, skin care and repositioning.",
+    "Risk assessment combines clinical judgement with scales rather than relying on a score alone.",
+    "Appropriate support surfaces and pressure redistribution are pillars of prevention at home and in care homes.",
+    "Nutrition, hydration and moisture management are part of the care plan.",
+    "Treatment involves structured wound assessment, pain control and monitoring for infection.",
+    "Involving the person and their carers in prevention is a cross-cutting recommendation."
+   ],
+   "para_quien": "Primary care and community nurses, care home staff, physiotherapists and carers."
+  },
+  "relacionadas": [
+   "ulceras-por-presion-y-cuidados-de-la-piel",
+   "curas-y-heridas",
+   "personas-cuidadoras",
+   "atencion-en-residencias",
+   "dependencia-y-funcion"
+  ]
+ },
+ {
+  "slug": "accion-comunitaria-para-ganar-salud",
+  "titulo": "Acción comunitaria para ganar salud. O cómo trabajar en común para mejorar las condiciones de vida",
+  "org": "Ministerio de Sanidad (con la Escuela Andaluza de Salud Pública)",
+  "year": 2021,
+  "tipo_es": "Guía metodológica",
+  "tipo_en": "Methodological guide",
+  "area": "comunidad",
+  "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/entornosSaludables/local/estrategia/seminariosWeb/accionComunitaria.htm",
+  "es": {
+   "resumen": "Guía del Ministerio de Sanidad, aprobada por la Comisión de Salud Pública del Consejo Interterritorial, que explica cómo impulsar la acción comunitaria en salud desde los servicios sanitarios, los ayuntamientos y la ciudadanía. Recoge experiencias reales y propone un marco práctico por niveles de intensidad.",
+   "mensajes": [
+    "La salud se gana sobre todo fuera de la consulta: en barrios, escuelas, trabajos y redes de apoyo.",
+    "Propone niveles de acción comunitaria, desde la orientación individual hacia recursos del barrio hasta procesos participativos amplios.",
+    "Atención primaria es un actor clave, pero no el único: el trabajo intersectorial con ayuntamientos y asociaciones es imprescindible.",
+    "La equidad es un criterio transversal: priorizar a los grupos y territorios con más necesidades.",
+    "La participación de la comunidad se entiende como corresponsabilidad, no como simple consulta.",
+    "Conecta con la Estrategia de Promoción de la Salud y Prevención en el SNS y con la recomendación de activos."
+   ],
+   "para_quien": "Equipos de atención primaria, trabajo social, técnicos municipales de salud, asociaciones vecinales y estudiantes."
+  },
+  "en": {
+   "resumen": "Spanish Ministry of Health guide, approved by the Public Health Commission of the Interterritorial Council, on how health services, local authorities and citizens can drive community action for health. It gathers real experiences and proposes a practical framework by levels of intensity.",
+   "mensajes": [
+    "Health is mostly gained outside the consultation: in neighbourhoods, schools, workplaces and support networks.",
+    "It sets out levels of community action, from signposting individuals to local resources to broad participatory processes.",
+    "Primary care is a key actor but not the only one: intersectoral work with councils and associations is essential.",
+    "Equity is a cross-cutting criterion: prioritising groups and areas with the greatest needs.",
+    "Community participation means shared responsibility, not just consultation.",
+    "It links to Spain's national Health Promotion and Prevention Strategy and to asset-based approaches such as social prescribing."
+   ],
+   "para_quien": "Primary care teams, social workers, local public health staff, community associations and students."
+  },
+  "relacionadas": [
+   "participacion-comunitaria",
+   "activos-para-la-salud",
+   "diagnostico-comunitario",
+   "recomendacion-de-activos-para-la-salud",
+   "nutricion-comunitaria"
+  ]
+ },
+ {
+  "slug": "oms-informe-determinantes-sociales-equidad-2025",
+  "titulo": "World report on social determinants of health equity, 2025",
+  "org": "Organización Mundial de la Salud (OMS)",
+  "year": 2025,
+  "tipo_es": "Informe internacional",
+  "tipo_en": "International report",
+  "area": "comunidad",
+  "url": "https://www.who.int/teams/social-determinants-of-health/equity-and-health/world-report-on-social-determinants-of-health-equity",
+  "es": {
+   "resumen": "Informe mundial de la OMS, presentado en mayo de 2025, que revisa los avances desde la Comisión sobre Determinantes Sociales de la Salud de 2008. Concluye que las desigualdades en salud siguen siendo enormes y a menudo crecen, y propone recomendaciones organizadas en cuatro grandes áreas de acción.",
+   "mensajes": [
+    "Las causas profundas de muchas enfermedades no son médicas: ingresos, educación, vivienda, empleo, discriminación y entorno.",
+    "Las diferencias en esperanza de vida entre grupos sociales pueden ser de décadas, también dentro de un mismo país.",
+    "Los objetivos de equidad fijados en 2008 probablemente no se alcanzarán sin cambios profundos.",
+    "Propone 14 recomendaciones en cuatro áreas, que requieren acción de gobiernos y sectores más allá del sanitario.",
+    "Incluye casos de países que aplican estrategias concretas de equidad.",
+    "Para atención primaria, refuerza la importancia de preguntar por el contexto social y trabajar con la comunidad."
+   ],
+   "para_quien": "Profesionales de atención primaria y salud pública, trabajo social, gestores y responsables políticos."
+  },
+  "en": {
+   "resumen": "WHO global report, launched in May 2025, reviewing progress since the 2008 Commission on Social Determinants of Health. It concludes that health inequities remain vast and are often widening, and sets out recommendations in four broad action areas.",
+   "mensajes": [
+    "The root causes of much ill health are non-medical: income, education, housing, work, discrimination and environment.",
+    "Differences in life expectancy between social groups can amount to decades, even within one country.",
+    "The equity targets set in 2008 are unlikely to be met without deep change.",
+    "It proposes 14 recommendations in four areas, requiring action by governments and sectors beyond health.",
+    "It includes country case studies of concrete equity strategies.",
+    "For primary care, it reinforces asking about social context and working with the community."
+   ],
+   "para_quien": "Primary care and public health professionals, social workers, managers and policymakers."
+  },
+  "relacionadas": [
+   "determinantes-sociales",
+   "salud-y-precariedad",
+   "vivienda-entorno-y-salud",
+   "acceso-y-barreras",
+   "salud-publica-desde-la-consulta"
+  ]
+ },
+ {
+  "slug": "guias-mundiales-prevencion-caidas-2022",
+  "titulo": "World guidelines for falls prevention and management for older adults: a global initiative",
+  "org": "World Falls Guidelines Task Force (publicado en Age and Ageing)",
+  "year": 2022,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "rehabilitacion",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/",
+  "es": {
+   "resumen": "Guías mundiales elaboradas por casi un centenar de expertos de 39 países y decenas de sociedades científicas, con participación de personas mayores. Ofrecen un marco para detectar el riesgo de caídas, valorarlo y elegir intervenciones, también en entornos con pocos recursos.",
+   "mensajes": [
+    "Preguntar de forma oportunista por caídas en las personas mayores es el primer paso para detectar riesgo.",
+    "Estratifican el riesgo en bajo, intermedio y alto, combinando antecedentes de caídas, gravedad y pruebas de marcha y equilibrio.",
+    "En riesgo alto se recomienda una valoración multifactorial y un plan de intervención individualizado.",
+    "El ejercicio de equilibrio y fuerza es la intervención con mejor evidencia para prevenir caídas.",
+    "Revisar la medicación que aumenta el riesgo de caídas forma parte de la valoración.",
+    "Las caídas se pueden prevenir, pero requieren trabajo multidisciplinar y centrado en la persona."
+   ],
+   "para_quien": "Medicina de familia, enfermería, fisioterapia, terapia ocupacional, farmacia y equipos de residencias."
+  },
+  "en": {
+   "resumen": "Global guidelines developed by nearly a hundred experts from 39 countries and dozens of scientific societies, with older people involved. They offer a framework for identifying, assessing and acting on falls risk, including in low-resource settings.",
+   "mensajes": [
+    "Opportunistically asking older people about falls is the first step to identifying risk.",
+    "Risk is stratified as low, intermediate or high, combining fall history, severity and gait and balance tests.",
+    "For high risk, a multifactorial assessment and individualised intervention plan are recommended.",
+    "Balance and strength exercise is the intervention with the best evidence for preventing falls.",
+    "Reviewing medicines that increase falls risk is part of the assessment.",
+    "Falls can be prevented, but this needs multidisciplinary, person-centred work."
+   ],
+   "para_quien": "GPs, nurses, physiotherapists, occupational therapists, pharmacists and care home teams."
+  },
+  "relacionadas": [
+   "prevencion-de-caidas",
+   "ejercicio-terapeutico",
+   "envejecimiento-y-fragilidad",
+   "polifarmacia-y-deprescripcion",
+   "autonomia-y-ayudas"
+  ]
+ },
+ {
+  "slug": "oms-paquete-intervenciones-rehabilitacion",
+  "titulo": "Package of interventions for rehabilitation (PIR) y Basic package of interventions for rehabilitation para atención primaria",
+  "org": "Organización Mundial de la Salud (OMS)",
+  "year": 2023,
+  "tipo_es": "Marco y herramienta de implementación",
+  "tipo_en": "Framework and implementation toolkit",
+  "area": "rehabilitacion",
+  "url": "https://www.who.int/teams/noncommunicable-diseases/sensory-functions-disability-and-rehabilitation/rehabilitation/service-delivery/package-of-interventions-for-rehabilitation",
+  "es": {
+   "resumen": "Recurso de la OMS que recoge intervenciones esenciales de rehabilitación para veinte problemas de salud prioritarios, organizado en ocho módulos. Se completa con un paquete básico pensado para que profesionales de atención primaria no especializados en rehabilitación ofrezcan intervenciones sencillas, seguras y eficaces.",
+   "mensajes": [
+    "La rehabilitación no es solo hospitalaria: muchas necesidades pueden atenderse en atención primaria y en la comunidad.",
+    "El paquete completo describe intervenciones por problema de salud, en áreas como musculoesquelética, neurológica, cardiorrespiratoria o sensorial.",
+    "El paquete básico propone compartir tareas, para que medicina y enfermería ofrezcan un conjunto priorizado de intervenciones.",
+    "Sirve también a los ministerios para planificar y presupuestar la rehabilitación en atención primaria.",
+    "Ya se ha utilizado en varios países para definir carteras de servicios de rehabilitación."
+   ],
+   "para_quien": "Fisioterapia, terapia ocupacional, medicina de familia, enfermería y planificadores de servicios."
+  },
+  "en": {
+   "resumen": "WHO resource setting out essential rehabilitation interventions for twenty priority health conditions, organised into eight modules. It is complemented by a basic package designed for primary care workers who are not rehabilitation specialists to deliver simple, safe and effective interventions.",
+   "mensajes": [
+    "Rehabilitation is not only for hospitals: many needs can be met in primary and community care.",
+    "The full package describes interventions by condition, in areas such as musculoskeletal, neurological, cardiorespiratory and sensory health.",
+    "The basic package proposes task-sharing so doctors and nurses can deliver a prioritised set of interventions.",
+    "It also helps ministries plan and budget rehabilitation in primary care.",
+    "Several countries have already used it to define rehabilitation service packages."
+   ],
+   "para_quien": "Physiotherapists, occupational therapists, GPs, nurses and service planners."
+  },
+  "relacionadas": [
+   "rehabilitacion-comunitaria",
+   "fisioterapia-en-atencion-primaria",
+   "recuperacion-tras-enfermedad",
+   "actividad-funcional",
+   "discapacidad-y-accesibilidad"
+  ]
+ },
+ {
+  "slug": "stopp-start-v3",
+  "titulo": "STOPP/START criteria for potentially inappropriate prescribing in older people: version 3",
+  "org": "O'Mahony D y cols. (European Geriatric Medicine)",
+  "year": 2023,
+  "tipo_es": "Herramienta de revisión de la medicación",
+  "tipo_en": "Medication review tool",
+  "area": "seguridad",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37256475/",
+  "es": {
+   "resumen": "Tercera versión de los criterios STOPP/START, consensuados por expertos europeos en farmacología geriátrica. Ayudan a detectar medicamentos potencialmente inapropiados (STOPP) y omisiones de tratamientos que probablemente beneficiarían (START) en personas mayores.",
+   "mensajes": [
+    "La versión 3 amplía los criterios de 114 a 190, tras revisar la literatura publicada hasta 2022.",
+    "Los criterios STOPP señalan fármacos o combinaciones que pueden hacer más daño que beneficio.",
+    "Los criterios START recuerdan tratamientos indicados que a menudo se olvidan.",
+    "Incorporan más alertas sobre interacciones entre fármacos y entre fármacos y enfermedades.",
+    "Son una ayuda para la revisión clínica, no una regla automática: la decisión final se comparte con la persona.",
+    "Algunos expertos advierten de que su extensión exige herramientas informáticas para aplicarlos en la práctica."
+   ],
+   "para_quien": "Medicina de familia, farmacia de atención primaria, enfermería y equipos de residencias."
+  },
+  "en": {
+   "resumen": "Third version of the STOPP/START criteria, agreed by European experts in geriatric pharmacology. They help detect potentially inappropriate medicines (STOPP) and omissions of likely beneficial treatments (START) in older people.",
+   "mensajes": [
+    "Version 3 expands the criteria from 114 to 190 after reviewing literature up to 2022.",
+    "STOPP criteria flag medicines or combinations that may do more harm than good.",
+    "START criteria flag indicated treatments that are often overlooked.",
+    "They include more alerts on drug-drug and drug-disease interactions.",
+    "They support clinical review rather than acting as automatic rules: the final decision is shared with the person.",
+    "Some experts note that their length calls for digital tools to apply them in practice."
+   ],
+   "para_quien": "GPs, primary care pharmacists, nurses and care home teams."
+  },
+  "relacionadas": [
+   "polifarmacia-y-deprescripcion",
+   "uso-prudente-de-medicamentos",
+   "conciliacion-de-la-medicacion",
+   "multimorbilidad",
+   "envejecimiento-y-fragilidad"
+  ]
+ },
+ {
+  "slug": "oms-libro-antibioticos-aware-2022",
+  "titulo": "The WHO AWaRe (Access, Watch, Reserve) antibiotic book",
+  "org": "Organización Mundial de la Salud (OMS)",
+  "year": 2022,
+  "tipo_es": "Guía de uso de antibióticos",
+  "tipo_en": "Antibiotic prescribing guide",
+  "area": "seguridad",
+  "url": "https://www.who.int/publications/i/item/9789240062382",
+  "es": {
+   "resumen": "Libro de la OMS que orienta la elección, duración y vía de los antibióticos en más de 30 infecciones frecuentes en atención primaria y hospital. Clasifica los antibióticos en Acceso, Vigilancia y Reserva para frenar las resistencias; la OMS lo está actualizando con guías publicadas desde 2024.",
+   "mensajes": [
+    "Muchas infecciones comunes en atención primaria no necesitan antibiótico, y el libro lo dice de forma explícita.",
+    "Cuando hace falta, se priorizan los antibióticos del grupo Acceso, de espectro más estrecho y menor impacto en resistencias.",
+    "Los antibióticos de Reserva quedan para casos muy seleccionados de infecciones multirresistentes.",
+    "Propone pautas cortas siempre que la evidencia lo permite.",
+    "Está disponible gratis, también en formato de aplicación web y móvil.",
+    "En España conviene combinarlo con las guías locales y el Plan Nacional frente a la Resistencia a los Antibióticos."
+   ],
+   "para_quien": "Medicina de familia, pediatría, enfermería y farmacia; útil para docencia sobre uso prudente de antibióticos."
+  },
+  "en": {
+   "resumen": "WHO book guiding the choice, duration and route of antibiotics for more than 30 common infections in primary care and hospital. It classifies antibiotics as Access, Watch and Reserve to curb resistance; WHO is updating it with guidelines issued since 2024.",
+   "mensajes": [
+    "Many common infections in primary care do not need an antibiotic, and the book says so explicitly.",
+    "When needed, Access antibiotics are preferred because of their narrower spectrum and lower resistance impact.",
+    "Reserve antibiotics are kept for very selected cases of multidrug-resistant infection.",
+    "It proposes short courses whenever the evidence allows.",
+    "It is free and available as a web and mobile app.",
+    "It should be used alongside local and national antibiotic guidance."
+   ],
+   "para_quien": "GPs, paediatricians, nurses and pharmacists; useful for teaching antibiotic stewardship."
+  },
+  "relacionadas": [
+   "antibioticos-con-prudencia",
+   "tos-y-sintomas-respiratorios",
+   "molestias-urinarias",
+   "fiebre-en-la-infancia",
+   "uso-prudente-de-medicamentos"
+  ]
+ },
+ {
+  "slug": "ers-ats-2022-interpretacion-funcion-pulmonar",
+  "titulo": "ERS/ATS technical standard on interpretive strategies for routine lung function tests",
+  "org": "European Respiratory Society y American Thoracic Society (ERS/ATS)",
+  "year": 2022,
+  "tipo_es": "Estándar técnico",
+  "tipo_en": "Technical standard",
+  "area": "tecnicas",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34949706/",
+  "es": {
+   "resumen": "Estándar internacional que actualiza los criterios de 2005 para interpretar la espirometría, los volúmenes pulmonares y la difusión. Cambia la forma de usar los valores de referencia, la prueba broncodilatadora y la clasificación de la gravedad.",
+   "mensajes": [
+    "Recomienda usar el límite inferior de la normalidad y las puntuaciones z, en lugar de porcentajes fijos del valor teórico.",
+    "Propone ecuaciones de referencia adecuadas a la población, como las de la Global Lung Function Initiative.",
+    "Redefine la respuesta broncodilatadora significativa como cambio respecto al valor teórico de la persona.",
+    "Clasifica la gravedad de la alteración según la puntuación z.",
+    "Insiste en que la interpretación debe integrarse con la clínica y tener en cuenta la variabilidad de la prueba.",
+    "Algunas guías clínicas (por ejemplo, de EPOC) mantienen criterios propios, lo que conviene conocer."
+   ],
+   "para_quien": "Medicina de familia y enfermería que realizan o interpretan espirometrías; neumología y docencia."
+  },
+  "en": {
+   "resumen": "International standard updating the 2005 criteria for interpreting spirometry, lung volumes and gas transfer. It changes how reference values, bronchodilator testing and severity grading are used.",
+   "mensajes": [
+    "It recommends using the lower limit of normal and z-scores rather than fixed percentages of predicted.",
+    "It proposes population-appropriate reference equations, such as those of the Global Lung Function Initiative.",
+    "It redefines a significant bronchodilator response as a change relative to the person's predicted value.",
+    "Severity of impairment is graded by z-score.",
+    "It stresses that interpretation must be combined with clinical context and test variability.",
+    "Some clinical guidelines (for example on COPD) keep their own criteria, which is worth knowing."
+   ],
+   "para_quien": "GPs and nurses who perform or interpret spirometry; respiratory specialists and educators."
+  },
+  "relacionadas": [
+   "espirometria",
+   "enfermedad-respiratoria-cronica",
+   "pruebas-con-una-pregunta",
+   "tos-y-sintomas-respiratorios"
+  ]
+ },
+ {
+  "slug": "esc-2024-enfermedad-arterial-periferica",
+  "titulo": "2024 ESC Guidelines for the management of peripheral arterial and aortic diseases",
+  "org": "European Society of Cardiology (ESC)",
+  "year": 2024,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "tecnicas",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39210722/",
+  "es": {
+   "resumen": "Guía europea que unifica y actualiza las recomendaciones sobre enfermedad arterial periférica y enfermedades de la aorta. Sitúa el índice tobillo-brazo como primera prueba para detectar y diagnosticar la enfermedad arterial de las piernas y como marcador del riesgo cardiovascular global.",
+   "mensajes": [
+    "El índice tobillo-brazo es la prueba inicial recomendada para el cribado y el diagnóstico de la enfermedad arterial de las extremidades inferiores.",
+    "Un índice igual o inferior a 0,9 se considera diagnóstico de enfermedad arterial periférica.",
+    "Valores muy altos (1,4 o más), frecuentes en diabetes o enfermedad renal crónica por calcificación arterial, no tranquilizan: requieren otras pruebas como el índice dedo-brazo.",
+    "La ecografía Doppler es la primera técnica de imagen para confirmar las lesiones.",
+    "La enfermedad arterial periférica indica alto riesgo cardiovascular y requiere control intensivo de factores de riesgo y ejercicio.",
+    "Une por primera vez en un mismo documento la enfermedad arterial periférica y la aórtica."
+   ],
+   "para_quien": "Medicina de familia y enfermería que realizan el índice tobillo-brazo, especialmente en consultas de diabetes y riesgo cardiovascular."
+  },
+  "en": {
+   "resumen": "European guideline merging and updating recommendations on peripheral arterial disease and aortic diseases. It positions the ankle-brachial index as the first test to detect and diagnose lower-limb arterial disease and as a marker of overall cardiovascular risk.",
+   "mensajes": [
+    "The ankle-brachial index is the recommended initial test for screening and diagnosing lower-limb arterial disease.",
+    "An index of 0.9 or lower is considered diagnostic of peripheral arterial disease.",
+    "Very high values (1.4 or more), common in diabetes or chronic kidney disease due to arterial calcification, are not reassuring and call for other tests such as the toe-brachial index.",
+    "Duplex ultrasound is the first-line imaging technique to confirm lesions.",
+    "Peripheral arterial disease signals high cardiovascular risk and calls for intensive risk factor control and exercise.",
+    "For the first time it brings peripheral arterial and aortic disease together in one document."
+   ],
+   "para_quien": "GPs and nurses who perform the ankle-brachial index, particularly in diabetes and cardiovascular risk clinics."
+  },
+  "relacionadas": [
+   "indice-tobillo-brazo",
+   "riesgo-cardiovascular",
+   "diabetes-y-salud-metabolica",
+   "ecografia-clinica",
+   "tabaco-y-otras-adicciones"
+  ]
+ },
+ {
+  "slug": "oms-unicef-marco-medicion-atencion-primaria-2022",
+  "titulo": "Primary health care measurement framework and indicators: monitoring health systems through a primary health care lens",
+  "org": "Organización Mundial de la Salud (OMS) y UNICEF",
+  "year": 2022,
+  "tipo_es": "Marco de evaluación",
+  "tipo_en": "Measurement framework",
+  "area": "organizacion",
+  "url": "https://www.who.int/publications/i/item/9789240044210",
+  "es": {
+   "resumen": "Primer marco aprobado a nivel mundial para medir y seguir el desempeño de la atención primaria, elaborado por la OMS y UNICEF como desarrollo de la Declaración de Astaná. Propone un menú de indicadores, con fichas técnicas, que va desde la gobernanza y la financiación hasta los resultados en salud.",
+   "mensajes": [
+    "Entiende la atención primaria como un enfoque de todo el gobierno y de toda la sociedad, no solo como un nivel asistencial.",
+    "Se apoya en tres componentes: políticas multisectoriales, personas y comunidades empoderadas, y atención primaria con funciones esenciales de salud pública.",
+    "Ofrece un menú de indicadores para que cada país elija y adapte, con definiciones y fuentes de datos.",
+    "Destaca los indicadores más relevantes para calidad, equidad y resiliencia del sistema.",
+    "Ayuda a mirar más allá de la actividad (número de consultas) hacia acceso, continuidad y resultados."
+   ],
+   "para_quien": "Gestores, directivos de atención primaria, responsables de planificación y equipos que diseñan cuadros de mando."
+  },
+  "en": {
+   "resumen": "First globally endorsed framework for measuring and monitoring primary health care performance, developed by WHO and UNICEF following the Astana Declaration. It proposes a menu of indicators with technical specifications, from governance and financing to health outcomes.",
+   "mensajes": [
+    "It treats primary health care as a whole-of-government and whole-of-society approach, not just a level of care.",
+    "It rests on three components: multisectoral policy, empowered people and communities, and primary care with essential public health functions.",
+    "It offers a menu of indicators for each country to choose and adapt, with definitions and data sources.",
+    "It highlights the indicators most relevant to quality, equity and resilience.",
+    "It helps look beyond activity (number of appointments) towards access, continuity and outcomes."
+   ],
+   "para_quien": "Managers, primary care leaders, planners and teams designing performance dashboards."
+  },
+  "relacionadas": [
+   "indicadores-con-contexto",
+   "cartera-de-servicios",
+   "acceso-y-demanda",
+   "administracion-sanitaria",
+   "participacion-comunitaria"
+  ]
+ },
+ {
+  "slug": "oms-etica-ia-modelos-multimodales-2024",
+  "titulo": "Ethics and governance of artificial intelligence for health: Guidance on large multi-modal models",
+  "org": "Organización Mundial de la Salud (OMS)",
+  "year": 2024,
+  "tipo_es": "Orientación ética y de gobernanza",
+  "tipo_en": "Ethics and governance guidance",
+  "area": "digital",
+  "url": "https://www.who.int/publications-detail-redirect/9789240084759",
+  "es": {
+   "resumen": "Documento de la OMS, publicado en enero de 2024, sobre los beneficios, riesgos y gobernanza de los grandes modelos de inteligencia artificial generativa multimodal en salud. Amplía su guía ética de 2021 con más de 40 recomendaciones para gobiernos, empresas y proveedores sanitarios.",
+   "mensajes": [
+    "Identifica cinco grandes usos: diagnóstico y atención clínica, uso guiado por pacientes, tareas administrativas, formación y investigación.",
+    "Advierte de riesgos como respuestas inexactas o sesgadas, falta de transparencia y dependencia excesiva de la herramienta.",
+    "La responsabilidad sobre las decisiones clínicas sigue siendo de los profesionales y las organizaciones.",
+    "Pide implicar a profesionales, pacientes y otros afectados desde las primeras fases de diseño de estas herramientas.",
+    "Propone medidas de gobernanza en empresas, gobiernos y mediante colaboración internacional.",
+    "Es un marco útil para decidir si y cómo usar asistentes de IA en la consulta y en la documentación clínica."
+   ],
+   "para_quien": "Profesionales sanitarios, responsables de sistemas de información, gestores y comités de ética."
+  },
+  "en": {
+   "resumen": "WHO document, published in January 2024, on the benefits, risks and governance of large multi-modal generative AI models in health. It builds on WHO's 2021 ethics guidance with more than 40 recommendations for governments, companies and healthcare providers.",
+   "mensajes": [
+    "It identifies five broad uses: diagnosis and clinical care, patient-guided use, administrative tasks, education and research.",
+    "It warns of risks such as inaccurate or biased outputs, lack of transparency and over-reliance on the tool.",
+    "Responsibility for clinical decisions remains with professionals and organisations.",
+    "It calls for involving clinicians, patients and other stakeholders from the earliest design stages.",
+    "It proposes governance measures within companies, by governments and through international collaboration.",
+    "It is a useful framework for deciding whether and how to use AI assistants in consultations and clinical documentation."
+   ],
+   "para_quien": "Health professionals, IT leads, managers and ethics committees."
+  },
+  "relacionadas": [
+   "inteligencia-artificial-en-consulta",
+   "privacidad-y-uso-de-datos",
+   "etica-clinica-en-atencion-primaria",
+   "informacion-de-salud-en-internet",
+   "seguridad-del-paciente"
+  ]
+ },
+ {
+  "slug": "espacio-europeo-datos-sanitarios-2025",
+  "titulo": "Reglamento (UE) 2025/327 relativo al Espacio Europeo de Datos de Salud (EEDS / EHDS)",
+  "org": "Parlamento Europeo y Consejo de la Unión Europea",
+  "year": 2025,
+  "tipo_es": "Marco normativo europeo",
+  "tipo_en": "EU regulation",
+  "area": "digital",
+  "url": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en",
+  "es": {
+   "resumen": "Reglamento europeo, en vigor desde marzo de 2025, que crea un espacio común para los datos de salud electrónicos. Refuerza el acceso y control de las personas sobre su historia clínica, facilita compartirla entre países y regula la reutilización segura de datos para investigación y políticas públicas.",
+   "mensajes": [
+    "Reconoce a las personas el derecho a acceder de forma electrónica y gratuita a sus datos de salud y a controlar quién los consulta.",
+    "Prevé el intercambio transfronterizo de resúmenes de historia clínica y recetas electrónicas a partir de 2029, y de otros documentos después.",
+    "El uso secundario de datos (investigación, innovación, planificación) exige permisos de organismos de acceso y entornos seguros.",
+    "Prohíbe intentar reidentificar a las personas a partir de los datos compartidos.",
+    "Establece requisitos comunes para los sistemas de historia clínica electrónica.",
+    "Su aplicación es escalonada entre 2027 y 2035, por lo que sus efectos en la consulta llegarán de forma progresiva."
+   ],
+   "para_quien": "Profesionales sanitarios, responsables de sistemas de información, investigadores y ciudadanía interesada en sus derechos digitales."
+  },
+  "en": {
+   "resumen": "EU regulation, in force since March 2025, creating a common space for electronic health data. It strengthens people's access to and control over their health records, makes cross-border sharing easier and governs safe reuse of data for research and policy.",
+   "mensajes": [
+    "People gain the right to free electronic access to their health data and to control who sees it.",
+    "Cross-border exchange of patient summaries and e-prescriptions is planned from 2029, with other documents later.",
+    "Secondary use of data (research, innovation, planning) requires permits from access bodies and secure processing environments.",
+    "Attempting to re-identify people from shared data is prohibited.",
+    "It sets common requirements for electronic health record systems.",
+    "Application is phased between 2027 and 2035, so its effects on consultations will arrive gradually."
+   ],
+   "para_quien": "Health professionals, IT leads, researchers and citizens interested in their digital rights."
+  },
+  "relacionadas": [
+   "historia-clinica-compartida",
+   "privacidad-y-uso-de-datos",
+   "receta-y-plan-de-medicacion",
+   "investigacion-en-atencion-primaria",
+   "consentimiento-y-autonomia"
+  ]
+ },
+ {
+  "slug": "oms-informe-equidad-salud-discapacidad-2022",
+  "titulo": "Global report on health equity for persons with disabilities",
+  "org": "Organización Mundial de la Salud (OMS)",
+  "year": 2022,
+  "tipo_es": "Informe internacional",
+  "tipo_en": "International report",
+  "area": "equidad",
+  "url": "https://www.who.int/news-room/questions-and-answers/item/global-report-on-health-equity-for-persons-with-disabilities",
+  "es": {
+   "resumen": "Informe mundial de la OMS, presentado en diciembre de 2022, que documenta las desigualdades en salud que afectan a las personas con discapacidad y propone acciones concretas para el sector sanitario. Responde a una resolución de la Asamblea Mundial de la Salud de 2021.",
+   "mensajes": [
+    "Las personas con discapacidad mueren antes, tienen peor salud y sufren más en las emergencias sanitarias que el resto de la población.",
+    "Estas diferencias se deben en gran parte a factores evitables: servicios poco accesibles, programas de salud pública que no las tienen en cuenta y planes de emergencia que las olvidan.",
+    "La accesibilidad incluye edificios, comunicación, información, tiempos de consulta y actitudes del personal.",
+    "Recomienda acciones en el sector sanitario y principios para aplicarlas en cada país.",
+    "Atención primaria es un punto clave para reducir barreras y garantizar cribados, vacunas y prevención equitativos.",
+    "Implicar a las propias personas con discapacidad y sus organizaciones es parte de la solución."
+   ],
+   "para_quien": "Equipos de atención primaria, gestores, profesionales de rehabilitación y trabajo social, y organizaciones de personas con discapacidad."
+  },
+  "en": {
+   "resumen": "WHO global report, launched in December 2022, documenting the health inequities faced by persons with disabilities and proposing concrete actions for the health sector. It responds to a 2021 World Health Assembly resolution.",
+   "mensajes": [
+    "Persons with disabilities die earlier, have poorer health and are more affected by health emergencies than the general population.",
+    "These gaps largely stem from avoidable factors: inaccessible services, public health programmes that overlook them and emergency plans that forget them.",
+    "Accessibility covers buildings, communication, information, appointment length and staff attitudes.",
+    "It recommends actions in the health sector and principles for implementing them in each country.",
+    "Primary care is a key point for reducing barriers and ensuring equitable screening, vaccination and prevention.",
+    "Involving persons with disabilities and their organisations is part of the solution."
+   ],
+   "para_quien": "Primary care teams, managers, rehabilitation and social work professionals, and disability organisations."
+  },
+  "relacionadas": [
+   "discapacidad-y-accesibilidad",
+   "acceso-y-barreras",
+   "autonomia-y-ayudas",
+   "cribados-con-criterio",
+   "alfabetizacion-en-salud"
+  ]
+ },
+ {
+  "slug": "oms-informe-salud-refugiados-migrantes-2022",
+  "titulo": "World report on the health of refugees and migrants",
+  "org": "Organización Mundial de la Salud (OMS)",
+  "year": 2022,
+  "tipo_es": "Informe internacional",
+  "tipo_en": "International report",
+  "area": "equidad",
+  "url": "https://www.who.int/teams/health-and-migration-programme/world-report-on-the-health-of-refugees-and-migrants",
+  "es": {
+   "resumen": "Primer informe mundial de la OMS sobre la salud de las personas refugiadas y migrantes, presentado en julio de 2022 tras analizar decenas de miles de documentos. Muestra que la salud de estas personas depende sobre todo de sus condiciones de vida y trabajo y de las barreras para acceder a los servicios.",
+   "mensajes": [
+    "Migrar no es en sí un factor de enfermedad: lo que empeora la salud son las condiciones precarias de vivienda, empleo y acceso.",
+    "Las personas migrantes en trabajos poco cualificados y en situación vulnerable tienen peores resultados de salud que la población de acogida.",
+    "Están prácticamente ausentes de las encuestas y datos sanitarios, lo que dificulta planificar servicios.",
+    "Recomienda incluirlas en los sistemas de salud y en la cobertura universal, no crear circuitos paralelos.",
+    "La interpretación profesional y la mediación intercultural son herramientas de calidad y seguridad.",
+    "Abarca salud mental, materno-infantil, laboral, enfermedades crónicas e infecciosas."
+   ],
+   "para_quien": "Profesionales de atención primaria, trabajo social, mediación intercultural, gestores y entidades del tercer sector."
+  },
+  "en": {
+   "resumen": "WHO's first global report on the health of refugees and migrants, launched in July 2022 after analysing tens of thousands of documents. It shows that their health depends mainly on living and working conditions and on barriers to accessing services.",
+   "mensajes": [
+    "Migration itself is not a cause of ill health: precarious housing, work and access are what harm health.",
+    "Migrants in low-skilled jobs and vulnerable situations have poorer health outcomes than host populations.",
+    "They are virtually absent from health surveys and data, which makes service planning harder.",
+    "It recommends including them in health systems and universal coverage rather than creating parallel pathways.",
+    "Professional interpreting and cultural mediation are quality and safety tools.",
+    "It covers mental, maternal and child, occupational, chronic and infectious health."
+   ],
+   "para_quien": "Primary care professionals, social workers, cultural mediators, managers and non-profit organisations."
+  },
+  "relacionadas": [
+   "personas-migrantes",
+   "interculturalidad-e-interpretacion",
+   "salud-y-precariedad",
+   "acceso-y-barreras",
+   "determinantes-sociales"
+  ]
+ },
+ {
+  "slug": "compromiso-calidad-recomendaciones-no-hacer",
+  "titulo": "Compromiso por la Calidad de las Sociedades Científicas en España: recomendaciones «No Hacer»",
+  "org": "Ministerio de Sanidad, GuíaSalud (IACS), SEMI y sociedades científicas (entre ellas semFYC)",
+  "year": 2017,
+  "tipo_es": "Programa de recomendaciones de bajo valor",
+  "tipo_en": "Low-value care recommendations programme",
+  "area": "calidad",
+  "url": "https://revclinesp.es/en-compromiso-por-calidad-sociedades-cientificas-articulo-S0014256517300656",
+  "es": {
+   "resumen": "Proyecto impulsado por el Ministerio de Sanidad desde 2013 en el que decenas de sociedades científicas identifican y priorizan prácticas que no deberían hacerse por falta de eficacia o de coste-efectividad. La semFYC ha sido una de sus principales impulsoras en atención primaria, con varias series de recomendaciones.",
+   "mensajes": [
+    "Su objetivo es reducir pruebas y tratamientos innecesarios, la variabilidad injustificada y los daños evitables.",
+    "Cada sociedad propone recomendaciones respaldadas por evidencia, que se priorizan por consenso Delphi.",
+    "Ejemplos en atención primaria: evitar antibióticos en sinusitis no grave o el PSA sistemático en hombres sin síntomas ni antecedentes.",
+    "Las recomendaciones sirven para conversar con la persona sobre por qué no siempre «más es mejor».",
+    "Su impacto depende de que se integren en la historia clínica, los indicadores y la formación.",
+    "Es el equivalente español de iniciativas internacionales como Choosing Wisely."
+   ],
+   "para_quien": "Profesionales de atención primaria, gestores de calidad, residentes y personas usuarias interesadas en la sobremedicalización."
+  },
+  "en": {
+   "resumen": "Project launched by Spain's Ministry of Health in 2013 in which dozens of scientific societies identify and prioritise practices that should not be done because they lack effectiveness or cost-effectiveness. The Spanish Society of Family and Community Medicine (semFYC) has been a leading contributor for primary care.",
+   "mensajes": [
+    "It aims to reduce unnecessary tests and treatments, unwarranted variation and avoidable harm.",
+    "Each society proposes evidence-based recommendations, prioritised through a Delphi consensus.",
+    "Primary care examples: avoiding antibiotics for non-severe sinusitis or routine PSA testing in men without symptoms or family history.",
+    "The recommendations help explain to people why more is not always better.",
+    "Their impact depends on being built into records, indicators and training.",
+    "It is Spain's counterpart to international initiatives such as Choosing Wisely."
+   ],
+   "para_quien": "Primary care professionals, quality managers, trainees and people interested in overmedicalisation."
+  },
+  "relacionadas": [
+   "recomendaciones-no-hacer",
+   "prevencion-de-la-sobremedicalizacion",
+   "variabilidad-de-la-practica",
+   "pruebas-con-una-pregunta",
+   "antibioticos-con-prudencia"
+  ]
+ },
+ {
+  "slug": "oms-plan-accion-mundial-seguridad-paciente-2021-2030",
+  "titulo": "Global Patient Safety Action Plan 2021-2030: towards eliminating avoidable harm in health care",
+  "org": "Organización Mundial de la Salud (OMS)",
+  "year": 2021,
+  "tipo_es": "Plan de acción mundial",
+  "tipo_en": "Global action plan",
+  "area": "calidad",
+  "url": "https://www.who.int/Teams/Integrated-Health-Services/Patient-Safety/Policy/Global-Patient-Safety-Action-Plan",
+  "es": {
+   "resumen": "Plan de la OMS, adoptado por la Asamblea Mundial de la Salud en 2021, que marca la hoja de ruta de la década para eliminar los daños evitables en la atención sanitaria. Sirve de plantilla para que cada país elabore sus propias estrategias de seguridad del paciente.",
+   "mensajes": [
+    "Su visión es un mundo en el que nadie sufra daños evitables al recibir atención sanitaria.",
+    "Se organiza en siete objetivos estratégicos: políticas, sistemas de alta fiabilidad, procesos clínicos seguros, implicación de pacientes y familias, formación y seguridad de los profesionales, información e investigación, y alianzas.",
+    "La atención primaria concentra gran parte de la actividad asistencial, por lo que es clave para la seguridad (medicación, diagnóstico, transiciones).",
+    "Implicar a pacientes y familias como aliados es uno de los pilares.",
+    "La seguridad de los profesionales y una cultura que aprende de los errores sin culpabilizar van unidas a la del paciente."
+   ],
+   "para_quien": "Todos los profesionales sanitarios, responsables de seguridad del paciente, gestores y asociaciones de pacientes."
+  },
+  "en": {
+   "resumen": "WHO plan, adopted by the World Health Assembly in 2021, setting the decade's roadmap for eliminating avoidable harm in health care. It serves as a template for countries to develop their own patient safety strategies.",
+   "mensajes": [
+    "Its vision is a world in which no one is harmed in health care.",
+    "It has seven strategic objectives: policy, high-reliability systems, safe clinical processes, patient and family engagement, health worker education and safety, information and research, and partnerships.",
+    "Primary care delivers much of all health care, so it is key to safety (medication, diagnosis, transitions).",
+    "Engaging patients and families as partners is one of its pillars.",
+    "Health worker safety and a learning, no-blame culture go hand in hand with patient safety."
+   ],
+   "para_quien": "All health professionals, patient safety leads, managers and patient organisations."
+  },
+  "relacionadas": [
+   "seguridad-del-paciente",
+   "mejora-continua",
+   "uso-prudente-de-medicamentos",
+   "transiciones-asistenciales",
+   "bienestar-profesional"
+  ]
+ },
+ {
+  "slug": "wonca-europa-definicion-medicina-familia-2023",
+  "titulo": "The European definition of general practice / family medicine. WONCA Europe 2023 edition",
+  "org": "WONCA Europe",
+  "year": 2023,
+  "tipo_es": "Marco de referencia profesional",
+  "tipo_en": "Professional reference framework",
+  "area": "profesion",
+  "url": "https://www.woncaeurope.org/resources/view/the-european-definition-of-general-practice-family-medicine-wonca-europe-2023-edition",
+  "es": {
+   "resumen": "Revisión de 2023 de la definición europea de la medicina de familia, aprobada por unanimidad por el Consejo de WONCA Europa. Describe las características de la disciplina, el papel del médico o médica de familia y sus competencias nucleares, e incorpora por primera vez la salud planetaria, «Una sola salud» y la sostenibilidad.",
+   "mensajes": [
+    "Define la medicina de familia como una disciplina académica y científica con su propio cuerpo de conocimiento, no como una suma de especialidades.",
+    "Sus rasgos esenciales incluyen el primer contacto, la longitudinalidad, la atención centrada en la persona y el abordaje de problemas indiferenciados.",
+    "Las competencias nucleares abarcan la gestión de la atención primaria, la atención centrada en la persona, la resolución de problemas, el enfoque integral, la orientación comunitaria y el modelo holístico.",
+    "La edición de 2023 añade la salud planetaria y la sostenibilidad como parte de la responsabilidad profesional.",
+    "Sirve de base para programas de formación, evaluación de competencias y defensa de la especialidad en Europa.",
+    "Continúa la línea de las ediciones de 2002, 2005 y 2011."
+   ],
+   "para_quien": "Residentes, tutores, docentes y profesionales de medicina de familia; útil para explicar la especialidad a otros colectivos."
+  },
+  "en": {
+   "resumen": "2023 revision of the European definition of general practice/family medicine, unanimously approved by the WONCA Europe Council. It describes the features of the discipline, the role of the family doctor and core competencies, and for the first time includes planetary health, One Health and sustainability.",
+   "mensajes": [
+    "It defines family medicine as an academic and scientific discipline with its own body of knowledge, not a sum of other specialties.",
+    "Its essential features include first contact, continuity over time, person-centred care and managing undifferentiated problems.",
+    "Core competencies cover primary care management, person-centred care, problem solving, a comprehensive approach, community orientation and a holistic model.",
+    "The 2023 edition adds planetary health and sustainability as part of professional responsibility.",
+    "It underpins training programmes, competency assessment and advocacy for the specialty in Europe.",
+    "It continues the line of the 2002, 2005 and 2011 editions."
+   ],
+   "para_quien": "Trainees, trainers, educators and family doctors; useful for explaining the specialty to others."
+  },
+  "relacionadas": [
+   "la-especialidad-de-medicina-de-familia",
+   "docencia-y-residencia",
+   "historia-de-la-medicina-de-familia",
+   "sostenibilidad-ambiental",
+   "sintomas-sin-diagnostico-cerrado"
+  ]
+ },
+ {
+  "slug": "cochrane-handbook-revisiones-sistematicas",
+  "titulo": "Cochrane Handbook for Systematic Reviews of Interventions, version 6.5",
+  "org": "Cochrane",
+  "year": 2024,
+  "tipo_es": "Manual metodológico",
+  "tipo_en": "Methodological handbook",
+  "area": "profesion",
+  "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+  "es": {
+   "resumen": "Manual de referencia mundial sobre cómo preparar y actualizar revisiones sistemáticas de intervenciones sanitarias, en su versión 6.5 de agosto de 2024. Explica búsqueda, selección de estudios, evaluación del riesgo de sesgo, síntesis de resultados y valoración de la certeza de la evidencia con GRADE.",
+   "mensajes": [
+    "Una revisión sistemática responde a una pregunta clara con métodos explícitos y reproducibles para reducir sesgos.",
+    "Evaluar el riesgo de sesgo de cada estudio es tan importante como combinar sus resultados.",
+    "El metanálisis es una herramienta, no un requisito: a veces la síntesis narrativa es más adecuada.",
+    "GRADE ayuda a expresar cuánta confianza merece cada resultado, algo clave para decidir en la consulta.",
+    "Conocer cómo se hacen las revisiones facilita leerlas con espíritu crítico y aplicar la evidencia con prudencia.",
+    "Está disponible en línea y se actualiza de forma periódica."
+   ],
+   "para_quien": "Residentes, docentes, investigadores en atención primaria y profesionales que quieran mejorar su lectura crítica."
+  },
+  "en": {
+   "resumen": "Worldwide reference manual on preparing and updating systematic reviews of healthcare interventions, version 6.5 from August 2024. It explains searching, study selection, risk of bias assessment, synthesis and rating certainty of evidence with GRADE.",
+   "mensajes": [
+    "A systematic review answers a clear question with explicit, reproducible methods to reduce bias.",
+    "Assessing each study's risk of bias matters as much as combining results.",
+    "Meta-analysis is a tool, not a requirement: sometimes narrative synthesis is more appropriate.",
+    "GRADE helps express how much confidence each result deserves, which is key to decisions in the consultation.",
+    "Knowing how reviews are done makes it easier to read them critically and apply evidence prudently.",
+    "It is available online and updated regularly."
+   ],
+   "para_quien": "Trainees, educators, primary care researchers and professionals who want to sharpen critical appraisal."
+  },
+  "relacionadas": [
+   "lectura-critica",
+   "investigacion-en-atencion-primaria",
+   "docencia-y-residencia",
+   "variabilidad-de-la-practica"
+  ]
+ },
+ {
+  "slug": "nice-ng246-sobrepeso-obesidad",
+  "titulo": "Overweight and obesity management (NICE guideline NG246)",
+  "org": "NICE (National Institute for Health and Care Excellence)",
+  "year": 2025,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "nutricion",
+  "url": "https://www.nice.org.uk/guidance/ng246",
+  "es": {
+   "resumen": "Guía publicada en enero de 2025, con una actualización en enero de 2026, que reúne en un solo documento la prevención y el manejo del sobrepeso, la obesidad y la adiposidad central en niños, adolescentes y adultos. Sustituye a siete guías anteriores de NICE.",
+   "mensajes": [
+    "Recomienda hablar del peso con respeto, sin estigma, pidiendo permiso y centrándose en la salud y no solo en la cifra.",
+    "Añade la relación cintura-altura al índice de masa corporal para valorar la grasa abdominal y el riesgo asociado.",
+    "Las intervenciones sobre conducta, alimentación y actividad física siguen siendo la base, adaptadas a cada persona y familia.",
+    "Integra en un mismo marco los tratamientos farmacológicos y la cirugía, que NICE evalúa por separado.",
+    "Pone el acento en el seguimiento a largo plazo, ya que la obesidad es una condición crónica y recurrente.",
+    "No cubre el embarazo, que tiene recomendaciones propias."
+   ],
+   "para_quien": "Medicina de familia, enfermería, pediatría, dietistas-nutricionistas y psicología de atención primaria."
+  },
+  "en": {
+   "resumen": "Guideline published in January 2025 and updated in January 2026 that brings together prevention and management of overweight, obesity and central adiposity in children, young people and adults. It replaces seven earlier NICE guidelines.",
+   "mensajes": [
+    "It recommends talking about weight respectfully and without stigma, asking permission and focusing on health rather than the number alone.",
+    "It adds waist-to-height ratio to body mass index to assess abdominal fat and related risk.",
+    "Behavioural, dietary and physical activity interventions remain the foundation, tailored to each person and family.",
+    "It places medicines and surgery, which NICE appraises separately, within one framework.",
+    "It stresses long-term follow-up, as obesity is a chronic, relapsing condition.",
+    "It does not cover pregnancy, which has its own recommendations."
+   ],
+   "para_quien": "GPs, nurses, paediatricians, dietitians and primary care psychologists."
+  },
+  "relacionadas": [
+   "obesidad-sin-estigma",
+   "educacion-alimentaria",
+   "actividad-fisica-y-alimentacion",
+   "alimentacion-y-enfermedades-cronicas",
+   "diabetes-y-salud-metabolica"
+  ]
+ },
+ {
+  "slug": "espen-nutricion-hidratacion-geriatria-2022",
+  "titulo": "ESPEN practical guideline: Clinical nutrition and hydration in geriatrics",
+  "org": "European Society for Clinical Nutrition and Metabolism (ESPEN)",
+  "year": 2022,
+  "tipo_es": "Guía de práctica clínica",
+  "tipo_en": "Clinical guideline",
+  "area": "nutricion",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35306388/",
+  "es": {
+   "resumen": "Versión práctica de la guía europea sobre nutrición e hidratación en personas mayores, con 82 recomendaciones basadas en evidencia y consenso. Abarca el cribado de la desnutrición, el apoyo a la ingesta, los suplementos, la deshidratación y el manejo del exceso de peso en la vejez.",
+   "mensajes": [
+    "Toda persona mayor debería ser cribada de forma rutinaria para detectar desnutrición o riesgo de padecerla.",
+    "El apoyo a la ingesta oral (ayuda para comer, adaptación de texturas, enriquecimiento, consejo) es el primer paso.",
+    "Los suplementos nutricionales orales tienen un papel cuando la alimentación habitual no basta.",
+    "La deshidratación es frecuente y a menudo pasa desapercibida; hay que prevenirla y vigilarla activamente.",
+    "Las dietas restrictivas para perder peso en mayores deben valorarse con cautela por el riesgo de perder masa muscular.",
+    "La nutrición forma parte de un enfoque integral junto a la actividad física y la revisión de la medicación."
+   ],
+   "para_quien": "Enfermería, dietistas-nutricionistas, medicina de familia, equipos de residencias y personas cuidadoras."
+  },
+  "en": {
+   "resumen": "Practical version of the European guideline on nutrition and hydration in older people, with 82 evidence- and consensus-based recommendations. It covers malnutrition screening, support for eating, oral supplements, dehydration and managing excess weight in later life.",
+   "mensajes": [
+    "Every older person should be routinely screened for malnutrition or its risk.",
+    "Supporting oral intake (help with eating, texture modification, food fortification, advice) is the first step.",
+    "Oral nutritional supplements have a role when usual food is not enough.",
+    "Dehydration is common and often missed; it should be actively prevented and monitored.",
+    "Restrictive weight-loss diets in older people need caution because of the risk of losing muscle mass.",
+    "Nutrition is part of a comprehensive approach alongside physical activity and medication review."
+   ],
+   "para_quien": "Nurses, dietitians, GPs, care home teams and carers."
+  },
+  "relacionadas": [
+   "malnutricion-en-personas-mayores",
+   "valoracion-alimentaria-y-nutricional",
+   "envejecimiento-y-fragilidad",
+   "atencion-en-residencias",
+   "alimentacion-a-lo-largo-de-la-vida"
+  ]
+ },
+ {
+  "slug": "oms-comision-conexion-social-2025",
+  "titulo": "From loneliness to social connection: charting a path to healthier societies",
+  "org": "Organización Mundial de la Salud (OMS) – Comisión sobre Conexión Social",
+  "year": 2025,
+  "tipo_es": "Informe internacional",
+  "tipo_en": "International report",
+  "area": "bienestar",
+  "url": "https://www.who.int/publications/i/item/978240112360",
+  "es": {
+   "resumen": "Informe principal de la Comisión de la OMS sobre Conexión Social, presentado en junio de 2025, que sitúa la soledad y el aislamiento social como una prioridad de salud pública. Resume su impacto en la salud y propone soluciones aplicables por gobiernos, servicios y comunidades.",
+   "mensajes": [
+    "Según la OMS, alrededor de una de cada seis personas en el mundo se siente sola, con tasas especialmente altas en jóvenes.",
+    "La desconexión social se asocia a enfermedad cardiovascular, ictus, depresión, ansiedad, demencia y muerte prematura.",
+    "Pide tratar la salud social con la misma seriedad que la salud física y mental.",
+    "Propone intervenciones a varios niveles: políticas públicas, entornos comunitarios y apoyo individual.",
+    "Los servicios de salud, incluida atención primaria, pueden detectar la soledad y conectar con recursos de la comunidad.",
+    "Distingue la soledad (sentimiento) del aislamiento social (situación objetiva), que requieren respuestas distintas."
+   ],
+   "para_quien": "Profesionales de atención primaria, psicología, trabajo social, salud comunitaria y responsables de políticas locales."
+  },
+  "en": {
+   "resumen": "Flagship report of the WHO Commission on Social Connection, launched in June 2025, positioning loneliness and social isolation as a public health priority. It summarises their health impact and proposes solutions for governments, services and communities.",
+   "mensajes": [
+    "According to WHO, around one in six people worldwide feel lonely, with particularly high rates among young people.",
+    "Social disconnection is linked to cardiovascular disease, stroke, depression, anxiety, dementia and early death.",
+    "It calls for social health to be treated as seriously as physical and mental health.",
+    "It proposes interventions at several levels: public policy, community settings and individual support.",
+    "Health services, including primary care, can identify loneliness and connect people with community resources.",
+    "It distinguishes loneliness (a feeling) from social isolation (an objective situation), which need different responses."
+   ],
+   "para_quien": "Primary care professionals, psychologists, social workers, community health staff and local policymakers."
+  },
+  "relacionadas": [
+   "vinculos-y-soledad-no-deseada",
+   "soledad-y-aislamiento",
+   "recomendacion-de-activos-para-la-salud",
+   "bienestar-emocional-en-la-comunidad",
+   "envejecimiento-y-fragilidad"
+  ]
+ },
+ {
+  "slug": "plan-accion-salud-mental-2025-2027",
+  "titulo": "Plan de Acción de Salud Mental 2025-2027",
+  "org": "Ministerio de Sanidad – Consejo Interterritorial del Sistema Nacional de Salud",
+  "year": 2025,
+  "tipo_es": "Plan estratégico nacional",
+  "tipo_en": "National strategic plan",
+  "area": "bienestar",
+  "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/Paginas/2025/040425-interterritorial-plan-salud-mental.aspx",
+  "es": {
+   "resumen": "Plan aprobado por el Consejo Interterritorial en abril de 2025 que concreta la Estrategia de Salud Mental del SNS 2022-2026 en ocho líneas estratégicas. Se elaboró con comunidades autónomas, sociedades científicas, asociaciones profesionales, personas usuarias y familias, y cuenta con financiación específica.",
+   "mensajes": [
+    "Se organiza en ocho líneas estratégicas, la primera dedicada a reforzar los recursos humanos en salud mental.",
+    "Impulsa el acceso a la psicoterapia como parte de la atención pública.",
+    "Se enmarca en la Estrategia de Salud Mental 2022-2026, que da un papel relevante a la promoción, la prevención y la atención primaria.",
+    "Las comunidades autónomas e INGESA gestionan los fondos asignados para desarrollar sus acciones.",
+    "La participación de personas con experiencia propia y de familias forma parte de su elaboración.",
+    "Es el marco de referencia para coordinar atención primaria, salud mental y recursos comunitarios en España."
+   ],
+   "para_quien": "Profesionales de atención primaria y salud mental, gestores, asociaciones de pacientes y familias."
+  },
+  "en": {
+   "resumen": "Plan approved by Spain's Interterritorial Council in April 2025 that puts the National Health System Mental Health Strategy 2022-2026 into practice through eight strategic lines. It was developed with regions, scientific societies, professional bodies, service users and families, and has dedicated funding.",
+   "mensajes": [
+    "It is organised into eight strategic lines, the first devoted to strengthening the mental health workforce.",
+    "It promotes access to psychotherapy as part of public care.",
+    "It sits within the Mental Health Strategy 2022-2026, which gives an important role to promotion, prevention and primary care.",
+    "Regional health services manage the allocated funds to implement its actions.",
+    "People with lived experience and families took part in its development.",
+    "It is the reference framework for coordinating primary care, mental health services and community resources in Spain."
+   ],
+   "para_quien": "Primary care and mental health professionals, managers, patient associations and families."
+  },
+  "relacionadas": [
+   "coordinacion-con-salud-mental",
+   "promocion-del-bienestar-emocional",
+   "depresion-y-seguimiento",
+   "riesgo-de-suicidio-preguntar-y-acompanar",
+   "grupos-de-apoyo-y-psicoeducacion"
+  ]
+ }
+]

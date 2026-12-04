@@ -1,0 +1,154 @@
+{
+"f-hipertension-arterial": {
+"query": "home blood pressure monitor",
+"topic": "High blood pressure"
+},
+"f-enfermedad-renal-cronica": {
+"query": "kidney function blood test",
+"topic": "Chronic kidney disease"
+},
+"f-historia-clinica-compartida": {
+"query": "electronic health record",
+"topic": "Shared health records"
+},
+"f-consulta-no-presencial": {
+"query": "telephone consultation doctor",
+"topic": "Remote consultations"
+},
+"f-receta-y-plan-de-medicacion": {
+"query": "pharmacy prescription medicines",
+"topic": "Prescribing and medicine plans"
+},
+"f-brecha-digital": {
+"query": "older person using smartphone",
+"topic": "Digital exclusion"
+},
+"f-privacidad-y-uso-de-datos": {
+"query": "data protection padlock",
+"topic": "Privacy and data use"
+},
+"f-inteligencia-artificial-en-consulta": {
+"query": "artificial intelligence medicine",
+"topic": "Artificial intelligence in practice"
+},
+"f-telemonitorizacion": {
+"query": "home blood pressure monitor",
+"topic": "Telemonitoring"
+},
+"f-informacion-de-salud-en-internet": {
+"query": "person searching health information laptop",
+"topic": "Health information online"
+},
+"f-visita-domiciliaria": {
+"query": "home visit nurse elderly patient",
+"topic": "Home visits"
+},
+"f-dependencia-y-funcion": {
+"query": "elderly person walker daily activities",
+"topic": "Dependency and function"
+},
+"f-personas-cuidadoras": {
+"query": "family caregiver elderly mother",
+"topic": "Carers"
+},
+"f-conciliacion-tras-el-alta": {
+"query": "medication review pill organizer",
+"topic": "Medication reconciliation after discharge"
+},
+"f-planificacion-anticipada": {
+"query": "advance care planning conversation",
+"topic": "Advance care planning"
+},
+"f-cuidados-paliativos-en-comunidad": {
+"query": "palliative care home nurse",
+"topic": "Community palliative care"
+},
+"f-atencion-en-residencias": {
+"query": "nursing home residents care",
+"topic": "Care homes"
+},
+"f-ulceras-por-presion-y-cuidados-de-la-piel": {
+"query": "pressure ulcer prevention repositioning",
+"topic": "Pressure ulcers and skin care"
+},
+"f-valoracion-de-necesidades-de-cuidados": {
+"query": "nurse home visit elderly",
+"topic": "Assessment of care needs"
+},
+"f-educacion-para-la-salud": {
+"query": "nurse health education group",
+"topic": "Health education"
+},
+"f-curas-y-heridas": {
+"query": "nurse wound dressing",
+"topic": "Wound care"
+},
+"f-seguimiento-enfermero": {
+"query": "nurse blood pressure check clinic",
+"topic": "Nursing follow-up"
+},
+"f-cuidados-comunitarios": {
+"query": "community health workshop neighbourhood",
+"topic": "Community nursing"
+},
+"f-continuidad-de-cuidados": {
+"query": "nurse hospital discharge planning",
+"topic": "Continuity of nursing care"
+},
+"f-consulta-de-enfermeria-a-demanda": {
+"query": "practice nurse consultation",
+"topic": "Nurse-led same-day care"
+},
+"f-enfermeria-y-cronicidad": {
+"query": "nurse diabetes patient education",
+"topic": "Nursing and chronic conditions"
+},
+"f-interculturalidad-e-interpretacion": {
+"query": "medical interpreter patient",
+"topic": "Intercultural care and interpreting"
+},
+"f-discapacidad-y-accesibilidad": {
+"query": "wheelchair user accessible clinic",
+"topic": "Disability and accessibility"
+},
+"f-salud-y-precariedad": {
+"query": "social worker community support",
+"topic": "Health and socioeconomic insecurity"
+},
+"f-diversidad-sexual-y-de-genero": {
+"query": "rainbow flag health inclusion",
+"topic": "Sexual and gender diversity"
+},
+"f-consentimiento-y-autonomia": {
+"query": "doctor patient informed consent",
+"topic": "Consent and autonomy"
+},
+"f-alfabetizacion-en-salud": {
+"query": "patient education leaflet reading",
+"topic": "Health literacy"
+},
+"f-personas-migrantes": {
+"query": "migrant health clinic",
+"topic": "Migrants and refugees"
+},
+"f-personas-sin-hogar": {
+"query": "homeless outreach health",
+"topic": "People experiencing homelessness"
+},
+"f-seguimiento-del-desarrollo": {
+"query": "toddler playing blocks",
+"topic": "Developmental follow-up"
+},
+"f-consulta-del-nino-y-adolescente": {
+"query": "paediatrician talking to child",
+"topic": "Child and adolescent consultations"
+},
+"f-prevencion-en-la-infancia": {
+"query": "child vaccination nurse",
+"topic": "Childhood prevention"
+},
+"f-salud-escolar": {
+"query": "school nurse children",
+"topic": "School health"
+}
+}

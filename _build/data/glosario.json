@@ -1,0 +1,902 @@
+[
+ {
+  "es": {
+   "t": "024",
+   "d": "Línea de atención a la conducta suicida en España: gratuita, confidencial y disponible las 24 horas."
+  },
+  "en": {
+   "t": "024",
+   "d": "Spain’s suicide prevention helpline: free, confidential and available 24 hours a day."
+  }
+ },
+ {
+  "es": {
+   "t": "112",
+   "d": "Número único de emergencias en España y en toda la Unión Europea, gratuito y disponible las 24 horas."
+  },
+  "en": {
+   "t": "112",
+   "d": "The single emergency number in Spain and across the European Union, free and available 24 hours a day."
+  }
+ },
+ {
+  "es": {
+   "t": "Activos para la salud",
+   "d": "Recursos de una persona o comunidad (espacios, grupos, relaciones, saberes) que ayudan a mantener y mejorar la salud y el bienestar."
+  },
+  "en": {
+   "t": "Health assets",
+   "d": "Resources of a person or community (spaces, groups, relationships, knowledge) that help maintain and improve health and wellbeing."
+  }
+ },
+ {
+  "es": {
+   "t": "Adherencia terapéutica",
+   "d": "Grado en que el comportamiento de una persona coincide con el plan acordado con el equipo; depende de la comprensión, las creencias, los efectos adversos y las barreras prácticas."
+  },
+  "en": {
+   "t": "Treatment adherence",
+   "d": "The extent to which a person’s behaviour matches the plan agreed with the team; it depends on understanding, beliefs, side effects and practical barriers."
+  }
+ },
+ {
+  "es": {
+   "t": "Alfabetización en salud",
+   "d": "Capacidad para obtener, comprender, valorar y usar información de salud para tomar decisiones."
+  },
+  "en": {
+   "t": "Health literacy",
+   "d": "The ability to obtain, understand, appraise and use health information to make decisions."
+  }
+ },
+ {
+  "es": {
+   "t": "AMPA",
+   "d": "Automedida de la presión arterial en el domicilio por la propia persona, con un aparato validado y un protocolo de medidas."
+  },
+  "en": {
+   "t": "Home blood pressure monitoring",
+   "d": "Self-measurement of blood pressure at home with a validated device and a set measurement protocol."
+  }
+ },
+ {
+  "es": {
+   "t": "Atención continuada",
+   "d": "Organización que garantiza atención sanitaria fuera del horario ordinario del centro de salud, incluidas las urgencias de atención primaria."
+  },
+  "en": {
+   "t": "Out-of-hours care",
+   "d": "Arrangements that guarantee health care outside normal health centre hours, including primary care urgent services."
+  }
+ },
+ {
+  "es": {
+   "t": "Atención primaria de salud",
+   "d": "Enfoque de la salud que abarca a toda la sociedad y combina servicios de primer contacto, acción sobre los determinantes y participación de las personas y comunidades."
+  },
+  "en": {
+   "t": "Primary health care",
+   "d": "A whole-of-society approach to health combining first-contact services, action on determinants and the participation of people and communities."
+  }
+ },
+ {
+  "es": {
+   "t": "Autocuidado",
+   "d": "Acciones que la persona realiza para cuidar su salud, prevenir problemas y manejar enfermedades, con el apoyo del equipo cuando lo necesita."
+  },
+  "en": {
+   "t": "Self-care",
+   "d": "Actions people take to look after their health, prevent problems and manage illness, with team support when needed."
+  }
+ },
+ {
+  "es": {
+   "t": "Ayudas técnicas",
+   "d": "Productos de apoyo (andadores, barras, grúas, camas articuladas) que facilitan la autonomía y la seguridad en las actividades diarias."
+  },
+  "en": {
+   "t": "Assistive devices",
+   "d": "Support products (walkers, grab rails, hoists, adjustable beds) that make daily activities more independent and safe."
+  }
+ },
+ {
+  "es": {
+   "t": "Brecha digital",
+   "d": "Desigualdad en el acceso, el uso o las habilidades con tecnologías digitales, que puede limitar el acceso a la atención sanitaria."
+  },
+  "en": {
+   "t": "Digital divide",
+   "d": "Inequality in access to, use of or skills with digital technologies, which can limit access to health care."
+  }
+ },
+ {
+  "es": {
+   "t": "Burnout",
+   "d": "Síndrome de desgaste profesional caracterizado por agotamiento emocional, distanciamiento y sensación de baja realización en el trabajo."
+  },
+  "en": {
+   "t": "Burnout",
+   "d": "Occupational syndrome characterised by emotional exhaustion, detachment and a reduced sense of accomplishment at work."
+  }
+ },
+ {
+  "es": {
+   "t": "Cartera de servicios",
+   "d": "Conjunto de prestaciones y actividades que el sistema sanitario garantiza; en España hay una cartera común estatal que las comunidades pueden ampliar."
+  },
+  "en": {
+   "t": "Service portfolio",
+   "d": "The set of services and activities the health system guarantees; Spain has a national common portfolio that regions can extend."
+  }
+ },
+ {
+  "es": {
+   "t": "Centro de salud",
+   "d": "Estructura física y funcional donde trabaja el equipo de atención primaria de una zona básica de salud."
+  },
+  "en": {
+   "t": "Health centre",
+   "d": "The physical and organisational base where the primary care team for a basic health area works."
+  }
+ },
+ {
+  "es": {
+   "t": "Conciliación de la medicación",
+   "d": "Proceso de comparar la medicación que toma la persona con la prescrita en cada transición asistencial para detectar y resolver discrepancias."
+  },
+  "en": {
+   "t": "Medicines reconciliation",
+   "d": "The process of comparing the medicines a person takes with those prescribed at each care transition to detect and resolve discrepancies."
+  }
+ },
+ {
+  "es": {
+   "t": "Confidencialidad",
+   "d": "Deber de proteger la información de salud de la persona y no compartirla sin su consentimiento, salvo en los supuestos que prevé la ley."
+  },
+  "en": {
+   "t": "Confidentiality",
+   "d": "The duty to protect a person’s health information and not share it without consent, except where the law provides."
+  }
+ },
+ {
+  "es": {
+   "t": "Consentimiento informado",
+   "d": "Conformidad libre, voluntaria y consciente de la persona, tras recibir información adecuada, para una actuación que afecta a su salud."
+  },
+  "en": {
+   "t": "Informed consent",
+   "d": "A person’s free, voluntary and conscious agreement, after receiving adequate information, to an action affecting their health."
+  }
+ },
+ {
+  "es": {
+   "t": "Consulta no presencial",
+   "d": "Atención sanitaria por teléfono, vídeo o mensajería, útil para muchos motivos pero con límites que requieren valorar el paso a lo presencial."
+  },
+  "en": {
+   "t": "Remote consultation",
+   "d": "Health care by phone, video or messaging, useful for many concerns but with limits that may require switching to face-to-face."
+  }
+ },
+ {
+  "es": {
+   "t": "Continuidad asistencial",
+   "d": "Relación sostenida entre la persona y sus profesionales, y coherencia de la atención entre profesionales y niveles a lo largo del tiempo."
+  },
+  "en": {
+   "t": "Continuity of care",
+   "d": "A sustained relationship between a person and their clinicians, and coherent care across professionals and settings over time."
+  }
+ },
+ {
+  "es": {
+   "t": "Coordinación sociosanitaria",
+   "d": "Trabajo conjunto entre servicios sanitarios y sociales para responder a necesidades que combinan salud y apoyo social."
+  },
+  "en": {
+   "t": "Health and social care coordination",
+   "d": "Joint working between health and social services to meet needs that combine health and social support."
+  }
+ },
+ {
+  "es": {
+   "t": "Cribado",
+   "d": "Ofrecer una prueba a personas sin síntomas para detectar precozmente una enfermedad; solo se recomienda cuando los beneficios superan a los daños."
+  },
+  "en": {
+   "t": "Screening",
+   "d": "Offering a test to people without symptoms to detect a disease early; recommended only when benefits outweigh harms."
+  }
+ },
+ {
+  "es": {
+   "t": "Cuidados paliativos",
+   "d": "Atención que alivia el sufrimiento y mejora la calidad de vida de las personas con enfermedades avanzadas y de sus familias."
+  },
+  "en": {
+   "t": "Palliative care",
+   "d": "Care that relieves suffering and improves quality of life for people with advanced illness and their families."
+  }
+ },
+ {
+  "es": {
+   "t": "Decisión compartida",
+   "d": "Proceso en el que profesional y persona deliberan juntos sobre opciones, beneficios y riesgos, teniendo en cuenta lo que importa a la persona."
+  },
+  "en": {
+   "t": "Shared decision-making",
+   "d": "A process in which clinician and person deliberate together on options, benefits and risks, considering what matters to the person."
+  }
+ },
+ {
+  "es": {
+   "t": "Dependencia",
+   "d": "Situación en la que una persona necesita ayuda de otras para las actividades básicas de la vida diaria; en España la regula la Ley 39/2006."
+  },
+  "en": {
+   "t": "Dependency",
+   "d": "A situation in which a person needs help from others for basic daily activities; in Spain it is regulated by Law 39/2006."
+  }
+ },
+ {
+  "es": {
+   "t": "Deprescripción",
+   "d": "Retirada o reducción planificada y supervisada de medicamentos cuyos riesgos superan a los beneficios para una persona concreta."
+  },
+  "en": {
+   "t": "Deprescribing",
+   "d": "Planned, supervised withdrawal or reduction of medicines whose risks outweigh their benefits for a particular person."
+  }
+ },
+ {
+  "es": {
+   "t": "Derivación",
+   "d": "Envío de una persona a otro profesional o servicio con una pregunta clínica clara y la información necesaria."
+  },
+  "en": {
+   "t": "Referral",
+   "d": "Sending a person to another professional or service with a clear clinical question and the necessary information."
+  }
+ },
+ {
+  "es": {
+   "t": "Determinantes sociales de la salud",
+   "d": "Condiciones en que las personas nacen, crecen, viven, trabajan y envejecen, que influyen en su salud y explican muchas desigualdades."
+  },
+  "en": {
+   "t": "Social determinants of health",
+   "d": "The conditions in which people are born, grow, live, work and age, which shape their health and explain many inequalities."
+  }
+ },
+ {
+  "es": {
+   "t": "Diagnóstico comunitario",
+   "d": "Proceso participativo para conocer las necesidades, los problemas y los activos de salud de una comunidad."
+  },
+  "en": {
+   "t": "Community health assessment",
+   "d": "A participatory process to understand a community’s health needs, problems and assets."
+  }
+ },
+ {
+  "es": {
+   "t": "Duelo",
+   "d": "Respuesta natural ante una pérdida significativa; no es una enfermedad, aunque algunas personas necesitan más apoyo."
+  },
+  "en": {
+   "t": "Grief",
+   "d": "A natural response to a significant loss; it is not an illness, although some people need more support."
+  }
+ },
+ {
+  "es": {
+   "t": "Ecografía clínica",
+   "d": "Ecografía realizada en el punto de atención por el propio profesional para responder a una pregunta clínica concreta (POCUS)."
+  },
+  "en": {
+   "t": "Point-of-care ultrasound",
+   "d": "Ultrasound performed at the point of care by the clinician to answer a specific clinical question (POCUS)."
+  }
+ },
+ {
+  "es": {
+   "t": "Educación para la salud",
+   "d": "Procesos de aprendizaje, individuales o grupales, que ayudan a las personas a tomar decisiones informadas sobre su salud."
+  },
+  "en": {
+   "t": "Health education",
+   "d": "Individual or group learning processes that help people make informed decisions about their health."
+  }
+ },
+ {
+  "es": {
+   "t": "Ejercicio terapéutico",
+   "d": "Ejercicio prescrito y adaptado para mejorar la función, el dolor o la condición física en un problema de salud concreto."
+  },
+  "en": {
+   "t": "Therapeutic exercise",
+   "d": "Exercise prescribed and tailored to improve function, pain or fitness in a specific health problem."
+  }
+ },
+ {
+  "es": {
+   "t": "Electrocardiograma",
+   "d": "Registro de la actividad eléctrica del corazón que ayuda a valorar el ritmo y posibles alteraciones cardiacas."
+  },
+  "en": {
+   "t": "Electrocardiogram (ECG)",
+   "d": "A recording of the heart’s electrical activity that helps assess rhythm and possible heart problems."
+  }
+ },
+ {
+  "es": {
+   "t": "Enfermera gestora de casos",
+   "d": "Enfermera que coordina la atención de personas con necesidades complejas, sus personas cuidadoras y los recursos implicados."
+  },
+  "en": {
+   "t": "Case manager nurse",
+   "d": "A nurse who coordinates care for people with complex needs, their carers and the resources involved."
+  }
+ },
+ {
+  "es": {
+   "t": "Entrevista clínica",
+   "d": "Conversación estructurada entre profesional y persona para comprender el problema, su contexto y sus expectativas."
+  },
+  "en": {
+   "t": "Clinical interview",
+   "d": "A structured conversation between clinician and person to understand the problem, its context and expectations."
+  }
+ },
+ {
+  "es": {
+   "t": "Equidad en salud",
+   "d": "Ausencia de diferencias injustas y evitables en salud entre grupos sociales; implica dar más apoyo a quien más lo necesita."
+  },
+  "en": {
+   "t": "Health equity",
+   "d": "The absence of unfair and avoidable differences in health between social groups; it means giving more support to those who need it most."
+  }
+ },
+ {
+  "es": {
+   "t": "Equipo de atención primaria",
+   "d": "Conjunto de profesionales sanitarios y no sanitarios que atienden a la población de una zona básica de salud."
+  },
+  "en": {
+   "t": "Primary care team",
+   "d": "The group of clinical and non-clinical professionals who care for the population of a basic health area."
+  }
+ },
+ {
+  "es": {
+   "t": "Escala de Zarit",
+   "d": "Cuestionario que valora la sobrecarga de la persona cuidadora."
+  },
+  "en": {
+   "t": "Zarit scale",
+   "d": "A questionnaire that assesses carer burden."
+  }
+ },
+ {
+  "es": {
+   "t": "Espirometría",
+   "d": "Prueba que mide los volúmenes y flujos de aire de los pulmones; se usa en el diagnóstico y seguimiento de la EPOC y el asma."
+  },
+  "en": {
+   "t": "Spirometry",
+   "d": "A test measuring lung air volumes and flows; used to diagnose and monitor COPD and asthma."
+  }
+ },
+ {
+  "es": {
+   "t": "Evento adverso",
+   "d": "Daño a la persona causado por la atención sanitaria y no por la enfermedad de base."
+  },
+  "en": {
+   "t": "Adverse event",
+   "d": "Harm to a person caused by health care rather than by the underlying illness."
+  }
+ },
+ {
+  "es": {
+   "t": "Filtrado glomerular",
+   "d": "Estimación de la capacidad de los riñones para filtrar la sangre; junto con la albuminuria clasifica la enfermedad renal crónica."
+  },
+  "en": {
+   "t": "Glomerular filtration rate",
+   "d": "An estimate of the kidneys’ ability to filter blood; with albuminuria, it classifies chronic kidney disease."
+  }
+ },
+ {
+  "es": {
+   "t": "Fragilidad",
+   "d": "Estado de vulnerabilidad con menor reserva ante situaciones de estrés, frecuente en personas mayores y potencialmente reversible."
+  },
+  "en": {
+   "t": "Frailty",
+   "d": "A state of vulnerability with reduced reserve to cope with stressors, common in older people and potentially reversible."
+  }
+ },
+ {
+  "es": {
+   "t": "Gestión de la demanda",
+   "d": "Organización del centro para que cada necesidad llegue al profesional y al canal más adecuados, de forma segura y accesible."
+  },
+  "en": {
+   "t": "Demand management",
+   "d": "How the practice organises itself so each need reaches the most appropriate professional and channel, safely and accessibly."
+  }
+ },
+ {
+  "es": {
+   "t": "Hemoglobina glucosada",
+   "d": "Análisis que refleja el promedio de glucosa en sangre de los últimos dos o tres meses (HbA1c)."
+  },
+  "en": {
+   "t": "Glycated haemoglobin",
+   "d": "A blood test reflecting average blood glucose over the previous two to three months (HbA1c)."
+  }
+ },
+ {
+  "es": {
+   "t": "Historia clínica compartida",
+   "d": "Registro de salud accesible por los profesionales autorizados de distintos centros y niveles, que facilita la continuidad."
+  },
+  "en": {
+   "t": "Shared health record",
+   "d": "A health record accessible to authorised professionals across settings and levels, supporting continuity."
+  }
+ },
+ {
+  "es": {
+   "t": "Incapacidad temporal",
+   "d": "Situación en la que una persona no puede trabajar temporalmente por un problema de salud; en España la certifica el sistema sanitario público."
+  },
+  "en": {
+   "t": "Temporary sick leave",
+   "d": "A situation in which a person temporarily cannot work due to a health problem; in Spain it is certified by the public health system."
+  }
+ },
+ {
+  "es": {
+   "t": "Índice de Barthel",
+   "d": "Escala que mide la independencia en actividades básicas de la vida diaria, como comer, asearse o desplazarse."
+  },
+  "en": {
+   "t": "Barthel index",
+   "d": "A scale measuring independence in basic activities of daily living, such as eating, washing or moving around."
+  }
+ },
+ {
+  "es": {
+   "t": "Índice tobillo-brazo",
+   "d": "Cociente entre la presión arterial del tobillo y la del brazo; un valor bajo sugiere enfermedad arterial periférica."
+  },
+  "en": {
+   "t": "Ankle-brachial index",
+   "d": "The ratio between ankle and arm blood pressure; a low value suggests peripheral arterial disease."
+  }
+ },
+ {
+  "es": {
+   "t": "Instrucciones previas",
+   "d": "Documento en el que una persona expresa anticipadamente sus deseos sobre cuidados y tratamientos para cuando no pueda expresarlos."
+  },
+  "en": {
+   "t": "Advance directive",
+   "d": "A document in which a person states in advance their wishes about care and treatment for when they cannot express them."
+  }
+ },
+ {
+  "es": {
+   "t": "Interconsulta",
+   "d": "Consulta entre profesionales sobre una persona, sin que esta tenga que acudir necesariamente a otro servicio."
+  },
+  "en": {
+   "t": "Professional consultation (e-consult)",
+   "d": "A consultation between professionals about a person, without the person necessarily attending another service."
+  }
+ },
+ {
+  "es": {
+   "t": "Ley de autonomía del paciente",
+   "d": "Ley 41/2002, que regula en España el derecho a la información, el consentimiento informado, la historia clínica y las instrucciones previas."
+  },
+  "en": {
+   "t": "Patient autonomy law",
+   "d": "Spain’s Law 41/2002, which regulates rights to information, informed consent, health records and advance directives."
+  }
+ },
+ {
+  "es": {
+   "t": "Longitudinalidad",
+   "d": "Atención por los mismos profesionales a lo largo del tiempo, con independencia de los problemas de salud que surjan."
+  },
+  "en": {
+   "t": "Longitudinality",
+   "d": "Care by the same professionals over time, regardless of the health problems that arise."
+  }
+ },
+ {
+  "es": {
+   "t": "MAPA",
+   "d": "Monitorización ambulatoria de la presión arterial durante 24 horas con un aparato que mide automáticamente."
+  },
+  "en": {
+   "t": "Ambulatory blood pressure monitoring",
+   "d": "24-hour blood pressure monitoring with a device that measures automatically."
+  }
+ },
+ {
+  "es": {
+   "t": "Matrona",
+   "d": "Enfermera especialista en salud sexual y reproductiva: embarazo, parto, posparto, anticoncepción y climaterio."
+  },
+  "en": {
+   "t": "Midwife",
+   "d": "A specialist nurse in sexual and reproductive health: pregnancy, birth, the postnatal period, contraception and menopause."
+  }
+ },
+ {
+  "es": {
+   "t": "Mediación intercultural",
+   "d": "Intervención de una persona formada que facilita la comunicación y la comprensión mutua entre profesionales y personas de otras culturas."
+  },
+  "en": {
+   "t": "Intercultural mediation",
+   "d": "The work of a trained person who facilitates communication and mutual understanding between professionals and people from other cultures."
+  }
+ },
+ {
+  "es": {
+   "t": "Medicina basada en la evidencia",
+   "d": "Integración de la mejor evidencia científica disponible con la experiencia clínica y los valores de la persona."
+  },
+  "en": {
+   "t": "Evidence-based medicine",
+   "d": "Integrating the best available scientific evidence with clinical expertise and the person’s values."
+  }
+ },
+ {
+  "es": {
+   "t": "Medicina Familiar y Comunitaria",
+   "d": "Especialidad médica centrada en la atención integral, continuada y contextualizada de las personas, familias y comunidades."
+  },
+  "en": {
+   "t": "Family and Community Medicine",
+   "d": "The medical specialty focused on comprehensive, continuous and contextual care for people, families and communities."
+  }
+ },
+ {
+  "es": {
+   "t": "Mejora continua",
+   "d": "Proceso sistemático para identificar problemas, probar cambios y medir resultados de forma repetida (por ejemplo, con ciclos PDSA)."
+  },
+  "en": {
+   "t": "Continuous improvement",
+   "d": "A systematic process to identify problems, test changes and measure results repeatedly (for example, with PDSA cycles)."
+  }
+ },
+ {
+  "es": {
+   "t": "Multimorbilidad",
+   "d": "Presencia de dos o más enfermedades crónicas en una misma persona."
+  },
+  "en": {
+   "t": "Multimorbidity",
+   "d": "Two or more long-term conditions in the same person."
+  }
+ },
+ {
+  "es": {
+   "t": "PAPPS",
+   "d": "Programa de Actividades Preventivas y de Promoción de la Salud de la semFYC, que publica recomendaciones preventivas para atención primaria."
+  },
+  "en": {
+   "t": "PAPPS",
+   "d": "The semFYC Preventive and Health Promotion Activities Programme, which publishes preventive recommendations for primary care in Spain."
+  }
+ },
+ {
+  "es": {
+   "t": "Participación comunitaria",
+   "d": "Implicación activa de las personas y organizaciones de un territorio en las decisiones y acciones que afectan a su salud."
+  },
+  "en": {
+   "t": "Community participation",
+   "d": "Active involvement of local people and organisations in decisions and actions that affect their health."
+  }
+ },
+ {
+  "es": {
+   "t": "Persona cuidadora",
+   "d": "Persona, a menudo un familiar, que presta cuidados de forma habitual a otra con dependencia o enfermedad."
+  },
+  "en": {
+   "t": "Carer",
+   "d": "A person, often a relative, who regularly provides care for someone with dependency or illness."
+  }
+ },
+ {
+  "es": {
+   "t": "Planificación anticipada de decisiones",
+   "d": "Proceso de conversaciones para conocer valores y preferencias sobre cuidados futuros y registrarlos."
+  },
+  "en": {
+   "t": "Advance care planning",
+   "d": "A process of conversations to understand values and preferences about future care and record them."
+  }
+ },
+ {
+  "es": {
+   "t": "Polifarmacia",
+   "d": "Uso simultáneo de varios medicamentos (a menudo cinco o más), que aumenta el riesgo de interacciones y efectos adversos."
+  },
+  "en": {
+   "t": "Polypharmacy",
+   "d": "Using several medicines at the same time (often five or more), which increases the risk of interactions and side effects."
+  }
+ },
+ {
+  "es": {
+   "t": "Prevención cuaternaria",
+   "d": "Acciones para proteger a las personas de intervenciones sanitarias innecesarias, del sobrediagnóstico y del sobretratamiento."
+  },
+  "en": {
+   "t": "Quaternary prevention",
+   "d": "Actions to protect people from unnecessary health interventions, overdiagnosis and overtreatment."
+  }
+ },
+ {
+  "es": {
+   "t": "Prevención primaria",
+   "d": "Medidas para evitar que aparezca una enfermedad, como la vacunación o el abandono del tabaco."
+  },
+  "en": {
+   "t": "Primary prevention",
+   "d": "Measures to stop a disease from occurring, such as vaccination or stopping smoking."
+  }
+ },
+ {
+  "es": {
+   "t": "Prevención secundaria",
+   "d": "Detección y tratamiento precoz de una enfermedad para frenar su evolución, como los cribados."
+  },
+  "en": {
+   "t": "Secondary prevention",
+   "d": "Early detection and treatment of a disease to halt its progress, such as screening."
+  }
+ },
+ {
+  "es": {
+   "t": "Prevención terciaria",
+   "d": "Medidas para reducir las complicaciones y la discapacidad de una enfermedad ya establecida, como la rehabilitación."
+  },
+  "en": {
+   "t": "Tertiary prevention",
+   "d": "Measures to reduce complications and disability from an established disease, such as rehabilitation."
+  }
+ },
+ {
+  "es": {
+   "t": "Psicoeducación",
+   "d": "Información comprensible sobre un problema de salud y su manejo, que favorece el afrontamiento y la participación."
+  },
+  "en": {
+   "t": "Psychoeducation",
+   "d": "Understandable information about a health problem and how to manage it, supporting coping and participation."
+  }
+ },
+ {
+  "es": {
+   "t": "Receta electrónica",
+   "d": "Sistema que permite prescribir y dispensar medicamentos sin receta en papel, conectando consulta y farmacia."
+  },
+  "en": {
+   "t": "Electronic prescription",
+   "d": "A system for prescribing and dispensing medicines without paper prescriptions, linking clinic and pharmacy."
+  }
+ },
+ {
+  "es": {
+   "t": "Recomendación de activos",
+   "d": "Orientación desde la consulta hacia recursos comunitarios que pueden mejorar la salud y el bienestar (también llamada prescripción social)."
+  },
+  "en": {
+   "t": "Social prescribing",
+   "d": "Signposting from the consultation to community resources that can improve health and wellbeing."
+  }
+ },
+ {
+  "es": {
+   "t": "Red de seguridad",
+   "d": "Información acordada sobre qué evolución esperar, qué signos vigilar y cuándo y cómo volver a consultar."
+  },
+  "en": {
+   "t": "Safety-netting",
+   "d": "Agreed information on what course to expect, which signs to watch for and when and how to seek help again."
+  }
+ },
+ {
+  "es": {
+   "t": "Resistencia a los antimicrobianos",
+   "d": "Capacidad de los microorganismos para sobrevivir a los fármacos que antes los eliminaban; el uso innecesario de antibióticos la favorece."
+  },
+  "en": {
+   "t": "Antimicrobial resistance",
+   "d": "The ability of microorganisms to survive medicines that used to kill them; unnecessary antibiotic use drives it."
+  }
+ },
+ {
+  "es": {
+   "t": "Retinografía",
+   "d": "Fotografía del fondo de ojo que permite cribar la retinopatía diabética desde atención primaria."
+  },
+  "en": {
+   "t": "Retinal photography",
+   "d": "A photograph of the back of the eye used to screen for diabetic retinopathy from primary care."
+  }
+ },
+ {
+  "es": {
+   "t": "SCORE2",
+   "d": "Escala europea que estima el riesgo de enfermedad cardiovascular a 10 años en personas sin enfermedad cardiovascular previa."
+  },
+  "en": {
+   "t": "SCORE2",
+   "d": "A European score estimating 10-year cardiovascular risk in people without previous cardiovascular disease."
+  }
+ },
+ {
+  "es": {
+   "t": "Seguridad del paciente",
+   "d": "Conjunto de prácticas para reducir el riesgo de daños innecesarios asociados a la atención sanitaria."
+  },
+  "en": {
+   "t": "Patient safety",
+   "d": "Practices that reduce the risk of unnecessary harm associated with health care."
+  }
+ },
+ {
+  "es": {
+   "t": "SiNASP",
+   "d": "Sistema de Notificación y Aprendizaje para la Seguridad del Paciente, que permite comunicar incidentes de forma confidencial para aprender de ellos."
+  },
+  "en": {
+   "t": "SiNASP",
+   "d": "Spain’s Patient Safety Reporting and Learning System, which allows confidential incident reporting in order to learn from them."
+  }
+ },
+ {
+  "es": {
+   "t": "Sobrediagnóstico",
+   "d": "Diagnóstico de una enfermedad que nunca habría causado síntomas ni daño a la persona a lo largo de su vida."
+  },
+  "en": {
+   "t": "Overdiagnosis",
+   "d": "Diagnosing a disease that would never have caused symptoms or harm during the person’s lifetime."
+  }
+ },
+ {
+  "es": {
+   "t": "Soledad no deseada",
+   "d": "Experiencia subjetiva de tener menos relaciones, o de peor calidad, de las que se desean; afecta a todas las edades."
+  },
+  "en": {
+   "t": "Unwanted loneliness",
+   "d": "The subjective experience of having fewer or poorer relationships than desired; it affects all ages."
+  }
+ },
+ {
+  "es": {
+   "t": "Tarjeta sanitaria individual",
+   "d": "Documento que identifica a cada persona en el sistema sanitario público y da acceso a sus servicios."
+  },
+  "en": {
+   "t": "Health card",
+   "d": "The document that identifies each person in the public health system and gives access to its services."
+  }
+ },
+ {
+  "es": {
+   "t": "Telemonitorización",
+   "d": "Seguimiento a distancia de datos de salud (tensión, glucosa, peso) que la persona registra en casa y el equipo revisa."
+  },
+  "en": {
+   "t": "Remote monitoring",
+   "d": "Remote follow-up of health data (blood pressure, glucose, weight) recorded at home and reviewed by the team."
+  }
+ },
+ {
+  "es": {
+   "t": "Trabajo social sanitario",
+   "d": "Disciplina que valora y aborda los factores sociales que influyen en la salud y coordina apoyos y recursos."
+  },
+  "en": {
+   "t": "Health social work",
+   "d": "The discipline that assesses and addresses social factors affecting health and coordinates support and resources."
+  }
+ },
+ {
+  "es": {
+   "t": "Transición asistencial",
+   "d": "Paso de una persona entre niveles o lugares de atención (hospital, domicilio, residencia), momento de riesgo para la seguridad."
+  },
+  "en": {
+   "t": "Care transition",
+   "d": "A person’s move between levels or places of care (hospital, home, care home), a moment of safety risk."
+  }
+ },
+ {
+  "es": {
+   "t": "Úlcera por presión",
+   "d": "Lesión de la piel y tejidos causada por presión mantenida, frecuente en personas encamadas; en gran parte prevenible."
+  },
+  "en": {
+   "t": "Pressure ulcer",
+   "d": "Damage to skin and tissue caused by sustained pressure, common in bed-bound people and largely preventable."
+  }
+ },
+ {
+  "es": {
+   "t": "Unidad de atención a la ciudadanía",
+   "d": "Servicio administrativo del centro de salud que gestiona citas, trámites, información y reclamaciones."
+  },
+  "en": {
+   "t": "Patient services unit",
+   "d": "The administrative service of the health centre that handles appointments, paperwork, information and complaints."
+  }
+ },
+ {
+  "es": {
+   "t": "Unidad docente multiprofesional",
+   "d": "Estructura acreditada que forma a residentes de medicina y enfermería familiar y comunitaria."
+  },
+  "en": {
+   "t": "Multiprofessional teaching unit",
+   "d": "An accredited structure that trains family and community medicine and nursing residents."
+  }
+ },
+ {
+  "es": {
+   "t": "Vacunación sistemática",
+   "d": "Vacunas recomendadas para toda la población según el calendario común a lo largo de toda la vida del Consejo Interterritorial."
+  },
+  "en": {
+   "t": "Routine vaccination",
+   "d": "Vaccines recommended for the whole population according to Spain’s lifelong common immunisation schedule."
+  }
+ },
+ {
+  "es": {
+   "t": "Variabilidad de la práctica",
+   "d": "Diferencias en la atención entre profesionales o territorios; preocupa sobre todo la variación injustificada, la que no se explica por las necesidades o preferencias de las personas."
+  },
+  "en": {
+   "t": "Practice variation",
+   "d": "Differences in care between professionals or areas; the main concern is unwarranted variation, which is not explained by people’s needs or preferences."
+  }
+ },
+ {
+  "es": {
+   "t": "Visita domiciliaria",
+   "d": "Atención en el domicilio de la persona, que permite valorar el entorno, la función y la red de apoyo."
+  },
+  "en": {
+   "t": "Home visit",
+   "d": "Care in the person’s home, allowing assessment of the environment, function and support network."
+  }
+ },
+ {
+  "es": {
+   "t": "Zona básica de salud",
+   "d": "Territorio y población de referencia asignados a un equipo de atención primaria."
+  },
+  "en": {
+   "t": "Basic health area",
+   "d": "The territory and reference population assigned to a primary care team."
+  }
+ }
+]

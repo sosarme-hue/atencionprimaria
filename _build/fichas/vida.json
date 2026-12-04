@@ -1,0 +1,1782 @@
+[
+ {
+  "slug_es": "infancia-y-familia",
+  "img_query": "family doctor child parents",
+  "es": {
+   "titulo": "Infancia y familia",
+   "resumen": "La salud de niños y niñas se construye con su familia. Cómo colaboran pediatría, enfermería y medicina de familia para acompañar la crianza.",
+   "lead": "Los primeros años de vida marcan la salud futura, y la familia es el principal entorno de cuidado. En España, la mayoría de los menores de 14 años tienen asignado un pediatra de atención primaria, pero el equipo del centro de salud trabaja en conjunto: enfermería, medicina de familia, matronas y trabajo social acompañan a toda la familia.",
+   "claves": [
+    "La salud infantil depende tanto de la atención sanitaria como de las condiciones de vida, el vínculo afectivo y el entorno familiar.",
+    "El programa de salud infantil combina revisiones periódicas, vacunación, detección precoz y educación para la salud según la edad.",
+    "La salud mental de madres, padres y cuidadores influye directamente en el bienestar de niños y niñas.",
+    "Las familias son diversas: monoparentales, reconstituidas, homoparentales, de acogida o migrantes; la atención debe adaptarse a todas.",
+    "Tabaco en casa, seguridad vial y prevención de accidentes son prioridades preventivas claras."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablar de infancia y familia en atención primaria significa mirar al niño o la niña dentro de su contexto: quién le cuida, cómo vive, qué apoyos tiene su familia y qué preocupaciones trae. La organización varía según la comunidad autónoma: habitualmente pediatría y enfermería pediátrica atienden hasta los 14 años, y en zonas rurales la medicina de familia puede asumir también la atención infantil.",
+      "El enfoque familiar entiende que lo que le ocurre a un miembro afecta al resto: la llegada de un bebé, una enfermedad crónica, un divorcio, la pérdida de empleo o la migración cambian la dinámica y la salud de todos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El centro de salud ve a la familia desde el embarazo, el nacimiento y la crianza, y conoce a menudo a varias generaciones. Esa continuidad permite detectar precozmente problemas de desarrollo, dificultades de crianza, depresión perinatal, violencia en el hogar o situaciones de pobreza.",
+      "La OMS estima que en 2023 había 146 millones de niños, niñas y adolescentes con un trastorno de ansiedad, y muchos problemas de salud mental adulta empiezan en la infancia. El Plan de Acción de Salud Mental 2025-2027 del Ministerio de Sanidad dedica líneas específicas a la salud mental perinatal y a la infancia y adolescencia. Por su parte, las recomendaciones de estilo de vida del PAPPS (actualización 2024) incluyen consejo sobre tabaco, alimentación, actividad física y sistemas de retención infantil en el coche."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Revisiones del programa de salud infantil: crecimiento, desarrollo psicomotor y del lenguaje, visión, audición, alimentación y sueño.",
+      "Vacunación según el calendario oficial de cada comunidad autónoma.",
+      "Educación para la salud adaptada a cada etapa: lactancia, alimentación complementaria, sueño seguro, juego, pantallas, prevención de accidentes.",
+      "Atención a la salud de la madre y del padre: depresión posparto, consumo de tabaco y alcohol, conciliación y apoyo.",
+      "Detección de situaciones de riesgo social y maltrato, con coordinación con servicios sociales y escuela.",
+      "Seguimiento coordinado de niños y niñas con enfermedades crónicas o discapacidad.",
+      "Información y participación del menor en las decisiones según su madurez; la Ley 41/2002 regula el consentimiento por representación."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la familia",
+     "ul": [
+      "Acudir a las revisiones y mantener al día el calendario vacunal.",
+      "Mantener la casa y el coche libres de humo y usar siempre el sistema de retención infantil adecuado.",
+      "Compartir tiempo de juego, lectura y conversación; el vínculo protege la salud mental.",
+      "Limitar las pantallas según la edad y cuidar las rutinas de sueño.",
+      "Consultar dudas sobre crianza sin miedo a ser juzgados.",
+      "Cuidarse también como cuidadores: pedir ayuda cuando el cansancio o la tristeza se mantienen."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Pediatría y enfermería pediátrica realizan el seguimiento del programa de salud infantil; la matrona acompaña embarazo, parto y posparto, incluida la lactancia; la medicina de familia atiende a madres, padres y hermanos y, a veces, a los propios niños; el trabajo social sanitario orienta en recursos y coordina con servicios sociales; la fisioterapia y la atención temprana intervienen cuando hay dificultades del desarrollo. Compartir información entre profesionales, con respeto a la confidencialidad, mejora la atención."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si le preocupa el crecimiento, el desarrollo, el lenguaje, el comportamiento o el sueño de su hijo o hija.",
+      "Consulte si se siente desbordado, triste o sin apoyo en la crianza.",
+      "Llame al 112 si un niño tiene dificultad para respirar, está muy decaído o no responde, tiene convulsiones, manchas en la piel que no desaparecen al presionar o ha sufrido un accidente grave.",
+      "Si un bebé menor de tres meses tiene fiebre, consulte de inmediato."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: los niños no se deprimen ni se angustian. Realidad: también pueden tener ansiedad o tristeza, y conviene escucharlos.",
+      "Mito: fumar en otra habitación no afecta al bebé. Realidad: el humo y sus residuos permanecen en la casa y la ropa.",
+      "Mito: pedir ayuda con la crianza es señal de ser mal padre o mala madre. Realidad: todas las familias necesitan apoyo en algún momento.",
+      "Mito: solo el pediatra se ocupa de la salud del niño. Realidad: es un trabajo de todo el equipo y de la familia."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Hasta qué edad me atiende el pediatra?",
+     "a": "En general hasta los 14 años, aunque puede variar según la comunidad autónoma y la organización del centro."
+    },
+    {
+     "q": "¿Puede mi médico de familia atender a mi hijo?",
+     "a": "En algunos centros, sobre todo rurales, sí. En otros, coordina con pediatría la atención de toda la familia."
+    },
+    {
+     "q": "¿Dónde consulto el calendario de vacunas?",
+     "a": "En su centro de salud o en la web de la consejería de sanidad de su comunidad autónoma, que publica el calendario vigente."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Children and families",
+   "resumen": "Children's health is built with their families. How paediatrics, nursing and family medicine work together to support parenting.",
+   "lead": "The first years of life shape future health, and the family is the main setting for care. In Spain, most children under 14 are assigned a primary care paediatrician, but the health centre team works together: nurses, family doctors, midwives and social workers support the whole family.",
+   "claves": [
+    "Children's health depends as much on living conditions, emotional bonds and the family environment as on healthcare.",
+    "The child health programme combines regular check-ups, vaccination, early detection and age-appropriate health education.",
+    "The mental health of mothers, fathers and carers directly affects children's wellbeing.",
+    "Families are diverse: single-parent, blended, same-sex, foster or migrant; care must adapt to all of them.",
+    "Smoke-free homes, road safety and injury prevention are clear preventive priorities."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Talking about children and families in primary care means seeing the child within their context: who cares for them, how they live, what support the family has and what worries they bring. Organisation varies across Spanish regions: usually paediatricians and paediatric nurses see children up to age 14, while in rural areas family doctors may also care for children.",
+      "A family approach recognises that what happens to one member affects the rest: a new baby, a chronic illness, divorce, job loss or migration change the dynamics and health of everyone."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The health centre sees the family from pregnancy, birth and through childhood, and often knows several generations. That continuity allows early identification of developmental problems, parenting difficulties, perinatal depression, domestic violence or poverty.",
+      "WHO estimates that in 2023 146 million children and adolescents had an anxiety disorder, and many adult mental health problems begin in childhood. Spain's Mental Health Action Plan 2025-2027 includes specific lines on perinatal and child and adolescent mental health. The 2024 PAPPS lifestyle recommendations include advice on tobacco, diet, physical activity and child car seats."
+     ]
+    },
+    {
+     "h": "How it is managed in primary care",
+     "ul": [
+      "Child health programme check-ups: growth, motor and language development, vision, hearing, feeding and sleep.",
+      "Vaccination according to each region's official schedule.",
+      "Health education adapted to each stage: breastfeeding, introducing solids, safe sleep, play, screens, injury prevention.",
+      "Attention to parents' health: postnatal depression, smoking and alcohol, work-life balance and support.",
+      "Identifying social risk and abuse, coordinating with social services and schools.",
+      "Coordinated follow-up of children with chronic conditions or disabilities.",
+      "Informing children and involving them in decisions according to their maturity; Spanish Law 41/2002 regulates consent by representation."
+     ]
+    },
+    {
+     "h": "What families can do",
+     "ul": [
+      "Attend check-ups and keep vaccinations up to date.",
+      "Keep the home and car smoke-free and always use the right child car seat.",
+      "Share time playing, reading and talking; bonding protects mental health.",
+      "Limit screen time according to age and protect sleep routines.",
+      "Ask questions about parenting without fear of being judged.",
+      "Look after yourselves as carers: ask for help when tiredness or sadness persist."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Paediatricians and paediatric nurses deliver the child health programme; midwives support pregnancy, birth and the postnatal period, including breastfeeding; family doctors care for parents and siblings and sometimes the children themselves; health social workers advise on resources and coordinate with social services; physiotherapy and early intervention services step in when there are developmental difficulties. Sharing information between professionals, while respecting confidentiality, improves care."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book an appointment if you are worried about your child's growth, development, speech, behaviour or sleep.",
+      "Seek help if you feel overwhelmed, low or unsupported as a parent.",
+      "Call your local emergency number (112 in Europe) if a child has difficulty breathing, is very drowsy or unresponsive, has a seizure, a rash that does not fade when pressed or has had a serious accident.",
+      "If a baby under three months has a fever, seek care immediately."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: children do not get depressed or anxious. Fact: they can experience anxiety or sadness too, and deserve to be listened to.",
+      "Myth: smoking in another room does not affect the baby. Fact: smoke and its residues stay in the home and on clothes.",
+      "Myth: asking for help with parenting means you are a bad parent. Fact: every family needs support at some point.",
+      "Myth: only the paediatrician looks after a child's health. Fact: it is the work of the whole team and the family."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Up to what age will my child see a paediatrician?",
+     "a": "In Spain generally up to 14, although this may vary by region and local organisation."
+    },
+    {
+     "q": "Can my family doctor see my child?",
+     "a": "In some practices, especially rural ones, yes. In others, they coordinate with the paediatric team in caring for the whole family."
+    },
+    {
+     "q": "Where can I find the vaccination schedule?",
+     "a": "At your health centre or on your regional health department's website, which publishes the current schedule."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "El Consejo Interterritorial del Sistema Nacional de Salud aprueba el Plan de Acción de Salud Mental 2025-2027",
+    "org": "La Moncloa – Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2025/040425-interterritorial-plan-salud-mental.aspx"
+   },
+   {
+    "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+    "org": "semFYC – PAPPS (Atención Primaria)",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+   },
+   {
+    "t": "Anxiety disorders (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2026,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
+   },
+   {
+    "t": "Mental health of adolescents (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2002,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188"
+   }
+  ],
+  "relacionadas": [
+   "seguimiento-del-desarrollo",
+   "apoyo-a-la-crianza",
+   "prevencion-en-la-infancia",
+   "embarazo-y-atencion-primaria",
+   "fiebre-en-la-infancia"
+  ]
+ },
+ {
+  "slug_es": "adolescencia",
+  "img_query": "teenager doctor consultation",
+  "es": {
+   "titulo": "Adolescencia",
+   "resumen": "La adolescencia es una etapa de cambios y oportunidades para la salud. Confianza, confidencialidad y autonomía progresiva en la consulta.",
+   "lead": "Entre la infancia y la vida adulta se producen cambios físicos, emocionales y sociales intensos. La mayoría de adolescentes están sanos, pero es una etapa clave para la salud mental, la sexualidad, los hábitos y el consumo de sustancias. Un centro de salud accesible y confidencial ayuda a que consulten cuando lo necesitan.",
+   "claves": [
+    "La confianza y la confidencialidad son la base para que adolescentes consulten sobre temas sensibles.",
+    "En España, la Ley 41/2002 establece que a partir de los 16 años la persona presta su propio consentimiento, con excepciones en actuaciones de grave riesgo.",
+    "La OMS estima que el 4,1 % de los adolescentes de 10 a 14 años y el 5,3 % de los de 15 a 19 tienen un trastorno de ansiedad.",
+    "El suicidio es una de las principales causas de muerte entre jóvenes de 15 a 29 años en el mundo: preguntar por el ánimo es esencial.",
+    "La entrevista por áreas (casa, estudios, actividades, drogas, sexualidad, ánimo y seguridad) ayuda a detectar riesgos y fortalezas."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La adolescencia abarca, según la OMS, de los 10 a los 19 años. Incluye la pubertad, la construcción de la identidad, la búsqueda de autonomía respecto a la familia, la importancia creciente del grupo de iguales y el inicio de las relaciones afectivas y sexuales. El cerebro sigue madurando, sobre todo en las áreas que regulan los impulsos y la planificación.",
+      "Es una etapa con grandes oportunidades: los hábitos que se consolidan ahora (actividad física, alimentación, sueño, relación con el alcohol, el tabaco o las pantallas) suelen mantenerse en la vida adulta."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Los adolescentes consultan poco y a menudo por motivos aparentemente menores (acné, dolor de cabeza, un certificado deportivo). Cada contacto es una oportunidad para preguntar por su bienestar. La OMS señala que la mitad de los problemas de salud mental empiezan antes de los 14 años y que muchos no se detectan ni tratan.",
+      "Además, según la OMS, más de una de cada cinco chicas de 15 a 19 años que han tenido pareja ya ha sufrido violencia física o sexual por parte de ella. La transición de pediatría a medicina de familia, en torno a los 14 años, es un momento delicado que conviene preparar para no perder la continuidad."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Una buena práctica es atender una parte de la consulta a solas con el o la adolescente, explicando desde el principio qué es confidencial y cuáles son los límites (riesgo grave para su vida o la de otros, abuso). Se usan entrevistas estructuradas tipo HEADSSS, que recorren hogar, educación, actividades, drogas, sexualidad, suicidio y ánimo, y seguridad."
+     ],
+     "ul": [
+      "Promoción de hábitos saludables: sueño, actividad física, alimentación, uso equilibrado de pantallas y redes.",
+      "Consejo sobre tabaco, vapeadores, alcohol y otras drogas, sin sermones y con información veraz.",
+      "Salud sexual: anticoncepción, prevención de infecciones de transmisión sexual, consentimiento y relaciones igualitarias.",
+      "Vacunaciones propias de la edad, según el calendario oficial.",
+      "Detección de malestar emocional, autolesiones, trastornos de la conducta alimentaria, acoso escolar o violencia en la pareja.",
+      "Respeto a la diversidad sexual y de género.",
+      "Coordinación con el centro educativo y salud mental infantojuvenil cuando es necesario."
+     ]
+    },
+    {
+     "h": "Qué puede hacer el o la adolescente (y su familia)",
+     "ul": [
+      "Saber que puede pedir cita en su centro de salud y hablar con confianza.",
+      "Dormir lo suficiente y moverse cada día; ambas cosas mejoran el ánimo y la concentración.",
+      "Retrasar y evitar el consumo de tabaco, vapeadores, alcohol y otras drogas.",
+      "Pedir ayuda si se siente triste, ansioso o sufre acoso, también en las redes.",
+      "Las familias: mantener canales de diálogo, interesarse sin invadir y respetar su espacio en la consulta."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Pediatría y enfermería pediátrica atienden hasta la transición; después, medicina y enfermería de familia. La matrona puede ofrecer consulta de salud sexual y reproductiva. Muchos territorios tienen programas de enfermería escolar o consultas joven en institutos. El trabajo social interviene ante dificultades familiares o sociales, y la colaboración con salud mental infantojuvenil es clave en problemas graves."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si hay cambios marcados de ánimo, aislamiento, bajada brusca del rendimiento escolar, cambios en la alimentación o el peso, o consumo de sustancias.",
+      "Consulte ante dudas sobre sexualidad, anticoncepción o tras una relación sin protección (hay anticoncepción de urgencia).",
+      "Si hay ideas de suicidio o autolesiones, llame a la línea 024 o acuda al centro de salud cuanto antes.",
+      "Llame al 112 ante una intoxicación, un intento de suicidio o una agresión."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la tristeza adolescente es cosa de la edad. Realidad: si es intensa o duradera, puede ser un problema que merece atención.",
+      "Mito: hablar de sexualidad o drogas incita a probar. Realidad: la información veraz retrasa el inicio y reduce riesgos.",
+      "Mito: el médico se lo contará todo a mis padres. Realidad: la consulta es confidencial, salvo situaciones de riesgo grave, que se explican antes.",
+      "Mito: vapear es inofensivo. Realidad: contiene nicotina y otras sustancias con efectos sobre la salud."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo ir al médico sin mis padres?",
+     "a": "Sí, puede pedir cita y ser atendido. A partir de los 16 años puede dar su propio consentimiento en la mayoría de las actuaciones; antes, se valora su madurez."
+    },
+    {
+     "q": "¿Me pueden dar anticoncepción en el centro de salud?",
+     "a": "Sí. El equipo informará de las opciones y de la prevención de infecciones de transmisión sexual con confidencialidad."
+    },
+    {
+     "q": "Mi hijo no quiere hablar conmigo, ¿qué hago?",
+     "a": "Mantenga la puerta abierta, muestre interés sin juzgar y anímele a hablar con su pediatra o médico de familia. Si hay señales de alarma, consulte."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Adolescence",
+   "resumen": "Adolescence is a time of change and of opportunity for health. Trust, confidentiality and growing autonomy in the consultation.",
+   "lead": "Between childhood and adulthood come intense physical, emotional and social changes. Most adolescents are healthy, but this is a key stage for mental health, sexuality, habits and substance use. An accessible, confidential health centre helps young people seek care when they need it.",
+   "claves": [
+    "Trust and confidentiality are the basis for adolescents to seek help on sensitive issues.",
+    "In Spain, Law 41/2002 states that from age 16 people give their own consent, with exceptions for interventions of serious risk.",
+    "WHO estimates that 4.1% of 10- to 14-year-olds and 5.3% of 15- to 19-year-olds have an anxiety disorder.",
+    "Suicide is one of the leading causes of death among 15- to 29-year-olds worldwide: asking about mood is essential.",
+    "Structured interviews by area (home, education, activities, drugs, sexuality, mood and safety) help identify risks and strengths."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "WHO defines adolescence as ages 10 to 19. It includes puberty, forming an identity, seeking independence from family, the growing importance of peers and the start of romantic and sexual relationships. The brain is still maturing, particularly areas that regulate impulses and planning.",
+      "It is a stage of great opportunity: habits formed now (physical activity, diet, sleep, relationship with alcohol, tobacco or screens) tend to carry into adulthood."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Adolescents consult rarely and often for seemingly minor reasons (acne, headaches, a sports certificate). Every contact is an opportunity to ask about their wellbeing. WHO notes that half of mental health conditions start before age 14 and many go undetected and untreated.",
+      "In addition, according to WHO, more than one in five girls aged 15 to 19 who have had a partner have already experienced physical or sexual violence from that partner. The transition from paediatrics to family medicine, around age 14 in Spain, is a delicate moment that should be prepared so continuity is not lost."
+     ]
+    },
+    {
+     "h": "How it is managed in primary care",
+     "p": [
+      "Good practice is to see the adolescent alone for part of the consultation, explaining from the outset what is confidential and its limits (serious risk to their life or others', abuse). Structured interviews such as HEADSSS cover home, education, activities, drugs, sexuality, suicide and mood, and safety."
+     ],
+     "ul": [
+      "Promoting healthy habits: sleep, physical activity, diet, balanced use of screens and social media.",
+      "Advice on tobacco, vapes, alcohol and other drugs, without lecturing and with accurate information.",
+      "Sexual health: contraception, prevention of sexually transmitted infections, consent and equal relationships.",
+      "Age-appropriate vaccinations according to the official schedule.",
+      "Identifying emotional distress, self-harm, eating disorders, bullying or relationship violence.",
+      "Respect for sexual and gender diversity.",
+      "Coordination with schools and child and adolescent mental health services when needed."
+     ]
+    },
+    {
+     "h": "What adolescents (and families) can do",
+     "ul": [
+      "Know that you can book an appointment at your health centre and talk openly.",
+      "Get enough sleep and move every day; both improve mood and concentration.",
+      "Delay and avoid tobacco, vapes, alcohol and other drugs.",
+      "Ask for help if you feel sad, anxious or are being bullied, including online.",
+      "Families: keep communication open, show interest without intruding and respect the young person's space in the consultation."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Paediatricians and paediatric nurses provide care until transition; then family doctors and nurses take over. Midwives may offer sexual and reproductive health clinics. Many areas have school nursing programmes or youth clinics in secondary schools. Social workers step in when there are family or social difficulties, and collaboration with child and adolescent mental health services is key for serious problems."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book an appointment for marked mood changes, withdrawal, a sudden drop in school performance, changes in eating or weight, or substance use.",
+      "Seek advice on sexuality or contraception, or after unprotected sex (emergency contraception is available).",
+      "If there are suicidal thoughts or self-harm, contact a crisis line (024 in Spain) or the health centre as soon as possible.",
+      "Call your local emergency number (112 in Europe) for poisoning, a suicide attempt or an assault."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: teenage sadness is just a phase. Fact: if it is intense or lasting, it may be a problem that deserves attention.",
+      "Myth: talking about sex or drugs encourages experimenting. Fact: accurate information delays onset and reduces risk.",
+      "Myth: the doctor will tell my parents everything. Fact: the consultation is confidential, except in situations of serious risk, which are explained beforehand.",
+      "Myth: vaping is harmless. Fact: it contains nicotine and other substances that affect health."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I see the doctor without my parents?",
+     "a": "Yes, you can book and be seen. In Spain, from 16 you can give your own consent for most interventions; before that, your maturity is taken into account."
+    },
+    {
+     "q": "Can I get contraception at the health centre?",
+     "a": "Yes. The team will explain the options and how to prevent sexually transmitted infections, confidentially."
+    },
+    {
+     "q": "My son will not talk to me. What can I do?",
+     "a": "Keep the door open, show interest without judging and encourage him to talk to his paediatrician or family doctor. If there are warning signs, seek advice."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Mental health of adolescents (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2002,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188"
+   },
+   {
+    "t": "Suicide (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/suicide"
+   },
+   {
+    "t": "Violence against women (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2026,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/violence-against-women"
+   },
+   {
+    "t": "024. Línea de atención a la conducta suicida",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/linea024/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "consulta-del-nino-y-adolescente",
+   "transicion-a-la-atencion-adulta",
+   "bienestar-emocional-en-adolescentes",
+   "salud-sexual-y-reproductiva",
+   "riesgo-de-suicidio-preguntar-y-acompanar"
+  ]
+ },
+ {
+  "slug_es": "salud-de-la-mujer",
+  "img_query": "women's health consultation",
+  "es": {
+   "titulo": "Salud de la mujer",
+   "resumen": "La salud de las mujeres va más allá de la reproducción. Prevención, síntomas, violencia y etapas vitales con perspectiva de género en atención primaria.",
+   "lead": "Las mujeres viven más años que los hombres, pero con más años de mala salud y con problemas que a menudo se infradiagnostican. Atención primaria acompaña todas las etapas: adolescencia, vida reproductiva, embarazo, menopausia y envejecimiento, con una mirada que integra lo biológico, lo social y las preferencias de cada mujer.",
+   "claves": [
+    "La perspectiva de género en salud ayuda a reconocer diferencias en síntomas, riesgos y acceso a la atención.",
+    "La prevención incluye cribados con criterio, vacunación, estilos de vida y salud sexual y reproductiva.",
+    "La enfermedad cardiovascular también es una causa principal de muerte en mujeres, y sus síntomas pueden ser menos típicos.",
+    "La violencia contra las mujeres es un problema de salud de primer orden: la OMS estima que casi una de cada tres la ha sufrido.",
+    "La menopausia es una etapa natural; la guía NICE NG23, actualizada en 2024, ayuda a decidir de forma informada sobre el tratamiento de los síntomas."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablar de salud de la mujer no significa limitarse a la ginecología. Incluye los problemas que afectan solo a mujeres (embarazo, menopausia, cáncer de cuello de útero), los que son más frecuentes en ellas (osteoporosis, enfermedades autoinmunes, depresión, ansiedad, migraña, dolor crónico) y los que se presentan o se tratan de forma diferente (enfermedad cardiovascular).",
+      "También incluye los determinantes sociales: la carga desigual de cuidados, la brecha salarial, la precariedad y la violencia influyen en la salud física y mental de muchas mujeres."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El centro de salud es la puerta de entrada al sistema y acompaña a cada mujer durante décadas. Puede integrar la prevención, atender síntomas comunes como el dolor pélvico, la incontinencia urinaria o el sangrado menstrual abundante, que a menudo se normalizan, y coordinar con ginecología, salud mental y otros servicios.",
+      "La OMS estima que alrededor del 31,6 % de las mujeres del mundo ha sufrido violencia física o sexual de su pareja o violencia sexual de otra persona. Las consultas por dolor, ansiedad o insomnio pueden ocultar esta realidad, por lo que la detección forma parte de la atención cotidiana."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Cribados poblacionales según el programa de cada comunidad autónoma: cáncer de cuello de útero, cáncer de mama y cáncer colorrectal, explicando beneficios y limitaciones.",
+      "Valoración del riesgo cardiovascular: tensión arterial, tabaco, colesterol, diabetes, antecedentes de preeclampsia o diabetes gestacional.",
+      "Salud sexual y reproductiva: anticoncepción, planificación del embarazo, infecciones de transmisión sexual, interrupción voluntaria del embarazo según la normativa.",
+      "Consejo sobre estilos de vida siguiendo las recomendaciones PAPPS 2024: tabaco, alcohol, alimentación y actividad física.",
+      "Atención a la menopausia: información, manejo de síntomas y decisiones compartidas sobre tratamientos.",
+      "Detección y abordaje de la violencia de género y sexual según los protocolos comunes del SNS.",
+      "Atención a la salud mental, el dolor persistente y la sobrecarga de cuidados."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la mujer",
+     "ul": [
+      "Participar en los programas de cribado a los que se le invite y preguntar sus dudas.",
+      "Conocer sus cifras de tensión arterial y otros factores de riesgo cardiovascular.",
+      "No normalizar síntomas que afectan a su vida, como reglas muy abundantes o dolorosas, pérdidas de orina o dolor en las relaciones.",
+      "Mantener actividad física, incluido ejercicio de fuerza, y evitar el tabaco.",
+      "Reservar tiempo para el autocuidado y pedir apoyo si cuida a otras personas.",
+      "Saber que el 016 atiende 24 horas a mujeres que sufren violencia."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La medicina y la enfermería de familia coordinan la prevención y la atención integral; la matrona tiene un papel central en la salud sexual y reproductiva, el embarazo, el posparto y el climaterio; la fisioterapia de suelo pélvico ayuda en la incontinencia y el dolor pélvico; el trabajo social interviene ante situaciones de violencia o vulnerabilidad social. La coordinación con ginecología, unidades de mama y salud mental asegura la continuidad."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte ante un bulto en la mama, sangrado tras la menopausia o entre reglas, o sangrado después de las relaciones.",
+      "Consulte si los síntomas menstruales, de la menopausia o de suelo pélvico afectan a su calidad de vida.",
+      "Llame al 112 ante dolor torácico, falta de aire, síntomas de ictus (pérdida de fuerza, dificultad para hablar) o sangrado vaginal muy abundante con mareo.",
+      "Si sufre violencia y está en peligro, llame al 112; para información y apoyo, al 016."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: los infartos son cosa de hombres. Realidad: la enfermedad cardiovascular es una causa principal de muerte en mujeres.",
+      "Mito: el dolor menstrual intenso es normal. Realidad: si limita la vida diaria, merece valoración.",
+      "Mito: las pérdidas de orina son inevitables tras el parto o con la edad. Realidad: suelen mejorar con ejercicios y tratamiento.",
+      "Mito: la menopausia es una enfermedad. Realidad: es una etapa natural; los síntomas, si molestan, tienen tratamiento."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cada cuánto debo hacerme una citología?",
+     "a": "Depende de su edad y del programa de cribado de su comunidad autónoma, que cada vez más utiliza la prueba del virus del papiloma humano. Su centro de salud le informará."
+    },
+    {
+     "q": "¿Quién me atiende para la anticoncepción?",
+     "a": "La matrona, la enfermería o la medicina de familia de su centro de salud, según la organización local."
+    },
+    {
+     "q": "¿Los síntomas de infarto son distintos en mujeres?",
+     "a": "Pueden incluir, además del dolor torácico, cansancio intenso, náuseas, falta de aire o dolor en la espalda o la mandíbula. Ante la duda, llame al 112."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Women’s health",
+   "resumen": "Women's health goes beyond reproduction. Prevention, symptoms, violence and life stages, with a gender perspective in primary care.",
+   "lead": "Women live longer than men but with more years in poor health and with problems that are often underdiagnosed. Primary care supports every stage: adolescence, reproductive life, pregnancy, menopause and ageing, with an approach that brings together biology, social context and each woman's preferences.",
+   "claves": [
+    "A gender perspective in health helps recognise differences in symptoms, risks and access to care.",
+    "Prevention includes informed screening, vaccination, lifestyle and sexual and reproductive health.",
+    "Cardiovascular disease is also a leading cause of death in women, and its symptoms can be less typical.",
+    "Violence against women is a major health problem: WHO estimates that almost one in three women have experienced it.",
+    "The menopause is a natural stage; NICE guideline NG23, updated in 2024, supports informed decisions about treating symptoms."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Women's health is not limited to gynaecology. It includes conditions that affect only women (pregnancy, menopause, cervical cancer), those that are more common in women (osteoporosis, autoimmune diseases, depression, anxiety, migraine, chronic pain) and those that present or are treated differently (cardiovascular disease).",
+      "It also includes social determinants: the unequal burden of caring, the pay gap, insecure work and violence affect the physical and mental health of many women."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The health centre is the entry point to the system and supports each woman over decades. It can integrate prevention, address common symptoms that are often normalised, such as pelvic pain, urinary incontinence or heavy periods, and coordinate with gynaecology, mental health and other services.",
+      "WHO estimates that around 31.6% of women worldwide have experienced physical or sexual intimate partner violence or sexual violence from someone else. Consultations for pain, anxiety or insomnia can conceal this reality, so identification is part of everyday care."
+     ]
+    },
+    {
+     "h": "How it is managed in primary care",
+     "ul": [
+      "Population screening according to each region's programme: cervical, breast and bowel cancer, explaining benefits and limitations.",
+      "Cardiovascular risk assessment: blood pressure, smoking, cholesterol, diabetes, history of pre-eclampsia or gestational diabetes.",
+      "Sexual and reproductive health: contraception, pregnancy planning, sexually transmitted infections, abortion care in line with the law.",
+      "Lifestyle advice following the 2024 PAPPS recommendations: tobacco, alcohol, diet and physical activity.",
+      "Menopause care: information, symptom management and shared decisions about treatment.",
+      "Identifying and responding to gender-based and sexual violence according to Spanish NHS common protocols.",
+      "Care for mental health, persistent pain and caring overload."
+     ]
+    },
+    {
+     "h": "What women can do",
+     "ul": [
+      "Take part in the screening programmes you are invited to and ask your questions.",
+      "Know your blood pressure and other cardiovascular risk factors.",
+      "Do not normalise symptoms that affect your life, such as very heavy or painful periods, urine leakage or pain during sex.",
+      "Stay physically active, including strength exercise, and avoid tobacco.",
+      "Make time for self-care and ask for support if you care for others.",
+      "In Spain, know that 016 supports women experiencing violence 24 hours a day."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Family doctors and nurses coordinate prevention and comprehensive care; midwives play a central role in sexual and reproductive health, pregnancy, the postnatal period and the menopause transition; pelvic floor physiotherapists help with incontinence and pelvic pain; social workers step in when there is violence or social vulnerability. Coordination with gynaecology, breast units and mental health services ensures continuity."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book an appointment for a breast lump, bleeding after the menopause or between periods, or bleeding after sex.",
+      "Seek advice if menstrual, menopausal or pelvic floor symptoms affect your quality of life.",
+      "Call your local emergency number (112 in Europe) for chest pain, breathlessness, stroke symptoms (weakness, difficulty speaking) or very heavy vaginal bleeding with dizziness.",
+      "If you are experiencing violence and are in danger, call 112; for information and support in Spain, call 016."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: heart attacks are a male problem. Fact: cardiovascular disease is a leading cause of death in women.",
+      "Myth: severe period pain is normal. Fact: if it limits daily life, it deserves assessment.",
+      "Myth: urine leakage is inevitable after childbirth or with age. Fact: it often improves with exercises and treatment.",
+      "Myth: the menopause is an illness. Fact: it is a natural stage; bothersome symptoms can be treated."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How often should I have a smear test?",
+     "a": "It depends on your age and your region's screening programme, which increasingly uses human papillomavirus (HPV) testing. Your health centre will advise you."
+    },
+    {
+     "q": "Who can help me with contraception?",
+     "a": "The midwife, nurse or family doctor at your health centre, depending on local arrangements."
+    },
+    {
+     "q": "Are heart attack symptoms different in women?",
+     "a": "As well as chest pain, they may include extreme tiredness, nausea, breathlessness or pain in the back or jaw. If in doubt, call your local emergency number (112 in Europe)."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Violence against women (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2026,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/violence-against-women"
+   },
+   {
+    "t": "Menopause: identification and management (NG23)",
+    "org": "NICE",
+    "year": 2024,
+    "url": "https://nice.org.uk/guidance/ng23/resources/menopause-diagnosis-and-management-pdf-1837330217413"
+   },
+   {
+    "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+    "org": "semFYC – PAPPS (Atención Primaria)",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+   },
+   {
+    "t": "Teléfono 016: ¿qué es y cómo funciona?",
+    "org": "La Moncloa – Ministerio de Igualdad",
+    "year": 2026,
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/igualdad/Paginas/2026/telefono-016-que-es.aspx"
+   },
+   {
+    "t": "Protocolo común para la actuación sanitaria ante la violencia sexual en el SNS",
+    "org": "Ministerio de Sanidad",
+    "year": 2023,
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/equidad/saludGenero/vcm/ccicvggt/pcasvsex2023.htm"
+   }
+  ],
+  "relacionadas": [
+   "menopausia",
+   "embarazo-y-atencion-primaria",
+   "violencias-y-vulnerabilidad",
+   "cribados-con-criterio",
+   "salud-sexual-y-reproductiva"
+  ]
+ },
+ {
+  "slug_es": "salud-del-hombre",
+  "img_query": "man doctor checkup",
+  "es": {
+   "titulo": "Salud del hombre",
+   "resumen": "Muchos hombres consultan tarde y poco. Prevención, salud mental y síntomas que merecen atención, sin estereotipos, en atención primaria.",
+   "lead": "Los mandatos tradicionales de masculinidad (aguantar, no quejarse, no pedir ayuda) influyen en cómo muchos hombres cuidan su salud. Consultan menos, más tarde y con más conductas de riesgo. Atención primaria puede ofrecer un espacio accesible para la prevención, la salud mental y los síntomas que a menudo se callan.",
+   "claves": [
+    "Los hombres tienden a consultar menos y más tarde; reducir barreras de acceso es una prioridad.",
+    "Tabaco, alcohol, sedentarismo y alimentación son factores modificables que concentran buena parte del riesgo cardiovascular.",
+    "La depresión en hombres puede expresarse como irritabilidad, consumo de alcohol o conductas de riesgo, y pasar desapercibida.",
+    "El cribado de cáncer de próstata con PSA no es poblacional: se decide de forma informada, valorando beneficios y posibles daños.",
+    "Pedir ayuda es una forma de cuidarse y de cuidar a quienes dependen de uno."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La salud del hombre incluye problemas que solo afectan a hombres (enfermedades de próstata o testículo, disfunción eréctil), problemas más frecuentes en ellos (enfermedad cardiovascular a edades más tempranas, consumo de alcohol, lesiones por accidentes) y la forma en que los roles de género influyen en la manera de enfermar y de pedir ayuda.",
+      "Un enfoque sin estereotipos reconoce que no hay una sola forma de ser hombre: la orientación sexual, el origen, la clase social, el trabajo o la discapacidad generan necesidades distintas."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Muchos hombres adultos solo acuden al centro de salud por un trámite, una baja laboral o un problema agudo. Cada contacto es una oportunidad para revisar la tensión arterial, el tabaco, el alcohol o el estado de ánimo. Las recomendaciones de estilo de vida del PAPPS (actualización 2024) ofrecen una guía práctica para el consejo breve sobre tabaco, alcohol, alimentación y actividad física.",
+      "La salud mental masculina merece atención especial. La OMS identifica el consumo de alcohol, el aislamiento y las crisis vitales entre los factores asociados a la conducta suicida, y las consultas por insomnio, dolor o problemas laborales pueden ser la única puerta de entrada. La Comisión de la OMS sobre Conexión Social recuerda además que la soledad afecta a la salud en todas las edades."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Valoración del riesgo cardiovascular y control de la tensión arterial, el colesterol y la glucosa según las recomendaciones vigentes.",
+      "Consejo breve y ayuda para dejar el tabaco y reducir el consumo de alcohol, sin juicios.",
+      "Preguntar por el ánimo, el estrés, el sueño y la soledad; ofrecer apoyo psicológico cuando hace falta.",
+      "Cribado de cáncer colorrectal según el programa de la comunidad autónoma.",
+      "Información equilibrada sobre el PSA para quien pregunte por el cribado de cáncer de próstata, mediante decisión compartida.",
+      "Atención a la salud sexual: disfunción eréctil (que puede ser señal de riesgo cardiovascular), infecciones de transmisión sexual, anticoncepción y vasectomía.",
+      "Prevención de lesiones: seguridad laboral y vial, uso de casco y cinturón."
+     ]
+    },
+    {
+     "h": "Qué puede hacer el hombre",
+     "ul": [
+      "Conocer sus cifras de tensión arterial y factores de riesgo, aunque se encuentre bien.",
+      "Dejar de fumar con ayuda profesional, que multiplica las posibilidades de éxito.",
+      "Reducir el alcohol: cuanto menos, mejor para la salud.",
+      "Mantener actividad física regular y cuidar la alimentación.",
+      "Hablar de cómo se siente con alguien de confianza o con su equipo sanitario.",
+      "No retrasar la consulta ante síntomas nuevos o persistentes."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La medicina y la enfermería de familia lideran la prevención y el seguimiento; los horarios flexibles y la consulta no presencial pueden facilitar el acceso a quienes trabajan; la farmacia comunitaria y la salud laboral son aliados para la detección de factores de riesgo; el trabajo social y la psicología apoyan en crisis vitales, desempleo o problemas de consumo. Los grupos comunitarios de actividad física o de apoyo entre iguales pueden atraer a hombres que no acuden de otra forma."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte ante un bulto en un testículo, sangre en la orina o en las heces, dificultad progresiva para orinar o pérdida de peso sin explicación.",
+      "Consulte si tiene problemas de erección: pueden ser una primera señal de enfermedad vascular.",
+      "Si tiene ideas de quitarse la vida, llame a la línea 024; ante un peligro inmediato, al 112.",
+      "Llame al 112 ante dolor torácico opresivo, síntomas de ictus o dolor testicular brusco e intenso."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: los hombres de verdad no van al médico. Realidad: consultar a tiempo evita problemas graves.",
+      "Mito: el PSA debería hacerse a todos los hombres. Realidad: tiene beneficios y riesgos (falsos positivos, sobrediagnóstico); se decide de forma informada.",
+      "Mito: la depresión es cosa de mujeres. Realidad: también afecta a hombres, a veces con síntomas distintos.",
+      "Mito: un par de copas al día son saludables. Realidad: no hay un consumo de alcohol sin riesgo."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Debo hacerme el PSA?",
+     "a": "No se recomienda como cribado sistemático. Si le interesa, hable con su médico o médica sobre los beneficios y los posibles daños para decidir juntos."
+    },
+    {
+     "q": "¿La disfunción eréctil tiene relación con el corazón?",
+     "a": "Puede ser una señal temprana de enfermedad de los vasos sanguíneos. Conviene comentarlo y revisar los factores de riesgo cardiovascular."
+    },
+    {
+     "q": "¿Puedo pedir ayuda solo para dejar de fumar?",
+     "a": "Sí. Su centro de salud ofrece apoyo individual o en grupo y, si procede, tratamiento farmacológico."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Men’s health",
+   "resumen": "Many men seek care late and rarely. Prevention, mental health and symptoms that deserve attention, without stereotypes, in primary care.",
+   "lead": "Traditional expectations of masculinity (tough it out, do not complain, do not ask for help) shape how many men look after their health. They consult less, later and with more risk-taking behaviour. Primary care can offer an accessible space for prevention, mental health and symptoms that often go unspoken.",
+   "claves": [
+    "Men tend to consult less and later; reducing barriers to access is a priority.",
+    "Tobacco, alcohol, inactivity and diet are modifiable factors that account for much cardiovascular risk.",
+    "Depression in men may show as irritability, alcohol use or risk-taking, and go unnoticed.",
+    "Prostate cancer screening with PSA is not population-wide: it is an informed decision weighing benefits and possible harms.",
+    "Asking for help is a way of caring for yourself and for those who depend on you."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Men's health includes conditions that affect only men (prostate or testicular disease, erectile dysfunction), conditions more common in men (cardiovascular disease at younger ages, alcohol use, injuries) and the way gender roles influence how men become ill and seek help.",
+      "A stereotype-free approach recognises that there is no single way of being a man: sexual orientation, origin, social class, work or disability create different needs."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Many adult men only visit the health centre for paperwork, sick notes or an acute problem. Every contact is an opportunity to check blood pressure, smoking, alcohol or mood. The 2024 PAPPS lifestyle recommendations offer practical guidance for brief advice on tobacco, alcohol, diet and physical activity.",
+      "Men's mental health deserves particular attention. WHO identifies alcohol use, isolation and life crises among factors associated with suicidal behaviour, and consultations about insomnia, pain or work problems may be the only way in. The WHO Commission on Social Connection also notes that loneliness affects health at every age."
+     ]
+    },
+    {
+     "h": "How it is managed in primary care",
+     "ul": [
+      "Cardiovascular risk assessment and monitoring of blood pressure, cholesterol and glucose according to current recommendations.",
+      "Brief advice and support to stop smoking and cut down on alcohol, without judgement.",
+      "Asking about mood, stress, sleep and loneliness; offering psychological support when needed.",
+      "Bowel cancer screening according to the regional programme.",
+      "Balanced information about PSA for those who ask about prostate cancer screening, through shared decision-making.",
+      "Sexual health: erectile dysfunction (which can signal cardiovascular risk), sexually transmitted infections, contraception and vasectomy.",
+      "Injury prevention: workplace and road safety, helmets and seatbelts."
+     ]
+    },
+    {
+     "h": "What men can do",
+     "ul": [
+      "Know your blood pressure and risk factors, even if you feel well.",
+      "Stop smoking with professional support, which greatly increases the chances of success.",
+      "Cut down on alcohol: the less, the better for health.",
+      "Stay physically active and look after your diet.",
+      "Talk about how you feel with someone you trust or your health team.",
+      "Do not delay seeking care for new or persistent symptoms."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Family doctors and nurses lead prevention and follow-up; flexible hours and remote consultations can make access easier for working men; community pharmacies and occupational health are allies in identifying risk factors; social workers and psychologists support men through life crises, unemployment or substance problems. Community physical activity or peer support groups can reach men who would not otherwise attend."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book an appointment for a testicular lump, blood in urine or stools, increasing difficulty passing urine or unexplained weight loss.",
+      "Seek advice about erection problems: they may be an early sign of vascular disease.",
+      "If you have thoughts of ending your life, contact a crisis line (024 in Spain); if danger is immediate, call 112.",
+      "Call your local emergency number (112 in Europe) for crushing chest pain, stroke symptoms or sudden severe testicular pain."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: real men do not go to the doctor. Fact: seeking care early prevents serious problems.",
+      "Myth: every man should have a PSA test. Fact: it has benefits and risks (false positives, overdiagnosis); it is an informed decision.",
+      "Myth: depression is a women's problem. Fact: it affects men too, sometimes with different symptoms.",
+      "Myth: a couple of drinks a day are healthy. Fact: no level of alcohol use is risk-free."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Should I have a PSA test?",
+     "a": "It is not recommended as routine screening. If you are interested, discuss the benefits and possible harms with your doctor and decide together."
+    },
+    {
+     "q": "Is erectile dysfunction linked to the heart?",
+     "a": "It can be an early sign of blood vessel disease. It is worth mentioning and reviewing cardiovascular risk factors."
+    },
+    {
+     "q": "Can I ask for help just to stop smoking?",
+     "a": "Yes. Your health centre offers individual or group support and, where appropriate, medication."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+    "org": "semFYC – PAPPS (Atención Primaria)",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+   },
+   {
+    "t": "Suicide (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/suicide"
+   },
+   {
+    "t": "Depressive disorder (depression) (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
+   },
+   {
+    "t": "Social connection linked to improved health and reduced risk of early death (Report of the WHO Commission on Social Connection)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death"
+   },
+   {
+    "t": "024. Línea de atención a la conducta suicida",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/linea024/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "riesgo-cardiovascular",
+   "tabaco-y-otras-adicciones",
+   "consumo-de-alcohol",
+   "cribados-con-criterio",
+   "depresion-y-seguimiento"
+  ]
+ },
+ {
+  "slug_es": "envejecimiento-y-fragilidad",
+  "img_query": "elderly exercise group",
+  "es": {
+   "titulo": "Envejecimiento y fragilidad",
+   "resumen": "La fragilidad se puede detectar, prevenir y a menudo revertir. Cómo se aborda en atención primaria según el consenso del Ministerio de Sanidad 2026.",
+   "lead": "Envejecer no es sinónimo de enfermar ni de depender. Lo que más importa en las personas mayores es mantener la capacidad de hacer lo que valoran. La fragilidad, un estado de vulnerabilidad que precede a la dependencia, puede detectarse en el centro de salud y abordarse con ejercicio, alimentación, revisión de medicamentos y apoyo.",
+   "claves": [
+    "La fragilidad es un estado de mayor vulnerabilidad ante problemas de salud; detectarla a tiempo permite prevenir la dependencia.",
+    "Según el Ministerio de Sanidad, la fragilidad afecta hasta al 18 % de las personas mayores y el 30 % de los mayores de 65 años sufre al menos una caída al año.",
+    "El consenso del SNS actualizado en 2026 propone cribar la fragilidad, estratificar el riesgo en cuatro niveles y ofrecer intervenciones multicomponente.",
+    "El ejercicio multicomponente (fuerza, equilibrio, resistencia y flexibilidad) es la intervención central.",
+    "La OMS, con su enfoque ICOPE, propone centrar la atención en la capacidad intrínseca y en los objetivos de cada persona."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La fragilidad es un síndrome en el que la reserva del organismo disminuye y un problema menor (una infección, un cambio de medicación, una caída) puede desencadenar una pérdida importante de función. Se manifiesta con lentitud al caminar, debilidad, cansancio, pérdida de peso involuntaria o poca actividad. Es diferente de la discapacidad y de la enfermedad, aunque se relaciona con ambas.",
+      "La buena noticia es que la fragilidad es dinámica: puede prevenirse y, en sus fases iniciales, revertirse. La OMS habla de capacidad intrínseca, que agrupa movilidad, cognición, nutrición, visión, audición y estado de ánimo, y propone mantenerla a lo largo del envejecimiento."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Atención primaria ve a la mayoría de las personas mayores con regularidad y es el ámbito idóneo para detectar la fragilidad antes de que aparezca la dependencia. En abril de 2026 el Consejo Interterritorial aprobó la Actualización del documento de consenso sobre prevención de la fragilidad y caídas en la persona mayor, que refuerza la detección precoz, la intervención y la coordinación entre niveles asistenciales.",
+      "Su implantación se enmarca en el Plan de Acción de Atención Primaria y Comunitaria 2025-2027, con el objetivo de que al menos la mitad de las comunidades autónomas hayan adoptado el programa en 2027."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El consenso propone ofrecer el cribado a las personas mayores autónomas, valorar el riesgo de caídas y adaptar las intervenciones a cuatro niveles de riesgo (bajo, medio, alto y muy alto). Se usan pruebas sencillas y validadas, como la batería SPPB (equilibrio, velocidad de la marcha y levantarse de la silla), la escala FRAIL o la velocidad de la marcha."
+     ],
+     "ul": [
+      "Programas de ejercicio físico multicomponente adaptados, en el centro, en la comunidad o en casa.",
+      "Valoración y consejo nutricional, con atención a la ingesta de proteínas y a la pérdida de peso.",
+      "Revisión de la medicación para reducir fármacos innecesarios o que aumentan el riesgo de caídas.",
+      "Revisión de riesgos en el domicilio: iluminación, alfombras, baño, escaleras.",
+      "Valoración geriátrica integral en las personas con mayor riesgo: función física, cognición, ánimo, situación social.",
+      "Atención a la visión, la audición, la incontinencia y el dolor.",
+      "Planificación compartida de objetivos y, cuando procede, planificación anticipada de decisiones."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Moverse cada día y practicar ejercicios de fuerza y equilibrio varias veces por semana.",
+      "Comer de forma variada y suficiente, sin dietas restrictivas sin indicación.",
+      "Revisar con su equipo los medicamentos que toma, al menos una vez al año.",
+      "Adaptar la casa para evitar caídas y usar calzado seguro.",
+      "Mantener la vida social y actividades que den sentido.",
+      "Revisar la vista y el oído y usar las ayudas necesarias."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería familiar y comunitaria suele realizar el cribado y el seguimiento; la medicina de familia valora enfermedades, medicación y objetivos; la fisioterapia diseña y supervisa el ejercicio; el trabajo social y los servicios sociales evalúan apoyos y adaptaciones; la farmacia comunitaria colabora en la revisión de medicamentos. Los ayuntamientos y las entidades comunitarias ofrecen programas de actividad física, y el Ministerio ha publicado una guía de programas de ejercicio multicomponente en el ámbito comunitario."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si nota que camina más despacio, se cansa más, ha perdido peso sin querer o le cuesta levantarse de la silla.",
+      "Consulte tras cualquier caída, aunque no haya lesión, o si tiene miedo a caerse.",
+      "Llame al 112 si tras una caída no puede levantarse, hay dolor intenso, golpe en la cabeza con somnolencia o confusión.",
+      "Consulte con urgencia ante una confusión brusca: puede indicar una infección u otro problema agudo."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la fragilidad es inevitable con la edad. Realidad: puede prevenirse y, a menudo, revertirse.",
+      "Mito: las personas mayores deben hacer reposo. Realidad: la inactividad acelera la pérdida de fuerza; el ejercicio adaptado es seguro y eficaz.",
+      "Mito: caerse es normal a cierta edad. Realidad: una caída es una señal que merece valoración.",
+      "Mito: cuantos más medicamentos, mejor cuidado. Realidad: revisar y retirar los innecesarios mejora la seguridad."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cómo sé si soy frágil?",
+     "a": "Su equipo puede hacerle pruebas sencillas como la velocidad de la marcha o levantarse de la silla varias veces. Pregunte en su centro de salud."
+    },
+    {
+     "q": "¿Qué tipo de ejercicio me conviene?",
+     "a": "Un programa multicomponente que combine fuerza, equilibrio, resistencia y flexibilidad, adaptado a su situación. Fisioterapia o enfermería pueden orientarle."
+    },
+    {
+     "q": "¿Es tarde para empezar a hacer ejercicio a los 80 años?",
+     "a": "No. Las personas mayores mejoran fuerza y equilibrio con ejercicio adaptado a cualquier edad."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Ageing and frailty",
+   "resumen": "Frailty can be detected, prevented and often reversed. How primary care approaches it under Spain's 2026 national consensus.",
+   "lead": "Ageing is not the same as becoming ill or dependent. What matters most for older people is keeping the ability to do what they value. Frailty, a state of vulnerability that precedes dependence, can be detected in primary care and addressed with exercise, nutrition, medication review and support.",
+   "claves": [
+    "Frailty is a state of increased vulnerability to health problems; detecting it early helps prevent dependence.",
+    "According to Spain's Ministry of Health, frailty affects up to 18% of older people and 30% of people over 65 fall at least once a year.",
+    "The national consensus updated in 2026 proposes screening for frailty, stratifying risk into four levels and offering multicomponent interventions.",
+    "Multicomponent exercise (strength, balance, endurance and flexibility) is the central intervention.",
+    "WHO's ICOPE approach focuses care on intrinsic capacity and each person's goals."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Frailty is a syndrome in which the body's reserve declines and a minor problem (an infection, a medication change, a fall) can trigger a major loss of function. It shows as slow walking, weakness, tiredness, unintentional weight loss or low activity. It differs from disability and disease, although it is linked to both.",
+      "The good news is that frailty is dynamic: it can be prevented and, in early stages, reversed. WHO speaks of intrinsic capacity, which covers mobility, cognition, nutrition, vision, hearing and mood, and aims to maintain it throughout ageing."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care sees most older people regularly and is the ideal setting to detect frailty before dependence develops. In April 2026 Spain's Interterritorial Council approved the updated consensus document on preventing frailty and falls in older people, which strengthens early detection, intervention and coordination between levels of care.",
+      "Its rollout is part of the Primary and Community Care Action Plan 2025-2027, which aims for at least half of Spain's autonomous regions to have adopted the programme by 2027."
+     ]
+    },
+    {
+     "h": "How it is managed in primary care",
+     "p": [
+      "The consensus proposes offering screening to independent older people, assessing falls risk and tailoring interventions to four risk levels (low, medium, high and very high). Simple validated tests are used, such as the SPPB battery (balance, gait speed and chair stands), the FRAIL scale or gait speed alone."
+     ],
+     "ul": [
+      "Tailored multicomponent exercise programmes at the practice, in the community or at home.",
+      "Nutritional assessment and advice, with attention to protein intake and weight loss.",
+      "Medication review to reduce unnecessary medicines or those that increase falls risk.",
+      "Home hazard review: lighting, rugs, bathroom, stairs.",
+      "Comprehensive geriatric assessment for people at higher risk: physical function, cognition, mood, social situation.",
+      "Attention to vision, hearing, incontinence and pain.",
+      "Shared goal-setting and, where appropriate, advance care planning."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Move every day and do strength and balance exercises several times a week.",
+      "Eat a varied and sufficient diet, avoiding restrictive diets unless advised.",
+      "Review your medicines with your team at least once a year.",
+      "Adapt your home to prevent falls and wear safe footwear.",
+      "Keep up social life and meaningful activities.",
+      "Have your eyesight and hearing checked and use the aids you need."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Family and community nurses usually carry out screening and follow-up; the family doctor reviews conditions, medicines and goals; physiotherapists design and supervise exercise; social workers and social services assess support and adaptations; community pharmacists help with medication review. Local councils and community organisations offer physical activity programmes, and the Ministry has published a guide to multicomponent exercise programmes in community settings."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book an appointment if you notice you walk more slowly, tire more easily, have lost weight unintentionally or find it hard to get up from a chair.",
+      "Seek advice after any fall, even without injury, or if you are afraid of falling.",
+      "Call your local emergency number (112 in Europe) if after a fall you cannot get up, have severe pain, or hit your head and become drowsy or confused.",
+      "Seek urgent care for sudden confusion: it may signal an infection or another acute problem."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: frailty is inevitable with age. Fact: it can be prevented and often reversed.",
+      "Myth: older people should rest. Fact: inactivity accelerates loss of strength; tailored exercise is safe and effective.",
+      "Myth: falling is normal at a certain age. Fact: a fall is a warning sign that deserves assessment.",
+      "Myth: more medicines mean better care. Fact: reviewing and stopping unnecessary ones improves safety."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I know if I am frail?",
+     "a": "Your team can do simple tests such as gait speed or standing up from a chair several times. Ask at your health centre."
+    },
+    {
+     "q": "What kind of exercise suits me?",
+     "a": "A multicomponent programme combining strength, balance, endurance and flexibility, adapted to your situation. A physiotherapist or nurse can guide you."
+    },
+    {
+     "q": "Is it too late to start exercising at 80?",
+     "a": "No. Older people improve strength and balance with tailored exercise at any age."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Actualización del documento de consenso sobre prevención de la fragilidad y caídas en la persona mayor (2026)",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/envejecimientoSaludable/fragilidadCaidas/docs/actualizacionDoc_FragilidadyCaidas_personamayor2026.pdf"
+   },
+   {
+    "t": "Sanidad actualiza el consenso para prevenir la fragilidad y las caídas en personas mayores",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6883"
+   },
+   {
+    "t": "Prevención de fragilidad y caídas",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/envejecimientoSaludable/fragilidadCaidas/"
+   },
+   {
+    "t": "Guía de programas de ejercicio físico multicomponente en el ámbito comunitario (actualización fragilidad y caídas)",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/envejecimientoSaludable/fragilidadCaidas/docs/actualizacionFragilidadyCaidas_GuiaAF.pdf"
+   },
+   {
+    "t": "Integrated care for older people approach (ICOPE)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2024,
+    "url": "https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/ageing-and-health/integrated-care-for-older-people-icope"
+   },
+   {
+    "t": "Integrated care for older people: guidelines on community-level interventions to manage declines in intrinsic capacity",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2017,
+    "url": "https://www.who.int/publications/i/item/9789241550109"
+   }
+  ],
+  "relacionadas": [
+   "prevencion-de-caidas",
+   "polifarmacia-y-deprescripcion",
+   "malnutricion-en-personas-mayores",
+   "dependencia-y-funcion",
+   "soledad-y-aislamiento"
+  ]
+ },
+ {
+  "slug_es": "cuidados-al-final-de-la-vida",
+  "img_query": "palliative care home nurse",
+  "es": {
+   "titulo": "Cuidados al final de la vida",
+   "resumen": "Cuidar al final de la vida es aliviar, acompañar y respetar decisiones. El papel de atención primaria, los cuidados paliativos y los derechos en España.",
+   "lead": "Cuando una enfermedad avanza y la curación ya no es posible, el objetivo pasa a ser el confort, la dignidad y lo que más importa a la persona. Muchas personas desean pasar sus últimos días en casa, y el equipo de atención primaria, con el apoyo de los equipos de cuidados paliativos, puede hacerlo posible.",
+   "claves": [
+    "Los cuidados paliativos mejoran la calidad de vida de las personas con enfermedades que amenazan la vida y de sus familias.",
+    "La OMS estima que cada año 56,8 millones de personas necesitan cuidados paliativos y que solo alrededor del 14 % los recibe.",
+    "Los cuidados paliativos no son solo para el cáncer ni solo para los últimos días; pueden empezar pronto, junto a otros tratamientos.",
+    "La planificación anticipada y el documento de instrucciones previas permiten que se respeten los deseos de la persona.",
+    "En España, la Ley Orgánica 3/2021 regula la prestación de ayuda para morir, con un procedimiento y garantías definidos."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Los cuidados al final de la vida abarcan la atención a personas con enfermedades avanzadas e irreversibles (cáncer, insuficiencia cardíaca o respiratoria avanzada, enfermedades neurológicas, demencia, fragilidad extrema) en sus últimos meses, semanas y días. Incluyen el control del dolor y otros síntomas, el apoyo emocional, social y espiritual, la información honesta y el acompañamiento a la familia, también en el duelo.",
+      "La OMS define los cuidados paliativos como un enfoque que mejora la calidad de vida de pacientes, adultos y niños, y sus familias ante los problemas asociados a enfermedades que amenazan la vida. Señala además que su provisión temprana reduce ingresos hospitalarios y uso innecesario de servicios."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La OMS estima que de los 56,8 millones de personas que necesitan cuidados paliativos cada año, 25,7 millones están en su último año de vida, y que solo una pequeña parte los recibe. Entre las barreras destaca normativas excesivamente restrictivas sobre la morfina y la falta de formación profesional.",
+      "El equipo de atención primaria conoce a la persona y a su familia, puede atender en el domicilio y coordinarse con los equipos de soporte de cuidados paliativos. Esta continuidad permite anticipar necesidades, evitar traslados innecesarios a urgencias y respetar el lugar donde la persona desea morir."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Identificar a las personas que podrían beneficiarse de un enfoque paliativo, a menudo con la pregunta «¿Me sorprendería que esta persona falleciera en los próximos meses?».",
+      "Conversar sobre valores, preferencias y objetivos: qué es importante, qué preocupa, qué tratamientos se desean o no.",
+      "Planificación anticipada de decisiones y, si la persona lo desea, registro del documento de instrucciones previas, previsto en la Ley 41/2002.",
+      "Control de síntomas: dolor, falta de aire, náuseas, estreñimiento, insomnio, ansiedad, confusión.",
+      "Visitas domiciliarias programadas y plan para urgencias fuera del horario del centro.",
+      "Apoyo a cuidadores: formación, descanso, recursos sociales y prestaciones.",
+      "Información sobre los derechos de la persona, incluida, si la solicita, la prestación de ayuda para morir según la Ley Orgánica 3/2021.",
+      "Seguimiento del duelo de la familia."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona y su familia",
+     "ul": [
+      "Hablar con sus seres queridos y con su equipo sobre lo que es importante para usted.",
+      "Designar a una persona representante y valorar el documento de instrucciones previas.",
+      "Informar de los síntomas sin esperar a que sean insoportables.",
+      "Pedir ayuda para los cuidados y aceptar apoyos: cuidar también agota.",
+      "Preguntar qué hacer y a quién llamar si los síntomas empeoran de noche o en fin de semana.",
+      "Dedicar tiempo a lo que da sentido: despedidas, recuerdos, creencias."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería de familia son el eje de la atención en casa; los equipos de soporte de cuidados paliativos domiciliarios asesoran o intervienen en situaciones complejas; el trabajo social gestiona recursos, ayudas y la valoración de la dependencia; la fisioterapia contribuye al confort y la movilidad; la psicología y el acompañamiento espiritual responden a otras necesidades. La coordinación con urgencias y el 112, con información accesible en la historia clínica compartida, evita intervenciones no deseadas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si los síntomas no están controlados, aparecen síntomas nuevos o la persona cuidadora se siente desbordada.",
+      "Pida una conversación con su equipo si quiere planificar decisiones o registrar instrucciones previas.",
+      "Ante un empeoramiento brusco (dolor intenso, falta de aire grave, sangrado, convulsión), llame al número acordado con su equipo o al 112, informando de la situación paliativa.",
+      "Si la persona enferma o un familiar expresa ideas de suicidio, consulte de inmediato o llame al 024."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: los cuidados paliativos son solo para los últimos días. Realidad: pueden empezar pronto, junto a otros tratamientos.",
+      "Mito: la morfina acelera la muerte. Realidad: bien utilizada, alivia el dolor y la falta de aire sin acortar la vida.",
+      "Mito: hablar de la muerte quita la esperanza. Realidad: planificar suele aliviar y permite cumplir los deseos de la persona.",
+      "Mito: morir en casa es imposible. Realidad: con apoyo del equipo y de la familia, es posible para muchas personas."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué son las instrucciones previas?",
+     "a": "Un documento en el que una persona mayor de edad expresa sus deseos sobre cuidados y tratamientos para cuando no pueda expresarlos. Se regula en la Ley 41/2002 y cada comunidad tiene su registro."
+    },
+    {
+     "q": "¿Puedo recibir cuidados paliativos en casa?",
+     "a": "Sí. Su equipo de atención primaria, con el apoyo de los equipos de cuidados paliativos domiciliarios, puede atenderle en el domicilio."
+    },
+    {
+     "q": "¿Qué es la prestación de ayuda para morir?",
+     "a": "Es un derecho regulado por la Ley Orgánica 3/2021 para personas que cumplen unos requisitos definidos, con un procedimiento de solicitudes, plazos y verificación. Puede informarse en su centro de salud."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "End-of-life care",
+   "resumen": "End-of-life care means relieving, accompanying and respecting decisions. The role of primary care, palliative care and rights in Spain.",
+   "lead": "When an illness progresses and cure is no longer possible, the goal becomes comfort, dignity and what matters most to the person. Many people wish to spend their last days at home, and the primary care team, supported by palliative care teams, can make this possible.",
+   "claves": [
+    "Palliative care improves the quality of life of people with life-threatening illnesses and of their families.",
+    "WHO estimates that 56.8 million people need palliative care each year and that only about 14% receive it.",
+    "Palliative care is not only for cancer nor only for the last days; it can start early, alongside other treatments.",
+    "Advance care planning and advance directives help ensure the person's wishes are respected.",
+    "In Spain, Organic Law 3/2021 regulates assisted dying, with a defined procedure and safeguards."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "End-of-life care covers people with advanced, irreversible illnesses (cancer, advanced heart or lung failure, neurological diseases, dementia, severe frailty) in their last months, weeks and days. It includes managing pain and other symptoms, emotional, social and spiritual support, honest information and support for the family, including in bereavement.",
+      "WHO defines palliative care as an approach that improves the quality of life of patients, adults and children, and their families facing problems associated with life-threatening illness. It also notes that early palliative care reduces unnecessary hospital admissions and use of services."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "WHO estimates that of the 56.8 million people who need palliative care each year, 25.7 million are in their last year of life, and that only a small share receive it. Barriers include overly restrictive regulations on morphine and lack of professional training.",
+      "The primary care team knows the person and their family, can provide care at home and coordinates with specialist palliative support teams. This continuity makes it possible to anticipate needs, avoid unnecessary emergency transfers and respect where the person wishes to die."
+     ]
+    },
+    {
+     "h": "How it is managed in primary care",
+     "ul": [
+      "Identifying people who may benefit from a palliative approach, often using the question 'Would I be surprised if this person died in the next few months?'.",
+      "Talking about values, preferences and goals: what matters, what worries the person, which treatments they do or do not want.",
+      "Advance care planning and, if the person wishes, registering advance directives (instrucciones previas), provided for in Law 41/2002.",
+      "Symptom control: pain, breathlessness, nausea, constipation, insomnia, anxiety, confusion.",
+      "Planned home visits and a plan for emergencies outside practice hours.",
+      "Support for carers: training, respite, social resources and benefits.",
+      "Information about the person's rights, including, if requested, assisted dying under Organic Law 3/2021.",
+      "Bereavement follow-up for the family."
+     ]
+    },
+    {
+     "h": "What the person and family can do",
+     "ul": [
+      "Talk with your loved ones and your team about what matters to you.",
+      "Name a representative and consider making advance directives.",
+      "Report symptoms without waiting until they become unbearable.",
+      "Ask for help with caring and accept support: caring is exhausting too.",
+      "Ask what to do and whom to call if symptoms worsen at night or at weekends.",
+      "Spend time on what gives meaning: goodbyes, memories, beliefs."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Family doctors and nurses are the backbone of care at home; home palliative care support teams advise or step in for complex situations; social workers arrange resources, benefits and dependency assessments; physiotherapists contribute to comfort and mobility; psychologists and spiritual care respond to other needs. Coordination with emergency services and 112, with information accessible in the shared health record, prevents unwanted interventions."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Contact your team if symptoms are not controlled, new symptoms appear or the carer feels overwhelmed.",
+      "Ask for a conversation with your team if you want to plan decisions or register advance directives.",
+      "For sudden deterioration (severe pain, severe breathlessness, bleeding, seizure), call the number agreed with your team or your local emergency number (112 in Europe), explaining the palliative situation.",
+      "If the ill person or a relative expresses suicidal thoughts, seek help immediately or contact a crisis line (024 in Spain)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: palliative care is only for the last days. Fact: it can start early, alongside other treatments.",
+      "Myth: morphine hastens death. Fact: used properly, it relieves pain and breathlessness without shortening life.",
+      "Myth: talking about death takes away hope. Fact: planning often brings relief and allows the person's wishes to be honoured.",
+      "Myth: dying at home is impossible. Fact: with support from the team and family, it is possible for many people."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What are advance directives?",
+     "a": "A document in which an adult sets out their wishes about care and treatment for when they cannot express them. In Spain they are regulated by Law 41/2002 and each region has its own register."
+    },
+    {
+     "q": "Can I receive palliative care at home?",
+     "a": "Yes. Your primary care team, supported by home palliative care teams, can care for you at home."
+    },
+    {
+     "q": "What is assisted dying in Spain?",
+     "a": "It is a right regulated by Organic Law 3/2021 for people who meet defined requirements, with a procedure of requests, time frames and verification. Your health centre can provide information."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Palliative care (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/palliative-care"
+   },
+   {
+    "t": "Palliative care (fact sheet, WHO European Region)",
+    "org": "OMS Europa",
+    "year": 2025,
+    "url": "https://www.who.int/europe/news-room/fact-sheets/item/palliative-care"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2002,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188"
+   },
+   {
+    "t": "Ley Orgánica 3/2021, de 24 de marzo, de regulación de la eutanasia",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2021,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-4628"
+   }
+  ],
+  "relacionadas": [
+   "cuidados-paliativos-en-comunidad",
+   "planificacion-anticipada",
+   "personas-cuidadoras",
+   "duelo-y-acontecimientos-vitales",
+   "comunicar-malas-noticias"
+  ]
+ },
+ {
+  "slug_es": "embarazo-y-atencion-primaria",
+  "img_query": "pregnant woman midwife consultation",
+  "es": {
+   "titulo": "Embarazo y atención primaria",
+   "resumen": "El embarazo se sigue de forma compartida entre matrona, medicina de familia y obstetricia. Hábitos, medicamentos, salud mental y señales de alarma.",
+   "lead": "En España, la mayor parte del seguimiento del embarazo de bajo riesgo se realiza en atención primaria, con la matrona como figura central y en coordinación con obstetricia. El equipo del centro de salud acompaña desde que se desea un embarazo hasta el posparto y la crianza.",
+   "claves": [
+    "La consulta preconcepcional permite revisar vacunas, medicamentos, enfermedades crónicas y hábitos antes del embarazo.",
+    "La matrona coordina el seguimiento del embarazo de bajo riesgo, la educación maternal y el posparto.",
+    "Ningún medicamento, suplemento o producto de herbolario debería tomarse o retirarse en el embarazo sin consultarlo.",
+    "No hay un consumo seguro de alcohol ni de tabaco durante el embarazo.",
+    "La salud mental perinatal y la detección de violencia forman parte del seguimiento: según la OMS, la violencia en la pareja durante el embarazo aumenta el riesgo de aborto, muerte fetal y parto prematuro."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El seguimiento del embarazo en atención primaria incluye la atención antes de la concepción, las consultas periódicas durante la gestación, la educación para la maternidad y la paternidad, y el cuidado de la madre y el bebé en el posparto. Los programas de cada comunidad autónoma definen el calendario de visitas, analíticas y ecografías, que se realizan en coordinación con los servicios de obstetricia.",
+      "Atención primaria también atiende los problemas de salud habituales durante el embarazo (resfriados, infecciones urinarias, molestias digestivas, dolor lumbar) y las enfermedades crónicas que requieren ajustes, como la hipertensión, la diabetes, la epilepsia, el hipotiroidismo o los problemas de salud mental."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El centro de salud conoce la historia de la mujer y de su familia, y puede ofrecer un seguimiento cercano y continuo. Esto facilita detectar riesgos sociales, consumo de sustancias, depresión o ansiedad perinatal y situaciones de violencia.",
+      "La OMS recuerda que la violencia de pareja durante el embarazo se asocia a aborto, muerte fetal y parto prematuro, por lo que preguntar en un entorno seguro es parte de la atención. El Plan de Acción de Salud Mental 2025-2027 incluye una línea específica de salud mental perinatal, y las recomendaciones PAPPS 2024 sobre estilo de vida ofrecen pautas para el consejo sobre tabaco, alcohol, alimentación y actividad física."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Consulta preconcepcional: revisión de vacunas, medicamentos, enfermedades crónicas y suplementos recomendados, como el ácido fólico, que se aconseja empezar al menos un mes antes de la concepción y mantener durante el primer trimestre, en la dosis que indique el profesional.",
+      "Captación precoz del embarazo y apertura del documento de salud de la embarazada.",
+      "Visitas periódicas con la matrona: tensión arterial, peso, análisis, cribados y vacunaciones recomendadas durante el embarazo según el calendario oficial.",
+      "Revisión de cualquier medicamento con el equipo: algunos deben cambiarse y otros no deben suspenderse bruscamente.",
+      "Educación maternal: parto, lactancia, cuidados del bebé, suelo pélvico, posparto.",
+      "Preguntas sobre ánimo, ansiedad, apoyos y seguridad en el hogar.",
+      "Visita posparto y seguimiento de la lactancia, la recuperación y la salud mental."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona embarazada",
+     "ul": [
+      "Pedir cita en su centro de salud en cuanto sepa que está embarazada, o antes si lo está planificando.",
+      "Evitar completamente el alcohol, el tabaco y otras drogas; pedir ayuda para dejarlos.",
+      "Consultar antes de tomar o dejar cualquier medicamento, suplemento o remedio natural.",
+      "Mantener actividad física adaptada y una alimentación variada, con las precauciones de higiene alimentaria indicadas.",
+      "Vacunarse según las recomendaciones oficiales del embarazo.",
+      "Compartir cómo se siente: la tristeza o la ansiedad en el embarazo y el posparto son frecuentes y tienen tratamiento."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La matrona es la profesional de referencia en el embarazo de bajo riesgo y el posparto; la medicina de familia atiende problemas de salud intercurrentes, enfermedades crónicas y la revisión de medicamentos; enfermería y pediatría acompañan al recién nacido; el trabajo social interviene ante dificultades económicas, de vivienda o violencia; la fisioterapia de suelo pélvico ayuda en el posparto. La coordinación con obstetricia asegura el control de los embarazos de riesgo."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si tiene vómitos que no le permiten comer ni beber, escozor al orinar o fiebre.",
+      "Acuda a urgencias o llame al 112 ante sangrado vaginal, dolor abdominal intenso, pérdida de líquido, dolor de cabeza intenso con alteraciones de la visión, hinchazón brusca de cara y manos o disminución clara de los movimientos fetales.",
+      "Si sufre violencia, llame al 016 o, ante un peligro inmediato, al 112.",
+      "Si en el embarazo o el posparto tiene pensamientos de hacerse daño, consulte de inmediato o llame al 024."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: hay que comer por dos. Realidad: importa la calidad de la alimentación, no duplicar la cantidad.",
+      "Mito: una copa de vez en cuando no hace daño. Realidad: no hay una cantidad segura de alcohol en el embarazo.",
+      "Mito: en el embarazo no se puede tomar ningún medicamento. Realidad: muchos son seguros y algunos son necesarios; se decide con el equipo.",
+      "Mito: la tristeza tras el parto siempre pasa sola. Realidad: si dura más de unas semanas o es intensa, puede ser una depresión posparto."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Quién lleva mi embarazo?",
+     "a": "En un embarazo de bajo riesgo, principalmente la matrona de su centro de salud, en coordinación con su médico o médica de familia y con obstetricia."
+    },
+    {
+     "q": "¿Puedo seguir tomando mi medicación habitual?",
+     "a": "No la suspenda por su cuenta. Coméntela cuanto antes con su equipo, que valorará si debe mantenerse o cambiarse."
+    },
+    {
+     "q": "¿Qué vacunas se recomiendan en el embarazo?",
+     "a": "Las que establece el calendario oficial de su comunidad autónoma para la embarazada. Su matrona le informará en cada etapa."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Pregnancy and primary care",
+   "resumen": "Pregnancy care is shared between midwives, family doctors and obstetrics. Habits, medicines, mental health and warning signs.",
+   "lead": "In Spain, most low-risk pregnancy care takes place in primary care, with the midwife at the centre and in coordination with obstetrics. The health centre team provides support from the wish to conceive through the postnatal period and early parenting.",
+   "claves": [
+    "A preconception consultation allows vaccines, medicines, chronic conditions and habits to be reviewed before pregnancy.",
+    "Midwives coordinate low-risk pregnancy care, antenatal education and postnatal care.",
+    "No medicine, supplement or herbal product should be started or stopped during pregnancy without advice.",
+    "There is no safe level of alcohol or tobacco during pregnancy.",
+    "Perinatal mental health and identifying violence are part of care: according to WHO, partner violence during pregnancy increases the risk of miscarriage, stillbirth and preterm birth."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Pregnancy care in primary care includes care before conception, regular appointments during pregnancy, antenatal and parenting education, and care for mother and baby after birth. Each Spanish region's programme sets the schedule of visits, blood tests and scans, carried out in coordination with obstetric services.",
+      "Primary care also handles common health problems during pregnancy (colds, urinary infections, digestive symptoms, back pain) and chronic conditions that need adjustment, such as hypertension, diabetes, epilepsy, hypothyroidism or mental health problems."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The health centre knows the woman's and family's history and can offer close, continuous follow-up. This helps identify social risks, substance use, perinatal depression or anxiety, and violence.",
+      "WHO notes that intimate partner violence during pregnancy is associated with miscarriage, stillbirth and preterm birth, so asking in a safe setting is part of care. Spain's Mental Health Action Plan 2025-2027 includes a specific line on perinatal mental health, and the 2024 PAPPS lifestyle recommendations provide guidance on advice about tobacco, alcohol, diet and physical activity."
+     ]
+    },
+    {
+     "h": "How it is managed in primary care",
+     "ul": [
+      "Preconception consultation: review of vaccines, medicines, long-term conditions and recommended supplements, such as folic acid, which is advised from at least one month before conception and throughout the first trimester, at the dose the clinician recommends.",
+      "Early booking and opening of the pregnancy health record.",
+      "Regular midwife appointments: blood pressure, weight, blood tests, screening and vaccinations recommended during pregnancy according to the official schedule.",
+      "Reviewing every medicine with the team: some need changing and others must not be stopped abruptly.",
+      "Antenatal education: birth, breastfeeding, baby care, pelvic floor, postnatal recovery.",
+      "Questions about mood, anxiety, support and safety at home.",
+      "Postnatal visit and follow-up of breastfeeding, recovery and mental health."
+     ]
+    },
+    {
+     "h": "What the pregnant person can do",
+     "ul": [
+      "Book an appointment at your health centre as soon as you know you are pregnant, or earlier if planning a pregnancy.",
+      "Avoid alcohol, tobacco and other drugs completely; ask for help to stop.",
+      "Check before starting or stopping any medicine, supplement or natural remedy.",
+      "Stay active in an adapted way and eat a varied diet, following the food hygiene precautions advised.",
+      "Get vaccinated according to official pregnancy recommendations.",
+      "Share how you feel: sadness or anxiety in pregnancy and after birth are common and treatable."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "The midwife is the lead professional for low-risk pregnancy and the postnatal period; the family doctor manages intercurrent illness, chronic conditions and medication review; nurses and paediatricians care for the newborn; social workers step in for financial, housing or violence-related difficulties; pelvic floor physiotherapists help after birth. Coordination with obstetrics ensures oversight of higher-risk pregnancies."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you have vomiting that stops you eating or drinking, burning when passing urine or a fever.",
+      "Go to an emergency department or call your local emergency number (112 in Europe) for vaginal bleeding, severe abdominal pain, leaking fluid, severe headache with visual disturbance, sudden swelling of the face and hands or a clear reduction in baby's movements.",
+      "If you are experiencing violence, in Spain call 016 or, if in immediate danger, 112.",
+      "If during pregnancy or after birth you have thoughts of harming yourself, seek help immediately or contact a crisis line (024 in Spain)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: you have to eat for two. Fact: diet quality matters, not doubling the amount.",
+      "Myth: an occasional drink does no harm. Fact: there is no safe amount of alcohol in pregnancy.",
+      "Myth: you cannot take any medicine in pregnancy. Fact: many are safe and some are necessary; decisions are made with the team.",
+      "Myth: post-birth sadness always passes on its own. Fact: if it lasts more than a few weeks or is intense, it may be postnatal depression."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who looks after my pregnancy?",
+     "a": "In a low-risk pregnancy in Spain, mainly the midwife at your health centre, in coordination with your family doctor and obstetrics."
+    },
+    {
+     "q": "Can I keep taking my usual medication?",
+     "a": "Do not stop it on your own. Discuss it with your team as soon as possible; they will advise whether to continue or change it."
+    },
+    {
+     "q": "Which vaccines are recommended in pregnancy?",
+     "a": "Those set out in your region's official schedule for pregnant women. Your midwife will advise you at each stage."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Violence against women (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2026,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/violence-against-women"
+   },
+   {
+    "t": "El Consejo Interterritorial del Sistema Nacional de Salud aprueba el Plan de Acción de Salud Mental 2025-2027",
+    "org": "La Moncloa – Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2025/040425-interterritorial-plan-salud-mental.aspx"
+   },
+   {
+    "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+    "org": "semFYC – PAPPS (Atención Primaria)",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+   },
+   {
+    "t": "Teléfono 016: ¿qué es y cómo funciona?",
+    "org": "La Moncloa – Ministerio de Igualdad",
+    "year": 2026,
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/igualdad/Paginas/2026/telefono-016-que-es.aspx"
+   },
+   {
+    "t": "Protocolo común para la actuación sanitaria ante la violencia de género 2012",
+    "org": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "year": 2012,
+    "url": "https://violenciagenero.igualdad.gob.es/wp-content/uploads/PSanitarioVG2012.pdf"
+   }
+  ],
+  "relacionadas": [
+   "salud-de-la-mujer",
+   "infancia-y-familia",
+   "uso-prudente-de-medicamentos",
+   "vacunacion-a-lo-largo-de-la-vida",
+   "violencias-y-vulnerabilidad"
+  ]
+ },
+ {
+  "slug_es": "menopausia",
+  "img_query": "middle-aged woman doctor conversation",
+  "es": {
+   "titulo": "Menopausia",
+   "resumen": "La menopausia es una etapa natural. Síntomas, opciones de tratamiento y decisiones informadas según la guía NICE NG23 actualizada en 2024.",
+   "lead": "La menopausia marca el final de las menstruaciones y llega, en la mayoría de las mujeres, en torno a la cincuentena. Para algunas pasa casi desapercibida; para otras, los sofocos, el insomnio, los cambios de ánimo o las molestias genitourinarias afectan mucho a su vida. Hay información fiable y tratamientos eficaces, y la decisión se toma de forma compartida.",
+   "claves": [
+    "La menopausia es una etapa natural, no una enfermedad; tratar o no los síntomas es una decisión individual e informada.",
+    "En mujeres mayores de 45 años con síntomas típicos, el diagnóstico suele hacerse por la clínica, sin necesidad de análisis hormonales.",
+    "La guía NICE NG23 se actualizó en 2024 con recomendaciones sobre síntomas genitourinarios y sobre los efectos de la terapia hormonal en enfermedad cardiovascular, cáncer de mama y demencia.",
+    "Existen opciones hormonales y no hormonales, así como intervenciones psicológicas como la terapia cognitivo-conductual.",
+    "La menopausia antes de los 40 años (insuficiencia ovárica prematura) requiere valoración específica."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La menopausia es la última menstruación, y se confirma tras doce meses sin regla. Los años previos, en los que los ciclos se vuelven irregulares y aparecen síntomas, se conocen como perimenopausia o transición menopáusica. Se debe al descenso de la función de los ovarios, y puede ocurrir también por cirugía o tratamientos como la quimioterapia.",
+      "Los síntomas más frecuentes son los vasomotores (sofocos y sudores nocturnos), alteraciones del sueño, cambios de ánimo, ansiedad, dificultad de concentración, dolores articulares, sequedad vaginal, molestias en las relaciones sexuales y síntomas urinarios. Su intensidad y duración varían mucho de una mujer a otra."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Atención primaria acompaña a la mujer a lo largo de esta transición, que coincide a menudo con otras cargas vitales: cuidados de hijos y mayores, trabajo, enfermedades crónicas. Es también un momento clave para la prevención: revisar el riesgo cardiovascular, la salud ósea, los cribados de cáncer y los hábitos.",
+      "La actualización de 2024 de la guía NICE NG23 revisó la evidencia sobre síntomas genitourinarios y sobre los efectos de la terapia hormonal sustitutiva en enfermedad cardiovascular e ictus, cáncer de mama y demencia, y añadió información sobre cáncer de endometrio y de ovario y sobre la esperanza de vida en la menopausia precoz. NICE ha anunciado nuevas revisiones sobre cómo iniciar y suspender el tratamiento hormonal."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La consulta empieza por escuchar qué síntomas tiene la mujer, cómo le afectan y qué espera. Se revisan antecedentes personales y familiares, factores de riesgo cardiovascular y de cáncer de mama, y preferencias. La información se ofrece de forma equilibrada, con beneficios y riesgos expresados de manera comprensible."
+     ],
+     "ul": [
+      "Información sobre la menopausia y los cambios esperables, que por sí sola ya reduce la preocupación.",
+      "Terapia hormonal sustitutiva para los síntomas vasomotores y otros síntomas cuando la mujer lo desea, tras valorar su situación; el tipo, la vía y la pauta las decide el profesional.",
+      "Tratamientos vaginales locales para la sequedad y las molestias genitourinarias, que pueden usarse a largo plazo según indicación.",
+      "Opciones no hormonales cuando la terapia hormonal no es adecuada o no se desea.",
+      "Terapia cognitivo-conductual, que la guía NICE recoge como opción para síntomas vasomotores, del sueño y del ánimo.",
+      "Revisión periódica del tratamiento y de los objetivos, sin límites de tiempo arbitrarios.",
+      "Valoración específica si la menopausia ocurre antes de los 40 años."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la mujer",
+     "ul": [
+      "Informarse en fuentes fiables y anotar sus síntomas para comentarlos en consulta.",
+      "Mantener actividad física regular, incluido ejercicio de fuerza, que protege huesos y músculo.",
+      "Evitar el tabaco y reducir el alcohol y la cafeína, que pueden empeorar los sofocos y el sueño.",
+      "Vestir en capas y mantener el dormitorio fresco.",
+      "Usar hidratantes o lubricantes vaginales si hay sequedad.",
+      "Hablar abiertamente en casa y en el trabajo si los síntomas interfieren: pedir adaptaciones es legítimo."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La medicina de familia valora síntomas, riesgos y tratamientos; la matrona y la enfermería ofrecen educación para la salud, consulta de climaterio y grupos; la fisioterapia de suelo pélvico ayuda en la incontinencia y el dolor en las relaciones; la psicología puede ofrecer intervenciones para el sueño y el ánimo. La derivación a ginecología se reserva para situaciones complejas, sangrado tras la menopausia o insuficiencia ovárica prematura."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si los síntomas afectan a su sueño, su trabajo, sus relaciones o su bienestar.",
+      "Consulte si sus reglas cesan antes de los 40 años o tiene síntomas de menopausia a esa edad.",
+      "Consulte sin demora ante cualquier sangrado vaginal después de doce meses sin regla.",
+      "Si toma terapia hormonal y nota dolor e hinchazón en una pierna, dolor torácico o falta de aire, llame al 112."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la menopausia es una enfermedad que siempre hay que tratar. Realidad: es una etapa natural; se tratan los síntomas que molestan, si la mujer lo desea.",
+      "Mito: la terapia hormonal es peligrosa para todas. Realidad: sus beneficios y riesgos dependen de la edad, el tipo de tratamiento y los antecedentes; se valoran de forma individual.",
+      "Mito: hay que hacer análisis para saber si estoy en la menopausia. Realidad: después de los 45 años, el diagnóstico suele ser clínico.",
+      "Mito: la sequedad vaginal hay que aguantarla. Realidad: hay tratamientos locales eficaces."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto duran los sofocos?",
+     "a": "Varía mucho: en algunas mujeres unos meses, en otras varios años. Si le afectan, consulte las opciones disponibles."
+    },
+    {
+     "q": "¿Puedo tomar terapia hormonal si tengo antecedentes familiares de cáncer de mama?",
+     "a": "Depende de su situación concreta. Su médico o médica valorará con usted beneficios, riesgos y alternativas."
+    },
+    {
+     "q": "¿Sirven los productos naturales?",
+     "a": "La evidencia de muchos productos de herbolario es escasa y pueden interaccionar con otros medicamentos. Coménteselo a su equipo antes de tomarlos."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Menopause",
+   "resumen": "The menopause is a natural stage. Symptoms, treatment options and informed decisions based on NICE guideline NG23, updated in 2024.",
+   "lead": "The menopause marks the end of periods and, for most women, arrives around the age of fifty. For some it passes almost unnoticed; for others, hot flushes, insomnia, mood changes or genitourinary symptoms have a big impact on life. Reliable information and effective treatments are available, and decisions are shared.",
+   "claves": [
+    "The menopause is a natural stage, not an illness; whether to treat symptoms is an individual, informed decision.",
+    "In women over 45 with typical symptoms, the diagnosis is usually clinical, without hormone blood tests.",
+    "NICE guideline NG23 was updated in 2024 with recommendations on genitourinary symptoms and on the effects of hormone therapy on cardiovascular disease, breast cancer and dementia.",
+    "Hormonal and non-hormonal options exist, as well as psychological interventions such as cognitive behavioural therapy.",
+    "Menopause before 40 (premature ovarian insufficiency) needs specific assessment."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "The menopause is the final menstrual period, confirmed after twelve months without a period. The preceding years, when cycles become irregular and symptoms appear, are called the perimenopause or menopause transition. It results from declining ovarian function and can also be caused by surgery or treatments such as chemotherapy.",
+      "The most common symptoms are vasomotor (hot flushes and night sweats), sleep disturbance, mood changes, anxiety, difficulty concentrating, joint pain, vaginal dryness, pain during sex and urinary symptoms. Their intensity and duration vary widely between women."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care supports women through this transition, which often coincides with other demands: caring for children and older relatives, work, chronic conditions. It is also a key moment for prevention: reviewing cardiovascular risk, bone health, cancer screening and habits.",
+      "The 2024 update of NICE guideline NG23 reviewed the evidence on genitourinary symptoms and on the effects of hormone replacement therapy on cardiovascular disease and stroke, breast cancer and dementia, and added information on endometrial and ovarian cancer and on life expectancy after early menopause. NICE has announced further work on starting and stopping hormone therapy."
+     ]
+    },
+    {
+     "h": "How it is managed in primary care",
+     "p": [
+      "The consultation starts by listening to the woman's symptoms, how they affect her and what she hopes for. Personal and family history, cardiovascular and breast cancer risk factors, and preferences are reviewed. Information is offered in a balanced way, with benefits and risks explained clearly."
+     ],
+     "ul": [
+      "Information about the menopause and expected changes, which on its own reduces worry.",
+      "Hormone replacement therapy for vasomotor and other symptoms when the woman wishes, after assessing her situation; type, route and regimen are decided by the clinician.",
+      "Local vaginal treatments for dryness and genitourinary symptoms, which can be used long term as indicated.",
+      "Non-hormonal options when hormone therapy is unsuitable or not wanted.",
+      "Cognitive behavioural therapy, which NICE includes as an option for vasomotor, sleep and mood symptoms.",
+      "Regular review of treatment and goals, without arbitrary time limits.",
+      "Specific assessment if the menopause occurs before age 40."
+     ]
+    },
+    {
+     "h": "What women can do",
+     "ul": [
+      "Use reliable information sources and keep a note of symptoms to discuss at appointments.",
+      "Stay physically active, including strength exercise, which protects bone and muscle.",
+      "Avoid tobacco and cut down on alcohol and caffeine, which can worsen flushes and sleep.",
+      "Dress in layers and keep the bedroom cool.",
+      "Use vaginal moisturisers or lubricants for dryness.",
+      "Talk openly at home and at work if symptoms interfere: asking for adjustments is legitimate."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Family doctors assess symptoms, risks and treatments; midwives and nurses provide health education, menopause clinics and groups; pelvic floor physiotherapists help with incontinence and painful sex; psychologists can offer interventions for sleep and mood. Referral to gynaecology is kept for complex situations, post-menopausal bleeding or premature ovarian insufficiency."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book an appointment if symptoms affect your sleep, work, relationships or wellbeing.",
+      "Seek advice if your periods stop before 40 or you have menopausal symptoms at that age.",
+      "Seek prompt advice for any vaginal bleeding after twelve months without a period.",
+      "If you take hormone therapy and notice leg pain and swelling, chest pain or breathlessness, call your local emergency number (112 in Europe)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: the menopause is an illness that must always be treated. Fact: it is a natural stage; bothersome symptoms are treated if the woman wishes.",
+      "Myth: hormone therapy is dangerous for everyone. Fact: benefits and risks depend on age, type of treatment and history; they are weighed individually.",
+      "Myth: you need blood tests to know if you are in the menopause. Fact: after 45, diagnosis is usually clinical.",
+      "Myth: vaginal dryness just has to be put up with. Fact: effective local treatments exist."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long do hot flushes last?",
+     "a": "It varies a lot: for some women a few months, for others several years. If they bother you, ask about the options available."
+    },
+    {
+     "q": "Can I take hormone therapy if breast cancer runs in my family?",
+     "a": "It depends on your individual situation. Your doctor will weigh benefits, risks and alternatives with you."
+    },
+    {
+     "q": "Do natural products work?",
+     "a": "Evidence for many herbal products is limited and they can interact with other medicines. Talk to your team before taking them."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Menopause: identification and management (NG23)",
+    "org": "NICE",
+    "year": 2024,
+    "url": "https://nice.org.uk/guidance/ng23/resources/menopause-diagnosis-and-management-pdf-1837330217413"
+   },
+   {
+    "t": "2024 exceptional surveillance of menopause: diagnosis and management (NICE guideline NG23)",
+    "org": "NICE",
+    "year": 2024,
+    "url": "https://www.nice.org.uk/guidance/ng23/evidence/2024-exceptional-surveillance-of-menopause-diagnosis-and-management-nice-guideline-ng23-15239389213"
+   },
+   {
+    "t": "NICE guideline (NG23) – comentario de la British Menopause Society",
+    "org": "British Menopause Society",
+    "year": 2024,
+    "url": "https://thebms.org.uk/publications/nice-guideline/"
+   },
+   {
+    "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+    "org": "semFYC – PAPPS (Atención Primaria)",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+   }
+  ],
+  "relacionadas": [
+   "salud-de-la-mujer",
+   "insomnio",
+   "riesgo-cardiovascular",
+   "decisiones-compartidas",
+   "actividad-fisica-y-alimentacion"
+  ]
+ }
+]

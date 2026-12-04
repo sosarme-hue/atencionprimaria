@@ -1,0 +1,154 @@
+{
+"f-tabaco-y-otras-adicciones": {
+"query": "smoking cessation",
+"topic": "Tobacco and other addictions"
+},
+"f-actividad-fisica-y-alimentacion": {
+"query": "older adults walking group",
+"topic": "Physical activity and nutrition"
+},
+"f-salud-sexual-y-reproductiva": {
+"query": "family planning counselling",
+"topic": "Sexual and reproductive health"
+},
+"f-prevencion-de-la-sobremedicalizacion": {
+"query": "doctor patient conversation",
+"topic": "Preventing overmedicalisation"
+},
+"f-consumo-de-alcohol": {
+"query": "alcoholic drinks glass",
+"topic": "Alcohol use"
+},
+"f-salud-bucodental-en-adultos": {
+"query": "dental check-up",
+"topic": "Adult oral health"
+},
+"f-la-especialidad-de-medicina-de-familia": {
+"query": "family doctor consultation",
+"topic": "The family medicine specialty"
+},
+"f-docencia-y-residencia": {
+"query": "medical resident training supervision",
+"topic": "Teaching and residency"
+},
+"f-lectura-critica": {
+"query": "reading scientific journal",
+"topic": "Critical appraisal"
+},
+"f-investigacion-en-atencion-primaria": {
+"query": "primary care research team",
+"topic": "Primary care research"
+},
+"f-organizacion-y-calidad": {
+"query": "health centre waiting room",
+"topic": "Organisation and quality"
+},
+"f-bienestar-profesional": {
+"query": "healthcare worker stress",
+"topic": "Professional wellbeing"
+},
+"f-etica-clinica-en-atencion-primaria": {
+"query": "doctor patient confidentiality",
+"topic": "Clinical ethics in primary care"
+},
+"f-historia-de-la-medicina-de-familia": {
+"query": "country doctor history",
+"topic": "History of family medicine"
+},
+"f-actividad-funcional": {
+"query": "occupational therapy daily activities elderly",
+"topic": "Functional activity"
+},
+"f-fisioterapia-en-atencion-primaria": {
+"query": "physiotherapist primary care patient",
+"topic": "Primary care physiotherapy"
+},
+"f-prevencion-de-caidas": {
+"query": "falls prevention balance exercise older adults",
+"topic": "Falls prevention"
+},
+"f-recuperacion-tras-enfermedad": {
+"query": "rehabilitation after hospital discharge walking",
+"topic": "Recovery after illness"
+},
+"f-autonomia-y-ayudas": {
+"query": "walking frame assistive device elderly home",
+"topic": "Autonomy and support aids"
+},
+"f-rehabilitacion-comunitaria": {
+"query": "community exercise group older people park",
+"topic": "Community rehabilitation"
+},
+"f-ejercicio-terapeutico": {
+"query": "therapeutic exercise physiotherapy resistance band",
+"topic": "Therapeutic exercise"
+},
+"f-grupos-de-espalda-y-movimiento": {
+"query": "back pain exercise class group",
+"topic": "Back care and movement groups"
+},
+"f-uso-prudente-de-medicamentos": {
+"query": "doctor patient medication review",
+"topic": "Prudent prescribing"
+},
+"f-polifarmacia-y-deprescripcion": {
+"query": "pill organizer many medications elderly",
+"topic": "Polypharmacy and deprescribing"
+},
+"f-pruebas-con-una-pregunta": {
+"query": "blood test laboratory sample tubes",
+"topic": "Question-driven testing"
+},
+"f-derivacion-y-retorno": {
+"query": "doctor writing referral letter",
+"topic": "Referral and feedback"
+},
+"f-trabajo-con-enfermeria-y-equipo": {
+"query": "primary care team meeting nurses doctors",
+"topic": "Working with nursing and the team"
+},
+"f-transiciones-asistenciales": {
+"query": "hospital discharge nurse patient handover",
+"topic": "Transitions of care"
+},
+"f-antibioticos-con-prudencia": {
+"query": "antibiotics capsules antimicrobial resistance",
+"topic": "Antibiotic stewardship"
+},
+"f-conciliacion-de-la-medicacion": {
+"query": "medication list pharmacist review",
+"topic": "Medication reconciliation"
+},
+"f-electrocardiograma": {
+"query": "electrocardiogram ECG recording",
+"topic": "Electrocardiography"
+},
+"f-espirometria": {
+"query": "spirometry test",
+"topic": "Spirometry"
+},
+"f-ecografia-clinica": {
+"query": "point-of-care ultrasound",
+"topic": "Point-of-care ultrasound"
+},
+"f-monitorizacion-domiciliaria": {
+"query": "home blood pressure monitor",
+"topic": "Home monitoring"
+},
+"f-cirugia-menor": {
+"query": "minor surgery skin lesion excision",
+"topic": "Minor surgery"
+},
+"f-muestras-y-pruebas-rapidas": {
+"query": "point-of-care testing blood sample",
+"topic": "Samples and point-of-care tests"
+},
+"f-retinografia-y-cribado-de-retinopatia": {
+"query": "fundus camera retinal photography",
+"topic": "Retinal photography and retinopathy screening"
+},
+"f-indice-tobillo-brazo": {
+"query": "ankle brachial index doppler measurement",
+"topic": "Ankle-brachial index"
+}
+}
