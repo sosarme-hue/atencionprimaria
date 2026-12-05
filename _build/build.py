@@ -552,6 +552,24 @@ def build_glosario():
         write(path, page(path, lang, L(lang, 'Glosario', 'Glossary'), L(lang, 'Glosario de atención primaria: %d términos explicados.' % len(terms), 'Primary care glossary: %d terms explained.' % len(terms)),
                          body, u('glosario', other), og_img('s-glosario'), crumbs=crumbs_home(lang) + [(L(lang, 'Glosario', 'Glossary'), path)]))
 
+# ---------- recuadro de Medpedia (formación y portada) ----------
+def medpedia_box(lang, home=False):
+    mp_spec = 'https://medpedia.net/especialidades/atencion-primaria/' if lang == 'es' else 'https://medpedia.net/en/specialties/primary-care-and-family-medicine/'
+    return (('<section class="wrap medpedia-cta"%s>' % ('' if home else ' id="examenes"')) + '<div class="mp-box"><p class="eyebrow">%s</p><h2>%s</h2><p>%s</p>'
+                 '<ul class="mp-list"><li>%s</li><li>%s</li><li>%s</li></ul>'
+                 '<div class="actions"><a class="btn primary" href="https://medpedia.net/cuenta/?banco=atencion-primaria">%s</a><a class="btn" href="%s">%s</a></div>'
+                 '<p class="mp-note">%s</p></div></section>') % (
+            L(lang, 'Exámenes completos en Medpedia', 'Full exams on Medpedia'),
+            L(lang, '5 exámenes de 200 preguntas de atención primaria y medicina de familia', '5 exams of 200 questions on primary care and family medicine'),
+            (L(lang, 'Aprende poniéndote a prueba. En <a href="%s">Formación</a> tienes %d preguntas gratuitas con explicación.' % (u('formacion', lang), len(QUIZ)), 'Learn by testing yourself. <a href="%s">Learning</a> has %d free questions with explanations.' % (u('formacion', lang), len(QUIZ))) + ' ' if home else '') + L(lang, ('' if home else 'Las preguntas de esta página son gratuitas. ') + 'Si preparas una oposición o un concurso de plazas de medicina familiar y comunitaria, o quieres poner a prueba tus conocimientos, los 5 exámenes completos están disponibles con la suscripción anual a <a href="https://medpedia.net/">Medpedia</a> (45 €/año, todas las especialidades).',
+                  ('' if home else 'The questions on this page are free. ') + 'If you are preparing for a family medicine post or exam, or want to test your knowledge, the 5 full exams are available with an annual <a href="https://medpedia.net/">Medpedia</a> subscription (€45/year, all specialties).'),
+            L(lang, '1.000 preguntas tipo test con 4 opciones, en castellano e inglés', '1,000 multiple-choice questions with 4 options, in Spanish and English'),
+            L(lang, 'Más de la mitad son casos clínicos de consulta, como en los exámenes de plazas', 'Over half are clinical cases from the consultation, as in recruitment exams'),
+            L(lang, 'Explicación de cada respuesta, resultado en tu correo y examen y soluciones en PDF', 'An explanation for every answer, results by email, and the exam and answers as PDFs'),
+            L(lang, 'Suscribirse en Medpedia', 'Subscribe on Medpedia'), mp_spec, L(lang, 'Ver los exámenes', 'See the exams'),
+            L(lang, 'Preguntas formativas basadas en el contenido de AtencionPrimaria.org y en sus fuentes. No sustituyen al temario oficial de ninguna convocatoria.',
+                  'Educational questions based on the content of AtencionPrimaria.org and its sources. They do not replace the official syllabus of any exam.'))
+
 # ---------- formación (cuestionario) ----------
 def build_formacion():
     for lang in ('es', 'en'):
@@ -567,21 +585,7 @@ def build_formacion():
         body += ('<div class="wrap quizwrap"><div class="quizctl"><label for="qa">%s</label><select id="qa"><option value="">%s</option>%s</select><label for="qn">%s</label><select id="qn"><option>10</option><option>20</option><option value="0">%s</option></select><button class="btn primary" id="qstart" type="button">%s</button></div>'
                  '<div class="quizbox" id="quiz" aria-live="polite"></div></div>') % (
             L(lang, 'Área', 'Area'), L(lang, 'Todas las áreas', 'All areas'), opts, L(lang, 'Preguntas', 'Questions'), L(lang, 'Todas', 'All'), L(lang, 'Empezar', 'Start'))
-        mp_spec = 'https://medpedia.net/especialidades/atencion-primaria/' if lang == 'es' else 'https://medpedia.net/en/specialties/primary-care-and-family-medicine/'
-        body += ('<section class="wrap medpedia-cta" id="examenes"><div class="mp-box"><p class="eyebrow">%s</p><h2>%s</h2><p>%s</p>'
-                 '<ul class="mp-list"><li>%s</li><li>%s</li><li>%s</li></ul>'
-                 '<div class="actions"><a class="btn primary" href="https://medpedia.net/cuenta/?banco=atencion-primaria">%s</a><a class="btn" href="%s">%s</a></div>'
-                 '<p class="mp-note">%s</p></div></section>') % (
-            L(lang, 'Exámenes completos en Medpedia', 'Full exams on Medpedia'),
-            L(lang, '5 exámenes de 200 preguntas de atención primaria y medicina de familia', '5 exams of 200 questions on primary care and family medicine'),
-            L(lang, 'Las preguntas de esta página son gratuitas. Si preparas una oposición o un concurso de plazas de medicina familiar y comunitaria, o quieres poner a prueba tus conocimientos, los 5 exámenes completos están disponibles con la suscripción anual a <a href="https://medpedia.net/">Medpedia</a> (45 €/año, todas las especialidades).',
-                  'The questions on this page are free. If you are preparing for a family medicine post or exam, or want to test your knowledge, the 5 full exams are available with an annual <a href="https://medpedia.net/">Medpedia</a> subscription (€45/year, all specialties).'),
-            L(lang, '1.000 preguntas tipo test con 4 opciones, en castellano e inglés', '1,000 multiple-choice questions with 4 options, in Spanish and English'),
-            L(lang, 'Más de la mitad son casos clínicos de consulta, como en los exámenes de plazas', 'Over half are clinical cases from the consultation, as in recruitment exams'),
-            L(lang, 'Explicación de cada respuesta, resultado en tu correo y examen y soluciones en PDF', 'An explanation for every answer, results by email, and the exam and answers as PDFs'),
-            L(lang, 'Suscribirse en Medpedia', 'Subscribe on Medpedia'), mp_spec, L(lang, 'Ver los exámenes', 'See the exams'),
-            L(lang, 'Preguntas formativas basadas en el contenido de AtencionPrimaria.org y en sus fuentes. No sustituyen al temario oficial de ninguna convocatoria.',
-                  'Educational questions based on the content of AtencionPrimaria.org and its sources. They do not replace the official syllabus of any exam.'))
+        body += medpedia_box(lang)
         script = '<script>window.QUIZ=%s;window.AREAS=%s;window.LANG="%s";</script>' % (json.dumps(data, ensure_ascii=False).replace('</', '<\\/'), json.dumps(areas, ensure_ascii=False), lang)
         path = u('formacion', lang)
         write(path, page(path, lang, L(lang, 'Formación', 'Learning'), L(lang, 'Cuestionario de autoevaluación sobre atención primaria: %d preguntas con explicación.' % len(data), 'Primary care self-assessment quiz: %d questions with explanations.' % len(data)),
@@ -878,7 +882,7 @@ def build_home():
             L(lang, 'Preguntas frecuentes', 'FAQ'), L(lang, 'Dudas habituales', 'Common questions'),
             ''.join('<details><summary>%s</summary><p>%s</p></details>' % (esc(tx(q, lang)['q']), esc(tx(q, lang)['a'])) for q in EXTRAS['faq'][:5]),
             u('faq', lang), L(lang, 'Todas las preguntas', 'All questions'))
-        body = hero + principles + routes + activity + team + areas + casos + tools + guias + blog + hist + net + faq
+        body = hero + principles + routes + activity + team + areas + casos + tools + guias + medpedia_box(lang, True) + blog + hist + net + faq
         script = '<script>window.ACTS=%s;window.LANG="%s";</script>' % (json.dumps([{'t': a['title'][i], 'd': a['desc'][i], 's': [s[i] for s in a['steps']]} for a in acts], ensure_ascii=False), lang)
         path = u('home', lang)
         desc = L(lang, 'Portal educativo de atención primaria de salud: %d fichas' % len(FICHA) + ', equipo, casos, guías comentadas, blog y formación. Clínica, cuidados, prevención y comunidad con fuentes actuales.',
