@@ -34,7 +34,11 @@ for a in AREAS:
         f.update(area=a['id'], slug_en=t['slug_en'], ds=t['ds'], de=t['de'])
         t['data'] = f
         FICHA[t['slug_es']] = f
-BLOG = sorted(J('data/blog.json') + (J('data/blog2.json') if os.path.exists(os.path.join(B, 'data/blog2.json')) else []), key=lambda x: x['fecha'], reverse=True)
+# Entradas semanales automáticas: un archivo por entrada en _build/blog-semanal/AAAA-MM-DD-slug.json. Se suman a las anteriores; nunca se borra ninguna.
+BLOG_SEMANAL = [json.load(open(fp, encoding='utf-8')) for fp in sorted(glob.glob(os.path.join(B, 'blog-semanal', '*.json')))]
+BLOG = sorted(J('data/blog.json') + (J('data/blog2.json') if os.path.exists(os.path.join(B, 'data/blog2.json')) else []) + BLOG_SEMANAL, key=lambda x: x['fecha'], reverse=True)
+_dup = [x['slug_es'] for x in BLOG if [y['slug_es'] for y in BLOG].count(x['slug_es']) > 1]
+if _dup: sys.exit('slug de blog repetido: %s' % sorted(set(_dup)))
 for _b in BLOG:
     if _b.get('foto'):
         FOTOS_EXTRA['b-' + _b['slug_es']] = _b['foto']
