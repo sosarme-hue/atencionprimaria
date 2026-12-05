@@ -1,0 +1,362 @@
+{
+ "consulta": [
+  [
+   "Personas que consultan con frecuencia",
+   "Frequent attenders"
+  ],
+  [
+   "Incapacidad temporal y salud laboral",
+   "Sick leave and occupational health"
+  ],
+  [
+   "Comentar resultados de pruebas",
+   "Discussing test results"
+  ],
+  [
+   "Explicar riesgos y probabilidades",
+   "Communicating risk"
+  ]
+ ],
+ "enfermeria": [
+  [
+   "Vacunación en la consulta de enfermería",
+   "Nurse-led vaccination"
+  ],
+  [
+   "Cuidado del pie diabético",
+   "Diabetic foot care"
+  ],
+  [
+   "Anticoagulación oral: control y educación",
+   "Oral anticoagulation: monitoring and education"
+  ],
+  [
+   "Enfermería escolar",
+   "School nursing"
+  ]
+ ],
+ "infancia": [
+  [
+   "Lactancia materna",
+   "Breastfeeding"
+  ],
+  [
+   "Infecciones respiratorias en la infancia",
+   "Respiratory infections in childhood"
+  ],
+  [
+   "Sueño infantil",
+   "Children's sleep"
+  ],
+  [
+   "Pantallas y salud infantil",
+   "Screens and children's health"
+  ]
+ ],
+ "motivos": [
+  [
+   "Dolor de garganta",
+   "Sore throat"
+  ],
+  [
+   "Palpitaciones",
+   "Palpitations"
+  ],
+  [
+   "Pérdida de peso no intencionada",
+   "Unintentional weight loss"
+  ],
+  [
+   "Dolor torácico",
+   "Chest pain"
+  ]
+ ],
+ "prevencion": [
+  [
+   "Protección solar y cáncer de piel",
+   "Sun protection and skin cancer"
+  ],
+  [
+   "Calor extremo y salud",
+   "Extreme heat and health"
+  ],
+  [
+   "Prevención de lesiones y accidentes",
+   "Injury prevention"
+  ],
+  [
+   "Viajes y salud",
+   "Travel health"
+  ]
+ ],
+ "cronicos": [
+  [
+   "Insuficiencia cardiaca",
+   "Heart failure"
+  ],
+  [
+   "Fibrilación auricular",
+   "Atrial fibrillation"
+  ],
+  [
+   "Artrosis",
+   "Osteoarthritis"
+  ],
+  [
+   "Osteoporosis",
+   "Osteoporosis"
+  ]
+ ],
+ "mental": [
+  [
+   "Trastornos de la conducta alimentaria",
+   "Eating disorders"
+  ],
+  [
+   "Demencia y deterioro cognitivo",
+   "Dementia and cognitive decline"
+  ],
+  [
+   "Salud mental perinatal",
+   "Perinatal mental health"
+  ],
+  [
+   "Psicofármacos con prudencia",
+   "Prudent use of psychotropic medicines"
+  ]
+ ],
+ "vida": [
+  [
+   "Envejecimiento activo",
+   "Active ageing"
+  ],
+  [
+   "Anticoncepción",
+   "Contraception"
+  ],
+  [
+   "Jubilación y transiciones vitales",
+   "Retirement and life transitions"
+  ],
+  [
+   "Los primeros mil días",
+   "The first thousand days"
+  ]
+ ],
+ "domicilio": [
+  [
+   "Adaptación del hogar y ayudas técnicas",
+   "Home adaptations and assistive products"
+  ],
+  [
+   "Teleasistencia",
+   "Telecare"
+  ],
+  [
+   "Cuidados complejos en casa",
+   "Complex care at home"
+  ],
+  [
+   "Duelo de la familia cuidadora",
+   "Bereavement for family carers"
+  ]
+ ],
+ "comunidad": [
+  [
+   "Escuelas promotoras de salud",
+   "Health-promoting schools"
+  ],
+  [
+   "Ciudades y entornos saludables",
+   "Healthy cities and environments"
+  ],
+  [
+   "Paseos saludables y actividad física comunitaria",
+   "Health walks and community physical activity"
+  ],
+  [
+   "Escuelas de pacientes",
+   "Patient schools"
+  ]
+ ],
+ "rehabilitacion": [
+  [
+   "Suelo pélvico",
+   "Pelvic floor health"
+  ],
+  [
+   "Dolor de hombro",
+   "Shoulder pain"
+  ],
+  [
+   "Rehabilitación tras un ictus",
+   "Rehabilitation after stroke"
+  ],
+  [
+   "Rehabilitación cardiaca y respiratoria",
+   "Cardiac and pulmonary rehabilitation"
+  ]
+ ],
+ "seguridad": [
+  [
+   "Errores de medicación",
+   "Medication errors"
+  ],
+  [
+   "Notificación de incidentes",
+   "Incident reporting"
+  ],
+  [
+   "Seguridad diagnóstica",
+   "Diagnostic safety"
+  ],
+  [
+   "Alergias e interacciones",
+   "Allergies and drug interactions"
+  ]
+ ],
+ "tecnicas": [
+  [
+   "Infiltraciones",
+   "Joint and soft tissue injections"
+  ],
+  [
+   "Dermatoscopia y teledermatología",
+   "Dermoscopy and teledermatology"
+  ],
+  [
+   "Crioterapia",
+   "Cryotherapy"
+  ],
+  [
+   "Análisis de sangre con contexto",
+   "Blood tests in context"
+  ]
+ ],
+ "organizacion": [
+  [
+   "Desburocratizar la consulta",
+   "Reducing bureaucracy"
+  ],
+  [
+   "Atención primaria rural",
+   "Rural primary care"
+  ],
+  [
+   "Financiación y recursos",
+   "Funding and resources"
+  ],
+  [
+   "Espacios del centro de salud",
+   "Health centre design"
+  ]
+ ],
+ "digital": [
+  [
+   "Aplicaciones de salud",
+   "Health apps"
+  ],
+  [
+   "Ciberseguridad en el centro de salud",
+   "Cybersecurity in the health centre"
+  ],
+  [
+   "Carpeta de salud del paciente",
+   "Patient health portals"
+  ],
+  [
+   "Interoperabilidad",
+   "Interoperability"
+  ]
+ ],
+ "equidad": [
+  [
+   "Enfermedad mental grave",
+   "Severe mental illness"
+  ],
+  [
+   "Población gitana y salud",
+   "Roma health"
+  ],
+  [
+   "Salud en prisión",
+   "Prison health"
+  ],
+  [
+   "Género y salud",
+   "Gender and health"
+  ]
+ ],
+ "calidad": [
+  [
+   "Acuerdos de gestión clínica",
+   "Clinical management agreements"
+  ],
+  [
+   "Auditoría clínica",
+   "Clinical audit"
+  ],
+  [
+   "Acreditación de centros",
+   "Accreditation of health centres"
+  ],
+  [
+   "Pruebas de imagen adecuadas",
+   "Appropriate imaging"
+  ]
+ ],
+ "profesion": [
+  [
+   "Medicina de familia en el mundo",
+   "Family medicine around the world"
+  ],
+  [
+   "Prescripción enfermera",
+   "Nurse prescribing"
+  ],
+  [
+   "Medicina basada en la evidencia",
+   "Evidence-based medicine"
+  ],
+  [
+   "Tutoría y feedback",
+   "Mentoring and feedback"
+  ]
+ ],
+ "nutricion": [
+  [
+   "Dieta mediterránea",
+   "Mediterranean diet"
+  ],
+  [
+   "Alimentación vegetariana y vegana",
+   "Vegetarian and vegan diets"
+  ],
+  [
+   "Suplementos y vitaminas",
+   "Supplements and vitamins"
+  ],
+  [
+   "Alergias e intolerancias alimentarias",
+   "Food allergies and intolerances"
+  ]
+ ],
+ "bienestar": [
+  [
+   "Autoestima y autocompasión",
+   "Self-esteem and self-compassion"
+  ],
+  [
+   "Bienestar emocional en personas mayores",
+   "Emotional wellbeing in older people"
+  ],
+  [
+   "Salud emocional y trabajo",
+   "Emotional health and work"
+  ],
+  [
+   "Resiliencia tras experiencias difíciles",
+   "Resilience after adversity"
+  ]
+ ]
+}

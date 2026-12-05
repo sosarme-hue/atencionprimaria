@@ -1,0 +1,79 @@
+{
+ "f-adolescencia": {
+  "id": "NSBxHRFCvzc",
+  "raw": "https://images.unsplash.com/photo-1631217872822-1c2546d6b864?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Nnx8dGVlbiUyMHBhdGllbnQlMjBkb2N0b3IlMjBjb25zdWx0YXRpb258ZW58MXwwfHx8MTc5NjQyOTcxOHwy&ixlib=rb-4.1.0",
+  "alt_en": "Doctor holding a tablet during a medical consultation",
+  "alt_es": "Médico con una tableta durante una consulta médica",
+  "author": "National Cancer Institute",
+  "author_url": "https://unsplash.com/@nci",
+  "page": "https://unsplash.com/photos/man-in-white-dress-shirt-holding-black-tablet-computer-NSBxHRFCvzc",
+  "w": 6000,
+  "h": 3910
+ },
+ "f-receta-y-plan-de-medicacion": {
+  "id": "vcsPFNYCiKs",
+  "raw": "https://images.unsplash.com/photo-1727657409504-e2b82feba141?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8cGlsbCUyMG9yZ2FuaXplciUyMHdlZWtseXxlbnwxfDB8fHwxNzk2NDI5NzA5fDI&ixlib=rb-4.1.0",
+  "alt_en": "Pill organizers with compartments filled with different colored pills",
+  "alt_es": "Pastilleros con compartimentos llenos de pastillas de distintos colores",
+  "author": "Jason Gooljar",
+  "author_url": "https://unsplash.com/@jasongooljar24",
+  "page": "https://unsplash.com/photos/a-bunch-of-plastic-containers-filled-with-different-colored-items-vcsPFNYCiKs",
+  "w": 5950,
+  "h": 3967
+ },
+ "f-muestras-y-pruebas-rapidas": {
+  "id": "zOk0wfmmcm4",
+  "raw": "https://images.unsplash.com/photo-1619976857092-59a5fa537d78?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8cmFwaWQlMjB0ZXN0JTIwY2Fzc2V0dGV8ZW58MXwwfHx8MTc5NjQyOTcwOXwy&ixlib=rb-4.1.0",
+  "alt_en": "Rapid test cassette showing a negative result on a wooden table",
+  "alt_es": "Test rápido en casete con resultado negativo sobre una mesa de madera",
+  "author": "detait",
+  "author_url": "https://unsplash.com/@detait",
+  "page": "https://unsplash.com/photos/white-and-black-rectangular-device-zOk0wfmmcm4",
+  "w": 6000,
+  "h": 4000
+ },
+ "b-salud-mental-atencion-primaria-dia-mundial-2026": {
+  "id": "W3Jl3jREpDY",
+  "raw": "https://images.unsplash.com/photo-1507537362848-9c7e70b7b5c1?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8bWVudGFsJTIwaGVhbHRoJTIwc3VwcG9ydCUyMGNvbnZlcnNhdGlvbnxlbnwxfDB8fHwxNzk2NDI5NzA5fDI&ixlib=rb-4.1.0",
+  "alt_en": "Two men having a calm, supportive conversation",
+  "alt_es": "Dos hombres manteniendo una conversación tranquila y de apoyo",
+  "author": "LinkedIn Sales Solutions",
+  "author_url": "https://unsplash.com/@linkedinsalesnavigator",
+  "page": "https://unsplash.com/photos/two-men-talking-W3Jl3jREpDY",
+  "w": 5184,
+  "h": 3456
+ },
+ "b-bajas-laborales-desburocratizacion-centro-de-salud": {
+  "id": "u2EjDa_hYJI",
+  "raw": "https://images.unsplash.com/photo-1652787542567-f86c0b4c0269?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8cGFwZXJ3b3JrJTIwb2ZmaWNlJTIwZGVzayUyMGRvY3RvcnxlbnwxfDB8fHwxNzk2NDI5NzA5fDI&ixlib=rb-4.1.0",
+  "alt_en": "Notebook with a stethoscope on top next to a laptop on a desk",
+  "alt_es": "Cuaderno con un fonendoscopio encima junto a un portátil en un escritorio",
+  "author": "Abdulai Sayni",
+  "author_url": "https://unsplash.com/@abdulaisayni80",
+  "page": "https://unsplash.com/photos/a-notebook-with-a-stethoscope-on-top-of-it-next-to-a-laptop-u2EjDa_hYJI",
+  "w": 5400,
+  "h": 3600
+ },
+ "b-autocuidado-procesos-leves-medicamentos-sin-receta": {
+  "id": "FLntgQJNjD0",
+  "raw": "https://images.unsplash.com/photo-1696861308115-54a5e5a134b0?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Nnx8cGhhcm1hY3klMjBzaGVsZiUyMG1lZGljaW5lc3xlbnwxfDB8fHwxNzk2NDI5NzA5fDI&ixlib=rb-4.1.0",
+  "alt_en": "Pharmacy shelf stocked with different over-the-counter medicines",
+  "alt_es": "Estantería de farmacia con distintos medicamentos sin receta",
+  "author": "David Trinks",
+  "author_url": "https://unsplash.com/@dtrinksrph",
+  "page": "https://unsplash.com/photos/a-shelf-filled-with-lots-of-different-types-of-medicine-FLntgQJNjD0",
+  "w": 3600,
+  "h": 2400
+ },
+ "b-medicina-de-familia-plazas-mir-2026": {
+  "id": "XuB10o8080c",
+  "raw": "https://images.unsplash.com/photo-1758691463333-c79215e8bc3b?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8cGFwZXJ3b3JrJTIwb2ZmaWNlJTIwZGVzayUyMGRvY3RvcnxlbnwxfDB8fHwxNzk2NDI5NzA5fDI&ixlib=rb-4.1.0",
+  "alt_en": "Young doctor in a white coat and glasses sitting at a desk in a clinic",
+  "alt_es": "Médico joven con bata blanca y gafas sentado en un escritorio de la consulta",
+  "author": "Vitaly Gariev",
+  "author_url": "https://unsplash.com/@silverkblack",
+  "page": "https://unsplash.com/photos/doctor-wearing-a-white-coat-sits-at-a-desk-XuB10o8080c",
+  "w": 3840,
+  "h": 2160
+ }
+}

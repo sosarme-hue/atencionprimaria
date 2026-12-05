@@ -1,0 +1,965 @@
+[
+ {
+  "slug_es": "escuelas-promotoras-de-salud",
+  "img_query": "teacher children classroom",
+  "foto": {
+   "id": "rk57BkkhCaE",
+   "raw": "https://images.unsplash.com/photo-1761208662734-fb46f1398551?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8Y2hpbGRyZW4lMjBjbGFzc3Jvb20lMjBsZWFybmluZ3xlbnwxfDB8fHwxNzk2NDI4OTQ3fDI&ixlib=rb-4.1.0",
+   "alt_en": "Teacher instructing children at tables in a classroom",
+   "alt_es": "Una maestra trabaja con niños y niñas sentados en mesas en el aula",
+   "author": "Rewired Digital",
+   "author_url": "https://unsplash.com/@rewired41",
+   "page": "https://unsplash.com/photos/teacher-instructing-children-at-tables-in-a-classroom-rk57BkkhCaE",
+   "w": 3600,
+   "h": 2700
+  },
+  "es": {
+   "titulo": "Escuelas promotoras de salud",
+   "resumen": "Qué es una escuela promotora de salud, qué proponen los estándares de la OMS y la UNESCO y cómo colabora el centro de salud con los centros educativos.",
+   "lead": "La escuela es mucho más que el lugar donde se aprende a leer y a sumar: es donde niños, niñas y adolescentes pasan buena parte del día, comen, juegan, se relacionan y aprenden hábitos. Una escuela promotora de salud se organiza para que todo eso sume a su bienestar, y el centro de salud es un aliado natural.",
+   "claves": [
+    "La OMS y la UNESCO lanzaron en 2021 unos estándares mundiales para que cada escuela sea promotora de salud.",
+    "El enfoque abarca a toda la comunidad educativa: alumnado, profesorado, familias, entorno y servicios de salud.",
+    "No se trata de dar charlas sueltas, sino de cambiar políticas, currículo, entornos y relaciones.",
+    "La salud emocional, la alimentación, la actividad física y la convivencia son áreas clave.",
+    "Atención primaria aporta datos, conocimiento técnico y continuidad, pero el protagonismo es de la propia escuela."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Una escuela promotora de salud es un centro educativo que refuerza de forma constante su capacidad de ser un entorno saludable para vivir, aprender y trabajar. La idea no es nueva, pero en 2021 la OMS y la UNESCO la actualizaron con el documento «Making every school a health-promoting school: global standards and indicators», basado en la revisión de políticas y guías de 91 países.",
+      "Estos estándares se dirigen a los gobiernos y a los sistemas educativos, y buscan que todas las escuelas promuevan habilidades para la vida, competencias cognitivas y socioemocionales y estilos de vida saludables. Se organizan en ocho estándares que abarcan desde las políticas y los recursos hasta el entorno físico y social y los servicios de salud escolares."
+     ],
+     "ul": [
+      "Políticas y recursos públicos que apoyen la salud en la escuela.",
+      "Gobernanza y liderazgo escolar, con participación de alumnado y familias.",
+      "Currículo que incluya la salud de forma transversal.",
+      "Entornos sociales y emocionales seguros, sin violencia ni acoso.",
+      "Entornos físicos saludables: agua, comedor, patio, movilidad activa.",
+      "Servicios de salud escolares o vinculados a la escuela."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Según la OMS y la UNESCO, la iniciativa pretende mejorar la salud y el bienestar de 1.900 millones de niños, niñas y adolescentes en edad escolar. Muchos de los problemas que llegan a la consulta de pediatría, medicina de familia y enfermería, como el sedentarismo, el exceso de peso, el malestar emocional, el acoso o el consumo de tabaco, alcohol y pantallas, tienen raíces en los entornos donde crecen.",
+      "El Marco Estratégico para la Atención Primaria y Comunitaria y el Plan de Acción de Atención Primaria y Comunitaria 2025-2027 impulsan la orientación comunitaria y el trabajo intersectorial. La escuela es uno de los socios más naturales: está en el mismo barrio, atiende a la misma población y comparte objetivos."
+     ]
+    },
+    {
+     "h": "Cómo colabora el centro de salud",
+     "ul": [
+      "Participar en la comisión de salud del centro educativo o en mesas intersectoriales del barrio.",
+      "Compartir datos del diagnóstico de salud de la zona para priorizar temas con la comunidad educativa.",
+      "Apoyar proyectos concretos: patios activos, caminos escolares seguros, comedores saludables, educación afectivo-sexual, bienestar emocional.",
+      "Ofrecer formación al profesorado y a las familias en temas acordados, evitando charlas aisladas sin continuidad.",
+      "Coordinar la atención al alumnado con enfermedades crónicas (diabetes, asma, epilepsia, alergias graves) y los planes de actuación en el centro.",
+      "Facilitar circuitos claros ante situaciones de riesgo: malestar emocional, sospecha de maltrato, acoso o consumo de sustancias.",
+      "Promover la participación real del alumnado en la identificación de problemas y soluciones."
+     ]
+    },
+    {
+     "h": "Qué pueden hacer las familias y el alumnado",
+     "ul": [
+      "Implicarse en el consejo escolar, la asociación de familias o la comisión de salud.",
+      "Apoyar la movilidad activa: ir andando o en bicicleta cuando sea seguro.",
+      "Proponer mejoras concretas del patio, el comedor o los espacios de descanso.",
+      "Hablar con el equipo docente y con el centro de salud si un niño o niña tiene necesidades de salud específicas.",
+      "Para el alumnado: participar en las decisiones y expresar qué les preocupa; su mirada suele detectar problemas que los adultos no ven."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería familiar y comunitaria, en especial donde existe enfermería escolar o referente de salud escolar, suele liderar la colaboración. Pediatría y medicina de familia aportan conocimiento clínico y continuidad; trabajo social, la conexión con servicios sociales y recursos comunitarios. Salud pública y los ayuntamientos completan la red.",
+      "La guía del Ministerio de Sanidad sobre la implementación local de la Estrategia de Promoción de la Salud y Prevención propone abordar la salud en los entornos donde vive la gente, incluido el educativo, de forma coordinada con los municipios."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta en el centro de salud si un niño o niña tiene una enfermedad crónica y el colegio necesita un plan de actuación.",
+      "Pide orientación si notas cambios de conducta, aislamiento, tristeza persistente o rechazo a ir a clase.",
+      "Contacta con el equipo si sospechas acoso, violencia o consumo de sustancias.",
+      "Llama al 112 ante una emergencia en el centro escolar: dificultad para respirar, reacción alérgica grave, convulsión prolongada o pérdida de conciencia."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: una escuela promotora de salud es la que organiza muchas charlas de salud. Realidad: lo que cuenta es cambiar entornos, normas y relaciones de forma sostenida, no las actividades aisladas.",
+      "Mito: la salud es cosa del centro de salud, no del colegio. Realidad: buena parte de la salud se construye en los entornos cotidianos, y la escuela es uno de los más importantes.",
+      "Mito: el alumnado solo recibe las actividades. Realidad: su participación activa es uno de los pilares de los estándares de la OMS y la UNESCO."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cómo sé si el colegio de mis hijos es promotor de salud?",
+     "a": "Pregunta en el centro si participa en alguna red autonómica de escuelas promotoras de salud o si tiene una comisión o proyecto de salud. Más allá del nombre, fíjate en el comedor, el patio, la convivencia y la participación del alumnado."
+    },
+    {
+     "q": "¿Puede el centro de salud ir al colegio?",
+     "a": "Sí, la colaboración entre centros de salud y centros educativos es habitual, aunque su forma varía entre comunidades autónomas. Lo ideal es que sea continuada y responda a necesidades acordadas con la comunidad educativa."
+    },
+    {
+     "q": "¿Qué pasa con el alumnado con enfermedades crónicas?",
+     "a": "El equipo de atención primaria puede ayudar a elaborar planes de actuación y a formar al personal del centro, en coordinación con la familia y, cuando existe, con la enfermería escolar."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Health-promoting schools",
+   "resumen": "What a health-promoting school is, what the WHO and UNESCO standards propose and how the health centre works with schools.",
+   "lead": "School is much more than the place where children learn to read and count: it is where they spend much of the day, eat, play, make friends and pick up habits. A health-promoting school organises itself so that all of this adds to their wellbeing, and the local health centre is a natural ally.",
+   "claves": [
+    "In 2021 WHO and UNESCO launched global standards so that every school can become health-promoting.",
+    "The approach covers the whole school community: pupils, staff, families, surroundings and health services.",
+    "It is not about one-off talks but about changing policies, curriculum, environments and relationships.",
+    "Emotional health, food, physical activity and a safe school climate are key areas.",
+    "Primary care brings data, technical knowledge and continuity, but the school itself takes the lead."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A health-promoting school constantly strengthens its capacity as a healthy setting for living, learning and working. The idea is not new, but in 2021 WHO and UNESCO updated it with the publication Making every school a health-promoting school: global standards and indicators, based on a review of policies and guidance from 91 countries.",
+      "The standards are aimed at governments and education systems, and seek to ensure that all schools promote life skills, cognitive and socio-emotional skills and healthy lifestyles. There are eight standards, ranging from policies and resources to the physical and social environment and school health services."
+     ],
+     "ul": [
+      "Government policies and resources that support health in schools.",
+      "School governance and leadership, with pupils and families taking part.",
+      "A curriculum that includes health across subjects.",
+      "Safe social and emotional environments, free from violence and bullying.",
+      "Healthy physical environments: drinking water, canteen, playground, active travel.",
+      "School-based or school-linked health services."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "According to WHO and UNESCO, the initiative aims to improve the health and wellbeing of 1.9 billion school-age children and adolescents. Many of the problems seen by paediatricians, GPs and nurses, such as inactivity, excess weight, emotional distress, bullying, or the use of tobacco, alcohol and screens, have roots in the settings where children grow up.",
+      "Spain's Strategic Framework for Primary and Community Care and its Primary and Community Care Action Plan 2025-2027 promote a community orientation and cross-sector working. Schools are among the most natural partners: they are in the same neighbourhood, serve the same population and share the same goals."
+     ]
+    },
+    {
+     "h": "How the health centre collaborates",
+     "ul": [
+      "Joining the school's health committee or local cross-sector groups.",
+      "Sharing data from the area's health needs assessment to set priorities with the school community.",
+      "Supporting specific projects: active playgrounds, safe routes to school, healthy school meals, relationships and sex education, emotional wellbeing.",
+      "Offering training for staff and families on agreed topics, avoiding isolated talks with no follow-up.",
+      "Coordinating care for pupils with long-term conditions (diabetes, asthma, epilepsy, severe allergies) and their in-school action plans.",
+      "Agreeing clear pathways for risk situations: emotional distress, suspected abuse, bullying or substance use.",
+      "Encouraging pupils to take a real part in identifying problems and solutions."
+     ]
+    },
+    {
+     "h": "What families and pupils can do",
+     "ul": [
+      "Get involved in the school council, parents' association or health committee.",
+      "Support active travel: walking or cycling to school when it is safe.",
+      "Suggest concrete improvements to the playground, canteen or quiet spaces.",
+      "Talk to teachers and the health centre if a child has specific health needs.",
+      "For pupils: take part in decisions and say what worries you; young people often notice problems adults miss."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Community nurses, especially where there is a school nurse or school health lead, usually head the collaboration. Paediatricians and GPs bring clinical knowledge and continuity; social workers link with social services and community resources. Public health teams and local councils complete the network.",
+      "The Spanish Ministry of Health's guidance on local implementation of the Health Promotion and Prevention Strategy proposes tackling health in the settings where people live, including schools, in coordination with local authorities."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Contact the health centre if a child has a long-term condition and the school needs an action plan.",
+      "Ask for advice if you notice changes in behaviour, withdrawal, persistent sadness or refusal to go to school.",
+      "Contact the team if you suspect bullying, violence or substance use.",
+      "Call your local emergency number (112 in Europe) for an emergency at school: difficulty breathing, severe allergic reaction, prolonged seizure or loss of consciousness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a health-promoting school is one that holds lots of health talks. Fact: what counts is lasting change to settings, rules and relationships, not isolated activities.",
+      "Myth: health is the health centre's job, not the school's. Fact: much of health is built in everyday settings, and school is one of the most important.",
+      "Myth: pupils simply receive the activities. Fact: their active participation is one of the pillars of the WHO and UNESCO standards."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I know if my children's school is health-promoting?",
+     "a": "Ask whether it belongs to a regional network of health-promoting schools or has a health committee or project. Beyond the label, look at the canteen, the playground, the school climate and how much pupils are involved."
+    },
+    {
+     "q": "Can the health centre come into school?",
+     "a": "Yes, collaboration between health centres and schools is common, although its form varies between Spanish regions. Ideally it is ongoing and responds to needs agreed with the school community."
+    },
+    {
+     "q": "What about pupils with long-term conditions?",
+     "a": "The primary care team can help draw up action plans and train school staff, in coordination with the family and, where available, the school nurse."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Making every school a health-promoting school: global standards and indicators",
+    "org": "OMS y UNESCO",
+    "year": 2021,
+    "url": "https://healtheducationresources.unesco.org/library/documents/making-every-school-health-promoting-school-global-standards-and-indicators"
+   },
+   {
+    "t": "UNESCO and WHO urge countries to make every school a health-promoting school",
+    "org": "Organización Mundial de la Salud (OMS) y UNESCO",
+    "year": 2021,
+    "url": "https://www.who.int/news/item/22-06-2021-unesco-and-who-urge-countries-to-make-every-school-a-health-promoting-school"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Implementación local de la Estrategia de Promoción de la Salud y Prevención en el SNS",
+    "org": "Ministerio de Sanidad",
+    "year": 2015,
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/entornosSaludables/local/estrategia/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "salud-escolar",
+   "bienestar-emocional-en-adolescentes",
+   "actividad-fisica-y-alimentacion",
+   "participacion-comunitaria",
+   "activos-para-la-salud"
+  ]
+ },
+ {
+  "slug_es": "ciudades-y-entornos-saludables",
+  "img_query": "people walking urban park",
+  "foto": {
+   "id": "mb9VJnOslu8",
+   "raw": "https://images.unsplash.com/photo-1758461340739-07b820ea2d3e?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBjaXR5JTIwcGFyayUyMGJpY3ljbGVzfGVufDF8MHx8fDE3OTY0Mjg5MzV8Mg&ixlib=rb-4.1.0",
+   "alt_en": "People walking and jogging in a modern urban park",
+   "alt_es": "Personas paseando y corriendo en un parque urbano moderno",
+   "author": "viktor rejent",
+   "author_url": "https://unsplash.com/@viktor_rejent",
+   "page": "https://unsplash.com/photos/people-walking-and-jogging-in-a-modern-urban-park-mb9VJnOslu8",
+   "w": 4608,
+   "h": 3072
+  },
+  "es": {
+   "titulo": "Ciudades y entornos saludables",
+   "resumen": "Cómo influyen el barrio, el urbanismo, la movilidad y los espacios verdes en la salud, y qué papel tienen los municipios y la atención primaria.",
+   "lead": "Que haya aceras anchas, sombra, bancos, parques cercanos, aire limpio y transporte público no es solo una cuestión de urbanismo: es salud. Las ciudades y pueblos saludables ponen la salud en el centro de sus decisiones, y la atención primaria puede aportar su mirada desde el barrio.",
+   "claves": [
+    "Buena parte de la salud se decide fuera del sistema sanitario: en la vivienda, el barrio, el trabajo y la movilidad.",
+    "El movimiento de Ciudades Saludables de la OMS impulsa que los gobiernos locales incluyan la salud y la equidad en todas sus políticas.",
+    "La Red Española de Ciudades Saludables funciona como sección de la FEMP desde 1988.",
+    "En 2026 el Ministerio de Sanidad y la FEMP firmaron un nuevo convenio para apoyar la red y la implementación local de la Estrategia de Promoción de la Salud.",
+    "El equipo de atención primaria aporta datos, conocimiento del territorio y conexión con las personas."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Un entorno saludable es aquel que facilita las opciones saludables y protege frente a los riesgos: un barrio donde se puede caminar con seguridad, con zonas verdes y de sombra, con aire de calidad, con viviendas dignas, con lugares de encuentro y con acceso a alimentos frescos y a servicios. Una ciudad saludable es la que se compromete, a través de su gobierno local, a mejorar estas condiciones de forma planificada y participativa.",
+      "La Red Europea de Ciudades Saludables de la OMS trabaja por fases de cinco años con criterios de pertenencia renovados. En España, la Red Española de Ciudades Saludables se constituyó como sección de la Federación Española de Municipios y Provincias (FEMP) el 21 de noviembre de 1988 y sigue los principios del proyecto de la OMS."
+     ],
+     "ul": [
+      "Urbanismo y movilidad: espacios peatonales, carriles bici, transporte público accesible.",
+      "Medio ambiente: calidad del aire, ruido, zonas verdes, adaptación al calor.",
+      "Vivienda: condiciones adecuadas, accesibilidad, eficiencia energética.",
+      "Cohesión social: espacios de encuentro, participación vecinal, lucha contra la soledad.",
+      "Alimentación: mercados de proximidad, oferta saludable, huertos urbanos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El informe mundial de la OMS sobre determinantes sociales de la equidad en salud (2025) recuerda que las condiciones en que las personas nacen, crecen, viven, trabajan y envejecen explican gran parte de las desigualdades en salud. Las guías de la OMS sobre vivienda y salud muestran cómo factores como el frío, el calor, la humedad o la falta de accesibilidad afectan a la salud.",
+      "En la consulta se ven las consecuencias: personas mayores que no salen porque no hay ascensor o bancos, niños sin espacios para jugar, enfermedades respiratorias en viviendas húmedas, soledad en barrios sin lugares de encuentro. El Marco Estratégico para la Atención Primaria y Comunitaria pide orientar los servicios a la comunidad y trabajar con otros sectores, especialmente con los ayuntamientos."
+     ]
+    },
+    {
+     "h": "Cómo participa el centro de salud",
+     "ul": [
+      "Aportar datos y conocimiento al diagnóstico de salud del barrio o municipio, junto con salud pública.",
+      "Participar en mesas intersectoriales o consejos de salud municipales.",
+      "Señalar problemas del entorno que se repiten en la consulta, como barreras arquitectónicas, puntos de calor o falta de iluminación.",
+      "Colaborar en el mapeo de activos para la salud y recomendar su uso desde la consulta.",
+      "Apoyar proyectos municipales: rutas saludables, caminos escolares, planes contra el calor, programas contra la soledad no deseada.",
+      "Contribuir a evaluar el impacto en salud de las políticas locales."
+     ]
+    },
+    {
+     "h": "Qué pueden hacer las personas",
+     "ul": [
+      "Conocer los recursos del barrio: parques, rutas, centros cívicos, asociaciones, mercados.",
+      "Participar en asociaciones vecinales, consejos de salud o procesos participativos del ayuntamiento.",
+      "Moverse de forma activa siempre que sea posible: caminar, ir en bicicleta, usar el transporte público.",
+      "Comunicar al ayuntamiento problemas del entorno: aceras en mal estado, falta de bancos o sombra, cruces peligrosos.",
+      "Cuidar los espacios comunes y apoyar iniciativas vecinales que mejoren la convivencia."
+     ]
+    },
+    {
+     "h": "El papel del equipo y de los municipios",
+     "p": [
+      "Los ayuntamientos tienen competencias clave en urbanismo, movilidad, medio ambiente, servicios sociales y salud pública local. La guía del Ministerio de Sanidad sobre la implementación local de la Estrategia de Promoción de la Salud y Prevención propone que los municipios se adhieran, constituyan una mesa intersectorial e identifiquen y difundan los recursos comunitarios. El convenio firmado el 1 de abril de 2026 entre el Ministerio de Sanidad y la FEMP da continuidad a este trabajo.",
+      "Dentro del equipo de atención primaria, enfermería comunitaria, trabajo social y medicina de familia suelen ser los perfiles más implicados, pero toda la plantilla puede aportar su conocimiento del territorio. La guía «Acción comunitaria para ganar salud» del Ministerio ofrece orientaciones prácticas para este trabajo en red."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Comenta en la consulta si tu vivienda o tu barrio afectan a tu salud: humedad, frío, calor, ruido, barreras para salir.",
+      "Pide orientación a trabajo social si las condiciones de la vivienda son inadecuadas o inseguras.",
+      "Durante olas de calor, consulta si tienes enfermedades crónicas o tomas medicación que pueda verse afectada.",
+      "Llama al 112 ante un golpe de calor (confusión, piel muy caliente, desmayo), una intoxicación por monóxido de carbono o cualquier emergencia vital."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la salud depende sobre todo de los hábitos individuales. Realidad: los hábitos importan, pero están condicionados por el entorno; es más fácil caminar si hay aceras seguras y parques cerca.",
+      "Mito: el urbanismo no tiene nada que ver con la medicina. Realidad: las decisiones sobre calles, vivienda o transporte tienen efectos medibles sobre la salud y las desigualdades.",
+      "Mito: solo las grandes ciudades pueden ser saludables. Realidad: municipios de todos los tamaños pueden adherirse a redes y desarrollar proyectos de salud local."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cómo sé si mi municipio forma parte de la Red de Ciudades Saludables?",
+     "a": "Puedes consultarlo en la web de la FEMP o en tu ayuntamiento. También puedes preguntar si tu municipio está adherido a la Estrategia de Promoción de la Salud y Prevención del Ministerio de Sanidad."
+    },
+    {
+     "q": "¿Qué puede hacer el centro de salud por mi barrio?",
+     "a": "Puede aportar datos y conocimiento al diagnóstico de salud, participar en espacios intersectoriales, apoyar proyectos comunitarios y recomendar recursos del barrio a las personas que atiende."
+    },
+    {
+     "q": "¿Los espacios verdes mejoran realmente la salud?",
+     "a": "Las guías de la OMS reconocen que el entorno físico y la vivienda influyen en la salud. Los espacios verdes accesibles facilitan la actividad física, el encuentro social y el descanso, y ayudan a mitigar el calor."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Healthy cities and environments",
+   "resumen": "How neighbourhoods, urban design, transport and green spaces shape health, and the roles of local authorities and primary care.",
+   "lead": "Wide pavements, shade, benches, nearby parks, clean air and public transport are not just planning issues: they are health. Healthy cities and towns put health at the heart of their decisions, and primary care can contribute its view from the neighbourhood.",
+   "claves": [
+    "Much of health is decided outside the health system: in housing, neighbourhoods, work and transport.",
+    "The WHO Healthy Cities movement encourages local governments to put health and equity into all their policies.",
+    "The Spanish Healthy Cities Network has been a section of the Spanish Federation of Municipalities and Provinces (FEMP) since 1988.",
+    "In 2026 the Spanish Ministry of Health and the FEMP signed a new agreement to support the network and local implementation of the Health Promotion Strategy.",
+    "The primary care team contributes data, local knowledge and links with people."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A healthy environment makes healthy choices easier and protects against risks: a neighbourhood where it is safe to walk, with green and shaded areas, good air quality, decent housing, places to meet and access to fresh food and services. A healthy city is one whose local government commits to improving these conditions in a planned, participatory way.",
+      "The WHO European Healthy Cities Network works in five-year phases with renewed membership criteria. In Spain, the Spanish Healthy Cities Network was set up as a section of the FEMP on 21 November 1988 and follows the principles of the WHO project."
+     ],
+     "ul": [
+      "Urban design and transport: pedestrian areas, cycle lanes, accessible public transport.",
+      "Environment: air quality, noise, green spaces, adaptation to heat.",
+      "Housing: adequate conditions, accessibility, energy efficiency.",
+      "Social cohesion: meeting places, neighbourhood participation, tackling loneliness.",
+      "Food: local markets, healthy options, community gardens."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "WHO's World report on social determinants of health equity (2025) points out that the conditions in which people are born, grow, live, work and age explain much of the inequality in health. The WHO Housing and health guidelines show how cold, heat, damp or lack of accessibility affect health.",
+      "The consequences show up in the surgery: older people who stay indoors because there is no lift or nowhere to rest, children with no space to play, respiratory illness in damp homes, loneliness in neighbourhoods without meeting places. Spain's Strategic Framework for Primary and Community Care calls for services oriented to the community and working with other sectors, especially local councils."
+     ]
+    },
+    {
+     "h": "How the health centre takes part",
+     "ul": [
+      "Contributing data and knowledge to the neighbourhood or town health needs assessment, together with public health.",
+      "Taking part in cross-sector groups or local health councils.",
+      "Flagging environmental problems that keep coming up in consultations, such as physical barriers, heat hotspots or poor lighting.",
+      "Helping map community health assets and recommending them from the surgery.",
+      "Supporting council projects: healthy walking routes, safe routes to school, heat plans, programmes against unwanted loneliness.",
+      "Helping assess the health impact of local policies."
+     ]
+    },
+    {
+     "h": "What people can do",
+     "ul": [
+      "Get to know local resources: parks, routes, community centres, associations, markets.",
+      "Join residents' associations, health councils or council participation processes.",
+      "Travel actively whenever possible: walking, cycling, using public transport.",
+      "Report environmental problems to the council: broken pavements, lack of benches or shade, dangerous crossings.",
+      "Look after shared spaces and support neighbourhood initiatives that improve community life."
+     ]
+    },
+    {
+     "h": "The role of the team and local authorities",
+     "p": [
+      "Local councils hold key powers over planning, transport, environment, social services and local public health. The Spanish Ministry of Health's guidance on local implementation of the Health Promotion and Prevention Strategy proposes that municipalities sign up, set up a cross-sector working group and identify and publicise community resources. The agreement signed on 1 April 2026 between the Ministry of Health and the FEMP continues this work.",
+      "Within the primary care team, community nurses, social workers and GPs are usually the most involved, but all staff can share their knowledge of the area. The Ministry's guide Community action for health offers practical advice for this networked approach."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Mention in your appointment if your home or neighbourhood affects your health: damp, cold, heat, noise, barriers to going out.",
+      "Ask a social worker for advice if your housing is inadequate or unsafe.",
+      "During heatwaves, seek advice if you have long-term conditions or take medicines that may be affected.",
+      "Call your local emergency number (112 in Europe) for heatstroke (confusion, very hot skin, fainting), carbon monoxide poisoning or any life-threatening emergency."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: health depends mainly on individual habits. Fact: habits matter, but they are shaped by surroundings; walking is easier with safe pavements and parks nearby.",
+      "Myth: urban planning has nothing to do with medicine. Fact: decisions about streets, housing and transport have measurable effects on health and inequality.",
+      "Myth: only big cities can be healthy. Fact: towns of every size can join networks and develop local health projects."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I know if my town belongs to the Healthy Cities Network?",
+     "a": "In Spain you can check on the FEMP website or ask your local council. You can also ask whether your municipality has signed up to the Ministry of Health's Health Promotion and Prevention Strategy."
+    },
+    {
+     "q": "What can the health centre do for my neighbourhood?",
+     "a": "It can contribute data and knowledge to the health needs assessment, take part in cross-sector forums, support community projects and recommend local resources to the people it sees."
+    },
+    {
+     "q": "Do green spaces really improve health?",
+     "a": "WHO guidance recognises that the physical environment and housing influence health. Accessible green spaces make physical activity, social contact and rest easier, and help reduce heat."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Convenio entre el Ministerio de Sanidad y la Federación Española de Municipios y Provincias para el desarrollo de la Red Española de Ciudades Saludables y la implementación local de la Estrategia de Promoción de la Salud y Prevención (BOE-A-2026-8270)",
+    "org": "Ministerio de Sanidad y FEMP",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/en/areas/promocionPrevencion/entornosSaludables/local/estrategia/docs/convenioSanidad-FEMP_BOE-A-2026-8270.pdf"
+   },
+   {
+    "t": "Implementación local de la Estrategia de Promoción de la Salud y Prevención en el SNS",
+    "org": "Ministerio de Sanidad",
+    "year": 2015,
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/entornosSaludables/local/estrategia/home.htm"
+   },
+   {
+    "t": "World report on social determinants of health equity",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/teams/social-determinants-of-health/equity-and-health/world-report-on-social-determinants-of-health-equity"
+   },
+   {
+    "t": "WHO Housing and health guidelines",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2018,
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK535293"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   },
+   {
+    "t": "Acción comunitaria para ganar salud. O cómo trabajar en red para mejorar las condiciones de vida",
+    "org": "Ministerio de Sanidad",
+    "year": 2021,
+    "url": "https://riojasalud.es/files/content/ciudadanos/escuela-salud/la-salud-en-tu-comunidad/salud-local-y-ambiental/2020_MS_GUIA%20de%20Acci%C3%B3n%20comunitaria%20para%20ganar%20salud.pdf"
+   }
+  ],
+  "relacionadas": [
+   "determinantes-sociales",
+   "vivienda-entorno-y-salud",
+   "participacion-comunitaria",
+   "sostenibilidad-ambiental",
+   "activos-para-la-salud"
+  ]
+ },
+ {
+  "slug_es": "paseos-saludables-y-actividad-fisica-comunitaria",
+  "img_query": "group walking outdoors",
+  "foto": {
+   "id": "Q6sRAxsAX68",
+   "raw": "https://images.unsplash.com/photo-1536408157291-aef6d736e2cd?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8Z3JvdXAlMjBvZiUyMG9sZGVyJTIwYWR1bHRzJTIwd2Fsa2luZ3xlbnwxfDB8fHwxNzk2NDI4OTM1fDI&ixlib=rb-4.1.0",
+   "alt_en": "Four people walking together outdoors",
+   "alt_es": "Cuatro personas caminando juntas al aire libre",
+   "author": "sk",
+   "author_url": "https://unsplash.com/@rollelflex_graphy726",
+   "page": "https://unsplash.com/photos/four-people-walking-Q6sRAxsAX68",
+   "w": 4895,
+   "h": 2934
+  },
+  "es": {
+   "titulo": "Paseos saludables y actividad física comunitaria",
+   "resumen": "Qué son los paseos saludables y otras actividades físicas en grupo, qué beneficios tienen y cómo se recomiendan desde el centro de salud.",
+   "lead": "Caminar en grupo por el barrio, a un ritmo cómodo y con alguien que guía, parece algo sencillo. Y lo es. Precisamente por eso los paseos saludables y otras actividades físicas comunitarias son una de las herramientas más accesibles para moverse más, conocer gente y cuidar la salud.",
+   "claves": [
+    "La OMS recomienda a las personas adultas entre 150 y 300 minutos semanales de actividad física moderada, o su equivalente vigorosa.",
+    "Según la OMS, en 2022 alrededor del 31 % de las personas adultas del mundo no alcanzaban un nivel suficiente de actividad física.",
+    "Una revisión sistemática de 2015 asoció los grupos de caminata con mejoras en la tensión arterial, la composición corporal, la forma física y la depresión.",
+    "La dimensión social del grupo ayuda a mantener la actividad y a reducir la soledad.",
+    "Desde el centro de salud pueden recomendarse como activo para la salud, adaptando la propuesta a cada persona."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Los paseos saludables son caminatas en grupo, de duración y ritmo adaptados, por rutas señalizadas o conocidas del barrio o del municipio. Suelen tener una persona dinamizadora, que puede ser profesional sanitaria, técnica municipal o voluntaria formada, y se repiten con regularidad, por ejemplo una o varias veces por semana.",
+      "Forman parte de una familia más amplia de actividades físicas comunitarias: gimnasia en parques, grupos de baile, taichí, bicicleta, programas de ejercicio para personas mayores o rutas escolares a pie. Lo que las caracteriza es que son abiertas, accesibles, de bajo coste y se apoyan en los recursos del propio territorio."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Las directrices de la OMS de 2020 sobre actividad física y comportamiento sedentario recomiendan que todas las personas adultas acumulen entre 150 y 300 minutos semanales de actividad moderada, o entre 75 y 150 minutos de actividad vigorosa, o una combinación equivalente, además de ejercicios de fortalecimiento muscular y de reducir el tiempo sentado. Incluyen recomendaciones específicas para personas con enfermedades crónicas o discapacidad.",
+      "Sin embargo, según el Observatorio Mundial de la Salud de la OMS, alrededor del 31 % de las personas adultas tenían un nivel insuficiente de actividad física en 2022. En la consulta, aconsejar «camine más» rara vez basta: hace falta saber dónde, con quién y cómo.",
+      "Una revisión sistemática y metaanálisis publicada en British Journal of Sports Medicine (Hanson y Jones, 2015), con 42 estudios y 1.843 participantes, asoció los grupos de caminata con reducciones de la tensión arterial, la frecuencia cardiaca en reposo, la grasa corporal, el índice de masa corporal y el colesterol total, y con mejoras en la capacidad aeróbica, la función física y las puntuaciones de depresión, con muy pocos efectos adversos y buena adherencia."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Preguntar por la actividad física habitual como parte de la consulta, igual que por el tabaco o la alimentación.",
+      "Explorar qué le gusta a la persona, qué le frena (dolor, miedo a caerse, falta de compañía, horarios) y qué recursos conoce.",
+      "Recomendar actividades concretas del barrio como activo para la salud, siguiendo guías como la de recomendación de activos de Aragón.",
+      "Adaptar la propuesta a la situación clínica: enfermedad cardiaca, respiratoria, artrosis, diabetes o fragilidad.",
+      "Colaborar con el ayuntamiento y las asociaciones para crear o mantener rutas y grupos.",
+      "Hacer seguimiento: preguntar en la siguiente visita cómo ha ido y qué ha cambiado."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Empezar poco a poco: unos minutos al día ya cuentan, y se puede ir aumentando.",
+      "Buscar un grupo o una ruta cerca de casa; preguntar en el centro de salud, el centro cívico o el ayuntamiento.",
+      "Usar calzado cómodo, ropa adecuada a la temperatura y llevar agua.",
+      "Evitar las horas de más calor en verano y elegir rutas con sombra y bancos.",
+      "Combinar la caminata con ejercicios sencillos de fuerza y equilibrio, sobre todo a partir de cierta edad.",
+      "Invitar a alguien: caminar acompañado ayuda a mantener el hábito."
+     ]
+    },
+    {
+     "h": "El papel del equipo y de la comunidad",
+     "p": [
+      "Enfermería comunitaria suele impulsar y a veces dinamizar los paseos, en colaboración con medicina de familia, fisioterapia y trabajo social. Los ayuntamientos, las asociaciones vecinales, los clubes deportivos y el voluntariado son socios imprescindibles para que la actividad sea sostenible y no dependa solo del centro de salud.",
+      "La recomendación de activos para la salud conecta la consulta con estos recursos: no se trata de «recetar» un paseo, sino de acompañar a la persona para que encuentre una actividad que tenga sentido para ella y le resulte accesible."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta antes de empezar si tienes una enfermedad cardiaca, respiratoria u otra enfermedad crónica que no está estable, o si has tenido síntomas al hacer esfuerzo.",
+      "Comenta si aparecen dolor articular persistente, mareos o caídas al caminar.",
+      "Detén la actividad y consulta si notas falta de aire desproporcionada o palpitaciones.",
+      "Llama al 112 si aparece dolor u opresión en el pecho, desmayo, falta de aire intensa o signos de ictus durante o después del ejercicio."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: caminar no es ejercicio de verdad. Realidad: caminar a paso ligero es actividad física moderada y cuenta para las recomendaciones de la OMS.",
+      "Mito: si tengo una enfermedad crónica, es mejor no moverme. Realidad: para la mayoría de las personas con enfermedades crónicas, la actividad física adaptada es beneficiosa; conviene ajustarla con el equipo.",
+      "Mito: si no llego a 150 minutos, no sirve de nada. Realidad: cualquier aumento de actividad respecto a no hacer nada aporta beneficios."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cómo encuentro un grupo de paseos saludables?",
+     "a": "Pregunta en tu centro de salud, en el ayuntamiento o en el centro cívico. Muchas comunidades autónomas y municipios tienen mapas de rutas y de activos para la salud."
+    },
+    {
+     "q": "¿A qué ritmo debo caminar?",
+     "a": "Una referencia sencilla es caminar a un ritmo que te permita hablar pero no cantar. El grupo suele adaptar el ritmo a sus participantes."
+    },
+    {
+     "q": "¿Puedo participar si uso bastón o tengo poca movilidad?",
+     "a": "En muchos casos sí, con rutas cortas y llanas. Consulta con el equipo de atención primaria, que puede orientarte sobre la opción más adecuada y sobre la prevención de caídas."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Health walks and community physical activity",
+   "resumen": "What health walks and other group physical activities are, what benefits they bring and how primary care can recommend them.",
+   "lead": "Walking as a group around the neighbourhood, at a comfortable pace with someone leading, sounds simple. It is. That is exactly why health walks and other community physical activities are among the most accessible ways to move more, meet people and look after your health.",
+   "claves": [
+    "WHO recommends that adults do 150 to 300 minutes of moderate physical activity a week, or the vigorous equivalent.",
+    "According to WHO, around 31% of adults worldwide were not active enough in 2022.",
+    "A 2015 systematic review linked walking groups with improvements in blood pressure, body composition, fitness and depression.",
+    "The social side of a group helps people keep going and reduces loneliness.",
+    "Primary care can recommend them as a community health asset, tailored to each person."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Health walks are group walks, with length and pace adapted to participants, along signposted or familiar routes in the neighbourhood or town. They usually have a walk leader, who may be a health professional, a council officer or a trained volunteer, and take place regularly, for example once or several times a week.",
+      "They belong to a wider family of community physical activities: exercise in parks, dance groups, tai chi, cycling, exercise programmes for older people or walking routes to school. What they share is that they are open, accessible, low cost and built on local resources."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The 2020 WHO guidelines on physical activity and sedentary behaviour recommend that all adults accumulate 150 to 300 minutes a week of moderate activity, or 75 to 150 minutes of vigorous activity, or an equivalent combination, plus muscle-strengthening activities and less sitting time. They include specific recommendations for people with chronic conditions or disability.",
+      "Yet according to the WHO Global Health Observatory, around 31% of adults were insufficiently active in 2022. In the surgery, simply advising someone to walk more is rarely enough: people need to know where, with whom and how.",
+      "A systematic review and meta-analysis in the British Journal of Sports Medicine (Hanson and Jones, 2015), covering 42 studies and 1,843 participants, linked walking groups with reductions in blood pressure, resting heart rate, body fat, body mass index and total cholesterol, and with improvements in aerobic capacity, physical function and depression scores, with very few adverse effects and good adherence."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "ul": [
+      "Asking about usual physical activity as part of the consultation, just as with smoking or diet.",
+      "Exploring what the person enjoys, what holds them back (pain, fear of falling, lack of company, timing) and which resources they know.",
+      "Recommending specific local activities as community health assets, following guidance such as Aragon's guide to recommending health assets.",
+      "Tailoring the suggestion to the clinical situation: heart or lung disease, osteoarthritis, diabetes or frailty.",
+      "Working with the council and local groups to create or sustain routes and groups.",
+      "Following up: asking at the next visit how it went and what has changed."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Start gradually: a few minutes a day already counts, and you can build up.",
+      "Look for a group or route near home; ask at the health centre, community centre or council.",
+      "Wear comfortable shoes and clothing suited to the weather, and carry water.",
+      "Avoid the hottest hours in summer and choose routes with shade and benches.",
+      "Combine walking with simple strength and balance exercises, especially as you get older.",
+      "Invite someone along: walking with company helps keep the habit going."
+     ]
+    },
+    {
+     "h": "The role of the team and the community",
+     "p": [
+      "Community nurses often promote and sometimes lead the walks, working with GPs, physiotherapists and social workers. Local councils, residents' associations, sports clubs and volunteers are essential partners so that the activity lasts and does not depend solely on the health centre.",
+      "Recommending community health assets links the surgery with these resources: it is not about prescribing a walk, but about helping the person find an activity that makes sense to them and is within reach."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice before starting if you have heart, lung or another long-term condition that is not stable, or if you have had symptoms on exertion.",
+      "Mention persistent joint pain, dizziness or falls while walking.",
+      "Stop and seek advice if you feel unusually breathless or have palpitations.",
+      "Call your local emergency number (112 in Europe) for chest pain or tightness, fainting, severe breathlessness or signs of stroke during or after exercise."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: walking is not real exercise. Fact: brisk walking is moderate physical activity and counts towards the WHO recommendations.",
+      "Myth: with a long-term condition, it is better not to move. Fact: for most people with chronic conditions, adapted physical activity is beneficial; it is worth tailoring it with the team.",
+      "Myth: if I cannot reach 150 minutes, there is no point. Fact: any increase in activity compared with doing nothing brings benefits."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I find a health walk group?",
+     "a": "Ask at your health centre, local council or community centre. Many Spanish regions and towns have maps of walking routes and community health assets."
+    },
+    {
+     "q": "How fast should I walk?",
+     "a": "A simple guide is to walk at a pace where you can talk but not sing. Groups usually adapt their pace to participants."
+    },
+    {
+     "q": "Can I join if I use a walking stick or have limited mobility?",
+     "a": "Often yes, with short, flat routes. Ask your primary care team, who can advise on the best option and on preventing falls."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+    "org": "F. C. Bull et al., British Journal of Sports Medicine",
+    "year": 2020,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/7719906/"
+   },
+   {
+    "t": "Insufficient physical activity (indicator group). The Global Health Observatory",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "url": "https://www.who.int/data/gho/data/themes/topics/indicator-groups/insufficient-physical-activity-indicator-group"
+   },
+   {
+    "t": "Is there evidence that walking groups have health benefits? A systematic review and meta-analysis",
+    "org": "S. Hanson y A. Jones, British Journal of Sports Medicine",
+    "year": 2015,
+    "url": "https://bjsm.bmj.com/content/49/11/710"
+   },
+   {
+    "t": "Recomendación de Activos para la salud en Atención Primaria",
+    "org": "Estrategia de Atención Comunitaria, Departamento de Sanidad del Gobierno de Aragón",
+    "year": 2018,
+    "url": "https://atencioncomunitaria.aragon.es/wp-content/uploads/2018/09/Gu%C3%ADa-Recomendaci%C3%B3n-de-Activos-para-la-salud-en-Atenci%C3%B3n-Primaria-_9_2018-1.pdf"
+   },
+   {
+    "t": "Implementación local de la Estrategia de Promoción de la Salud y Prevención en el SNS",
+    "org": "Ministerio de Sanidad",
+    "year": 2015,
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/entornosSaludables/local/estrategia/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "recomendacion-de-activos-para-la-salud",
+   "actividad-fisica-y-alimentacion",
+   "vinculos-y-soledad-no-deseada",
+   "ejercicio-terapeutico",
+   "prevencion-de-caidas"
+  ]
+ },
+ {
+  "slug_es": "escuelas-de-pacientes",
+  "img_query": "group learning around table",
+  "foto": {
+   "id": "KdeqA3aTnBY",
+   "raw": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8c3VwcG9ydCUyMGdyb3VwJTIwbWVldGluZ3xlbnwxfDB8fHwxNzk2NDI4OTQ3fDI&ixlib=rb-4.1.0",
+   "alt_en": "People sitting around a table holding pens during a group session",
+   "alt_es": "Personas sentadas alrededor de una mesa con bolígrafos durante una sesión de grupo",
+   "author": "Dylan Gillis",
+   "author_url": "https://unsplash.com/@mainermedia",
+   "page": "https://unsplash.com/photos/people-sitting-on-chair-in-front-of-table-while-holding-pens-during-daytime-KdeqA3aTnBY",
+   "w": 5472,
+   "h": 3648
+  },
+  "es": {
+   "titulo": "Escuelas de pacientes",
+   "resumen": "Qué son las escuelas de pacientes y de salud para la ciudadanía, cómo funcionan, qué aportan y cómo se conectan con la atención primaria.",
+   "lead": "Aprender a convivir con una enfermedad crónica no se hace en una sola consulta. Las escuelas de pacientes ofrecen espacios donde personas con una misma situación, sus familias y profesionales comparten conocimientos y experiencias para ganar confianza y tomar mejores decisiones.",
+   "claves": [
+    "Las escuelas de pacientes son programas educativos dirigidos a pacientes, familiares y personas cuidadoras.",
+    "En España, la Red de Escuelas de Salud para la Ciudadanía nació en 2012, coordinada por el Ministerio de Sanidad dentro de la Estrategia de Cronicidad.",
+    "Muchas utilizan la formación entre iguales: pacientes formados enseñan a otros pacientes, junto con profesionales.",
+    "Su objetivo es reforzar la alfabetización en salud, el autocuidado y la participación en las decisiones.",
+    "Complementan, no sustituyen, el seguimiento por el equipo de atención primaria."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Una escuela de pacientes es un programa de formación, presencial o en línea, dirigido a personas que conviven con una enfermedad o situación de salud, y a sus familiares y personas cuidadoras. Ofrece información fiable, desarrolla habilidades prácticas y crea un espacio para compartir experiencias.",
+      "Muchas escuelas se basan en la formación entre iguales: personas que viven con la enfermedad, tras formarse, imparten los talleres a otras en su misma situación, a menudo junto con profesionales sanitarios que aportan la parte clínica. En Andalucía, por ejemplo, la Escuela de Pacientes se apoya en las aulas virtuales de la Escuela Andaluza de Salud Pública y sitúa a pacientes y familiares como protagonistas de la formación."
+     ],
+     "ul": [
+      "Talleres sobre enfermedades crónicas concretas: diabetes, insuficiencia cardiaca, EPOC, cáncer, fibromialgia, salud mental.",
+      "Formación para personas cuidadoras: movilizaciones, alimentación, manejo de situaciones difíciles, autocuidado.",
+      "Contenidos transversales: uso seguro de medicamentos, comunicación con profesionales, búsqueda de información fiable.",
+      "Materiales en línea: guías, vídeos, cursos y foros."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La mayor parte del cuidado de una enfermedad crónica ocurre fuera de la consulta: tomar la medicación, reconocer señales de alarma, ajustar la alimentación o la actividad, gestionar el estrés. Para ello hace falta conocimiento, habilidades y confianza, que se adquieren con tiempo y práctica.",
+      "Según el Ministerio de Sanidad, la Red de Escuelas de Salud para la Ciudadanía nace enmarcada en la Estrategia para el Abordaje de la Cronicidad del SNS, para facilitar información basada en la mejor evidencia disponible y promover el empoderamiento y la toma de decisiones informada. Se constituyó en 2012 y reúne escuelas y programas de las comunidades y ciudades autónomas, junto con organizaciones de pacientes.",
+      "El Marco Estratégico para la Atención Primaria y Comunitaria y el Plan de Acción 2025-2027 apuestan por una atención centrada en la persona, por el autocuidado y por la participación ciudadana, objetivos que las escuelas de pacientes ayudan a hacer realidad."
+     ]
+    },
+    {
+     "h": "Cómo se conecta con el centro de salud",
+     "ul": [
+      "Informar a las personas con enfermedades crónicas sobre las escuelas y talleres disponibles en su comunidad.",
+      "Recomendar recursos en línea fiables de la red, como alternativa a información de calidad dudosa.",
+      "Participar como profesionales en talleres o colaborar con pacientes formadores.",
+      "Organizar o apoyar grupos de educación para la salud en el propio centro, coordinados con la escuela de la comunidad.",
+      "Retomar en la consulta lo aprendido: dudas, objetivos, cambios que la persona quiere poner en marcha."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar en el centro de salud o en la web de su comunidad autónoma por la escuela de pacientes o de salud.",
+      "Elegir talleres que respondan a sus necesidades actuales, no a todo a la vez.",
+      "Participar con una persona de su entorno si lo desea; muchos talleres admiten familiares.",
+      "Llevar a la consulta lo aprendido y comentar qué quiere cambiar.",
+      "Valorar formarse como paciente formador o formadora si tiene experiencia y ganas de compartirla."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería familiar y comunitaria es la profesión más vinculada a la educación para la salud individual y grupal, pero medicina de familia, farmacia, fisioterapia, nutrición, psicología y trabajo social pueden contribuir según el tema. El reto es que la información sea coherente entre lo que se dice en la consulta y en la escuela, y que las personas con menos recursos o menor alfabetización en salud también puedan acceder.",
+      "Las escuelas de pacientes funcionan mejor cuando no son un recurso aislado, sino una pieza más del plan de cuidados acordado con cada persona y de la red de activos de la comunidad."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta con tu equipo si lo aprendido en un taller no encaja con tus indicaciones o te genera dudas.",
+      "No cambies ni suspendas tu medicación por lo aprendido en un curso sin hablarlo antes con tu equipo.",
+      "Pide cita si aparecen síntomas nuevos o empeoran los habituales.",
+      "Llama al 112 ante síntomas graves como dolor en el pecho, dificultad intensa para respirar, signos de ictus o pérdida de conciencia."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: las escuelas de pacientes son charlas donde solo hablan los médicos. Realidad: muchas se basan en la participación y en la formación entre iguales, y las personas con la enfermedad son protagonistas.",
+      "Mito: si voy a la escuela, ya no necesito el seguimiento del centro de salud. Realidad: son complementarias; lo aprendido se aprovecha mejor si se integra en el plan de cuidados.",
+      "Mito: son solo para personas recién diagnosticadas. Realidad: pueden ser útiles en cualquier momento, también para familiares y personas cuidadoras."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta participar?",
+     "a": "Las escuelas y talleres de los servicios públicos de salud suelen ser gratuitos. Consulta las condiciones en tu comunidad autónoma."
+    },
+    {
+     "q": "¿Hay opciones en línea?",
+     "a": "Sí. Muchas escuelas ofrecen cursos, vídeos y materiales en línea, y la web de la Red de Escuelas de Salud para la Ciudadanía del Ministerio de Sanidad reúne recursos de distintas comunidades."
+    },
+    {
+     "q": "¿Pueden participar familiares y personas cuidadoras?",
+     "a": "Sí. Muchas escuelas tienen talleres específicos para personas cuidadoras o admiten la participación conjunta."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Patient schools",
+   "resumen": "What patient and citizen health schools are, how they work, what they offer and how they connect with primary care.",
+   "lead": "Learning to live with a long-term condition does not happen in a single appointment. Patient schools offer spaces where people in the same situation, their families and professionals share knowledge and experience to build confidence and make better decisions.",
+   "claves": [
+    "Patient schools are education programmes for patients, relatives and carers.",
+    "In Spain, the Network of Citizen Health Schools was created in 2012, coordinated by the Ministry of Health within the Chronic Care Strategy.",
+    "Many use peer education: trained patients teach other patients, alongside professionals.",
+    "Their aim is to strengthen health literacy, self-care and participation in decisions.",
+    "They complement, but do not replace, follow-up by the primary care team."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A patient school is a training programme, in person or online, for people living with an illness or health condition, and for their relatives and carers. It provides reliable information, builds practical skills and creates a space to share experiences.",
+      "Many schools rely on peer education: people living with the condition, once trained, run workshops for others in the same situation, often alongside health professionals who cover the clinical side. In Andalusia, for example, the Patient School uses the virtual classrooms of the Andalusian School of Public Health and puts patients and relatives at the centre of the training."
+     ],
+     "ul": [
+      "Workshops on specific long-term conditions: diabetes, heart failure, COPD, cancer, fibromyalgia, mental health.",
+      "Training for carers: moving and handling, nutrition, coping with difficult situations, self-care.",
+      "Cross-cutting topics: safe use of medicines, communicating with professionals, finding reliable information.",
+      "Online materials: guides, videos, courses and forums."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most of the work of living with a long-term condition happens outside the consulting room: taking medicines, recognising warning signs, adjusting diet or activity, managing stress. This takes knowledge, skills and confidence, which come with time and practice.",
+      "According to the Spanish Ministry of Health, the Network of Citizen Health Schools was set up under the National Health System's Strategy for Chronic Care, to provide information based on the best available evidence and to promote empowerment and informed decision-making. It was established in 2012 and brings together schools and programmes from the autonomous regions and cities, together with patient organisations.",
+      "Spain's Strategic Framework for Primary and Community Care and the 2025-2027 Action Plan prioritise person-centred care, self-care and citizen participation, goals that patient schools help to achieve."
+     ]
+    },
+    {
+     "h": "How it connects with the health centre",
+     "ul": [
+      "Telling people with long-term conditions about the schools and workshops available in their region.",
+      "Recommending reliable online resources from the network as an alternative to information of doubtful quality.",
+      "Taking part as professionals in workshops or working with patient trainers.",
+      "Running or supporting health education groups at the health centre, coordinated with the regional school.",
+      "Picking up in consultations what people have learned: questions, goals and changes they want to make."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask at the health centre or on your regional health service website about the patient or health school.",
+      "Choose workshops that meet your current needs, rather than everything at once.",
+      "Bring someone close to you if you wish; many workshops welcome relatives.",
+      "Take what you have learned to your appointments and say what you want to change.",
+      "Consider training as a patient trainer if you have experience and want to share it."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Community nurses are the profession most closely linked to individual and group health education, but GPs, pharmacists, physiotherapists, dietitians, psychologists and social workers can all contribute depending on the topic. The challenge is to keep the messages consistent between the consultation and the school, and to ensure that people with fewer resources or lower health literacy can also take part.",
+      "Patient schools work best not as a stand-alone resource but as one more piece of the care plan agreed with each person and of the community's network of health assets."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Talk to your team if something learned in a workshop does not fit with your own advice or raises questions.",
+      "Do not change or stop your medicines because of something learned on a course without first discussing it with your team.",
+      "Book an appointment if new symptoms appear or usual ones get worse.",
+      "Call your local emergency number (112 in Europe) for serious symptoms such as chest pain, severe difficulty breathing, signs of stroke or loss of consciousness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: patient schools are lectures where only doctors speak. Fact: many are based on participation and peer education, with people living with the condition at the centre.",
+      "Myth: if I attend a school, I no longer need follow-up at the health centre. Fact: they are complementary; what you learn is most useful when built into your care plan.",
+      "Myth: they are only for people just diagnosed. Fact: they can help at any stage, and also help relatives and carers."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How much does it cost to take part?",
+     "a": "Schools and workshops run by public health services are usually free. Check the conditions in your region."
+    },
+    {
+     "q": "Are there online options?",
+     "a": "Yes. Many schools offer online courses, videos and materials, and the Spanish Ministry of Health's Network of Citizen Health Schools website brings together resources from different regions."
+    },
+    {
+     "q": "Can relatives and carers take part?",
+     "a": "Yes. Many schools have workshops specifically for carers or welcome joint participation."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Red de Escuelas de Salud para la Ciudadanía",
+    "org": "Ministerio de Sanidad",
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/redEscuelasSalud/home.htm"
+   },
+   {
+    "t": "Escuela de Pacientes de Andalucía (Boletín de la Agencia de Calidad del SNS, suplemento de impacto n.º 22)",
+    "org": "Ministerio de Sanidad",
+    "url": "https://www.sanidad.gob.es/organizacion/sns/planCalidadSNS/boletinAgencia/suplementoImpacto/22/herramientas2.html"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   },
+   {
+    "t": "Plan de Acción de Atención Primaria y Comunitaria 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://vsf-iwsold-pro-portal.sanidad.gob.es/areas/calidadAsistencial/estrategias/atencionPrimaria/docs/Plan_de_Accion_de_Atencion_Primaria_y_Comunitaria_2025-2027.pdf"
+   },
+   {
+    "t": "Acción comunitaria para ganar salud. O cómo trabajar en red para mejorar las condiciones de vida",
+    "org": "Ministerio de Sanidad",
+    "year": 2021,
+    "url": "https://riojasalud.es/files/content/ciudadanos/escuela-salud/la-salud-en-tu-comunidad/salud-local-y-ambiental/2020_MS_GUIA%20de%20Acci%C3%B3n%20comunitaria%20para%20ganar%20salud.pdf"
+   }
+  ],
+  "relacionadas": [
+   "autocuidado-acompanado",
+   "alfabetizacion-en-salud",
+   "grupos-de-apoyo-y-psicoeducacion",
+   "educacion-para-la-salud",
+   "decisiones-compartidas"
+  ]
+ }
+]

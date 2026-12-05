@@ -1,0 +1,924 @@
+[
+ {
+  "slug_es": "enfermedad-mental-grave",
+  "img_query": "supportive conversation couch",
+  "foto": {
+   "id": "lJw1bptCJYk",
+   "raw": "https://images.unsplash.com/photo-1683208231012-0995e510b219?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8c3VwcG9ydCUyMGdyb3VwJTIwY29udmVyc2F0aW9ufGVufDF8MHx8fDE3OTY0Mjg5NTF8Mg&ixlib=rb-4.1.0",
+   "alt_en": "A woman and a man talking and laughing together on a sofa",
+   "alt_es": "Una mujer y un hombre conversan y ríen juntos en un sofá",
+   "author": "Sweet Life",
+   "author_url": "https://unsplash.com/@sweetlifediabetes",
+   "page": "https://unsplash.com/photos/a-woman-sitting-on-a-couch-talking-to-a-man-lJw1bptCJYk",
+   "w": 5760,
+   "h": 3840
+  },
+  "es": {
+   "titulo": "Enfermedad mental grave",
+   "resumen": "Las personas con enfermedad mental grave viven menos por causas físicas evitables. Cómo puede la atención primaria cuidar su salud física y su inclusión.",
+   "lead": "La esquizofrenia, el trastorno bipolar o la depresión grave no son solo un asunto de salud mental. Las personas que conviven con ellos tienen una esperanza de vida claramente menor, sobre todo por enfermedades cardiovasculares, respiratorias y metabólicas que se pueden prevenir y tratar. La atención primaria tiene aquí un papel decisivo.",
+   "claves": [
+    "Según la OMS, las personas con trastornos mentales graves mueren entre 10 y 20 años antes que la población general, en su mayoría por causas físicas.",
+    "El tabaco, el sedentarismo, algunos efectos de los antipsicóticos y las barreras de acceso explican buena parte de esa brecha.",
+    "NICE recomienda que la atención primaria revise la salud física de estas personas al menos una vez al año.",
+    "El estigma también existe en la consulta: los síntomas físicos pueden atribuirse erróneamente a la enfermedad mental.",
+    "La coordinación con salud mental y el apoyo a la familia y la comunidad mejoran la vida diaria y la recuperación."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Se habla de enfermedad o trastorno mental grave para referirse a problemas de salud mental de larga evolución que afectan de forma importante al funcionamiento personal, social y laboral: sobre todo la esquizofrenia y otras psicosis, el trastorno bipolar y la depresión mayor grave o recurrente. No define a la persona: muchas personas con estos diagnósticos estudian, trabajan, crían a sus hijos y participan en su comunidad con los apoyos adecuados.",
+      "La OMS publicó en 2018 recomendaciones específicas para prevenir y tratar los problemas de salud física en adultos con trastornos mentales graves, que abarcan el abandono del tabaco, el control del peso, el consumo de sustancias, el riesgo cardiovascular, la diabetes, el VIH, la tuberculosis y las hepatitis."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La OMS señala que afecciones físicas prevenibles acortan la vida de estas personas entre 10 y 20 años, y que su salud física a menudo se pasa por alto, también en los propios sistemas sanitarios. El estándar de calidad del NICE para psicosis y esquizofrenia en adultos sitúa la diferencia de esperanza de vida entre 15 y 20 años y la relaciona en parte con enfermedades cardiovasculares y metabólicas que algunos antipsicóticos pueden empeorar.",
+      "La atención primaria es el lugar natural para el seguimiento físico: conoce a la persona a lo largo del tiempo, tiene programas de riesgo cardiovascular, diabetes y tabaquismo, y puede adaptar el acceso. En España, el Plan de Acción de Salud Mental 2025-2027 refuerza la coordinación entre atención primaria y salud mental."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La guía NICE CG178 recomienda que, cuando el seguimiento físico pasa a atención primaria, se revise al menos una vez al año, con especial atención a los problemas físicos más frecuentes en estas personas."
+     ],
+     "ul": [
+      "Peso, perímetro de cintura y tensión arterial, con registro de su evolución.",
+      "Glucosa o HbA1c y perfil lipídico, sobre todo al inicio o cambio de antipsicóticos.",
+      "Consumo de tabaco, alcohol y otras sustancias, con ofrecimiento activo de ayuda para dejar de fumar aunque haya habido intentos previos.",
+      "Programas combinados de alimentación saludable y actividad física.",
+      "Salud bucodental, vacunación, cribados de cáncer y salud sexual con los mismos criterios que el resto de la población.",
+      "Revisión de la medicación y de sus efectos adversos, en coordinación con salud mental."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Pide una revisión anual de tu salud física, aunque ya te sigan en salud mental.",
+      "Cuenta cualquier síntoma físico nuevo: tienes derecho a que se estudie igual que en cualquier otra persona.",
+      "Si fumas, pregunta por ayuda para dejarlo: es posible y el beneficio es grande.",
+      "Busca actividades de movimiento que te gusten y, si puedes, hazlas acompañado.",
+      "Lleva a consulta la lista de todos tus medicamentos y pregunta por sus efectos sobre el peso o el azúcar.",
+      "Si lo deseas, autoriza a una persona de confianza a acompañarte o a recibir información."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería familiar coordinan el seguimiento físico y la prevención; la enfermería suele liderar programas de hábitos saludables y el control de factores de riesgo. Trabajo social ayuda con vivienda, ingresos, empleo y apoyos comunitarios, que influyen tanto como los fármacos. El personal administrativo puede facilitar citas flexibles y recordatorios.",
+      "La relación con el equipo de salud mental debe ser fluida: planes compartidos, comunicación sobre cambios de tratamiento y acuerdos sobre quién hace qué. Las asociaciones de personas usuarias y familiares son aliadas valiosas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta si aumentas de peso rápidamente, tienes mucha sed u orinas mucho tras empezar o cambiar un tratamiento.",
+      "Pide cita si notas efectos adversos que te hacen querer dejar la medicación; no la suspendas sin hablarlo.",
+      "Ante ideas de suicidio, llama a la línea 024 o al 112.",
+      "Ante dolor en el pecho, dificultad para respirar, fiebre alta con rigidez o confusión, llama al 112."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: las personas con esquizofrenia no pueden dejar de fumar. Realidad: pueden, con apoyo adaptado, y lo agradecen.",
+      "Mito: si tiene una enfermedad mental, el síntoma físico será psicológico. Realidad: ese prejuicio retrasa diagnósticos; hay que explorarlo igual.",
+      "Mito: la enfermedad mental grave impide una vida plena. Realidad: con tratamiento y apoyos, la recuperación personal es posible.",
+      "Mito: son personas peligrosas. Realidad: es mucho más frecuente que sean víctimas de violencia que autoras."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Quién debe controlar mi salud física si me sigue salud mental?",
+     "a": "Lo habitual es que lo haga tu equipo de atención primaria, coordinado con salud mental. Pide al menos una revisión anual."
+    },
+    {
+     "q": "¿Los antipsicóticos engordan?",
+     "a": "Algunos pueden aumentar el peso, el azúcar o el colesterol. Por eso conviene medirlos al empezar y durante el tratamiento, y comentar alternativas con tu equipo, sin dejar la medicación por tu cuenta."
+    },
+    {
+     "q": "¿Puede venir un familiar a la consulta?",
+     "a": "Sí, si tú lo autorizas. Una persona de confianza puede ayudar a recordar información y a seguir el plan acordado."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Severe mental illness",
+   "resumen": "People with severe mental illness die earlier from preventable physical causes. How primary care can look after their physical health and inclusion.",
+   "lead": "Schizophrenia, bipolar disorder and severe depression are not only a mental health matter. People living with them have a clearly shorter life expectancy, mostly because of cardiovascular, respiratory and metabolic diseases that can be prevented and treated. Primary care has a decisive role here.",
+   "claves": [
+    "According to WHO, people with severe mental disorders die 10 to 20 years earlier than the general population, mostly from physical causes.",
+    "Smoking, inactivity, some effects of antipsychotics and barriers to access explain much of this gap.",
+    "NICE recommends that primary care checks their physical health at least once a year.",
+    "Stigma exists in the consulting room too: physical symptoms can wrongly be put down to the mental illness.",
+    "Coordination with mental health services and support for family and community improve daily life and recovery."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Severe mental illness refers to long-term mental health conditions that significantly affect personal, social and working life: mainly schizophrenia and other psychoses, bipolar disorder and severe or recurrent major depression. It does not define the person: many people with these diagnoses study, work, raise children and take part in their community with the right support.",
+      "In 2018 WHO published specific recommendations for preventing and managing physical health conditions in adults with severe mental disorders, covering stopping smoking, weight management, substance use, cardiovascular risk, diabetes, HIV, tuberculosis and hepatitis."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "WHO notes that preventable physical conditions shorten these people's lives by 10 to 20 years, and that their physical health is commonly overlooked, including by health systems. The NICE quality standard for psychosis and schizophrenia in adults puts the life expectancy gap at 15 to 20 years and links it partly to cardiovascular and metabolic conditions that some antipsychotics can worsen.",
+      "Primary care is the natural home for physical follow-up: it knows the person over time, runs cardiovascular risk, diabetes and smoking programmes, and can adapt access. In Spain, the Mental Health Action Plan 2025-2027 strengthens coordination between primary care and mental health services."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "NICE guideline CG178 recommends that, once physical monitoring moves to primary care, it is repeated at least once a year, focusing on the physical problems most common in this group."
+     ],
+     "ul": [
+      "Weight, waist circumference and blood pressure, recording changes over time.",
+      "Blood glucose or HbA1c and lipids, especially when starting or changing antipsychotics.",
+      "Tobacco, alcohol and other substance use, actively offering help to stop smoking even after previous attempts.",
+      "Combined healthy eating and physical activity programmes.",
+      "Dental health, vaccinations, cancer screening and sexual health on the same terms as everyone else.",
+      "Reviewing medicines and side effects, in coordination with mental health services."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Ask for a yearly physical health check, even if mental health services already see you.",
+      "Report any new physical symptom: you have the right to have it investigated like anyone else.",
+      "If you smoke, ask for help to stop: it is possible and the benefit is large.",
+      "Find ways of moving that you enjoy and, if you can, do them with others.",
+      "Bring a list of all your medicines and ask about their effects on weight or blood sugar.",
+      "If you wish, allow a trusted person to come with you or receive information."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors and nurses coordinate physical monitoring and prevention; nurses often lead healthy lifestyle programmes and risk factor management. Social workers help with housing, income, employment and community support, which matter as much as medicines. Administrative staff can offer flexible appointments and reminders.",
+      "The relationship with the mental health team should be smooth: shared plans, communication about treatment changes and agreement on who does what. Service user and family associations are valuable allies."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you gain weight quickly, are very thirsty or pass a lot of urine after starting or changing a treatment.",
+      "Book an appointment if side effects make you want to stop your medication; do not stop without discussing it.",
+      "If you have thoughts of suicide, contact a crisis line (024 in Spain) or your local emergency number (112 in Europe).",
+      "For chest pain, difficulty breathing, high fever with stiffness or confusion, call your local emergency number (112 in Europe)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: people with schizophrenia cannot stop smoking. Fact: they can, with tailored support, and many welcome it.",
+      "Myth: if someone has a mental illness, a physical symptom must be psychological. Fact: this bias delays diagnoses; symptoms must be explored in the same way.",
+      "Myth: severe mental illness rules out a full life. Fact: with treatment and support, personal recovery is possible.",
+      "Myth: they are dangerous. Fact: they are far more likely to be victims of violence than perpetrators."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who should check my physical health if I see mental health services?",
+     "a": "Usually your primary care team, in coordination with mental health services. Ask for at least one review a year."
+    },
+    {
+     "q": "Do antipsychotics cause weight gain?",
+     "a": "Some can raise weight, blood sugar or cholesterol. That is why these should be measured at the start and during treatment, and alternatives discussed with your team, without stopping medication on your own."
+    },
+    {
+     "q": "Can a relative come to my appointment?",
+     "a": "Yes, if you agree. A trusted person can help remember information and follow the agreed plan."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Management of physical health conditions in adults with severe mental disorders: WHO guidelines",
+    "org": "Organización Mundial de la Salud",
+    "year": 2018,
+    "url": "https://www.who.int/publications/i/item/9789241550383"
+   },
+   {
+    "t": "Prevention and management of physical health conditions in adults with severe mental disorders: WHO recommendations (Int J Ment Health Syst 2021)",
+    "org": "International Journal of Mental Health Systems (Gronholm PC, et al.)",
+    "year": 2021,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7925809/"
+   },
+   {
+    "t": "Psychosis and schizophrenia in adults: prevention and management (CG178)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2014,
+    "url": "https://www.nice.org.uk/guidance/cg178"
+   },
+   {
+    "t": "Psychosis and schizophrenia in adults. Quality standard (QS80). Quality statement 6: Assessing physical health",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2015,
+    "url": "https://www.nice.org.uk/guidance/QS80/chapter/quality-statement-6-assessing-physical-health"
+   },
+   {
+    "t": "Plan de Acción de Salud Mental 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/saludMental/docs/Plan_accion_salud_mental_2025_27.pdf"
+   }
+  ],
+  "relacionadas": [
+   "coordinacion-con-salud-mental",
+   "riesgo-cardiovascular",
+   "tabaco-y-otras-adicciones",
+   "depresion-y-seguimiento",
+   "gestion-de-casos"
+  ]
+ },
+ {
+  "slug_es": "poblacion-gitana-y-salud",
+  "img_query": "outdoor family gathering",
+  "foto": {
+   "id": "UrzN-8K1PCE",
+   "raw": "https://images.unsplash.com/photo-1621112904887-419379ce6824?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8ZmxhbWVuY28lMjBndWl0YXIlMjBmYW1pbHklMjBnYXRoZXJpbmd8ZW58MXwwfHx8MTc5NjQyODk1MXwy&ixlib=rb-4.1.0",
+   "alt_en": "Group of people sharing an outdoor dinner on blankets, with a musical instrument",
+   "alt_es": "Grupo de personas compartiendo una cena al aire libre sobre mantas, con un instrumento musical",
+   "author": "Considerate Agency",
+   "author_url": "https://unsplash.com/@considerateagency",
+   "page": "https://unsplash.com/photos/outdoor-dinner-party-with-oud-UrzN-8K1PCE",
+   "w": 4256,
+   "h": 2832
+  },
+  "es": {
+   "titulo": "Población gitana y salud",
+   "resumen": "Desigualdades en salud de la población gitana en España, sus causas sociales y cómo trabajar desde atención primaria con equidad y sin estereotipos.",
+   "lead": "El pueblo gitano forma parte de la historia y de la sociedad española desde hace siglos. Sin embargo, una parte importante de la población gitana sigue soportando peores condiciones de vida y de salud, ligadas a la pobreza, la vivienda, la educación y la discriminación. La atención primaria, cercana y continua, puede ayudar a reducir esa brecha.",
+   "claves": [
+    "La población gitana es diversa: no existe un único perfil de salud ni una sola forma de vivir la cultura gitana.",
+    "Las encuestas nacionales de salud a población gitana (2006 y 2014) mostraron desigualdades que no se habían reducido de forma significativa.",
+    "La Estrategia Nacional para la Igualdad, Inclusión y Participación del Pueblo Gitano 2021-2030 incluye la salud como línea estratégica.",
+    "Las causas principales son sociales (pobreza, vivienda, empleo, educación y discriminación), no culturales ni genéticas.",
+    "La mediación sanitaria y la participación de asociaciones gitanas mejoran la confianza y el acceso."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablar de salud de la población gitana es hablar de equidad: de cómo las condiciones en que las personas nacen, viven y trabajan se traducen en diferencias en salud evitables e injustas. No se trata de atribuir problemas a una cultura, sino de reconocer que el antigitanismo y la exclusión social tienen efectos medibles en la salud.",
+      "El Ministerio de Sanidad ha realizado encuestas nacionales de salud a población gitana en 2006 y 2014, con las mismas preguntas que la Encuesta Nacional de Salud para poder comparar, y en el marco del Plan Operativo 2023-2026 de la Estrategia Nacional se ha planteado una tercera encuesta, de 2023, sobre salud percibida, estilos de vida y uso de servicios."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Los resultados de 2014 mostraron que, en general, las diferencias respecto a la población general detectadas en 2006 no se habían reducido de forma significativa. Las desigualdades se concentran donde se acumulan la pobreza, la vivienda inadecuada y el bajo nivel educativo.",
+      "La Estrategia Nacional 2021-2030, aprobada por el Consejo de Ministros el 2 de noviembre de 2021, se estructura en 3 ejes, 9 líneas estratégicas y 34 objetivos; la salud es una de las líneas del eje de inclusión social, junto con educación, empleo, vivienda y pobreza y brecha digital. La atención primaria, por su cercanía a barrios y familias, es clave para trasladar esos objetivos a la práctica."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Atender a cada persona como individuo, evitando generalizaciones sobre «los gitanos».",
+      "Revisar las propias actitudes y los sesgos del equipo; la Ley 15/2022 prohíbe la discriminación por origen étnico en el ámbito sanitario.",
+      "Adaptar la comunicación: lenguaje claro, tiempo para preguntas y respeto al papel de la familia cuando la persona lo desea.",
+      "Ofrecer activamente prevención (vacunas, cribados, salud bucodental, control del embarazo) aprovechando cualquier contacto.",
+      "Trabajar con mediadoras y mediadores de salud y con asociaciones gitanas en el diagnóstico y las actividades comunitarias.",
+      "Coordinarse con servicios sociales, educación y vivienda cuando los problemas de salud tienen raíz social."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Pide la información que necesites hasta entenderla; tienes derecho a una explicación clara.",
+      "Comenta si tienes dificultades para acudir a las citas (horarios, transporte, cuidados) para buscar alternativas.",
+      "Mantén al día las vacunas y las revisiones de la infancia y del embarazo.",
+      "Participa en actividades de salud del barrio o de tu asociación: suelen estar adaptadas y son un buen punto de encuentro.",
+      "Si sientes que te han tratado de forma discriminatoria, puedes presentar una reclamación en el centro o el servicio de salud."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería familiar y comunitaria, pediatría, matronas y trabajo social construyen la relación a lo largo del tiempo, que es lo que más confianza genera. La enfermería comunitaria y la mediación sanitaria facilitan programas de promoción de la salud en barrios y centros cívicos; el personal administrativo puede flexibilizar el acceso.",
+      "La Estrategia de Promoción de la Salud y Prevención del SNS prioriza, en su implementación local, intervenciones de promoción de la salud con población gitana, que se diseñan mejor con la participación activa de la propia comunidad."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Acude al centro de salud para el seguimiento del embarazo desde el principio y para las revisiones de niños y niñas.",
+      "Consulta si tienes síntomas persistentes como cansancio, sed excesiva, tos de semanas o dolor que no mejora.",
+      "Ante dolor en el pecho, dificultad para respirar, pérdida de fuerza o del habla, o un niño muy decaído con fiebre, llama al 112."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: las peores cifras de salud se deben a la cultura gitana. Realidad: se explican sobre todo por condiciones sociales y discriminación.",
+      "Mito: la población gitana no quiere usar los servicios sanitarios. Realidad: cuando la atención es accesible y respetuosa, la utilización mejora.",
+      "Mito: todas las personas gitanas viven igual. Realidad: es una población muy diversa en ingresos, estudios, religión y estilos de vida.",
+      "Mito: hablar de etnia en salud es discriminar. Realidad: conocer las desigualdades permite corregirlas, siempre con protección de datos y sin estigmatizar."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Por qué el Ministerio hace una encuesta específica a población gitana?",
+     "a": "Porque las encuestas generales no permiten ver bien sus condiciones de salud. Comparar con la Encuesta Nacional de Salud ayuda a medir desigualdades y orientar políticas."
+    },
+    {
+     "q": "¿Qué es la mediación sanitaria?",
+     "a": "Es la labor de personas, a menudo de la propia comunidad, que facilitan la comunicación y la confianza entre familias y servicios de salud, sin sustituir a los profesionales."
+    },
+    {
+     "q": "¿Puedo pedir que me atienda otro profesional si me siento discriminado?",
+     "a": "Puedes expresar tu malestar, pedir cambio de profesional según las normas de tu comunidad y presentar una reclamación formal."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Roma health",
+   "resumen": "Health inequalities affecting Roma people in Spain, their social causes and how primary care can work equitably and without stereotypes.",
+   "lead": "The Roma (Gitano) people have been part of Spanish history and society for centuries. Yet a significant share of the Roma population still faces worse living and health conditions, linked to poverty, housing, education and discrimination. Primary care, close and continuous, can help narrow this gap.",
+   "claves": [
+    "The Roma population is diverse: there is no single health profile or single way of living Roma culture.",
+    "Spain's national health surveys of the Roma population (2006 and 2014) showed inequalities that had not meaningfully narrowed.",
+    "The National Strategy for Roma Equality, Inclusion and Participation 2021-2030 includes health as a strategic line.",
+    "The main causes are social (poverty, housing, employment, education and discrimination), not cultural or genetic.",
+    "Health mediation and the involvement of Roma associations improve trust and access."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Talking about Roma health means talking about equity: how the conditions in which people are born, live and work turn into avoidable and unfair differences in health. It is not about blaming a culture, but recognising that antigypsyism and social exclusion have measurable health effects.",
+      "Spain's Ministry of Health carried out national health surveys of the Roma population in 2006 and 2014, using the same questions as the National Health Survey so results could be compared, and a third survey, dated 2023, on perceived health, lifestyles and service use was set out under the 2023-2026 Operational Plan of the National Strategy."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The 2014 results showed that, in general, the differences from the general population identified in 2006 had not meaningfully narrowed. Inequalities concentrate where poverty, poor housing and low educational attainment accumulate.",
+      "The National Strategy 2021-2030, approved by the Council of Ministers on 2 November 2021, is organised into 3 pillars, 9 strategic lines and 34 objectives; health is one of the lines in the social inclusion pillar, alongside education, employment, housing, and poverty and the digital divide. Primary care, close to neighbourhoods and families, is key to putting these objectives into practice."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "ul": [
+      "Treating each person as an individual and avoiding generalisations about Roma people.",
+      "Reviewing the team's own attitudes and biases; Spain's Law 15/2022 prohibits discrimination on grounds of ethnic origin in healthcare.",
+      "Adapting communication: plain language, time for questions and respect for the family's role when the person wishes.",
+      "Actively offering prevention (vaccinations, screening, dental health, antenatal care) at every contact.",
+      "Working with health mediators and Roma associations on community assessment and activities.",
+      "Coordinating with social services, education and housing when health problems have social roots."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Ask for the information you need until you understand it; you have the right to a clear explanation.",
+      "Mention any difficulty attending appointments (times, transport, caring responsibilities) so alternatives can be found.",
+      "Keep vaccinations and child and pregnancy check-ups up to date.",
+      "Join health activities in your neighbourhood or association: they are often tailored and a good meeting point.",
+      "If you feel you have been treated in a discriminatory way, you can make a complaint at the centre or to the health service."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family and community doctors and nurses, paediatricians, midwives and social workers build the relationship over time, which is what builds trust most. Community nurses and health mediators support health promotion programmes in neighbourhoods and community centres; administrative staff can make access more flexible.",
+      "In its local implementation, Spain's Health Promotion and Prevention Strategy prioritises health promotion work with the Roma population, which is best designed with the community's active participation."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Attend your health centre for pregnancy care from the start and for children's check-ups.",
+      "Seek advice for persistent symptoms such as tiredness, excessive thirst, a cough lasting weeks or pain that does not improve.",
+      "For chest pain, difficulty breathing, weakness or loss of speech, or a very unwell child with fever, call your local emergency number (112 in Europe)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: worse health figures are due to Roma culture. Fact: they are mainly explained by social conditions and discrimination.",
+      "Myth: Roma people do not want to use health services. Fact: when care is accessible and respectful, use improves.",
+      "Myth: all Roma people live the same way. Fact: the population is very diverse in income, education, religion and lifestyle.",
+      "Myth: discussing ethnicity in health is discriminatory. Fact: knowing about inequalities allows them to be corrected, always with data protection and without stigma."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why does the Ministry run a specific survey of the Roma population?",
+     "a": "Because general surveys do not show their health conditions clearly. Comparing with the National Health Survey helps measure inequalities and guide policy."
+    },
+    {
+     "q": "What is health mediation?",
+     "a": "It is the work of people, often from the community itself, who build communication and trust between families and health services, without replacing professionals."
+    },
+    {
+     "q": "Can I ask to see another professional if I feel discriminated against?",
+     "a": "You can express your concern, ask to change professional under your region's rules and make a formal complaint."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Encuesta Nacional de Salud a Población Gitana 2023",
+    "org": "Ministerio de Sanidad",
+    "year": 2023,
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/promoSaludEquidad/equidadYDesigualdad/comunidadGitana/encuestasNacionales/encuesta2023.htm"
+   },
+   {
+    "t": "Encuesta Nacional de Salud 2014 a Población Gitana",
+    "org": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "year": 2018,
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/promoSaludEquidad/equidadYDesigualdad/comunidadGitana/encuestasNacionales/docs/ENS2014PG.pdf"
+   },
+   {
+    "t": "Estrategia Nacional para la Igualdad, Inclusión y Participación del Pueblo Gitano 2021-2030",
+    "org": "Ministerio de Derechos Sociales y Agenda 2030",
+    "year": 2021,
+    "url": "https://dsca.gob.es/sites/default/files/derechos-sociales/estrategia_aprobada_com.pdf"
+   },
+   {
+    "t": "Plan Operativo 2023-2026 de la Estrategia Nacional para la Igualdad, Inclusión y Participación del Pueblo Gitano",
+    "org": "Ministerio de Derechos Sociales y Agenda 2030",
+    "year": 2023,
+    "url": "https://dsca.gob.es/sites/default/files/derechos-sociales/poblacion-gitana/docs/PLAN_OPERATIVO_2023-2026.pdf"
+   },
+   {
+    "t": "Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación",
+    "org": "Boletín Oficial del Estado",
+    "year": 2022,
+    "url": "https://www.boe.es/eli/es/l/2022/07/12/15/con"
+   }
+  ],
+  "relacionadas": [
+   "determinantes-sociales",
+   "interculturalidad-e-interpretacion",
+   "acceso-y-barreras",
+   "participacion-comunitaria",
+   "salud-y-precariedad"
+  ]
+ },
+ {
+  "slug_es": "salud-en-prision",
+  "img_query": "prison corridor",
+  "foto": {
+   "id": "SZSh5wHtmPY",
+   "raw": "https://images.unsplash.com/photo-1774106148193-34b3622dcffe?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8cHJpc29uJTIwY29ycmlkb3J8ZW58MXwwfHx8MTc5NjQyODk1MXwy&ixlib=rb-4.1.0",
+   "alt_en": "Long, empty prison corridor with cell doors on the left",
+   "alt_es": "Pasillo largo y vacío de una prisión con puertas de celdas a la izquierda",
+   "author": "Anil Baki Durmus",
+   "author_url": "https://unsplash.com/@anldrms",
+   "page": "https://unsplash.com/photos/a-long-hallway-with-prison-cells-on-the-left-SZSh5wHtmPY",
+   "w": 6240,
+   "h": 4160
+  },
+  "es": {
+   "titulo": "Salud en prisión",
+   "resumen": "Salud de las personas privadas de libertad: principio de equivalencia, problemas frecuentes, sanidad penitenciaria y continuidad al salir.",
+   "lead": "Las personas que están en prisión conservan su derecho a la salud. Muchas llegan con más problemas de salud física y mental que la población general, y el periodo de encarcelamiento puede ser una oportunidad para diagnosticar, tratar y preparar una salida segura. La continuidad con la atención primaria al recuperar la libertad es esencial.",
+   "claves": [
+    "La OMS sostiene que las personas presas deben recibir una atención sanitaria al menos equivalente a la de la comunidad.",
+    "En prisión son más frecuentes los trastornos mentales, el consumo de sustancias, algunas infecciones y la enfermedad crónica mal controlada.",
+    "La Ley 16/2003 ordenó integrar la sanidad penitenciaria en los servicios de salud autonómicos; solo algunas comunidades lo han completado.",
+    "Las primeras semanas tras la salida son un periodo de alto riesgo, también de sobredosis.",
+    "Coordinar la salida con el centro de salud (medicación, citas, informes) protege la salud y favorece la reinserción."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La salud en prisión abarca la atención sanitaria a las personas internas en centros penitenciarios y la promoción de la salud en un entorno con características propias: convivencia estrecha, restricciones de movimiento y condiciones que pueden afectar al bienestar mental. La Oficina Regional de la OMS para Europa recuerda que disfrutar del más alto nivel posible de salud es un derecho humano fundamental, por lo que las personas presas deben tener el mismo nivel de atención que quienes viven en la comunidad.",
+      "En España, la sanidad penitenciaria depende en la mayor parte del territorio de la Administración General del Estado. La Ley 16/2003 de cohesión y calidad del SNS ordenó en su disposición adicional sexta integrar estos servicios en los servicios de salud de las comunidades autónomas; Cataluña, el País Vasco (2011) y Navarra (2021) los gestionan ya, mientras que en otras comunidades se mantienen convenios de colaboración."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La prisión concentra a personas que, antes de entrar, a menudo tuvieron poco contacto con los servicios sanitarios: situaciones de pobreza, sinhogarismo, adicciones o problemas de salud mental no tratados. Por eso es un lugar estratégico de salud pública para detectar y tratar infecciones como el VIH, las hepatitis víricas o la tuberculosis, y para abordar el tabaquismo y otras adicciones.",
+      "La mayoría de las personas presas vuelven a su barrio. Si no se coordina el alta, se interrumpen tratamientos, se pierden informes y aumenta el riesgo de recaídas, reingresos y muertes evitables. La atención primaria es la puerta de entrada natural para retomar el seguimiento."
+     ]
+    },
+    {
+     "h": "Cómo se aborda",
+     "ul": [
+      "Valoración de salud al ingreso: problemas crónicos, salud mental, consumo de sustancias, riesgo de suicidio, vacunas e infecciones.",
+      "Consulta de atención primaria dentro del centro penitenciario, con médicos, enfermería y, en su caso, especialistas que acuden o atienden por telemedicina.",
+      "Programas de tratamiento de adicciones, incluidos los tratamientos con agonistas opioides, y de prevención de infecciones.",
+      "Coordinación con salud mental y, cuando hace falta, con hospitales de referencia.",
+      "Preparación de la salida: informe clínico, medicación para los primeros días, cita en el centro de salud y enlace con servicios sociales."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Cuenta en la valoración inicial tus enfermedades, medicación y consumos: la información es confidencial y sirve para cuidarte.",
+      "Pide hacerte pruebas de VIH, hepatitis y otras infecciones si no te las has hecho; hoy tienen tratamiento eficaz.",
+      "Aprovecha los programas para dejar de fumar o tratar adicciones.",
+      "Antes de salir, pide tu informe clínico y asegúrate de tener cita en tu centro de salud y medicación suficiente.",
+      "Al salir, si has dejado de consumir opioides, recuerda que tu tolerancia ha bajado: el riesgo de sobredosis es mayor."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Los equipos sanitarios penitenciarios (medicina, enfermería, psicología, farmacia) trabajan junto a trabajo social y educación. En el centro de salud de la comunidad, medicina y enfermería familiar retoman los tratamientos, revisan la medicación, actualizan vacunas y cribados y conectan con recursos de salud mental y adicciones; trabajo social ayuda con tarjeta sanitaria, vivienda, ingresos y empleo.",
+      "El trato sin prejuicios es parte del cuidado: haber estado en prisión no debe condicionar la calidad de la atención ni la confidencialidad."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Tras salir de prisión, pide cita en tu centro de salud en los primeros días, sobre todo si tomas medicación crónica o estás en tratamiento de una adicción o infección.",
+      "Si no tienes tarjeta sanitaria activa, acude igualmente: el acceso universal al SNS te protege.",
+      "Ante una sobredosis (somnolencia profunda, respiración lenta, labios morados), ideas de suicidio o dolor en el pecho, llama al 112; para ideas de suicidio también puedes llamar a la línea 024."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la prisión no es lugar para tratar la salud. Realidad: es una oportunidad de diagnóstico y tratamiento con gran impacto en salud pública.",
+      "Mito: las personas presas reciben una atención privilegiada. Realidad: el principio es la equivalencia, no el privilegio.",
+      "Mito: al salir ya no es asunto del sistema sanitario. Realidad: las semanas tras la salida son las de mayor riesgo y requieren continuidad.",
+      "Mito: el historial penitenciario aparece en la historia clínica para todos. Realidad: la información clínica está protegida por la confidencialidad."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Quién atiende la salud en una prisión?",
+     "a": "En la mayoría de comunidades, servicios sanitarios penitenciarios dependientes de la Administración General del Estado. En Cataluña, País Vasco y Navarra, el servicio de salud autonómico."
+    },
+    {
+     "q": "¿Qué debo llevar al centro de salud al salir?",
+     "a": "Tu informe clínico, la lista de medicamentos y cualquier cita pendiente. Si no los tienes, el centro puede solicitarlos."
+    },
+    {
+     "q": "¿Mi familia puede ayudar con mi salud mientras estoy en prisión?",
+     "a": "Pueden apoyarte y, si tú lo autorizas, recibir información. Las decisiones sobre tu salud siguen siendo tuyas."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Prison health",
+   "resumen": "The health of people in prison: the equivalence principle, common problems, how prison health care is organised and continuity of care on release.",
+   "lead": "People in prison keep their right to health. Many arrive with more physical and mental health problems than the general population, and time in prison can be a chance to diagnose, treat and prepare for a safe release. Continuity with primary care after release is essential.",
+   "claves": [
+    "WHO holds that people in prison should receive health care at least equivalent to that available in the community.",
+    "Mental disorders, substance use, some infections and poorly controlled chronic disease are more common in prison.",
+    "Spain's Law 16/2003 required prison health services to be integrated into regional health services; only some regions have completed this.",
+    "The first weeks after release are a high-risk period, including for overdose.",
+    "Coordinating release with the health centre (medicines, appointments, reports) protects health and supports reintegration."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Prison health covers health care for people held in prisons and health promotion in a setting with its own features: close living quarters, restricted movement and conditions that can affect mental wellbeing. The WHO Regional Office for Europe stresses that the highest attainable standard of health is a fundamental human right, so people in prison should have the same standard of care as those living in the community.",
+      "In most of Spain, prison health care is run by central government. Additional provision six of Law 16/2003 on the cohesion and quality of the National Health System required these services to be integrated into regional health services; Catalonia, the Basque Country (2011) and Navarre (2021) now run them, while other regions rely on collaboration agreements."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Prison brings together people who often had little contact with health services before: poverty, homelessness, addiction or untreated mental health problems. It is therefore a strategic public health setting for detecting and treating infections such as HIV, viral hepatitis and tuberculosis, and for addressing smoking and other addictions.",
+      "Most people in prison return to their neighbourhood. If release is not coordinated, treatments are interrupted, reports are lost and the risk of relapse, readmission and avoidable death rises. Primary care is the natural entry point to resume follow-up."
+     ]
+    },
+    {
+     "h": "How it works",
+     "ul": [
+      "Health assessment on admission: chronic conditions, mental health, substance use, suicide risk, vaccinations and infections.",
+      "Primary care clinics within the prison, with doctors, nurses and, where needed, specialists who visit or consult by telemedicine.",
+      "Addiction treatment programmes, including opioid agonist treatment, and infection prevention.",
+      "Coordination with mental health services and, when needed, with referral hospitals.",
+      "Release planning: clinical report, medicines for the first days, an appointment at the health centre and links with social services."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Share your conditions, medicines and substance use at the initial assessment: the information is confidential and is used to care for you.",
+      "Ask for HIV, hepatitis and other infection tests if you have not had them; effective treatment is available today.",
+      "Use programmes to stop smoking or treat addiction.",
+      "Before release, ask for your clinical report and make sure you have a health centre appointment and enough medication.",
+      "After release, if you have stopped using opioids, remember your tolerance is lower: the risk of overdose is higher."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Prison health teams (doctors, nurses, psychologists, pharmacists) work alongside social workers and educators. At the community health centre, family doctors and nurses resume treatments, review medicines, update vaccinations and screening, and link with mental health and addiction services; social workers help with health cards, housing, income and employment.",
+      "Non-judgemental care is part of good care: having been in prison should not affect the quality of care or confidentiality."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "After release, book an appointment at your health centre within the first few days, especially if you take long-term medication or are being treated for addiction or an infection.",
+      "If your health card is not active, still go: universal access to the Spanish National Health System protects you.",
+      "For an overdose (deep drowsiness, slow breathing, blue lips), thoughts of suicide or chest pain, call your local emergency number (112 in Europe); for suicidal thoughts you can also call a crisis line (024 in Spain)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: prison is no place to deal with health. Fact: it is a chance for diagnosis and treatment with major public health impact.",
+      "Myth: people in prison get privileged care. Fact: the principle is equivalence, not privilege.",
+      "Myth: after release, it is no longer the health system's business. Fact: the weeks after release carry the highest risk and need continuity.",
+      "Myth: prison history appears in the health record for everyone to see. Fact: clinical information is protected by confidentiality."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who provides health care in a Spanish prison?",
+     "a": "In most regions, prison health services run by central government. In Catalonia, the Basque Country and Navarre, the regional health service."
+    },
+    {
+     "q": "What should I take to the health centre after release?",
+     "a": "Your clinical report, list of medicines and any pending appointments. If you do not have them, the centre can request them."
+    },
+    {
+     "q": "Can my family help with my health while I am in prison?",
+     "a": "They can support you and, if you agree, receive information. Decisions about your health remain yours."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Prisons and health",
+    "org": "Organización Mundial de la Salud, Oficina Regional para Europa",
+    "year": 2025,
+    "url": "https://www.who.int/europe/health-topics/prisons-and-health"
+   },
+   {
+    "t": "Organizational models of prison health",
+    "org": "Organización Mundial de la Salud, Oficina Regional para Europa",
+    "year": 2020,
+    "url": "https://www.drugsandalcohol.ie/35163/1/WHO-EURO-2020-Organizational_models_of_prison_health.pdf"
+   },
+   {
+    "t": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+    "org": "Boletín Oficial del Estado",
+    "year": 2003,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715"
+   },
+   {
+    "t": "Real Decreto-ley 7/2018, de 27 de julio, sobre el acceso universal al Sistema Nacional de Salud",
+    "org": "Boletín Oficial del Estado",
+    "year": 2018,
+    "url": "https://www.boe.es/eli/rdl/2018/07/27/7/con"
+   },
+   {
+    "t": "Plan de Acción de Salud Mental 2025-2027",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/areas/calidadAsistencial/estrategias/saludMental/docs/Plan_accion_salud_mental_2025_27.pdf"
+   }
+  ],
+  "relacionadas": [
+   "salud-y-precariedad",
+   "tabaco-y-otras-adicciones",
+   "coordinacion-con-salud-mental",
+   "transiciones-asistenciales",
+   "riesgo-de-suicidio-preguntar-y-acompanar"
+  ]
+ },
+ {
+  "slug_es": "genero-y-salud",
+  "img_query": "diverse group of friends",
+  "foto": {
+   "id": "IKKaHfoJi3g",
+   "raw": "https://images.unsplash.com/photo-1758275557330-cfd545444dc3?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8ZGl2ZXJzZSUyMHdvbWVuJTIwYW5kJTIwbWVuJTIwdG9nZXRoZXJ8ZW58MXwwfHx8MTc5NjQyODk1MXwy&ixlib=rb-4.1.0",
+   "alt_en": "Diverse group of young women and men taking a selfie in a park",
+   "alt_es": "Grupo diverso de mujeres y hombres jóvenes haciéndose un selfi en un parque",
+   "author": "Vitaly Gariev",
+   "author_url": "https://unsplash.com/@silverkblack",
+   "page": "https://unsplash.com/photos/diverse-group-of-friends-taking-a-selfie-outdoors-IKKaHfoJi3g",
+   "w": 3840,
+   "h": 2160
+  },
+  "es": {
+   "titulo": "Género y salud",
+   "resumen": "Cómo el sexo biológico y el género influyen en la salud y la atención sanitaria, qué son los sesgos de género y cómo incorporar esta mirada en primaria.",
+   "lead": "Mujeres y hombres no enferman igual ni reciben siempre la misma atención. Parte de las diferencias es biológica; otra parte, mucho mayor de lo que parece, procede de los roles, expectativas y desigualdades que la sociedad asocia al género. Reconocerlo ayuda a diagnosticar mejor y a cuidar con más justicia.",
+   "claves": [
+    "Sexo y género no son lo mismo: el sexo alude a características biológicas; el género, a normas, roles y relaciones construidos socialmente.",
+    "Los sesgos de género pueden retrasar diagnósticos, por ejemplo cuando los síntomas de una mujer se atribuyen a ansiedad o estrés.",
+    "La Ley Orgánica 3/2007 obliga a integrar el principio de igualdad entre mujeres y hombres en las políticas de salud.",
+    "La carga de cuidados, la violencia de género y la precariedad laboral son determinantes de salud con fuerte componente de género.",
+    "Los hombres también sufren mandatos de género: consultan menos, asumen más riesgos y piden menos ayuda emocional."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La OMS distingue entre sexo, que se refiere a características biológicas y fisiológicas (cromosomas, hormonas, órganos reproductivos) de mujeres, hombres y personas intersexuales, y género, que se refiere a las normas, comportamientos y roles asociados socialmente a ser mujer, hombre u otras identidades. El género interactúa con el sexo, pero es distinto, y varía entre sociedades y a lo largo del tiempo.",
+      "Incorporar la perspectiva de género en salud significa preguntarse, ante cada problema, si hay diferencias por sexo en cómo se presenta, en quién lo sufre y en cómo se atiende, y si esas diferencias son justas o evitables. El Ministerio de Sanidad publica desde 2005 los Informes Salud y Género, impulsados por el Observatorio de Salud de la Mujer, para analizar estas desigualdades."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria ve todos los días el impacto del género: mujeres con dolor crónico y agotamiento por la doble jornada y los cuidados, hombres que consultan tarde, adolescentes presionados por modelos de cuerpo, víctimas de violencia de género que acuden con síntomas inespecíficos. El Informe Salud y Género 2022 dedicó un capítulo a la COVID-19 y los sesgos de género en la atención sanitaria.",
+      "La Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres establece, en su artículo 27, la integración del principio de igualdad en la política de salud. La OMS subraya que la desigualdad y la discriminación de género ponen en riesgo la salud y el bienestar de mujeres y niñas."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Escuchar los síntomas sin atribuirlos de entrada a causas emocionales, especialmente en mujeres con dolor o síntomas cardiovasculares.",
+      "Preguntar por la carga de cuidados, el trabajo remunerado y no remunerado y el apoyo disponible.",
+      "Incluir preguntas sobre violencia de género en la anamnesis, siguiendo el protocolo común del SNS.",
+      "Ofrecer espacios y horarios que faciliten la consulta de hombres y de personas cuidadoras.",
+      "Registrar el sexo en los datos para poder analizar resultados de forma desagregada.",
+      "Respetar la identidad de género de cada persona y su nombre sentido, como establece la Ley 4/2023."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Describe tus síntomas con detalle e insiste si no mejoran; tienes derecho a que se estudien.",
+      "Si cuidas a alguien, cuéntalo: tu salud también forma parte del plan.",
+      "Si eres hombre, no esperes a que un síntoma sea insoportable para consultar, y habla también de cómo te sientes.",
+      "Si vives una situación de violencia o control en tu pareja, puedes contarlo en confianza en tu centro de salud o llamar al 016.",
+      "Pide información sobre cómo afectan los medicamentos o las pruebas según el sexo cuando sea relevante."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería familiar, matronas, pediatría y trabajo social comparten la tarea de detectar desigualdades y sesgos, empezando por los propios. La formación en perspectiva de género, la revisión de casos y el análisis de indicadores desagregados por sexo ayudan a descubrir diferencias que no se ven en la consulta individual.",
+      "En lo comunitario, el equipo puede impulsar grupos de apoyo a personas cuidadoras, actividades de salud con hombres o programas de prevención de la violencia en adolescentes, en colaboración con servicios sociales e igualdad."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta si llevas tiempo con cansancio, dolor o malestar que atribuyes a «estar sobrecargada» o «a la edad»: merece una valoración.",
+      "Pide ayuda si te sientes desbordado por los cuidados o el trabajo.",
+      "Ante dolor u opresión en el pecho, falta de aire, sudor frío o náuseas intensas, llama al 112: en mujeres los síntomas cardiacos pueden ser menos típicos.",
+      "En una situación de violencia con peligro inmediato, llama al 112; el 016 ofrece información y asesoramiento."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: el infarto es cosa de hombres. Realidad: es también una causa importante de muerte en mujeres y puede presentarse de forma distinta.",
+      "Mito: la perspectiva de género solo habla de mujeres. Realidad: analiza cómo el género afecta a la salud de todas las personas, también de los hombres.",
+      "Mito: si los síntomas son vagos, será estrés. Realidad: esa suposición, más frecuente en mujeres, puede retrasar diagnósticos.",
+      "Mito: tratar a todos igual es tratar con equidad. Realidad: la equidad exige tener en cuenta necesidades y contextos distintos."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es un sesgo de género en la atención sanitaria?",
+     "a": "Es una diferencia injustificada en cómo se escucha, diagnostica o trata a alguien por ser mujer u hombre, que suele producirse sin intención y puede corregirse con formación y datos."
+    },
+    {
+     "q": "¿Por qué me preguntan en el centro de salud si sufro violencia?",
+     "a": "Porque la violencia de género es frecuente, afecta mucho a la salud y a menudo no se cuenta espontáneamente. Preguntar a todas las mujeres ayuda a detectarla y ofrecer apoyo."
+    },
+    {
+     "q": "¿La perspectiva de género incluye a las personas trans y no binarias?",
+     "a": "Sí. Implica respetar la identidad de cada persona y atender sus necesidades de salud concretas, sin suposiciones."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Gender and health",
+   "resumen": "How biological sex and gender shape health and health care, what gender bias is and how to bring this perspective into primary care.",
+   "lead": "Women and men do not fall ill in the same way, nor do they always receive the same care. Some differences are biological; another part, much larger than it seems, comes from the roles, expectations and inequalities that society links to gender. Recognising this helps diagnose better and care more fairly.",
+   "claves": [
+    "Sex and gender are not the same: sex refers to biological characteristics; gender to socially constructed norms, roles and relationships.",
+    "Gender bias can delay diagnoses, for example when a woman's symptoms are put down to anxiety or stress.",
+    "Spain's Organic Law 3/2007 requires the principle of equality between women and men to be integrated into health policy.",
+    "Caring responsibilities, gender-based violence and insecure work are determinants of health with a strong gender dimension.",
+    "Men also face gender expectations: they consult less, take more risks and seek less emotional help."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "WHO distinguishes between sex, referring to biological and physiological characteristics (chromosomes, hormones, reproductive organs) of females, males and intersex people, and gender, referring to the norms, behaviours and roles socially associated with being a woman, a man or other identities. Gender interacts with sex but is different, and it varies between societies and over time.",
+      "Bringing a gender perspective to health means asking, for each problem, whether there are sex differences in how it presents, who it affects and how it is treated, and whether those differences are fair or avoidable. Since 2005 Spain's Ministry of Health has published Health and Gender Reports, promoted by the Women's Health Observatory, to analyse these inequalities."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care sees the impact of gender every day: women with chronic pain and exhaustion from paid work plus caring, men who seek help late, teenagers pressured by body ideals, survivors of gender-based violence presenting with vague symptoms. The 2022 Health and Gender Report included a chapter on COVID-19 and gender bias in health care.",
+      "Article 27 of Spain's Organic Law 3/2007 on effective equality between women and men requires the equality principle to be integrated into health policy. WHO stresses that gender inequality and discrimination put the health and wellbeing of women and girls at risk."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "ul": [
+      "Listening to symptoms without assuming emotional causes, especially in women with pain or cardiovascular symptoms.",
+      "Asking about caring responsibilities, paid and unpaid work and the support available.",
+      "Including questions about gender-based violence in the clinical history, following the National Health System's common protocol.",
+      "Offering times and settings that make it easier for men and carers to attend.",
+      "Recording sex in data so outcomes can be analysed separately.",
+      "Respecting each person's gender identity and chosen name, as set out in Spain's Law 4/2023."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Describe your symptoms in detail and persist if they do not improve; you have the right to have them investigated.",
+      "If you care for someone, say so: your own health is part of the plan too.",
+      "If you are a man, do not wait until a symptom becomes unbearable, and talk about how you feel as well.",
+      "If you are experiencing violence or control from a partner, you can speak in confidence at your health centre or call 016 in Spain.",
+      "Ask how medicines or tests may differ by sex when relevant."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors and nurses, midwives, paediatricians and social workers share the task of detecting inequalities and biases, starting with their own. Training in gender perspective, case review and analysis of sex-disaggregated indicators help reveal differences that are invisible in individual consultations.",
+      "In the community, the team can promote carer support groups, health activities with men or violence prevention programmes for teenagers, working with social and equality services."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you have had tiredness, pain or discomfort for a while that you put down to being overloaded or to age: it deserves assessment.",
+      "Ask for help if you feel overwhelmed by caring or work.",
+      "For chest pain or tightness, breathlessness, cold sweat or severe nausea, call your local emergency number (112 in Europe): in women, heart symptoms can be less typical.",
+      "If you are in immediate danger from violence, call your local emergency number (112 in Europe); in Spain, 016 offers information and advice."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: heart attacks are a male problem. Fact: they are also a major cause of death in women and may present differently.",
+      "Myth: the gender perspective is only about women. Fact: it looks at how gender affects everyone's health, including men's.",
+      "Myth: vague symptoms must be stress. Fact: this assumption, more common for women, can delay diagnoses.",
+      "Myth: treating everyone the same is equitable. Fact: equity means taking different needs and contexts into account."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is gender bias in health care?",
+     "a": "An unjustified difference in how someone is listened to, diagnosed or treated because they are a woman or a man. It is usually unintentional and can be corrected through training and data."
+    },
+    {
+     "q": "Why does my health centre ask whether I experience violence?",
+     "a": "Because gender-based violence is common, harms health and is often not disclosed spontaneously. Asking all women helps detect it and offer support."
+    },
+    {
+     "q": "Does a gender perspective include trans and non-binary people?",
+     "a": "Yes. It means respecting each person's identity and meeting their specific health needs, without assumptions."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres",
+    "org": "Boletín Oficial del Estado",
+    "year": 2024,
+    "url": "https://www.boe.es/eli/es/lo/2007/03/22/3/con/20240802"
+   },
+   {
+    "t": "Informe Salud y Género 2022. Resumen ejecutivo",
+    "org": "Ministerio de Sanidad",
+    "year": 2022,
+    "url": "https://www.mscbs.gob.es/organizacion/sns/planCalidadSNS/pdf/equidad/InformeSaludyGenero2022/INFORME_SALUD_Y_GENERO_2022.Resumen_Ejecutivo.15.09.2022.web.pdf"
+   },
+   {
+    "t": "Gender and health",
+    "org": "Organización Mundial de la Salud",
+    "year": 2025,
+    "url": "https://www.who.int/health-topics/gender"
+   },
+   {
+    "t": "Protocolo común para la actuación sanitaria ante la violencia de género 2012",
+    "org": "Ministerio de Sanidad, Servicios Sociales e Igualdad",
+    "year": 2012,
+    "url": "https://violenciagenero.igualdad.gob.es/wp-content/uploads/PSanitarioVG2012.pdf"
+   },
+   {
+    "t": "Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI",
+    "org": "Boletín Oficial del Estado",
+    "year": 2023,
+    "url": "https://www.boe.es/eli/es/l/2023/02/28/4/con"
+   }
+  ],
+  "relacionadas": [
+   "salud-de-la-mujer",
+   "salud-del-hombre",
+   "diversidad-sexual-y-de-genero",
+   "violencias-y-vulnerabilidad",
+   "determinantes-sociales"
+  ]
+ }
+]

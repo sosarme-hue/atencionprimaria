@@ -1,0 +1,950 @@
+[
+ {
+  "slug_es": "vacunacion-en-la-consulta-de-enfermeria",
+  "img_query": "nurse giving vaccine",
+  "es": {
+   "titulo": "Vacunación en la consulta de enfermería",
+   "resumen": "Cómo trabaja la enfermera en la vacunación: revisar el calendario, resolver dudas, administrar las vacunas con seguridad y registrar cada dosis.",
+   "lead": "En los centros de salud españoles, la mayor parte de las vacunas las administra y gestiona el personal de enfermería. La consulta de vacunación es mucho más que poner una inyección: es revisar el estado vacunal, recuperar dosis pendientes, informar con claridad y garantizar que todo el proceso sea seguro.",
+   "claves": [
+    "La vacunación se ofrece a lo largo de toda la vida, no solo en la infancia.",
+    "Cada visita es una oportunidad para revisar el calendario y completar dosis pendientes.",
+    "La enfermera resuelve dudas y respeta las decisiones informadas de las personas.",
+    "La cadena de frío, la técnica correcta y el registro son claves para la seguridad.",
+    "El calendario común del Sistema Nacional de Salud se actualiza cada año."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La vacunación en la consulta de enfermería es el conjunto de actividades que realiza la enfermera familiar y comunitaria (o pediátrica) para que cada persona reciba las vacunas que le corresponden: revisión del historial, información, valoración de contraindicaciones y precauciones, administración, observación posterior y registro.",
+      "En España, el Consejo Interterritorial del Sistema Nacional de Salud aprueba el Calendario común de vacunación e inmunización a lo largo de toda la vida, que incluye vacunas e inmunizaciones para la infancia, la adolescencia, el embarazo, las personas adultas y mayores y los grupos de riesgo. Cada comunidad autónoma lo aplica con su propio calendario, que puede incluir vacunas adicionales."
+     ],
+     "ul": [
+      "Infancia y adolescencia: calendario sistemático desde el nacimiento.",
+      "Embarazo: vacunas recomendadas para proteger a la madre y al bebé.",
+      "Personas adultas: actualización de pautas incompletas y dosis de recuerdo.",
+      "Personas mayores y con enfermedades crónicas: vacunas estacionales y específicas según el riesgo.",
+      "Situaciones especiales: viajes, profesiones de riesgo, inmunodepresión."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La Organización Mundial de la Salud describe la inmunización como un pilar de la atención primaria, y su Agenda de Inmunización 2030 tiene entre sus prioridades que los servicios de vacunación sean accesibles para todas las personas como parte esencial de la atención primaria, integrados con otros servicios a cualquier edad.",
+      "El centro de salud está cerca de la población y la conoce a lo largo del tiempo. Eso permite detectar a quien se ha quedado sin vacunar, llegar a grupos con más barreras (personas migrantes, con discapacidad, sin hogar) y aprovechar cualquier consulta para actualizar el calendario."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La enfermera revisa el registro vacunal de la persona y comprueba qué le corresponde según su edad, su estado de salud y las campañas en curso. Antes de vacunar, pregunta por alergias, reacciones previas, enfermedades o tratamientos que puedan influir, y por el embarazo cuando procede."
+     ],
+     "ul": [
+      "Revisión del calendario y captación activa de personas con dosis pendientes.",
+      "Información clara sobre beneficios, efectos esperables y posibles reacciones.",
+      "Conservación correcta de las vacunas en frigoríficos controlados (cadena de frío).",
+      "Técnica de administración adecuada a cada vacuna y edad, con medidas para reducir el dolor en la infancia.",
+      "Observación tras la vacunación y preparación para atender reacciones inmediatas.",
+      "Registro en la historia clínica y en el registro autonómico de vacunas.",
+      "Notificación de posibles reacciones adversas al sistema de farmacovigilancia."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Llevar el documento o la cartilla de vacunación, o consultar su carpeta de salud digital.",
+      "Preguntar en cada visita si tiene alguna vacuna pendiente.",
+      "Informar de alergias, reacciones anteriores, embarazo o tratamientos que afecten a las defensas.",
+      "Plantear sus dudas: la enfermera está para responderlas sin prisas ni juicios.",
+      "Comunicar al centro cualquier reacción que le preocupe después de vacunarse."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La enfermería lidera la gestión de la vacunación, pero el resto del equipo colabora: medicina en la valoración de situaciones complejas, pediatría en la infancia, matronas durante el embarazo y el personal administrativo en las citas y las campañas. Los servicios de salud pública de cada comunidad organizan el suministro, la vigilancia y las campañas.",
+      "Un mensaje coherente de todo el equipo, que escuche las dudas y explique con datos, es una de las mejores herramientas frente a la desconfianza hacia las vacunas."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita en enfermería si no sabe si tiene el calendario completo o va a viajar, quedarse embarazada o empezar un tratamiento que afecte a las defensas.",
+      "Consulte si tras una vacuna tiene fiebre alta persistente, una reacción local muy extensa o síntomas que le preocupen.",
+      "Llame al 112 si tras vacunarse aparece dificultad para respirar, hinchazón de cara o garganta, mareo intenso o pérdida de conciencia."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: las vacunas son solo cosa de niños. Realidad: el calendario incluye vacunas para todas las etapas de la vida.",
+      "Mito: si me falta una dosis tengo que empezar de cero. Realidad: en general se continúa la pauta donde se quedó; la enfermera indicará qué hacer.",
+      "Mito: poner varias vacunas el mismo día satura las defensas. Realidad: la coadministración está prevista en los calendarios y es segura."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Necesito cita con el médico para vacunarme?",
+     "a": "Normalmente no. La vacunación se gestiona en la consulta de enfermería; consulte cómo pedir cita en su centro de salud."
+    },
+    {
+     "q": "¿Dónde puedo ver qué vacunas tengo puestas?",
+     "a": "En su historia clínica y, en muchas comunidades, en la carpeta de salud digital. También puede pedirlo en su centro."
+    },
+    {
+     "q": "¿Qué pasa si no quiero ponerme una vacuna?",
+     "a": "En España la vacunación es voluntaria. La enfermera le informará para que decida con conocimiento y registrará su decisión."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Nurse-led vaccination",
+   "resumen": "How nurses lead vaccination: checking the schedule, answering questions, giving vaccines safely and recording every dose.",
+   "lead": "In Spanish health centres, most vaccines are given and managed by nurses. A vaccination appointment is much more than an injection: it means reviewing vaccination status, catching up missed doses, giving clear information and making sure the whole process is safe.",
+   "claves": [
+    "Vaccination is offered throughout life, not only in childhood.",
+    "Every visit is a chance to review the schedule and complete missing doses.",
+    "Nurses answer questions and respect people’s informed decisions.",
+    "The cold chain, correct technique and recording are key to safety.",
+    "Spain’s common national schedule is updated every year."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Nurse-led vaccination covers everything the family and community (or paediatric) nurse does so that each person receives the vaccines they need: reviewing their history, informing, checking contraindications and precautions, giving the vaccine, observing afterwards and recording.",
+      "In Spain, the Interterritorial Council of the National Health System approves the Common Lifelong Vaccination and Immunisation Schedule, which covers childhood, adolescence, pregnancy, adults, older people and risk groups. Each region applies it through its own schedule, which may add further vaccines."
+     ],
+     "ul": [
+      "Childhood and adolescence: routine schedule from birth.",
+      "Pregnancy: recommended vaccines to protect mother and baby.",
+      "Adults: completing incomplete courses and boosters.",
+      "Older people and those with long-term conditions: seasonal and risk-based vaccines.",
+      "Special situations: travel, high-risk occupations, weakened immunity."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The World Health Organization describes immunisation as a pillar of primary health care, and one of the priorities of its Immunization Agenda 2030 is that vaccination services are accessible to everyone as an essential part of primary care, integrated with other services at every age.",
+      "The health centre is close to the population and knows it over time. That makes it possible to find people who have missed vaccines, reach groups facing more barriers (migrants, people with disabilities, people experiencing homelessness) and use any visit to update the schedule."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "The nurse reviews the person’s vaccination record and checks what is due according to age, health and current campaigns. Before vaccinating, they ask about allergies, previous reactions, illnesses or treatments that may matter, and about pregnancy where relevant."
+     ],
+     "ul": [
+      "Reviewing the schedule and actively inviting people with missing doses.",
+      "Clear information about benefits, expected effects and possible reactions.",
+      "Correct storage of vaccines in monitored fridges (cold chain).",
+      "Appropriate technique for each vaccine and age, with measures to reduce pain in children.",
+      "Observation after vaccination and readiness to manage immediate reactions.",
+      "Recording in the clinical record and the regional vaccination register.",
+      "Reporting suspected adverse reactions to the pharmacovigilance system."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Bring your vaccination card or check your online health record.",
+      "Ask at each visit whether any vaccine is due.",
+      "Mention allergies, previous reactions, pregnancy or treatments that affect immunity.",
+      "Raise your questions: the nurse is there to answer them without rush or judgement.",
+      "Tell the centre about any reaction that worries you after vaccination."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Nurses lead vaccination management, but the whole team contributes: doctors assess complex situations, paediatricians care for children, midwives advise during pregnancy and reception staff handle appointments and campaigns. Each region’s public health service organises supply, surveillance and campaigns.",
+      "A consistent message from the whole team, listening to concerns and explaining with evidence, is one of the best tools against vaccine hesitancy."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book a nurse appointment if you are unsure whether your vaccinations are complete, or if you are travelling, planning pregnancy or starting treatment that affects immunity.",
+      "Seek advice if after a vaccine you have a persistent high fever, a very large local reaction or symptoms that worry you.",
+      "Call your local emergency number (112 in Europe) if after vaccination you develop difficulty breathing, swelling of the face or throat, severe dizziness or loss of consciousness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: vaccines are only for children. Fact: the schedule includes vaccines for every stage of life.",
+      "Myth: if I miss a dose I must start again. Fact: courses are generally continued where they stopped; the nurse will advise.",
+      "Myth: several vaccines on the same day overload the immune system. Fact: co-administration is built into schedules and is safe."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need to see the doctor to be vaccinated?",
+     "a": "Usually not. Vaccination is managed in the nurse clinic; ask your health centre how to book."
+    },
+    {
+     "q": "Where can I see which vaccines I have had?",
+     "a": "In your clinical record and, in many regions, your online health record. You can also ask at your centre."
+    },
+    {
+     "q": "What if I do not want a vaccine?",
+     "a": "In Spain vaccination is voluntary. The nurse will give you information so you can make an informed decision and will record it."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado año 2026",
+    "org": "Consejo Interterritorial del Sistema Nacional de Salud",
+    "year": 2025,
+    "url": "https://www.saludcastillayleon.es/profesionales/en/vacunaciones/calendario-comun-vacunacion-inmunizacion-largo-toda-vida-re.files/3203327-CalendarioVacunacion_Todalavida%20CISNS%202026.pdf"
+   },
+   {
+    "t": "Vacunas y Programa de Vacunación: calendario de vacunación a lo largo de toda la vida",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/calendario/Calendario_Todalavida_2025.htm"
+   },
+   {
+    "t": "Immunization Agenda 2030: A Global Strategy To Leave No One Behind",
+    "org": "World Health Organization (WHO)",
+    "year": 2020,
+    "url": "https://www.who.int/publications/m/item/immunization-agenda-2030-a-global-strategy-to-leave-no-one-behind"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2023,
+    "url": "https://boe.gob.es/buscar/pdf/2002/BOE-A-2002-22188-consolidado.pdf"
+   }
+  ],
+  "relacionadas": [
+   "vacunacion-a-lo-largo-de-la-vida",
+   "prevencion-en-la-infancia",
+   "consulta-de-enfermeria-a-demanda",
+   "educacion-para-la-salud",
+   "personas-migrantes"
+  ],
+  "foto": {
+   "id": "6FabKijVwAU",
+   "raw": "https://images.unsplash.com/photo-1581594693690-517d9a71e1f2?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8bnVyc2UlMjB2YWNjaW5lJTIwaW5qZWN0aW9uJTIwYXJtfGVufDF8MHx8fDE3OTY0Mjg5NDJ8Mg&ixlib=rb-4.1.0",
+   "alt_en": "A nurse gives a vaccine in a man’s arm as he watches",
+   "alt_es": "Una enfermera administra una vacuna en el brazo de un hombre",
+   "author": "National Cancer Institute",
+   "author_url": "https://unsplash.com/@nci",
+   "page": "https://unsplash.com/photos/man-in-black-polo-shirt-holding-woman-in-white-button-up-shirt-6FabKijVwAU",
+   "w": 3000,
+   "h": 2400
+  }
+ },
+ {
+  "slug_es": "cuidado-del-pie-diabetico",
+  "img_query": "checking feet shoes",
+  "es": {
+   "titulo": "Cuidado del pie diabético",
+   "resumen": "Cómo prevenir úlceras y amputaciones en la diabetes: revisión periódica de los pies, educación, calzado adecuado y atención precoz de las lesiones.",
+   "lead": "La diabetes puede dañar los nervios y la circulación de los pies, de modo que una pequeña herida pase desapercibida y se complique. La buena noticia es que buena parte de estas complicaciones se pueden prevenir con revisiones periódicas, educación y cuidados diarios sencillos, una tarea en la que la enfermería de atención primaria tiene un papel central.",
+   "claves": [
+    "Todas las personas con diabetes deben revisarse los pies periódicamente en el centro de salud.",
+    "La frecuencia de las revisiones depende del riesgo de cada persona.",
+    "Mirarse los pies cada día y usar calzado adecuado son medidas de eficacia demostrada.",
+    "Nunca conviene caminar descalzo si hay pérdida de sensibilidad.",
+    "Cualquier herida, ampolla o cambio de color en el pie requiere consulta sin demora."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Se habla de pie diabético para referirse a los problemas del pie relacionados con la diabetes: pérdida de sensibilidad por afectación de los nervios (neuropatía), mala circulación (enfermedad arterial periférica), deformidades, úlceras e infecciones. Sin sensibilidad, una piedra en el zapato o una rozadura pueden no notarse; con mala circulación, las heridas cicatrizan peor.",
+      "El Grupo de Trabajo Internacional sobre el Pie Diabético (IWGDF) actualizó en 2023 sus guías, que cubren prevención, clasificación de úlceras, descarga, enfermedad arterial, infección, cicatrización y neuroartropatía de Charcot. Los Estándares de la Asociación Americana de Diabetes (ADA) de 2026 dedican también un capítulo al cuidado del pie."
+     ],
+     "ul": [
+      "Neuropatía: hormigueo, adormecimiento, pérdida de sensibilidad al dolor o la temperatura.",
+      "Enfermedad arterial: frialdad, dolor al caminar, pulsos débiles, heridas que no cierran.",
+      "Lesiones preulcerosas: callosidades, ampollas, grietas, uñas encarnadas.",
+      "Úlcera: herida abierta que requiere tratamiento específico y rápido."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La mayoría de las personas con diabetes se atienden en el centro de salud, y es allí donde se puede detectar el riesgo antes de que aparezca la úlcera. La guía de prevención del IWGDF de 2023 recomienda revisar al menos una vez al año a las personas de muy bajo riesgo para detectar la pérdida de sensibilidad protectora y la enfermedad arterial, y con más frecuencia a las de mayor riesgo.",
+      "Para quienes tienen riesgo, la guía aconseja educación sobre el autocuidado del pie, no caminar sin protección adecuada, tratar las lesiones preulcerosas y, en riesgo moderado o alto, calzado terapéutico bien ajustado; también plantea considerar la monitorización de la temperatura de la piel del pie."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La revisión del pie forma parte del seguimiento de la diabetes, habitualmente en la consulta de enfermería. Se combina la conversación, la inspección y pruebas sencillas."
+     ],
+     "ul": [
+      "Inspección de piel, uñas, deformidades, callosidades y calzado.",
+      "Exploración de la sensibilidad con monofilamento y diapasón.",
+      "Palpación de pulsos y, si procede, medición del índice tobillo-brazo.",
+      "Clasificación del riesgo y fijación de la frecuencia de revisiones.",
+      "Educación práctica: cómo mirarse los pies, cortar las uñas, hidratar la piel y elegir calzado.",
+      "Cuidado de lesiones preulcerosas y derivación a podología cuando esté disponible.",
+      "Derivación urgente a unidades especializadas ante úlcera, infección o isquemia."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Mirarse los pies cada día, también entre los dedos y la planta; usar un espejo o pedir ayuda si hace falta.",
+      "Lavarlos con agua templada (comprobar la temperatura con el codo o un termómetro) y secarlos bien.",
+      "Hidratar la piel, sin aplicar crema entre los dedos.",
+      "No caminar descalzo, ni en casa ni en la playa, y revisar el interior del zapato antes de ponérselo.",
+      "Usar calzado cómodo, que no apriete, y calcetines sin costuras gruesas.",
+      "No usar callicidas ni objetos cortantes para quitarse durezas.",
+      "Mantener la glucosa, la tensión y el colesterol en los objetivos acordados y no fumar."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La enfermería familiar y comunitaria realiza la exploración, la educación y el seguimiento; la medicina de familia valora el control de la diabetes y otros factores de riesgo; la podología trata durezas, uñas y plantillas; y las unidades de pie diabético, cirugía vascular y otras especialidades atienden los casos complicados. La coordinación rápida entre niveles es clave cuando aparece una úlcera.",
+      "Implicar a la familia o a la persona cuidadora es especialmente útil cuando hay problemas de visión, movilidad o memoria."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita en enfermería si nunca le han revisado los pies o hace más de un año de la última revisión.",
+      "Consulte en el mismo día ante cualquier herida, ampolla, uña encarnada, cambio de color o hinchazón del pie.",
+      "Acuda a urgencias o llame al 112 si el pie está frío, pálido o morado y muy doloroso, o si una herida se acompaña de fiebre, enrojecimiento que se extiende o mal olor."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si no me duele, no es grave. Realidad: con neuropatía las heridas pueden no doler aunque sean importantes.",
+      "Mito: cualquier zapato cómodo sirve. Realidad: en riesgo moderado o alto puede necesitarse calzado terapéutico adaptado.",
+      "Mito: la revisión del pie es solo para personas mayores. Realidad: es para todas las personas con diabetes, con la frecuencia que marque su riesgo."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es el monofilamento?",
+     "a": "Es un hilo de nailon que se apoya en varios puntos del pie para comprobar si la persona conserva la sensibilidad protectora. No duele."
+    },
+    {
+     "q": "¿Puedo cortarme las uñas yo mismo?",
+     "a": "Si ve bien y tiene buena sensibilidad, sí, en línea recta y sin apurar las esquinas. Si no, pida ayuda a enfermería o podología."
+    },
+    {
+     "q": "¿Puedo usar una bolsa de agua caliente para los pies fríos?",
+     "a": "No se recomienda: con pérdida de sensibilidad puede producirse una quemadura sin notarlo. Mejor calcetines de abrigo."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Diabetic foot care",
+   "resumen": "How to prevent ulcers and amputations in people with diabetes: regular foot checks, education, suitable footwear and early care of any injury.",
+   "lead": "Diabetes can damage the nerves and circulation of the feet, so a small wound may go unnoticed and become complicated. The good news is that many of these complications can be prevented with regular checks, education and simple daily care, a task in which primary care nurses play a central role.",
+   "claves": [
+    "Everyone with diabetes should have their feet checked regularly at the health centre.",
+    "How often depends on each person’s risk.",
+    "Checking your feet daily and wearing suitable footwear are proven measures.",
+    "Never walk barefoot if sensation is reduced.",
+    "Any wound, blister or colour change on the foot needs prompt attention."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Diabetic foot refers to foot problems related to diabetes: loss of sensation from nerve damage (neuropathy), poor circulation (peripheral artery disease), deformities, ulcers and infections. Without sensation, a stone in the shoe or a rub may not be felt; with poor circulation, wounds heal more slowly.",
+      "The International Working Group on the Diabetic Foot (IWGDF) updated its guidelines in 2023, covering prevention, ulcer classification, offloading, artery disease, infection, wound healing and Charcot neuro-osteoarthropathy. The American Diabetes Association Standards of Care 2026 also include a chapter on foot care."
+     ],
+     "ul": [
+      "Neuropathy: tingling, numbness, loss of pain or temperature sensation.",
+      "Artery disease: cold feet, pain when walking, weak pulses, wounds that do not heal.",
+      "Pre-ulcerative lesions: calluses, blisters, cracks, ingrown nails.",
+      "Ulcer: an open wound needing specific, prompt treatment."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most people with diabetes are cared for at their health centre, and that is where risk can be detected before an ulcer appears. The 2023 IWGDF prevention guideline recommends checking people at very low risk at least once a year for loss of protective sensation and peripheral artery disease, and more often for those at higher risk.",
+      "For people at risk, the guideline advises education on foot self-care, not walking without suitable protection, treating pre-ulcerative lesions and, for moderate to high risk, properly fitting therapeutic footwear; it also suggests considering foot skin temperature monitoring."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Foot checks are part of diabetes follow-up, usually in the nurse clinic. They combine conversation, inspection and simple tests."
+     ],
+     "ul": [
+      "Inspection of skin, nails, deformities, calluses and footwear.",
+      "Sensation testing with a monofilament and tuning fork.",
+      "Feeling pulses and, where indicated, measuring the ankle-brachial index.",
+      "Risk classification and setting how often checks are needed.",
+      "Practical education: how to check feet, cut nails, moisturise skin and choose shoes.",
+      "Care of pre-ulcerative lesions and referral to podiatry where available.",
+      "Urgent referral to specialist units for an ulcer, infection or ischaemia."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Check your feet every day, including between the toes and the soles; use a mirror or ask for help if needed.",
+      "Wash them in lukewarm water (test the temperature with your elbow or a thermometer) and dry them well.",
+      "Moisturise the skin, but not between the toes.",
+      "Do not walk barefoot, at home or on the beach, and check inside your shoes before putting them on.",
+      "Wear comfortable shoes that do not pinch, and socks without thick seams.",
+      "Do not use corn plasters or sharp tools to remove hard skin.",
+      "Keep blood glucose, blood pressure and cholesterol within agreed targets and do not smoke."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Family and community nurses carry out examination, education and follow-up; family doctors review diabetes control and other risk factors; podiatrists treat hard skin, nails and insoles; and diabetic foot units, vascular surgery and other specialties manage complicated cases. Fast coordination between levels of care is key when an ulcer appears.",
+      "Involving family or carers is particularly helpful when there are problems with eyesight, mobility or memory."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book a nurse appointment if your feet have never been checked or your last check was more than a year ago.",
+      "Seek same-day care for any wound, blister, ingrown nail, colour change or swelling of the foot.",
+      "Go to the emergency department or call your local emergency number (112 in Europe) if the foot is cold, pale or blue and very painful, or if a wound comes with fever, spreading redness or a bad smell."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if it does not hurt, it is not serious. Fact: with neuropathy, wounds may be painless even when significant.",
+      "Myth: any comfortable shoe will do. Fact: at moderate or high risk, adapted therapeutic footwear may be needed.",
+      "Myth: foot checks are only for older people. Fact: they are for everyone with diabetes, as often as their risk requires."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is a monofilament?",
+     "a": "It is a nylon filament pressed against several points on the foot to check whether protective sensation is intact. It does not hurt."
+    },
+    {
+     "q": "Can I cut my own toenails?",
+     "a": "If your eyesight and sensation are good, yes, straight across without cutting into the corners. If not, ask a nurse or podiatrist."
+    },
+    {
+     "q": "Can I use a hot-water bottle for cold feet?",
+     "a": "It is not recommended: with reduced sensation you could get a burn without noticing. Warm socks are safer."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Guidelines on the prevention of foot ulcers in persons with diabetes (IWGDF 2023 update)",
+    "org": "International Working Group on the Diabetic Foot (Diabetes/Metabolism Research and Reviews)",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37302121/"
+   },
+   {
+    "t": "Practical guidelines on the prevention and management of diabetes-related foot disease (IWGDF 2023 update)",
+    "org": "International Working Group on the Diabetic Foot (IWGDF)",
+    "year": 2023,
+    "url": "https://iwgdfguidelines.org/wp-content/uploads/2023/07/IWGDF-2023-01-Practical-Guidelines.pdf"
+   },
+   {
+    "t": "12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026",
+    "org": "American Diabetes Association (Diabetes Care)",
+    "year": 2026,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690177"
+   }
+  ],
+  "relacionadas": [
+   "diabetes-y-salud-metabolica",
+   "curas-y-heridas",
+   "indice-tobillo-brazo",
+   "autocuidado-acompanado",
+   "enfermeria-y-cronicidad"
+  ],
+  "foto": {
+   "id": "j4R6q5CB9e0",
+   "raw": "https://images.unsplash.com/photo-1643935272030-0dbc34b8fd29?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8ZmVldCUyMHNvY2tzJTIwY29tZm9ydGFibGUlMjBzaG9lc3xlbnwxfDB8fHwxNzk2NDI4OTQ3fDI&ixlib=rb-4.1.0",
+   "alt_en": "A man sitting on a couch holding his shoes",
+   "alt_es": "Un hombre sentado en el sofá sujetando sus zapatos",
+   "author": "Adiel Gavish",
+   "author_url": "https://unsplash.com/@adigavi",
+   "page": "https://unsplash.com/photos/a-man-sitting-on-a-couch-holding-his-shoes-j4R6q5CB9e0",
+   "w": 6000,
+   "h": 4000
+  }
+ },
+ {
+  "slug_es": "anticoagulacion-oral-control-y-educacion",
+  "img_query": "pill box medication",
+  "es": {
+   "titulo": "Anticoagulación oral: control y educación",
+   "resumen": "Qué supone tomar anticoagulantes orales, cómo se controlan desde atención primaria y qué debe saber la persona para tomarlos con seguridad.",
+   "lead": "Los anticoagulantes orales previenen trombos y embolias en situaciones como la fibrilación auricular, la trombosis venosa o algunas válvulas cardiacas. Son muy eficaces, pero requieren tomarlos bien, vigilar el riesgo de sangrado y conocer las interacciones. La enfermería de atención primaria tiene un papel clave en su control y en la educación.",
+   "claves": [
+    "Hay dos grandes grupos: los antagonistas de la vitamina K, que necesitan controles de INR, y los anticoagulantes orales de acción directa.",
+    "La decisión de anticoagular se basa en el equilibrio entre el riesgo de trombosis y el de sangrado.",
+    "Tomar la dosis a su hora y no duplicarla si se olvida es esencial.",
+    "Cualquier medicamento nuevo, incluidos los de venta libre y los productos naturales, debe consultarse.",
+    "Los signos de sangrado importante requieren atención urgente."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La anticoagulación oral consiste en tomar medicamentos que reducen la capacidad de la sangre para coagular y así prevenir la formación de trombos. Los antagonistas de la vitamina K (como el acenocumarol o la warfarina) requieren controles periódicos del INR, un análisis que mide el tiempo de coagulación, para ajustar la dosis. Los anticoagulantes orales de acción directa (ACOD) no necesitan ese control rutinario, pero sí revisiones de la función renal, del peso, de la adherencia y de las interacciones.",
+      "La guía NICE NG196 sobre fibrilación auricular (2021) recomienda ofrecer un ACOD a las personas con una puntuación CHA2DS2-VASc de 2 o más, teniendo en cuenta el riesgo de sangrado, y ofrecer un antagonista de la vitamina K cuando los ACOD están contraindicados, no se toleran o no son adecuados."
+     ],
+     "ul": [
+      "CHA2DS2-VASc: escala que estima el riesgo de ictus en la fibrilación auricular.",
+      "ORBIT u otras escalas: estiman el riesgo de sangrado y ayudan a corregir factores modificables.",
+      "INR: análisis de control para los antagonistas de la vitamina K, con un rango objetivo individual."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La mayoría de las personas anticoaguladas viven en la comunidad y son mayores, con varias enfermedades y medicamentos. En muchos servicios de salud el control del INR se realiza en el centro de salud o en el domicilio con aparatos de punción capilar, y la enfermería gestiona las citas, ajusta la dosis según protocolos acordados y detecta problemas.",
+      "Una revisión Cochrane de 2016 concluyó que el autocontrol del INR por parte de pacientes formados es igual o mejor que el control habitual en la calidad de la anticoagulación. La versión anterior advertía que no es factible para una parte importante de las personas, por preferencias, dificultades o falta de formación, por lo que debe ofrecerse de forma selectiva."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El seguimiento combina controles analíticos, revisión de la medicación y, sobre todo, educación. Se adapta a si la persona toma un antagonista de la vitamina K o un ACOD."
+     ],
+     "ul": [
+      "Controles de INR periódicos y ajuste de dosis según protocolo (antagonistas de la vitamina K).",
+      "Revisión de la función renal, el peso y la adherencia (ACOD).",
+      "Conciliación de la medicación tras ingresos o cambios de tratamiento.",
+      "Detección de interacciones con antiinflamatorios, antibióticos, productos de herbolario y otros fármacos.",
+      "Planificación ante extracciones dentarias, cirugías o pruebas invasivas.",
+      "Educación sobre signos de alarma, caídas, alcohol y alimentación.",
+      "Tarjeta o informe que identifique a la persona como anticoagulada."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Tomar el anticoagulante siempre a la misma hora y apuntarlo si le ayuda (pastillero, calendario, alarma).",
+      "Si olvida una dosis, no tomar el doble: consulte las instrucciones que le dieron o a su enfermera.",
+      "Avisar a cualquier profesional (dentista, farmacia, urgencias) de que toma anticoagulantes.",
+      "No tomar antiinflamatorios ni productos naturales sin consultar.",
+      "Con antagonistas de la vitamina K, mantener una alimentación variada y estable, sin cambios bruscos en verduras de hoja verde.",
+      "Moderar el alcohol y adoptar medidas para prevenir caídas en casa."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería realiza los controles, la educación y el seguimiento; medicina de familia indica y revisa el tratamiento y valora riesgos y beneficios; farmacia comunitaria detecta interacciones y refuerza la adherencia; hematología y cardiología apoyan en situaciones complejas. Los protocolos compartidos entre niveles facilitan decisiones coherentes.",
+      "Revisar periódicamente si el tratamiento sigue indicado y si la persona puede tomarlo con seguridad forma parte de un uso prudente de los medicamentos."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte con su centro si aparecen hematomas sin motivo, sangrado de encías o nariz que se repite, o si va a empezar un medicamento nuevo.",
+      "Avise antes de cualquier extracción dental, cirugía o prueba invasiva.",
+      "Llame al 112 ante sangrado abundante que no cede, vómitos con sangre o como posos de café, heces negras, golpe fuerte en la cabeza, dolor de cabeza intenso y repentino o pérdida de fuerza o del habla."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: los anticoagulantes «hacen la sangre más líquida» y no se puede hacer vida normal. Realidad: la mayoría de las personas mantiene sus actividades con algunas precauciones.",
+      "Mito: con los ACOD no hace falta ningún control. Realidad: no necesitan INR, pero sí revisiones de función renal, adherencia e interacciones.",
+      "Mito: si me sangra la encía, debo dejar el tratamiento. Realidad: no lo suspenda por su cuenta; consulte para valorar qué hacer."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo hacerme el control del INR en casa?",
+     "a": "En algunos casos sí, con un aparato y formación específica. Pregunte en su centro si es una opción adecuada para usted."
+    },
+    {
+     "q": "¿Puedo tomar paracetamol para el dolor?",
+     "a": "Suele ser una opción más segura que los antiinflamatorios, pero consulte siempre con su profesional la dosis y la duración."
+    },
+    {
+     "q": "¿Tengo que dejar de comer verduras si tomo acenocumarol?",
+     "a": "No. Lo importante es una alimentación estable y variada, sin cambios bruscos en la cantidad de verduras de hoja verde."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Oral anticoagulation: monitoring and education",
+   "resumen": "What taking oral anticoagulants involves, how primary care monitors them and what people need to know to take them safely.",
+   "lead": "Oral anticoagulants prevent clots and embolism in conditions such as atrial fibrillation, venous thrombosis or some heart valves. They are very effective, but they must be taken correctly, bleeding risk must be monitored and interactions understood. Primary care nurses play a key role in monitoring and education.",
+   "claves": [
+    "There are two main groups: vitamin K antagonists, which need INR checks, and direct oral anticoagulants.",
+    "The decision to anticoagulate balances the risk of clotting against the risk of bleeding.",
+    "Taking each dose on time and never doubling up after a missed dose is essential.",
+    "Any new medicine, including over-the-counter and herbal products, should be checked first.",
+    "Signs of major bleeding need urgent attention."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Oral anticoagulation means taking medicines that reduce the blood’s ability to clot, to prevent clots forming. Vitamin K antagonists (such as acenocoumarol or warfarin) need regular INR checks, a blood test measuring clotting time, to adjust the dose. Direct oral anticoagulants (DOACs) do not need that routine check, but do require reviews of kidney function, weight, adherence and interactions.",
+      "NICE guideline NG196 on atrial fibrillation (2021) recommends offering a DOAC to people with a CHA2DS2-VASc score of 2 or more, taking bleeding risk into account, and offering a vitamin K antagonist when DOACs are contraindicated, not tolerated or unsuitable."
+     ],
+     "ul": [
+      "CHA2DS2-VASc: a score estimating stroke risk in atrial fibrillation.",
+      "ORBIT and other scores: estimate bleeding risk and help correct modifiable factors.",
+      "INR: the monitoring test for vitamin K antagonists, with an individual target range."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most people on anticoagulants live in the community and are older, with several conditions and medicines. In many health services INR monitoring is done at the health centre or at home with finger-prick devices, and nurses manage appointments, adjust doses according to agreed protocols and spot problems.",
+      "A 2016 Cochrane review concluded that self-testing of INR by trained patients is equal to or better than standard monitoring for the quality of anticoagulation. The earlier version noted it was not feasible for a substantial share of people because of preference, difficulty or lack of training, so it should be offered selectively."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Follow-up combines blood tests, medication review and, above all, education. It is tailored to whether the person takes a vitamin K antagonist or a DOAC."
+     ],
+     "ul": [
+      "Regular INR checks and dose adjustment by protocol (vitamin K antagonists).",
+      "Review of kidney function, weight and adherence (DOACs).",
+      "Medicines reconciliation after hospital stays or treatment changes.",
+      "Checking for interactions with anti-inflammatories, antibiotics, herbal products and other drugs.",
+      "Planning around dental extractions, surgery or invasive tests.",
+      "Education about warning signs, falls, alcohol and diet.",
+      "A card or report identifying the person as anticoagulated."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Take your anticoagulant at the same time every day and keep a record if it helps (pill organiser, calendar, alarm).",
+      "If you miss a dose, do not take a double dose: follow the instructions you were given or ask your nurse.",
+      "Tell every professional (dentist, pharmacist, emergency staff) that you take anticoagulants.",
+      "Do not take anti-inflammatories or herbal products without checking first.",
+      "With vitamin K antagonists, keep a varied and steady diet, without sudden changes in leafy green vegetables.",
+      "Keep alcohol moderate and take steps to prevent falls at home."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Nurses carry out monitoring, education and follow-up; family doctors prescribe and review treatment and weigh risks and benefits; community pharmacists detect interactions and support adherence; haematology and cardiology help in complex situations. Shared protocols across care levels support consistent decisions.",
+      "Regularly reviewing whether treatment is still indicated and whether the person can take it safely is part of prudent medicines use."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Contact your centre if you notice unexplained bruising, repeated gum or nose bleeds, or if you are about to start a new medicine.",
+      "Tell your team before any dental extraction, surgery or invasive test.",
+      "Call your local emergency number (112 in Europe) for heavy bleeding that will not stop, vomiting blood or coffee-ground material, black stools, a hard blow to the head, a sudden severe headache or sudden weakness or loss of speech."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: anticoagulants thin the blood so much you cannot live normally. Fact: most people continue their usual activities with a few precautions.",
+      "Myth: DOACs need no monitoring at all. Fact: they do not need INR tests, but kidney function, adherence and interactions must be reviewed.",
+      "Myth: if my gums bleed I should stop the treatment. Fact: do not stop on your own; seek advice on what to do."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I check my INR at home?",
+     "a": "In some cases, yes, with a device and specific training. Ask your centre whether it is a suitable option for you."
+    },
+    {
+     "q": "Can I take paracetamol for pain?",
+     "a": "It is usually a safer option than anti-inflammatories, but always check the dose and duration with your clinician."
+    },
+    {
+     "q": "Do I have to stop eating vegetables on a vitamin K antagonist?",
+     "a": "No. What matters is a steady, varied diet without sudden changes in the amount of leafy green vegetables."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Atrial fibrillation: diagnosis and management (NICE guideline NG196)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/ng196"
+   },
+   {
+    "t": "Self-monitoring and self-management of oral anticoagulation",
+    "org": "Cochrane Database of Systematic Reviews",
+    "year": 2016,
+    "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD003839.pub3/pdf/CDSR/CD003839/CD003839_abstract.pdf"
+   },
+   {
+    "t": "Self-monitoring and self-management of oral anticoagulation",
+    "org": "Cochrane Database of Systematic Reviews (PubMed Central)",
+    "year": 2010,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10938998/"
+   }
+  ],
+  "relacionadas": [
+   "uso-prudente-de-medicamentos",
+   "seguimiento-enfermero",
+   "conciliacion-de-la-medicacion",
+   "monitorizacion-domiciliaria",
+   "polifarmacia-y-deprescripcion"
+  ],
+  "foto": {
+   "id": "_04ev82q-s0",
+   "raw": "https://images.unsplash.com/photo-1624711076872-ecdbc5ade023?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8cGlsbCUyMG9yZ2FuaXplciUyMG1lZGljYXRpb258ZW58MXwwfHx8MTc5NjQyODk0Mnwy&ixlib=rb-4.1.0",
+   "alt_en": "A woman taking medicine from a pill box",
+   "alt_es": "Una mujer tomando un medicamento de un pastillero",
+   "author": "Towfiqu barbhuiya",
+   "author_url": "https://unsplash.com/@towfiqu999999",
+   "page": "https://unsplash.com/photos/person-holding-white-and-green-plastic-container-_04ev82q-s0",
+   "w": 4592,
+   "h": 3064
+  }
+ },
+ {
+  "slug_es": "enfermeria-escolar",
+  "img_query": "children playing school",
+  "es": {
+   "titulo": "Enfermería escolar",
+   "resumen": "Qué hace la enfermera escolar, cómo se coordina con el centro de salud y por qué la salud en la escuela beneficia a todo el alumnado y sus familias.",
+   "lead": "La escuela es uno de los lugares donde más tiempo pasan niños, niñas y adolescentes. La enfermería escolar acerca allí la promoción de la salud, la atención a necesidades crónicas y la respuesta ante urgencias, en coordinación con las familias, el profesorado y el centro de salud.",
+   "claves": [
+    "La enfermera escolar cuida la salud del alumnado dentro del centro educativo y promueve hábitos saludables.",
+    "Es especialmente importante para el alumnado con enfermedades crónicas como diabetes, asma, epilepsia o alergias graves.",
+    "La OMS recomienda servicios de salud escolar integrales y basados en la evidencia.",
+    "En España no existe una regulación estatal común y su presencia varía entre comunidades y centros.",
+    "La coordinación con pediatría y enfermería del centro de salud evita duplicidades y lagunas."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La enfermería escolar es la atención enfermera que se presta en los centros educativos. Incluye la promoción de la salud y la educación sanitaria, la prevención, la atención a problemas de salud que surgen durante la jornada, el seguimiento del alumnado con necesidades especiales de salud y la coordinación con familias, profesorado y servicios sanitarios.",
+      "La Organización Mundial de la Salud y la UNESCO publicaron en 2021 una guía sobre servicios de salud escolar que recomienda ofrecer servicios integrales y propone un menú de intervenciones adaptables a cada país. En diciembre de 2024 se difundió el consenso internacional iCOMPASS sobre las competencias de la enfermería escolar, que el Consejo General de Enfermería ha dado a conocer en España."
+     ],
+     "ul": [
+      "Promoción de la salud: alimentación, actividad física, sueño, salud emocional, sexualidad, pantallas.",
+      "Atención a enfermedades crónicas: planes individualizados para diabetes, asma, epilepsia, alergias.",
+      "Primeros auxilios y respuesta ante urgencias.",
+      "Apoyo a campañas de salud pública, como la vacunación, en colaboración con el centro de salud.",
+      "Detección de problemas de salud, de bienestar emocional o de situaciones de riesgo."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La salud escolar es una extensión natural de la atención primaria y comunitaria: llega a toda la población infantil y adolescente, incluida la que acude poco al centro de salud. Una enfermera presente en la escuela puede detectar pronto el malestar emocional, el acoso, problemas de visión o audición o dificultades en el manejo de una enfermedad crónica.",
+      "En España la figura no está regulada a nivel estatal; algunas comunidades autónomas y centros educativos cuentan con enfermeras escolares, mientras que en otros lugares la salud escolar se organiza desde los equipos de atención primaria, con programas de educación para la salud y visitas periódicas."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud y en la escuela",
+     "p": [
+      "El trabajo se basa en la coordinación entre la escuela, la familia y el equipo de pediatría y enfermería del centro de salud."
+     ],
+     "ul": [
+      "Plan individual de atención para el alumnado con enfermedades crónicas, acordado con la familia y el equipo sanitario.",
+      "Formación al profesorado en primeros auxilios y en el manejo de situaciones como hipoglucemia, crisis de asma o convulsiones.",
+      "Talleres de educación para la salud adaptados a cada edad.",
+      "Apoyo a la salud emocional y derivación cuando sea necesario.",
+      "Comunicación segura y con consentimiento de la información de salud relevante.",
+      "Participación en proyectos de escuela promotora de salud con la comunidad."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la familia",
+     "ul": [
+      "Informar al centro educativo de cualquier enfermedad crónica, alergia o medicación de su hijo o hija.",
+      "Pedir que se elabore un plan individual de atención si lo necesita.",
+      "Preguntar si el centro cuenta con enfermera escolar o cómo se coordina con el centro de salud.",
+      "Mantener actualizados los informes y los teléfonos de contacto.",
+      "Participar en las actividades de salud que organice la escuela."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La enfermera escolar trabaja con el equipo docente, la orientación escolar, las familias y el propio alumnado. Fuera de la escuela, se coordina con pediatría y enfermería pediátrica del centro de salud, salud pública y servicios sociales. Esta red permite que el alumnado con necesidades de salud participe plenamente en la vida escolar.",
+      "El alumnado también tiene un papel activo: aprender a cuidar su salud y a manejar su enfermedad, según su edad, es uno de los objetivos principales."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Hable con el centro educativo y el centro de salud al inicio de curso si su hijo o hija tiene una enfermedad crónica.",
+      "Consulte en el centro de salud si nota cambios en el rendimiento, el ánimo, el sueño o la alimentación.",
+      "En la escuela, ante dificultad grave para respirar, convulsión prolongada, pérdida de conciencia o reacción alérgica grave, se debe llamar al 112 sin demora."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la enfermera escolar solo pone tiritas. Realidad: su trabajo incluye educación para la salud, atención a enfermedades crónicas y detección precoz.",
+      "Mito: si hay enfermera escolar, no hace falta el centro de salud. Realidad: ambos se complementan y deben coordinarse.",
+      "Mito: la salud escolar es solo para el alumnado con enfermedades. Realidad: beneficia a todo el alumnado y a la comunidad educativa."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Todos los colegios tienen enfermera?",
+     "a": "No. Depende de la comunidad autónoma y del tipo de centro. Pregunte en el colegio cómo se organiza la atención a la salud."
+    },
+    {
+     "q": "¿Pueden dar medicación a mi hijo en el colegio?",
+     "a": "Depende de la normativa autonómica y del centro. Lo habitual es un plan individual con autorización de la familia e informe sanitario."
+    },
+    {
+     "q": "¿Qué es una escuela promotora de salud?",
+     "a": "Es un centro educativo que integra la salud en su proyecto: currículo, entorno, comedor, actividad física y relación con la comunidad."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "School nursing",
+   "resumen": "What school nurses do, how they work with the health centre and why health at school benefits all pupils and their families.",
+   "lead": "School is one of the places where children and teenagers spend most of their time. School nursing brings health promotion, support for long-term conditions and emergency response into that setting, in coordination with families, teachers and the health centre.",
+   "claves": [
+    "School nurses look after pupils’ health within the school and promote healthy habits.",
+    "They are especially important for pupils with long-term conditions such as diabetes, asthma, epilepsy or severe allergies.",
+    "WHO recommends comprehensive, evidence-based school health services.",
+    "In Spain there is no common national regulation, and provision varies between regions and schools.",
+    "Coordination with the health centre’s paediatric and nursing team avoids duplication and gaps."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "School nursing is nursing care delivered in schools. It includes health promotion and education, prevention, care for health problems arising during the school day, follow-up of pupils with special health needs and coordination with families, teachers and health services.",
+      "In 2021 the World Health Organization and UNESCO published a guideline on school health services recommending comprehensive services and proposing a menu of interventions that countries can adapt. In December 2024 the international iCOMPASS consensus on school nursing competencies was released, and Spain’s General Council of Nursing has disseminated it."
+     ],
+     "ul": [
+      "Health promotion: diet, physical activity, sleep, emotional health, sexuality, screen use.",
+      "Care for long-term conditions: individual plans for diabetes, asthma, epilepsy, allergies.",
+      "First aid and emergency response.",
+      "Supporting public health campaigns, such as vaccination, with the health centre.",
+      "Detecting health problems, emotional difficulties or situations of risk."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "School health is a natural extension of primary and community care: it reaches the whole child and adolescent population, including those who rarely visit the health centre. A nurse in school can spot emotional distress, bullying, sight or hearing problems or difficulties managing a long-term condition early.",
+      "In Spain the role is not regulated nationally; some regions and schools have school nurses, while elsewhere school health is organised by primary care teams through health education programmes and periodic visits."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre and at school",
+     "p": [
+      "The work rests on coordination between the school, the family and the health centre’s paediatric and nursing team."
+     ],
+     "ul": [
+      "An individual healthcare plan for pupils with long-term conditions, agreed with the family and the health team.",
+      "Training teachers in first aid and in managing situations such as hypoglycaemia, asthma attacks or seizures.",
+      "Age-appropriate health education workshops.",
+      "Support for emotional health and referral when needed.",
+      "Secure, consent-based sharing of relevant health information.",
+      "Involvement in health-promoting school projects with the community."
+     ]
+    },
+    {
+     "h": "What families can do",
+     "ul": [
+      "Tell the school about any long-term condition, allergy or medication your child has.",
+      "Ask for an individual healthcare plan if your child needs one.",
+      "Ask whether the school has a school nurse or how it coordinates with the health centre.",
+      "Keep reports and contact numbers up to date.",
+      "Take part in health activities the school organises."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "The school nurse works with teachers, school counsellors, families and pupils themselves. Outside school, they coordinate with paediatricians and paediatric nurses at the health centre, public health and social services. This network allows pupils with health needs to take full part in school life.",
+      "Pupils also play an active role: learning to look after their health and manage their condition, according to their age, is one of the main goals."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Talk to the school and the health centre at the start of the year if your child has a long-term condition.",
+      "Seek advice at the health centre if you notice changes in school performance, mood, sleep or eating.",
+      "At school, serious difficulty breathing, a prolonged seizure, loss of consciousness or a severe allergic reaction call for your local emergency number (112 in Europe) without delay."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: school nurses only hand out plasters. Fact: their work includes health education, care for long-term conditions and early detection.",
+      "Myth: with a school nurse, the health centre is not needed. Fact: they complement each other and must coordinate.",
+      "Myth: school health is only for pupils who are ill. Fact: it benefits all pupils and the whole school community."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do all schools have a nurse?",
+     "a": "No. It depends on the region and the type of school. Ask the school how health care is organised."
+    },
+    {
+     "q": "Can my child be given medication at school?",
+     "a": "It depends on regional rules and the school. Usually there is an individual plan with family consent and a health report."
+    },
+    {
+     "q": "What is a health-promoting school?",
+     "a": "A school that builds health into everything it does: curriculum, environment, meals, physical activity and links with the community."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "WHO guideline on school health services",
+    "org": "Organización Mundial de la Salud y UNESCO",
+    "year": 2021,
+    "url": "https://www.who.int/publications/i/item/9789240029392"
+   },
+   {
+    "t": "World Health Organization Recommends Comprehensive School Health Services and Provides a Menu of Interventions",
+    "org": "Journal of Adolescent Health / PMC",
+    "year": 2021,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8288030/"
+   },
+   {
+    "t": "iCOMPASS. Consenso de competencias internacionales en enfermería escolar y servicios de salud escolar (versión 1.0)",
+    "org": "International School Nurses Association (ISNA); difusión del Consejo General de Enfermería",
+    "year": 2024,
+    "url": "https://www.consejogeneralenfermeria.org/images/iCOMPASS_Consenso_de_Competencias_Internacionales_en_Enfermera_Escolar.pdf"
+   }
+  ],
+  "relacionadas": [
+   "salud-escolar",
+   "consulta-del-nino-y-adolescente",
+   "bienestar-emocional-en-adolescentes",
+   "educacion-para-la-salud",
+   "cuidados-comunitarios"
+  ],
+  "foto": {
+   "id": "3hhEuv6D6PU",
+   "raw": "https://images.unsplash.com/photo-1769515370431-bd2f3da8ba38?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8Y2hpbGRyZW4lMjBzY2hvb2wlMjBwbGF5Z3JvdW5kfGVufDF8MHx8fDE3OTY0Mjg5NDJ8Mg&ixlib=rb-4.1.0",
+   "alt_en": "Two boys playing hopscotch on a rooftop court",
+   "alt_es": "Dos niños jugando a la rayuela en una pista",
+   "author": "Arthur Tseng",
+   "author_url": "https://unsplash.com/@arthur3607",
+   "page": "https://unsplash.com/photos/two-boys-playing-hopscotch-on-a-rooftop-court-3hhEuv6D6PU",
+   "w": 5472,
+   "h": 3648
+  }
+ }
+]

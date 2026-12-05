@@ -1,0 +1,972 @@
+[
+ {
+  "slug_es": "dieta-mediterranea",
+  "img_query": "mediterranean diet olive oil",
+  "es": {
+   "titulo": "Dieta mediterránea",
+   "resumen": "Qué es la dieta mediterránea, qué dice la evidencia sobre ella y cómo se acompaña desde atención primaria para adaptarla a cada persona.",
+   "lead": "La dieta mediterránea es mucho más que una lista de alimentos: es una forma de comer, cocinar y compartir la mesa con raíces en nuestra cultura. Es uno de los patrones alimentarios con mejor evidencia para la salud cardiovascular, y el centro de salud puede ayudar a recuperarla o mantenerla de forma realista.",
+   "claves": [
+    "Se basa en verduras, frutas, legumbres, cereales integrales, frutos secos y aceite de oliva, con pescado frecuente y poca carne roja y procesada.",
+    "El ensayo PREDIMED mostró que, en personas de alto riesgo, este patrón enriquecido con aceite de oliva virgen extra o frutos secos redujo alrededor de un 30 % los eventos cardiovasculares graves.",
+    "La UNESCO la reconoció en 2013 como Patrimonio Cultural Inmaterial de la Humanidad, porque incluye también formas de cocinar, comer en compañía y producir alimentos.",
+    "No es una dieta de adelgazamiento ni exige productos caros: se puede seguir con alimentos de temporada y de proximidad.",
+    "En atención primaria se valora el patrón actual y se acuerdan cambios pequeños y sostenibles, sin culpabilizar."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Se llama dieta mediterránea al patrón de alimentación tradicional de los pueblos de la cuenca mediterránea. Su base son los alimentos de origen vegetal poco procesados: hortalizas y verduras en cada comida, fruta fresca a diario, legumbres varias veces por semana, cereales preferentemente integrales (pan, arroz, pasta), frutos secos y el aceite de oliva como grasa principal, tanto para cocinar como en crudo. El pescado y el marisco aparecen con frecuencia, los huevos y los lácteos (sobre todo yogur y queso) con moderación, y la carne roja y los embutidos de forma ocasional. El agua es la bebida habitual.",
+      "Pero la palabra «dieta» procede del griego díaita, «modo de vida». Cuando la UNESCO la inscribió en 2013 en su Lista Representativa del Patrimonio Cultural Inmaterial, a propuesta de España y de otros seis países, destacó precisamente esa dimensión: los saberes, los mercados, la cocina casera, la estacionalidad y el hecho de comer juntos. Esa parte social también forma parte de lo que la hace saludable."
+     ],
+     "ul": [
+      "A diario: verduras y hortalizas, fruta, cereales (mejor integrales), aceite de oliva y agua.",
+      "Varias veces por semana: legumbres, pescado, frutos secos y huevos.",
+      "Con moderación: lácteos, carnes blancas.",
+      "De forma ocasional: carnes rojas, embutidos, dulces, bollería y bebidas azucaradas."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La evidencia más conocida procede del ensayo PREDIMED, realizado en España con 7.447 personas de 55 a 80 años con alto riesgo cardiovascular pero sin enfermedad cardiovascular previa. Se asignaron a una dieta mediterránea con aceite de oliva virgen extra, a una dieta mediterránea con frutos secos o a una dieta control baja en grasa. Tras una mediana de 4,8 años, los dos grupos mediterráneos tuvieron alrededor de un 30 % menos de infartos, ictus y muertes cardiovasculares que el grupo control. El estudio se republicó en 2018 en The New England Journal of Medicine tras revisar problemas en la aleatorización de algunos centros, y las conclusiones se mantuvieron.",
+      "Además, las Recomendaciones sobre el estilo de vida del PAPPS (actualización 2024) incluyen la alimentación saludable entre las actividades preventivas del centro de salud, y las recomendaciones dietéticas sostenibles de la AESAN de 2022 proponen un patrón muy cercano al mediterráneo: más hortalizas, frutas y legumbres, menos carne y aceite de oliva como grasa de referencia. La OMS, por su parte, recomienda limitar la sal a menos de 5 g al día y los azúcares libres por debajo del 10 % de la energía, objetivos que este patrón facilita."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El punto de partida es conocer cómo come la persona hoy, sin juzgar. Algunos equipos usan cuestionarios breves de adherencia a la dieta mediterránea, como el de 14 puntos empleado en PREDIMED, que ayudan a identificar en qué aspectos hay margen de mejora: cantidad de aceite de oliva, raciones de verdura y fruta, legumbres, pescado, frutos secos, bebidas azucaradas o bollería.",
+      "A partir de ahí se eligen uno o dos objetivos concretos y alcanzables. Es más eficaz pactar «legumbres dos días por semana» que entregar una lista larga de normas. El consejo se adapta a la situación clínica (diabetes, hipertensión, enfermedad renal, anticoagulación), a la cultura, al presupuesto y a las habilidades culinarias."
+     ],
+     "ul": [
+      "Valoración breve del patrón alimentario y de las barreras (tiempo, dinero, gustos, quién cocina).",
+      "Consejo estructurado con objetivos pequeños y seguimiento en visitas posteriores.",
+      "Educación grupal: talleres de cocina saludable y económica, lectura de etiquetas o compra de temporada.",
+      "Recomendación de activos comunitarios: mercados, huertos urbanos, grupos de cocina o paseos."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Usar aceite de oliva, mejor virgen extra, como grasa principal para cocinar y aliñar.",
+      "Llenar la mitad del plato con verduras y hortalizas en comida y cena.",
+      "Recuperar las legumbres: lentejas, garbanzos o alubias, también en ensaladas o cremas.",
+      "Tomar un puñado de frutos secos naturales (sin sal ni azúcar) varias veces por semana.",
+      "Cambiar refrescos y zumos por agua, y la bollería por fruta o pan integral.",
+      "Cocinar en casa siempre que se pueda y comer en compañía, sin pantallas."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería familiar y comunitaria suele liderar la valoración y el consejo alimentario, y hace el seguimiento. Medicina de familia integra la alimentación en el plan de cada problema de salud y revisa interacciones relevantes. Donde existe dietista-nutricionista de atención primaria, se encarga de los casos complejos y de formar al equipo.",
+      "Trabajo social ayuda cuando el problema es el acceso a los alimentos o la soledad a la hora de comer, y la acción comunitaria conecta al centro con escuelas, mercados y asociaciones para que la opción mediterránea sea también la más fácil."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si tiene una enfermedad crónica (diabetes, enfermedad renal, celiaquía) y no sabe cómo adaptar el patrón mediterráneo.",
+      "Consulte si toma anticoagulantes y quiere aumentar mucho el consumo de verduras de hoja verde, para revisar el control.",
+      "Consulte si pierde peso sin proponérselo o si la comida le genera angustia o conductas de restricción.",
+      "Consulte si tiene alergia a frutos secos o pescado y necesita alternativas.",
+      "Llame al 112 ante una reacción alérgica grave (hinchazón de labios o lengua, dificultad para respirar o mareo intenso) tras comer."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la dieta mediterránea es cara. Realidad: legumbres, verduras de temporada, huevos, pan y aceite son la base y suelen ser asequibles.",
+      "Mito: como el aceite de oliva es sano, se puede tomar sin medida. Realidad: es la grasa de elección, pero sigue aportando mucha energía; la cantidad se adapta a cada persona.",
+      "Mito: en España ya comemos mediterráneo. Realidad: muchas personas consumen menos legumbres, fruta y verdura y más ultraprocesados que hace décadas.",
+      "Mito: el vino forma parte imprescindible de la dieta. Realidad: no se recomienda empezar a beber alcohol por motivos de salud; el agua es la bebida de referencia."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Sirve la dieta mediterránea para adelgazar?",
+     "a": "No es una dieta de adelgazamiento, pero al basarse en alimentos poco procesados y saciantes puede ayudar a mantener un peso saludable si se acompaña de actividad física. Lo importante es la calidad del patrón a largo plazo."
+    },
+    {
+     "q": "¿Tengo que comer pescado todos los días?",
+     "a": "No. Lo habitual es tomar pescado varias veces por semana, alternando blanco y azul. Si no come pescado, las legumbres, los huevos y los frutos secos pueden cubrir buena parte de su papel."
+    },
+    {
+     "q": "¿Puedo seguirla si soy vegetariano?",
+     "a": "Sí. El patrón mediterráneo es mayoritariamente vegetal y se adapta bien a una alimentación vegetariana bien planificada. Comente en su centro de salud si necesita orientación sobre algún nutriente."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Mediterranean diet",
+   "resumen": "What the Mediterranean diet is, what the evidence says about it and how primary care helps people adapt it to their own lives.",
+   "lead": "The Mediterranean diet is much more than a list of foods: it is a way of eating, cooking and sharing meals rooted in culture. It is one of the dietary patterns with the strongest evidence for heart health, and primary care can help people return to it or keep it up in a realistic way.",
+   "claves": [
+    "It is based on vegetables, fruit, pulses, wholegrains, nuts and olive oil, with fish often and little red or processed meat.",
+    "The PREDIMED trial showed that, in high-risk people, this pattern supplemented with extra virgin olive oil or nuts reduced major cardiovascular events by around 30%.",
+    "UNESCO recognised it in 2013 as Intangible Cultural Heritage of Humanity, because it also includes ways of cooking, eating together and producing food.",
+    "It is not a weight-loss diet and does not require expensive products: it can be followed with seasonal, local food.",
+    "In primary care, the current eating pattern is assessed and small, sustainable changes are agreed without blame."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "The Mediterranean diet is the traditional eating pattern of the peoples around the Mediterranean Sea. Its foundation is minimally processed plant foods: vegetables at every meal, fresh fruit every day, pulses several times a week, cereals ideally wholegrain (bread, rice, pasta), nuts, and olive oil as the main fat, both for cooking and raw. Fish and seafood appear often, eggs and dairy (especially yoghurt and cheese) in moderation, and red and processed meat only occasionally. Water is the usual drink.",
+      "The word diet comes from the Greek díaita, meaning way of life. When UNESCO added it in 2013 to its Representative List of the Intangible Cultural Heritage of Humanity, following a nomination by Spain and six other countries, it highlighted exactly that: know-how, markets, home cooking, seasonality and eating together. That social side is part of what makes it healthy."
+     ],
+     "ul": [
+      "Every day: vegetables, fruit, cereals (preferably wholegrain), olive oil and water.",
+      "Several times a week: pulses, fish, nuts and eggs.",
+      "In moderation: dairy and white meat.",
+      "Occasionally: red meat, processed meat, sweets, pastries and sugary drinks."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The best-known evidence comes from the PREDIMED trial, carried out in Spain with 7,447 people aged 55 to 80 at high cardiovascular risk but without previous cardiovascular disease. They were assigned to a Mediterranean diet with extra virgin olive oil, a Mediterranean diet with nuts, or a low-fat control diet. After a median of 4.8 years, both Mediterranean groups had around 30% fewer heart attacks, strokes and cardiovascular deaths than the control group. The study was republished in 2018 in The New England Journal of Medicine after problems with randomisation at some sites were reviewed, and its conclusions held.",
+      "In addition, the Spanish PAPPS lifestyle recommendations (2024 update) include healthy eating among preventive activities in general practice, and the sustainable dietary recommendations published by the Spanish food safety agency AESAN in 2022 propose a pattern very close to the Mediterranean one: more vegetables, fruit and pulses, less meat and olive oil as the reference fat. The WHO recommends keeping salt below 5 g a day and free sugars below 10% of energy intake, targets this pattern makes easier."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "The starting point is understanding how the person eats today, without judgement. Some teams use brief Mediterranean diet adherence questionnaires, such as the 14-item tool used in PREDIMED, to identify where there is room for improvement: amount of olive oil, portions of vegetables and fruit, pulses, fish, nuts, sugary drinks or pastries.",
+      "From there, one or two specific, achievable goals are chosen. Agreeing on pulses two days a week works better than handing over a long list of rules. Advice is tailored to the clinical situation (diabetes, high blood pressure, kidney disease, anticoagulation), culture, budget and cooking skills."
+     ],
+     "ul": [
+      "Brief assessment of the eating pattern and barriers (time, money, tastes, who cooks).",
+      "Structured advice with small goals and follow-up at later visits.",
+      "Group education: healthy, affordable cooking workshops, label reading or seasonal shopping.",
+      "Signposting to community assets: markets, urban gardens, cooking groups or walking groups."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Use olive oil, ideally extra virgin, as the main fat for cooking and dressing.",
+      "Fill half the plate with vegetables at lunch and dinner.",
+      "Bring back pulses: lentils, chickpeas or beans, also in salads or soups.",
+      "Have a handful of plain nuts (no salt or sugar) several times a week.",
+      "Swap fizzy drinks and juices for water, and pastries for fruit or wholegrain bread.",
+      "Cook at home whenever possible and eat with others, away from screens."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Family and community nurses often lead dietary assessment and advice, and provide follow-up. GPs integrate diet into the plan for each health problem and check relevant interactions. Where primary care dietitians exist, they handle complex cases and train the rest of the team.",
+      "Social workers help when the problem is access to food or loneliness at mealtimes, and community action links the practice with schools, markets and associations so that the Mediterranean choice is also the easiest one."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you have a long-term condition (diabetes, kidney disease, coeliac disease) and are unsure how to adapt the Mediterranean pattern.",
+      "Seek advice if you take anticoagulants and want to greatly increase leafy green vegetables, so that monitoring can be reviewed.",
+      "Seek advice if you are losing weight without trying, or if food causes you distress or restrictive behaviours.",
+      "Seek advice if you are allergic to nuts or fish and need alternatives.",
+      "Call your local emergency number (112 in Europe) for a severe allergic reaction after eating (swollen lips or tongue, difficulty breathing or severe dizziness)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: the Mediterranean diet is expensive. Fact: pulses, seasonal vegetables, eggs, bread and oil form its base and are usually affordable.",
+      "Myth: because olive oil is healthy, you can have as much as you like. Fact: it is the fat of choice, but it is still energy-dense; the amount is adjusted to each person.",
+      "Myth: people in Spain already eat Mediterranean. Fact: many now eat fewer pulses, fruit and vegetables and more ultra-processed food than decades ago.",
+      "Myth: wine is an essential part of the diet. Fact: starting to drink alcohol for health reasons is not recommended; water is the reference drink."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does the Mediterranean diet help you lose weight?",
+     "a": "It is not a weight-loss diet, but because it is based on filling, minimally processed foods it can help maintain a healthy weight alongside physical activity. What matters is the quality of the pattern over the long term."
+    },
+    {
+     "q": "Do I have to eat fish every day?",
+     "a": "No. Fish is usually eaten several times a week, alternating white and oily fish. If you do not eat fish, pulses, eggs and nuts can cover much of its role."
+    },
+    {
+     "q": "Can I follow it if I am vegetarian?",
+     "a": "Yes. The Mediterranean pattern is mostly plant-based and fits well with a well-planned vegetarian diet. Ask at your practice if you need guidance on any particular nutrient."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts",
+    "org": "The New England Journal of Medicine (Estruch R, et al.; PREDIMED)",
+    "year": 2018,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30285333/"
+   },
+   {
+    "t": "Recomendaciones dietéticas sostenibles y de actividad física para la población española (Comité Científico de la AESAN)",
+    "org": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+    "year": 2022,
+    "url": "https://www.aesan.gob.es/AECOSAN/web/noticias_y_actualizaciones/noticias/2022/recomendaciones_dieteticas.htm"
+   },
+   {
+    "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+    "org": "semFYC – PAPPS (Atención Primaria 2024;56 Supl 1:103133)",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+   },
+   {
+    "t": "Healthy diet (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2020,
+    "url": "https://www.who.int/publications/m/item/healthy-diet-factsheet394"
+   },
+   {
+    "t": "Mediterranean diet",
+    "org": "UNESCO",
+    "year": 2013,
+    "url": "https://en.unesco.org/silkroad/silk-road-themes/intangible-cultural-heritage/mediterranean-diet"
+   }
+  ],
+  "relacionadas": [
+   "educacion-alimentaria",
+   "riesgo-cardiovascular",
+   "alimentacion-y-enfermedades-cronicas",
+   "actividad-fisica-y-alimentacion",
+   "acceso-a-una-alimentacion-saludable"
+  ],
+  "foto": {
+   "id": "RD0iQoLCkPo",
+   "raw": "https://images.unsplash.com/photo-1698775942613-3e9fc114b2a1?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8bWVkaXRlcnJhbmVhbiUyMGZvb2QlMjBvbGl2ZSUyMG9pbCUyMHZlZ2V0YWJsZXN8ZW58MXwwfHx8MTc5NjQyODkzN3wy&ixlib=rb-4.1.0",
+   "alt_en": "Green olives freshly harvested for milling into olive oil",
+   "alt_es": "Aceitunas verdes recién cosechadas para elaborar aceite de oliva",
+   "author": "John Cameron",
+   "author_url": "https://unsplash.com/@john_cameron",
+   "page": "https://unsplash.com/photos/a-pile-of-green-olives-and-olives-next-to-each-other-RD0iQoLCkPo",
+   "w": 4032,
+   "h": 3024
+  }
+ },
+ {
+  "slug_es": "alimentacion-vegetariana-y-vegana",
+  "img_query": "vegetarian legumes bowl",
+  "es": {
+   "titulo": "Alimentación vegetariana y vegana",
+   "resumen": "Cómo planificar una alimentación vegetariana o vegana completa y segura en cada etapa de la vida, y qué apoyo ofrece el centro de salud.",
+   "lead": "Cada vez más personas eligen comer sin carne ni pescado, o sin ningún alimento de origen animal, por motivos de salud, éticos o ambientales. Bien planificadas, estas dietas pueden ser saludables en todas las etapas de la vida; la clave está en conocer algunos nutrientes críticos, sobre todo la vitamina B12.",
+   "claves": [
+    "Una dieta vegetariana o vegana bien planificada puede ser saludable y nutricionalmente adecuada, según la Academia de Nutrición y Dietética de EE. UU.",
+    "La vitamina B12 no se obtiene de forma fiable de alimentos vegetales: las personas veganas necesitan alimentos enriquecidos o un suplemento.",
+    "Hierro, calcio, yodo, vitamina D, zinc y omega-3 merecen atención especial, sobre todo en la infancia, el embarazo y la lactancia.",
+    "La Asociación Española de Pediatría recomienda suplementar con B12 a todos los niños y niñas que siguen dietas vegetarianas, a cualquier edad.",
+    "El centro de salud no juzga la elección: acompaña para que sea completa y segura."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablamos de alimentación vegetariana cuando se excluyen la carne y el pescado. Hay variantes: la ovolactovegetariana incluye huevos y lácteos; la lactovegetariana, solo lácteos; la ovovegetariana, solo huevos. La alimentación vegana excluye todos los productos de origen animal, incluidos huevos, lácteos y miel. También existen patrones flexitarianos, en los que la base es vegetal y los productos animales son ocasionales.",
+      "La base de una alimentación vegetariana saludable no es muy distinta de la de cualquier dieta saludable: abundantes verduras, hortalizas y frutas, cereales integrales, frutos secos y semillas, aceite de oliva, y legumbres (lentejas, garbanzos, alubias, soja y derivados como tofu o tempeh) como principal fuente de proteína. Lo que cambia es que algunos nutrientes requieren más planificación."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La posición de la Academia de Nutrición y Dietética de Estados Unidos afirma que las dietas vegetarianas y veganas adecuadamente planificadas son saludables, nutricionalmente adecuadas y pueden aportar beneficios en la prevención de algunas enfermedades crónicas. Al mismo tiempo, subraya que las personas veganas necesitan fuentes fiables de vitamina B12, como alimentos enriquecidos o suplementos.",
+      "En España, el Comité de Nutrición y Lactancia Materna de la Asociación Española de Pediatría publicó en 2020 un documento de posicionamiento sobre dietas vegetarianas en la infancia que recomienda suplementar con vitamina B12 a todas las edades y planificar con cuidado la alimentación de lactantes y niños. Las recomendaciones dietéticas sostenibles de la AESAN (2022) también animan a la población general a desplazar el consumo hacia alimentos vegetales, por salud y por sostenibilidad.",
+      "Atención primaria es el lugar natural para acompañar estas decisiones: atiende a familias que crían a sus hijos sin carne, a personas embarazadas veganas o a mayores que reducen el consumo de productos animales, y puede detectar a tiempo carencias que, como la de B12, avanzan sin dar síntomas durante meses."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Lo primero es preguntar con respeto qué tipo de alimentación sigue la persona, desde cuándo y por qué. A continuación se revisa si su patrón cubre los nutrientes críticos y si toma B12 de forma fiable. Se tiene en cuenta la etapa vital: en embarazo, lactancia, infancia y adolescencia las necesidades son mayores y los errores tienen más consecuencias.",
+      "Los análisis no son necesarios de forma rutinaria, pero pueden indicarse según la situación clínica, por ejemplo ante cansancio, anemia o una dieta vegana sin suplementación. La dosis y el formato de cualquier suplemento se individualizan siempre con el profesional."
+     ],
+     "ul": [
+      "Vitamina B12: alimentos enriquecidos o suplemento, imprescindible en la dieta vegana y recomendable en la vegetariana.",
+      "Hierro: legumbres, frutos secos, cereales integrales, acompañados de alimentos ricos en vitamina C para mejorar su absorción.",
+      "Calcio: lácteos o bebidas vegetales enriquecidas, tofu cuajado con sales de calcio, almendras, sésamo y verduras de hoja.",
+      "Yodo: sal yodada en pequeña cantidad; especial atención en embarazo y lactancia.",
+      "Omega-3: nueces, semillas de lino o chía; en algunas situaciones se valora un suplemento de origen algal.",
+      "Vitamina D y zinc: exposición solar prudente, alimentos enriquecidos, legumbres y semillas."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Incluir legumbres o derivados de soja a diario y variar las fuentes de proteína.",
+      "Asegurar una fuente fiable de vitamina B12 y comentarla en la consulta.",
+      "Elegir bebidas vegetales enriquecidas en calcio si no toma lácteos.",
+      "Usar sal yodada (con moderación) en lugar de sal común.",
+      "No basar la dieta en productos ultraprocesados «veganos»: que algo sea vegetal no lo hace saludable.",
+      "Informar al equipo si está embarazada, en lactancia o cría a un bebé con dieta vegetariana o vegana."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La pediatría y la enfermería pediátrica acompañan a las familias que optan por estas dietas para sus hijos, revisan el crecimiento y el desarrollo y orientan sobre la alimentación complementaria. Matronas y medicina de familia se ocupan de la planificación en el embarazo y la lactancia. Donde hay dietista-nutricionista, puede elaborar planes detallados para casos complejos.",
+      "Una actitud abierta es clave: si la persona se siente juzgada, es menos probable que cuente lo que come o que pida ayuda. El objetivo compartido es una dieta completa y segura, sea cual sea la elección."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si sigue una dieta vegana y no toma vitamina B12 o tiene dudas sobre cómo hacerlo.",
+      "Consulte si está embarazada o en lactancia y sigue una dieta vegetariana o vegana.",
+      "Consulte si nota cansancio intenso, palidez, hormigueos en manos o pies, problemas de memoria o llagas en la boca.",
+      "Consulte si su hijo o hija sigue una dieta vegetariana y le preocupa su crecimiento, apetito o desarrollo.",
+      "Consulte si la dieta se vuelve cada vez más restrictiva o se acompaña de pérdida de peso y miedo a comer.",
+      "Llame al 112 si un lactante está muy decaído, no reacciona con normalidad, rechaza todas las tomas o tiene dificultad para respirar."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: sin carne no se puede obtener suficiente proteína. Realidad: legumbres, soja, frutos secos, cereales y, en su caso, huevos y lácteos cubren las necesidades si la dieta es variada.",
+      "Mito: con algas o alimentos fermentados se obtiene B12. Realidad: no son fuentes fiables; hacen falta alimentos enriquecidos o suplementos.",
+      "Mito: una dieta vegana no es adecuada para niños. Realidad: puede serlo si está bien planificada y supervisada, con suplementación de B12 y atención a otros nutrientes.",
+      "Mito: todo lo vegano es saludable. Realidad: también existen bollería, snacks y platos preparados veganos ricos en sal, azúcar y grasas de baja calidad."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Necesito hacerme análisis si soy vegetariano?",
+     "a": "No siempre. Depende de su tipo de dieta, de si toma B12, de su etapa vital y de si tiene síntomas. Su equipo valorará si están indicados."
+    },
+    {
+     "q": "¿Puedo criar a mi bebé con una dieta vegana?",
+     "a": "La lactancia materna es la mejor opción también en familias veganas. Para la alimentación complementaria es imprescindible una buena planificación y la suplementación con B12; hable con su pediatra o enfermera pediátrica desde el principio."
+    },
+    {
+     "q": "¿Las bebidas vegetales sustituyen a la leche?",
+     "a": "Solo si están enriquecidas en calcio y, en su caso, en vitaminas D y B12. No son adecuadas como sustituto de la leche materna o de fórmula en lactantes."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Vegetarian and vegan diets",
+   "resumen": "How to plan a complete and safe vegetarian or vegan diet at every stage of life, and what support your primary care practice can offer.",
+   "lead": "More and more people choose to eat without meat or fish, or without any animal foods at all, for health, ethical or environmental reasons. Well planned, these diets can be healthy at every stage of life; the key is knowing a few critical nutrients, above all vitamin B12.",
+   "claves": [
+    "A well-planned vegetarian or vegan diet can be healthy and nutritionally adequate, according to the US Academy of Nutrition and Dietetics.",
+    "Vitamin B12 is not reliably obtained from plant foods: vegans need fortified foods or a supplement.",
+    "Iron, calcium, iodine, vitamin D, zinc and omega-3 deserve special attention, especially in childhood, pregnancy and breastfeeding.",
+    "The Spanish Paediatric Association recommends B12 supplements for all children on vegetarian diets, at any age.",
+    "The practice does not judge the choice: it supports people so their diet is complete and safe."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A vegetarian diet excludes meat and fish. There are variants: lacto-ovo vegetarians eat eggs and dairy; lacto-vegetarians, dairy only; ovo-vegetarians, eggs only. A vegan diet excludes all animal products, including eggs, dairy and honey. There are also flexitarian patterns, where the base is plant-based and animal products are occasional.",
+      "The basis of a healthy vegetarian diet is not very different from any healthy diet: plenty of vegetables and fruit, wholegrains, nuts and seeds, olive oil, and pulses (lentils, chickpeas, beans, soya and products such as tofu or tempeh) as the main protein source. What changes is that some nutrients need more planning."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The position paper of the US Academy of Nutrition and Dietetics states that appropriately planned vegetarian and vegan diets are healthful, nutritionally adequate and may provide benefits in preventing some chronic diseases. At the same time, it stresses that vegans need reliable sources of vitamin B12, such as fortified foods or supplements.",
+      "In Spain, the Nutrition and Breastfeeding Committee of the Spanish Paediatric Association published a position paper on vegetarian diets in childhood in 2020, recommending B12 supplements at all ages and careful planning of infant and child diets. The sustainable dietary recommendations from the Spanish food safety agency AESAN (2022) also encourage the general population to shift towards plant foods, for health and sustainability.",
+      "Primary care is the natural place to support these choices: it sees families raising children without meat, vegan pregnant women and older people cutting back on animal products, and it can spot deficiencies early, such as B12 deficiency, which can progress silently for months."
+     ]
+    },
+    {
+     "h": "How it is handled at the practice",
+     "p": [
+      "The first step is to ask respectfully what kind of diet the person follows, since when and why. Then the team checks whether their pattern covers the critical nutrients and whether they take B12 reliably. Life stage matters: in pregnancy, breastfeeding, childhood and adolescence needs are higher and mistakes have greater consequences.",
+      "Blood tests are not needed routinely, but they may be indicated depending on the clinical situation, for example with tiredness, anaemia or an unsupplemented vegan diet. The dose and form of any supplement are always tailored with the clinician."
+     ],
+     "ul": [
+      "Vitamin B12: fortified foods or a supplement, essential on a vegan diet and advisable on a vegetarian one.",
+      "Iron: pulses, nuts and wholegrains, eaten with foods rich in vitamin C to improve absorption.",
+      "Calcium: dairy or calcium-fortified plant drinks, calcium-set tofu, almonds, sesame and leafy greens.",
+      "Iodine: a small amount of iodised salt; special care in pregnancy and breastfeeding.",
+      "Omega-3: walnuts, flax or chia seeds; in some situations an algae-based supplement may be considered.",
+      "Vitamin D and zinc: sensible sun exposure, fortified foods, pulses and seeds."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Include pulses or soya products every day and vary protein sources.",
+      "Make sure you have a reliable source of vitamin B12 and mention it at your appointment.",
+      "Choose calcium-fortified plant drinks if you do not have dairy.",
+      "Use iodised salt (in moderation) instead of ordinary salt.",
+      "Do not base your diet on vegan ultra-processed products: being plant-based does not make something healthy.",
+      "Tell the team if you are pregnant, breastfeeding or raising a baby on a vegetarian or vegan diet."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Paediatricians and paediatric nurses support families who choose these diets for their children, monitor growth and development, and advise on weaning. Midwives and GPs handle planning in pregnancy and breastfeeding. Where a dietitian is available, they can draw up detailed plans for complex cases.",
+      "An open attitude is key: if people feel judged, they are less likely to say what they eat or ask for help. The shared goal is a complete and safe diet, whatever the choice."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you follow a vegan diet and do not take vitamin B12, or are unsure how to do so.",
+      "Seek advice if you are pregnant or breastfeeding and follow a vegetarian or vegan diet.",
+      "Seek advice if you notice severe tiredness, paleness, pins and needles in your hands or feet, memory problems or mouth ulcers.",
+      "Seek advice if your child follows a vegetarian diet and you are worried about their growth, appetite or development.",
+      "Seek advice if the diet becomes more and more restrictive or comes with weight loss and fear of eating.",
+      "Call your local emergency number (112 in Europe) if a baby is very floppy, not responding normally, refusing all feeds or struggling to breathe."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: you cannot get enough protein without meat. Fact: pulses, soya, nuts, cereals and, where eaten, eggs and dairy meet needs if the diet is varied.",
+      "Myth: seaweed or fermented foods provide B12. Fact: they are not reliable sources; fortified foods or supplements are needed.",
+      "Myth: a vegan diet is not suitable for children. Fact: it can be, if it is well planned and supervised, with B12 supplements and attention to other nutrients.",
+      "Myth: everything vegan is healthy. Fact: there are also vegan pastries, snacks and ready meals high in salt, sugar and poor-quality fats."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I need blood tests if I am vegetarian?",
+     "a": "Not always. It depends on the type of diet, whether you take B12, your life stage and whether you have symptoms. Your team will decide whether tests are needed."
+    },
+    {
+     "q": "Can I raise my baby on a vegan diet?",
+     "a": "Breastfeeding is the best option in vegan families too. For weaning, careful planning and B12 supplements are essential; talk to your paediatrician or paediatric nurse from the start."
+    },
+    {
+     "q": "Can plant drinks replace milk?",
+     "a": "Only if they are fortified with calcium and, ideally, vitamins D and B12. They are not suitable as a substitute for breast milk or formula in babies."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Position of the Academy of Nutrition and Dietetics: Vegetarian Diets",
+    "org": "Academy of Nutrition and Dietetics (Journal of the Academy of Nutrition and Dietetics)",
+    "year": 2016,
+    "url": "https://andrews.elsevierpure.com/en/publications/position-of-the-academy-of-nutrition-and-dietetics-vegetarian-die/"
+   },
+   {
+    "t": "Position paper on vegetarian diets in infants and children. Committee on Nutrition and Breastfeeding of the Spanish Paediatric Association",
+    "org": "Asociación Española de Pediatría (Anales de Pediatría)",
+    "year": 2020,
+    "url": "https://www.analesdepediatria.org/es-position-paper-on-vegetarian-diets-articulo-S2341287920300211"
+   },
+   {
+    "t": "Recomendaciones dietéticas sostenibles y de actividad física para la población española (Comité Científico de la AESAN)",
+    "org": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+    "year": 2022,
+    "url": "https://www.aesan.gob.es/AECOSAN/web/noticias_y_actualizaciones/noticias/2022/recomendaciones_dieteticas.htm"
+   },
+   {
+    "t": "Healthy diet (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2020,
+    "url": "https://www.who.int/publications/m/item/healthy-diet-factsheet394"
+   }
+  ],
+  "relacionadas": [
+   "alimentacion-a-lo-largo-de-la-vida",
+   "valoracion-alimentaria-y-nutricional",
+   "embarazo-y-atencion-primaria",
+   "cansancio-y-malestar",
+   "educacion-alimentaria"
+  ],
+  "foto": {
+   "id": "oYvZ-stypr4",
+   "raw": "https://images.unsplash.com/photo-1615865417491-9941019fbc00?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8dmVnZXRhcmlhbiUyMGxlZ3VtZXMlMjBib3dsfGVufDF8MHx8fDE3OTY0Mjg5Mzd8Mg&ixlib=rb-4.1.0",
+   "alt_en": "Healthy plant-based bowl with quinoa salad, pinto beans and asparagus",
+   "alt_es": "Cuenco vegetal con ensalada de quinoa, alubias pintas y espárragos",
+   "author": "Shashi Chaturvedula",
+   "author_url": "https://unsplash.com/@thephotographermom",
+   "page": "https://unsplash.com/photos/cooked-rice-with-green-peas-and-carrots-on-stainless-steel-bowl-oYvZ-stypr4",
+   "w": 6720,
+   "h": 4480
+  }
+ },
+ {
+  "slug_es": "suplementos-y-vitaminas",
+  "img_query": "vitamin supplements capsules",
+  "es": {
+   "titulo": "Suplementos y vitaminas",
+   "resumen": "Cuándo tienen sentido los complementos alimenticios y las vitaminas, cuándo no, y cómo hablarlo en el centro de salud con criterio.",
+   "lead": "Multivitamínicos, vitamina D, colágeno, magnesio, omega-3: los complementos alimenticios están en farmacias, supermercados e internet. Algunos son necesarios en situaciones concretas, pero para la mayoría de las personas sanas no sustituyen a una alimentación variada y no han demostrado prevenir enfermedades.",
+   "claves": [
+    "Los complementos alimenticios no deben usarse como sustituto de una dieta equilibrada, recuerda la AESAN.",
+    "El USPSTF (2022) desaconseja el betacaroteno y la vitamina E para prevenir enfermedad cardiovascular o cáncer, y considera insuficiente la evidencia sobre los multivitamínicos.",
+    "Hay situaciones en las que sí están indicados: ácido fólico antes y al inicio del embarazo, B12 en la dieta vegana o déficits diagnosticados.",
+    "«Natural» no significa inocuo: pueden causar efectos adversos, interacciones con medicamentos o contener sustancias no declaradas.",
+    "Conviene contar en la consulta todo lo que se toma, incluidos complementos y productos de herbolario."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Los complementos alimenticios son, según la normativa europea, alimentos cuyo fin es complementar la dieta normal y que contienen fuentes concentradas de nutrientes (vitaminas, minerales) u otras sustancias con efecto nutricional o fisiológico, en forma de cápsulas, comprimidos, sobres o ampollas. No son medicamentos: no necesitan demostrar eficacia antes de venderse y su control se centra en la seguridad y en el etiquetado.",
+      "Distintos son los medicamentos con vitaminas o minerales que se prescriben para tratar un déficit diagnosticado, por ejemplo hierro en una anemia ferropénica o vitamina B12 en una deficiencia. En ese caso la indicación, la dosis y la duración las decide el profesional sanitario."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El consumo de complementos ha crecido mucho, y no siempre se tiene claro para qué sirven ni qué riesgos pueden tener. La AESAN publicó en 2021 una guía para la ciudadanía, «¿Qué necesito saber sobre los complementos alimenticios?», y mantiene un decálogo de consumo responsable que insiste en que no sustituyen a una dieta equilibrada, en seguir las instrucciones del envase y en revisar los ingredientes por posibles alergias.",
+      "En cuanto a la prevención, la recomendación de 2022 del Grupo de Trabajo de Servicios Preventivos de Estados Unidos (USPSTF) concluye que, en adultos sanos no embarazados, el betacaroteno y la vitamina E no deben usarse para prevenir enfermedad cardiovascular o cáncer (recomendación D: en el caso del betacaroteno los daños superan a los beneficios), y que la evidencia es insuficiente para recomendar o desaconsejar multivitamínicos y otros nutrientes con ese fin. Esta recomendación no se aplica a embarazadas, personas con enfermedades crónicas o con déficits conocidos.",
+      "Atención primaria ve a diario a personas que toman varios complementos sin decirlo, a veces junto con muchos medicamentos. Preguntar por ellos forma parte de un uso prudente de la medicación y de la prevención de la sobremedicalización."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "En la consulta se pregunta de forma rutinaria qué complementos, vitaminas o productos de herbolario toma la persona, por qué y desde cuándo. Se valora si hay una indicación real, si puede haber interacciones (por ejemplo, con anticoagulantes, antiepilépticos o tratamientos para el VIH) o riesgo de exceso, sobre todo con vitaminas liposolubles como la A y la D, o con minerales como el hierro o el zinc.",
+      "No se piden análisis de vitaminas de forma sistemática a personas sanas. Se solicitan cuando hay síntomas, factores de riesgo o situaciones especiales, y el tratamiento se ajusta al resultado."
+     ],
+     "ul": [
+      "Situaciones en las que suele estar indicado un suplemento: planificación del embarazo y primeras semanas de gestación (ácido fólico), dieta vegana (B12), algunos lactantes (vitamina D) y déficits diagnosticados.",
+      "Situaciones que requieren valoración individual: personas mayores frágiles, malabsorción, cirugía bariátrica, enfermedad renal o hepática, alcoholismo.",
+      "Señales de alarma en el producto: promesas de curar o prevenir enfermedades, «adelgazamiento rápido», venta solo por internet o ausencia de etiquetado en español."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Priorizar una alimentación variada: verduras, frutas, legumbres, cereales integrales, frutos secos y aceite de oliva aportan la mayoría de los nutrientes.",
+      "Antes de empezar un complemento, preguntarse para qué lo quiere y si hay pruebas de que sirva.",
+      "Llevar a la consulta los envases de todo lo que toma, incluidos productos de herbolario.",
+      "No superar la cantidad diaria indicada en el envase ni combinar varios productos con los mismos ingredientes.",
+      "Desconfiar de productos que prometen curar, «depurar» o adelgazar sin esfuerzo.",
+      "Mantener los complementos fuera del alcance de niños y niñas: algunos, como el hierro, son peligrosos en sobredosis."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería de familia revisan los complementos en la conciliación de la medicación, sobre todo en personas polimedicadas. La farmacia comunitaria es un aliado clave para detectar interacciones y orientar sobre productos de venta libre. Donde hay dietista-nutricionista, ayuda a cubrir las necesidades con alimentos siempre que sea posible.",
+      "La pediatría informa sobre los suplementos recomendados en la infancia y las matronas acompañan la suplementación en el embarazo. Todo el equipo comparte un mensaje coherente: los complementos pueden ser útiles en casos concretos, pero no son un atajo hacia la salud."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si planea un embarazo, para valorar el ácido fólico y otros suplementos.",
+      "Consulte si sigue una dieta vegana, ha tenido cirugía bariátrica o una enfermedad digestiva que dificulta la absorción.",
+      "Consulte si toma varios complementos junto con medicamentos crónicos.",
+      "Consulte si nota síntomas nuevos tras empezar un complemento: náuseas, palpitaciones, molestias digestivas, picor o coloración amarillenta de la piel.",
+      "Llame al 112 si un niño o niña ha tomado una cantidad importante de comprimidos (especialmente de hierro), o ante una reacción alérgica grave."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si es natural, no puede hacer daño. Realidad: algunos complementos y plantas tienen efectos adversos e interacciones relevantes.",
+      "Mito: tomar un multivitamínico previene el cáncer o el infarto. Realidad: el USPSTF considera insuficiente la evidencia, y el betacaroteno y la vitamina E se desaconsejan con ese fin.",
+      "Mito: más cantidad es mejor. Realidad: el exceso de algunas vitaminas y minerales puede ser tóxico.",
+      "Mito: si está a la venta, ha demostrado funcionar. Realidad: los complementos no tienen que demostrar eficacia como los medicamentos antes de comercializarse."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Debo tomar vitamina D en invierno?",
+     "a": "No de forma generalizada. Depende de su edad, exposición solar, alimentación y situación de salud. Coméntelo en su centro de salud, que valorará si está indicado."
+    },
+    {
+     "q": "¿Cómo sé si un complemento es seguro?",
+     "a": "Compruebe que tiene etiquetado en español, que no promete curar enfermedades y que se vende por canales fiables. La AESAN publica información y alertas sobre productos retirados."
+    },
+    {
+     "q": "¿Tengo que decir en la consulta que tomo complementos?",
+     "a": "Sí. Algunos interaccionan con medicamentos o alteran análisis. Informar de todo lo que toma ayuda a su equipo a cuidarle mejor."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Supplements and vitamins",
+   "resumen": "When food supplements and vitamins make sense, when they do not, and how to discuss them sensibly with your primary care team.",
+   "lead": "Multivitamins, vitamin D, collagen, magnesium, omega-3: food supplements are sold in pharmacies, supermarkets and online. Some are needed in specific situations, but for most healthy people they do not replace a varied diet and have not been shown to prevent disease.",
+   "claves": [
+    "Food supplements should not be used as a substitute for a balanced diet, as the Spanish food safety agency AESAN points out.",
+    "The USPSTF (2022) recommends against beta carotene and vitamin E to prevent cardiovascular disease or cancer, and finds the evidence on multivitamins insufficient.",
+    "There are situations where they are indicated: folic acid before and in early pregnancy, B12 on a vegan diet, or diagnosed deficiencies.",
+    "Natural does not mean harmless: supplements can cause side effects, interact with medicines or contain undeclared substances.",
+    "It is worth telling your clinician everything you take, including supplements and herbal products."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Under European law, food supplements are foods intended to supplement the normal diet that contain concentrated sources of nutrients (vitamins, minerals) or other substances with a nutritional or physiological effect, in the form of capsules, tablets, sachets or ampoules. They are not medicines: they do not need to prove they work before being sold, and regulation focuses on safety and labelling.",
+      "Different are vitamin or mineral medicines prescribed to treat a diagnosed deficiency, such as iron for iron-deficiency anaemia or vitamin B12 for a deficiency. In that case the clinician decides the indication, dose and duration."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Use of supplements has grown considerably, and people are not always clear what they are for or what risks they carry. In 2021 AESAN published a public guide, What do I need to know about food supplements?, and maintains a responsible-use decalogue stressing that they do not replace a balanced diet, that label instructions should be followed and that ingredients should be checked for possible allergies.",
+      "On prevention, the 2022 recommendation from the US Preventive Services Task Force (USPSTF) concludes that, in healthy non-pregnant adults, beta carotene and vitamin E should not be used to prevent cardiovascular disease or cancer (grade D: for beta carotene, harms outweigh benefits), and that the evidence is insufficient to recommend for or against multivitamins and other nutrients for that purpose. It does not apply to pregnant people, people with long-term illness or known deficiencies.",
+      "Primary care sees people every day who take several supplements without mentioning them, sometimes alongside many medicines. Asking about them is part of prudent medicine use and of preventing overmedicalisation."
+     ]
+    },
+    {
+     "h": "How it is handled at the practice",
+     "p": [
+      "Clinicians routinely ask which supplements, vitamins or herbal products the person takes, why and since when. They check whether there is a real indication, whether there may be interactions (for example with anticoagulants, anti-epileptic drugs or HIV treatment) or a risk of excess, especially with fat-soluble vitamins such as A and D, or minerals such as iron or zinc.",
+      "Vitamin blood tests are not ordered routinely for healthy people. They are requested when there are symptoms, risk factors or special circumstances, and treatment is adjusted to the result."
+     ],
+     "ul": [
+      "Situations where a supplement is usually indicated: planning a pregnancy and early pregnancy (folic acid), vegan diet (B12), some infants (vitamin D) and diagnosed deficiencies.",
+      "Situations needing individual assessment: frail older people, malabsorption, bariatric surgery, kidney or liver disease, alcohol dependence.",
+      "Warning signs on a product: claims to cure or prevent disease, rapid weight loss, online-only sales or no labelling in the local language."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Prioritise a varied diet: vegetables, fruit, pulses, wholegrains, nuts and olive oil provide most nutrients.",
+      "Before starting a supplement, ask yourself what it is for and whether there is evidence it works.",
+      "Bring the packaging of everything you take to your appointment, including herbal products.",
+      "Do not exceed the daily amount on the label or combine several products with the same ingredients.",
+      "Be wary of products that promise to cure, detox or help you lose weight effortlessly.",
+      "Keep supplements out of children's reach: some, such as iron, are dangerous in overdose."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "GPs and practice nurses review supplements during medicines reconciliation, especially in people taking many medicines. Community pharmacists are key allies in spotting interactions and advising on over-the-counter products. Where a dietitian is available, they help meet needs through food whenever possible.",
+      "Paediatric teams advise on recommended supplements in childhood, and midwives support supplementation in pregnancy. The whole team shares a consistent message: supplements can be useful in specific cases, but they are not a shortcut to health."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you are planning a pregnancy, to discuss folic acid and other supplements.",
+      "Seek advice if you follow a vegan diet, have had bariatric surgery or have a digestive condition that affects absorption.",
+      "Seek advice if you take several supplements together with long-term medicines.",
+      "Seek advice if you notice new symptoms after starting a supplement: nausea, palpitations, stomach upset, itching or yellowing of the skin.",
+      "Call your local emergency number (112 in Europe) if a child has swallowed a significant number of tablets (especially iron), or for a severe allergic reaction."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if it is natural, it cannot hurt. Fact: some supplements and herbs have significant side effects and interactions.",
+      "Myth: a multivitamin prevents cancer or heart attacks. Fact: the USPSTF finds the evidence insufficient, and beta carotene and vitamin E are advised against for this purpose.",
+      "Myth: more is better. Fact: too much of some vitamins and minerals can be toxic.",
+      "Myth: if it is on sale, it has been shown to work. Fact: supplements do not have to prove effectiveness like medicines before being marketed."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Should I take vitamin D in winter?",
+     "a": "Not as a general rule. It depends on your age, sun exposure, diet and health. Discuss it with your practice, which will decide whether it is indicated."
+    },
+    {
+     "q": "How do I know if a supplement is safe?",
+     "a": "Check that it is properly labelled in your language, does not claim to cure disease and is sold through reliable channels. Food safety agencies publish information and alerts on withdrawn products."
+    },
+    {
+     "q": "Do I need to tell my clinician that I take supplements?",
+     "a": "Yes. Some interact with medicines or affect test results. Sharing everything you take helps your team look after you better."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Vitamin, Mineral, and Multivitamin Supplementation to Prevent Cardiovascular Disease and Cancer: Final Recommendation Statement",
+    "org": "U.S. Preventive Services Task Force (USPSTF)",
+    "year": 2022,
+    "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-supplementation-to-prevent-cvd-and-cancer-preventive-medication"
+   },
+   {
+    "t": "Vitamin, Mineral, and Multivitamin Supplementation to Prevent Cardiovascular Disease and Cancer",
+    "org": "American Family Physician (AAFP)",
+    "year": 2022,
+    "url": "https://www.aafp.org/pubs/afp/issues/2022/1100/uspstf-supplementation-cardiovascular-disease-cancer.html"
+   },
+   {
+    "t": "¿Qué necesito saber sobre los complementos alimenticios?",
+    "org": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+    "year": 2021,
+    "url": "https://www.aesan.gob.es/AECOSAN/web/noticias_y_actualizaciones/noticias/2021/saber_complementos.htm"
+   },
+   {
+    "t": "Decálogo para un consumo responsable de los complementos alimenticios",
+    "org": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+    "year": 2026,
+    "url": "https://www.aesan.gob.es/dam/jcr:4a1067b5-059b-4dc6-990a-b430374febb6/Decalogo_consumo_responsable_complementos_alimenticios%20(1).pdf"
+   },
+   {
+    "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+    "org": "semFYC – PAPPS (Atención Primaria 2024;56 Supl 1:103133)",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+   }
+  ],
+  "relacionadas": [
+   "uso-prudente-de-medicamentos",
+   "polifarmacia-y-deprescripcion",
+   "prevencion-de-la-sobremedicalizacion",
+   "valoracion-alimentaria-y-nutricional",
+   "informacion-de-salud-en-internet"
+  ],
+  "foto": {
+   "id": "przZDqzZKpk",
+   "raw": "https://images.unsplash.com/photo-1565071783280-719b01b29912?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8dml0YW1pbiUyMHN1cHBsZW1lbnQlMjBjYXBzdWxlc3xlbnwxfDB8fHwxNzk2NDI4OTM3fDI&ixlib=rb-4.1.0",
+   "alt_en": "Close-up of amber vitamin D soft gel capsules",
+   "alt_es": "Primer plano de cápsulas blandas de vitamina D de color ámbar",
+   "author": "Michele Blackwell",
+   "author_url": "https://unsplash.com/@mab_studio",
+   "page": "https://unsplash.com/photos/brown-gel-close-up-photography-przZDqzZKpk",
+   "w": 5616,
+   "h": 3744
+  }
+ },
+ {
+  "slug_es": "alergias-e-intolerancias-alimentarias",
+  "img_query": "peanuts food allergy",
+  "es": {
+   "titulo": "Alergias e intolerancias alimentarias",
+   "resumen": "Diferencias entre alergia e intolerancia alimentaria, cómo se diagnostican de forma fiable, qué pruebas evitar y cuándo es una urgencia.",
+   "lead": "Muchas personas atribuyen molestias a algún alimento, pero no todas las reacciones son iguales. Distinguir una alergia, que puede ser grave, de una intolerancia o de otros problemas digestivos permite evitar riesgos sin restringir la dieta de forma innecesaria.",
+   "claves": [
+    "La alergia alimentaria es una reacción del sistema inmunitario; la intolerancia no lo es y suele depender de la cantidad ingerida.",
+    "El diagnóstico parte de una historia clínica centrada en la alergia y, si procede, de pruebas cutáneas o IgE específica y prueba de exposición controlada.",
+    "Las pruebas de «intolerancias» basadas en IgG, biorresonancia o análisis del pelo no sirven para diagnosticar.",
+    "En la Unión Europea hay 14 grupos de alérgenos que deben indicarse obligatoriamente en el etiquetado y en los alimentos sin envasar.",
+    "La anafilaxia es una urgencia: ante dificultad para respirar o mareo intenso tras comer, llame al 112."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Una alergia alimentaria es una respuesta anómala del sistema inmunitario frente a una proteína de un alimento. La más conocida es la mediada por anticuerpos IgE: aparece en minutos o pocas horas y puede causar urticaria, hinchazón de labios o párpados, vómitos, tos, dificultad respiratoria y, en los casos graves, anafilaxia. Existen también alergias no mediadas por IgE, más frecuentes en lactantes, con síntomas digestivos más tardíos.",
+      "Una intolerancia alimentaria no implica al sistema inmunitario. La más común es la intolerancia a la lactosa, por déficit de la enzima que la digiere, que causa hinchazón, gases o diarrea según la cantidad consumida. La enfermedad celíaca es distinta de ambas: es una enfermedad autoinmune desencadenada por el gluten que requiere un diagnóstico médico antes de retirar el gluten de la dieta."
+     ],
+     "ul": [
+      "Alérgenos de declaración obligatoria en la UE: cereales con gluten, crustáceos, huevos, pescado, cacahuetes, soja, leche, frutos de cáscara, apio, mostaza, sésamo, dióxido de azufre y sulfitos, altramuces y moluscos.",
+      "En la infancia predominan leche, huevo, cacahuete, frutos secos y pescado; algunas alergias, como la de leche o huevo, se superan con el tiempo."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El centro de salud es donde suelen consultarse por primera vez las reacciones tras comer. La guía NICE CG116 sobre alergia alimentaria en menores de 19 años recomienda que el profesional de atención primaria haga una historia clínica centrada en la alergia (síntomas, tiempo de aparición, cantidad de alimento, reproducibilidad, antecedentes de atopia) y que no use pruebas sin validez. Su revisión de 2018 concluyó que no había nueva evidencia que obligara a actualizarla.",
+      "Las guías de la Academia Europea de Alergia e Inmunología Clínica (EAACI) de 2023 sobre el diagnóstico de la alergia alimentaria mediada por IgE insisten en el mismo punto de partida: la historia clínica, seguida de pruebas de sensibilización (prueba cutánea o IgE específica en sangre) y, cuando hay dudas, una prueba de exposición oral controlada. También recuerdan que estar sensibilizado no equivale a ser alérgico, y que niños y niñas deben reevaluarse periódicamente porque muchos adquieren tolerancia.",
+      "Evitar diagnósticos erróneos es tan importante como no pasar por alto una alergia real: las dietas de exclusión innecesarias empobrecen la alimentación, generan ansiedad y, en la infancia, pueden afectar al crecimiento."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Ante una sospecha, el equipo recoge con detalle qué se comió, cuánto, cuánto tardaron en aparecer los síntomas y cómo evolucionaron. Si la historia sugiere alergia mediada por IgE, se valora solicitar pruebas o derivar a alergología, sobre todo si hubo síntomas respiratorios o cardiovasculares. Si sugiere intolerancia a la lactosa, a menudo basta con ajustar la cantidad o probar productos sin lactosa. Si hay sospecha de celiaquía, se solicita el estudio adecuado antes de retirar el gluten."
+     ],
+     "ul": [
+      "Historia clínica centrada en la alergia y exploración.",
+      "Pruebas de sensibilización y derivación a alergología cuando están indicadas.",
+      "Plan de acción escrito y formación en el uso de autoinyectores de adrenalina para quienes los tengan prescritos.",
+      "Coordinación con la escuela, el comedor y la familia en el caso de niños y niñas con alergia.",
+      "Seguimiento para reevaluar la tolerancia y evitar restricciones que ya no sean necesarias."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Anotar qué alimento se tomó, en qué cantidad y qué síntomas aparecieron, con su hora, y fotografiar las lesiones si las hay.",
+      "No retirar grupos enteros de alimentos sin diagnóstico, especialmente en niños y niñas.",
+      "Leer siempre la lista de ingredientes: los alérgenos aparecen destacados tipográficamente.",
+      "Preguntar por los alérgenos en bares, restaurantes y comedores: deben poder informar.",
+      "Si tiene prescrito un autoinyector de adrenalina, llevarlo siempre encima y saber usarlo.",
+      "Evitar pruebas de «intolerancias» sin validez científica que se venden en internet o en algunos establecimientos."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Pediatría y medicina de familia orientan el diagnóstico y deciden la derivación. Enfermería enseña a reconocer los síntomas de alarma y a usar la adrenalina autoinyectable, y colabora con la enfermería escolar. Donde hay dietista-nutricionista, ayuda a diseñar dietas de exclusión completas y a reintroducir alimentos cuando procede.",
+      "Alergología confirma los diagnósticos complejos y realiza pruebas de exposición controlada. La farmacia comunitaria ayuda a revisar etiquetas de medicamentos y productos que pueden contener alérgenos."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si nota de forma repetida síntomas tras comer un alimento concreto.",
+      "Consulte si tiene molestias digestivas persistentes, diarrea crónica o pérdida de peso.",
+      "Consulte antes de retirar el gluten si sospecha celiaquía: el diagnóstico debe hacerse mientras se consume.",
+      "Consulte si su bebé tiene eccema intenso, vómitos o rechazo de tomas al introducir alimentos.",
+      "Llame al 112 si tras comer aparece dificultad para respirar, ronquera o pitos, hinchazón de lengua o garganta, mareo intenso o pérdida de conciencia. Si hay adrenalina autoinyectable, úsela sin demora y llame igualmente."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: un análisis de IgG en sangre detecta intolerancias. Realidad: estas pruebas no tienen validez diagnóstica y conducen a restricciones innecesarias.",
+      "Mito: si una reacción fue leve, la siguiente también lo será. Realidad: la gravedad de una reacción alérgica no siempre es predecible.",
+      "Mito: la intolerancia a la lactosa obliga a eliminar todos los lácteos. Realidad: muchas personas toleran pequeñas cantidades, yogur o quesos curados.",
+      "Mito: quitar el gluten es más sano para todos. Realidad: solo está indicado en personas con celiaquía u otros trastornos diagnosticados."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué diferencia hay entre ser alérgico y estar sensibilizado?",
+     "a": "Estar sensibilizado significa que una prueba detecta anticuerpos frente a un alimento; ser alérgico significa que, además, ese alimento produce síntomas. Por eso las pruebas siempre se interpretan junto con la historia clínica."
+    },
+    {
+     "q": "¿Mi hijo superará su alergia?",
+     "a": "Algunas alergias infantiles, como las de leche o huevo, suelen superarse con el tiempo; otras, como la de cacahuete o frutos secos, persisten con más frecuencia. Su pediatra o alergólogo valorará cuándo revisarla."
+    },
+    {
+     "q": "¿Tienen que informarme de los alérgenos en un restaurante?",
+     "a": "Sí. La normativa europea obliga a informar de los 14 alérgenos de declaración obligatoria también en los alimentos sin envasar y en restauración."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Food allergies and intolerances",
+   "resumen": "The difference between food allergy and intolerance, how they are reliably diagnosed, which tests to avoid and when it is an emergency.",
+   "lead": "Many people blame a particular food for their symptoms, but not all reactions are the same. Telling an allergy, which can be serious, apart from an intolerance or other digestive problems helps avoid risks without restricting the diet unnecessarily.",
+   "claves": [
+    "Food allergy is an immune system reaction; intolerance is not, and usually depends on the amount eaten.",
+    "Diagnosis starts with an allergy-focused clinical history and, where appropriate, skin prick or specific IgE tests and a supervised food challenge.",
+    "Intolerance tests based on IgG, bioresonance or hair analysis are not valid for diagnosis.",
+    "In the European Union, 14 groups of allergens must be declared on labels and for unpackaged food.",
+    "Anaphylaxis is an emergency: if you have difficulty breathing or severe dizziness after eating, call your local emergency number (112 in Europe)."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A food allergy is an abnormal immune response to a protein in a food. The best known is IgE-mediated allergy: it appears within minutes or a few hours and can cause hives, swelling of the lips or eyelids, vomiting, cough, breathing difficulty and, in severe cases, anaphylaxis. There are also non-IgE-mediated allergies, more common in babies, with later digestive symptoms.",
+      "A food intolerance does not involve the immune system. The most common is lactose intolerance, due to a lack of the enzyme that digests it, causing bloating, wind or diarrhoea depending on the amount eaten. Coeliac disease is different from both: it is an autoimmune disease triggered by gluten and needs a medical diagnosis before gluten is removed from the diet."
+     ],
+     "ul": [
+      "Allergens that must be declared in the EU: cereals containing gluten, crustaceans, eggs, fish, peanuts, soya, milk, tree nuts, celery, mustard, sesame, sulphur dioxide and sulphites, lupin and molluscs.",
+      "In childhood, milk, egg, peanut, tree nuts and fish predominate; some allergies, such as milk or egg, are often outgrown."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The practice is usually where reactions after eating are first discussed. NICE guideline CG116 on food allergy in under 19s recommends that primary care clinicians take an allergy-focused clinical history (symptoms, timing, amount of food, reproducibility, history of atopy) and avoid tests without validity. Its 2018 surveillance review found no new evidence requiring an update.",
+      "The 2023 European Academy of Allergy and Clinical Immunology (EAACI) guidelines on diagnosing IgE-mediated food allergy stress the same starting point: the clinical history, followed by sensitisation tests (skin prick test or specific IgE in blood) and, when in doubt, a supervised oral food challenge. They also note that being sensitised is not the same as being allergic, and that children should be reassessed periodically because many become tolerant.",
+      "Avoiding misdiagnosis matters as much as not missing a real allergy: unnecessary exclusion diets impoverish nutrition, cause anxiety and, in children, can affect growth."
+     ]
+    },
+    {
+     "h": "How it is handled at the practice",
+     "p": [
+      "When an allergy is suspected, the team records in detail what was eaten, how much, how quickly symptoms appeared and how they evolved. If the history suggests IgE-mediated allergy, tests or referral to an allergy service are considered, especially if there were breathing or circulation symptoms. If it suggests lactose intolerance, adjusting the amount or trying lactose-free products is often enough. If coeliac disease is suspected, appropriate tests are done before gluten is removed."
+     ],
+     "ul": [
+      "Allergy-focused history and examination.",
+      "Sensitisation tests and referral to allergy services when indicated.",
+      "Written action plan and training in adrenaline auto-injector use for those prescribed one.",
+      "Coordination with school, canteen and family for children with allergies.",
+      "Follow-up to reassess tolerance and avoid restrictions that are no longer needed."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Write down which food was eaten, how much and what symptoms appeared, with times, and photograph any rash.",
+      "Do not cut out whole food groups without a diagnosis, especially in children.",
+      "Always read the ingredients list: allergens are highlighted in the text.",
+      "Ask about allergens in bars, restaurants and canteens: they must be able to tell you.",
+      "If you have been prescribed an adrenaline auto-injector, always carry it and know how to use it.",
+      "Avoid intolerance tests without scientific validity sold online or in some shops."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Paediatricians and GPs guide diagnosis and decide on referral. Nurses teach how to recognise warning signs and use adrenaline auto-injectors, and work with school nurses. Where a dietitian is available, they help design complete exclusion diets and reintroduce foods when appropriate.",
+      "Allergy specialists confirm complex diagnoses and carry out supervised food challenges. Community pharmacists help check labels of medicines and products that may contain allergens."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you repeatedly notice symptoms after eating a particular food.",
+      "Seek advice if you have persistent digestive symptoms, chronic diarrhoea or weight loss.",
+      "Seek advice before cutting out gluten if you suspect coeliac disease: tests must be done while you are still eating it.",
+      "Seek advice if your baby has severe eczema, vomiting or refuses feeds when new foods are introduced.",
+      "Call your local emergency number (112 in Europe) if, after eating, there is difficulty breathing, hoarseness or wheeze, swelling of the tongue or throat, severe dizziness or collapse. If an adrenaline auto-injector is available, use it without delay and still call."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: an IgG blood test detects intolerances. Fact: these tests have no diagnostic validity and lead to unnecessary restrictions.",
+      "Myth: if a reaction was mild, the next one will be too. Fact: the severity of an allergic reaction is not always predictable.",
+      "Myth: lactose intolerance means cutting out all dairy. Fact: many people tolerate small amounts, yoghurt or mature cheeses.",
+      "Myth: going gluten-free is healthier for everyone. Fact: it is only indicated for people with coeliac disease or other diagnosed conditions."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the difference between being allergic and being sensitised?",
+     "a": "Being sensitised means a test detects antibodies to a food; being allergic means that food also causes symptoms. That is why tests are always interpreted alongside the clinical history."
+    },
+    {
+     "q": "Will my child grow out of their allergy?",
+     "a": "Some childhood allergies, such as milk or egg, are often outgrown; others, such as peanut or tree nut allergy, persist more often. Your paediatrician or allergist will decide when to review it."
+    },
+    {
+     "q": "Do restaurants have to tell me about allergens?",
+     "a": "Yes. EU rules require information on the 14 mandatory allergens for unpackaged food and in catering too."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Food allergy in under 19s: assessment and diagnosis (CG116)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2011,
+    "url": "https://www.nice.org.uk/guidance/cg116/resources/food-allergy-in-under-19s-assessment-and-diagnosis-35109392795845"
+   },
+   {
+    "t": "2018 surveillance of food allergy in under 19s: assessment and diagnosis (NICE guideline CG116)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2018,
+    "url": "https://www.nice.org.uk/guidance/cg116/resources/2018-surveillance-of-food-allergy-in-under-19s-assessment-and-diagnosis-nice-guideline-cg116-6540525757/chapter/Surveillance-decision"
+   },
+   {
+    "t": "EAACI guidelines on the diagnosis of IgE-mediated food allergy",
+    "org": "European Academy of Allergy and Clinical Immunology (Allergy 2023;78:3057-76)",
+    "year": 2023,
+    "url": "https://eprints.soton.ac.uk/483311/1/Allergy_2023_Santos_EAACI_guidelines_on_the_diagnosis_of_IgE_mediated_food_allergy.pdf"
+   },
+   {
+    "t": "Alergias e intolerancias alimentarias (información alimentaria facilitada al consumidor)",
+    "org": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+    "year": 2025,
+    "url": "https://www.aesan.gob.es/AECOSAN/web/seguridad_alimentaria/subdetalle/alergias_e_intolerancias.htm"
+   }
+  ],
+  "relacionadas": [
+   "sintomas-digestivos",
+   "problemas-de-piel",
+   "valoracion-alimentaria-y-nutricional",
+   "salud-escolar",
+   "alimentacion-a-lo-largo-de-la-vida"
+  ],
+  "foto": {
+   "id": "13lLAWadKwU",
+   "raw": "https://images.unsplash.com/photo-1549978113-29eb25c8177f?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8cGVhbnV0cyUyMG51dHMlMjBhbGxlcmd5fGVufDF8MHx8fDE3OTY0Mjg5Mzd8Mg&ixlib=rb-4.1.0",
+   "alt_en": "A pile of peanuts in their shells",
+   "alt_es": "Un montón de cacahuetes con cáscara",
+   "author": "Vladislav Nikonov",
+   "author_url": "https://unsplash.com/@memtor",
+   "page": "https://unsplash.com/photos/pile-of-peanuts-13lLAWadKwU",
+   "w": 3580,
+   "h": 2387
+  }
+ }
+]

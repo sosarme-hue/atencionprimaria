@@ -18,18 +18,27 @@ AUTHOR_EN = 'Alejandro Rosàs, family physician'
 def J(p):
     return json.load(open(os.path.join(B, p), encoding='utf-8'))
 
+FOTOS_EXTRA = {}
 AREAS = T.load()
 AREA = {a['id']: a for a in AREAS}
 FICHA = {}
 for a in AREAS:
     data = {x['slug_es']: x for x in J('fichas/%s.json' % a['id'])}
+    if os.path.exists(os.path.join(B, 'fichas2', a['id'] + '.json')):
+        for x in J('fichas2/%s.json' % a['id']):
+            data[x['slug_es']] = x
+            if x.get('foto'):
+                FOTOS_EXTRA['f-' + x['slug_es']] = x['foto']
     for t in a['topics']:
         f = data[t['slug_es']]
         f.update(area=a['id'], slug_en=t['slug_en'], ds=t['ds'], de=t['de'])
         t['data'] = f
         FICHA[t['slug_es']] = f
-BLOG = sorted(J('data/blog.json'), key=lambda x: x['fecha'], reverse=True)
-CASOS = J('data/casos.json')
+BLOG = sorted(J('data/blog.json') + (J('data/blog2.json') if os.path.exists(os.path.join(B, 'data/blog2.json')) else []), key=lambda x: x['fecha'], reverse=True)
+for _b in BLOG:
+    if _b.get('foto'):
+        FOTOS_EXTRA['b-' + _b['slug_es']] = _b['foto']
+CASOS = J('data/casos.json') + (J('data/casos2.json') if os.path.exists(os.path.join(B, 'data/casos2.json')) else [])
 EQUIPO = J('data/equipo.json')
 QUIZ = J('data/quiz.json')
 GLOS = J('data/glosario.json')
@@ -37,6 +46,9 @@ EXTRAS = J('data/extras.json')
 HIST = sorted(J('data/historia.json'), key=lambda x: str(x['year']))
 GUIAS = J('data/guias.json')
 FOTOS = J('data/fotos.json')
+FOTOS.update(FOTOS_EXTRA)
+if os.path.exists(os.path.join(B, 'data/fotos-override.json')):
+    FOTOS.update(J('data/fotos-override.json'))
 ESQ = J('data/esquema.json')
 
 esc = lambda s: html.escape(str(s if s is not None else ''), quote=True)
@@ -307,14 +319,14 @@ def build_areas():
                 a['id'], thumb('a-' + a['id'], lang), len(a['topics']), L(lang, 'fichas', 'topics'), area_url(a, lang), esc(a[lang]), esc(a['ds'] if lang == 'es' else a['de']),
                 ''.join('<li data-q="%s"><a href="%s">%s</a></li>' % (esc((t['es'] + ' ' + t['en'] + ' ' + (t['ds'] or '') + ' ' + (t['de'] or '')).lower()), ficha_url(t['data'], lang), esc(t[lang])) for t in a['topics']))
         filt = '<div class="filterbar wrap"><label class="sr" for="tq">%s</label><input id="tq" type="search" placeholder="%s" autocomplete="off"><select id="ta" aria-label="%s"><option value="">%s</option>%s</select><p class="count" id="tcount" aria-live="polite"></p></div>' % (
-            L(lang, 'Filtrar temas', 'Filter topics'), L(lang, 'Filtra 160 fichas: diabetes, caídas, duelo…', 'Filter 160 topics: diabetes, falls, grief…'), L(lang, 'Área', 'Area'),
+            L(lang, 'Filtrar temas', 'Filter topics'), L(lang, 'Filtra %d fichas: diabetes, caídas, duelo…' % len(FICHA), 'Filter %d topics: diabetes, falls, grief…' % len(FICHA)), L(lang, 'Área', 'Area'),
             L(lang, 'Todas las áreas', 'All areas'), ''.join('<option value="%s">%s</option>' % (a['id'], esc(a[lang])) for a in AREAS))
         body = phead(L(lang, 'Explorar el conocimiento', 'Explore the knowledge'), L(lang, 'Temas de atención primaria', 'Primary care topics'),
-                     L(lang, '160 fichas en 20 áreas: la consulta, los cuidados, la prevención, la cronicidad, la comunidad y la organización del primer nivel de atención.',
-                           '160 topics in 20 areas: the consultation, nursing care, prevention, chronic conditions, community and the organisation of first-contact care.'))
+                     L(lang, '%d fichas en 20 áreas: la consulta' % len(FICHA) + ', los cuidados, la prevención, la cronicidad, la comunidad y la organización del primer nivel de atención.',
+                           '%d topics in 20 areas: the consultation' % len(FICHA) + ', nursing care, prevention, chronic conditions, community and the organisation of first-contact care.'))
         body += filt + '<div class="wrap agrid" id="catalog">%s</div><p class="wrap empty hide" id="tempty">%s</p>' % (cards, L(lang, 'No hay coincidencias. Prueba otro término.', 'No matches. Try another term.'))
         path = u('temas', lang)
-        write(path, page(path, lang, L(lang, 'Temas', 'Topics'), L(lang, '160 fichas de atención primaria de salud organizadas en 20 áreas, en español e inglés.', '160 primary health care topics in 20 areas, in Spanish and English.'),
+        write(path, page(path, lang, L(lang, 'Temas', 'Topics'), L(lang, '%d fichas de atención primaria de salud organizadas en 20 áreas, en español e inglés.' % len(FICHA), '%d primary health care topics in 20 areas, in Spanish and English.' % len(FICHA)),
                          body, u('temas', other), crumbs=crumbs_home(lang) + [(L(lang, 'Temas', 'Topics'), path)], kind='CollectionPage'))
         for ai, a in enumerate(AREAS):
             path = area_url(a, lang)
@@ -337,7 +349,7 @@ def build_areas():
                 ('<a class="prev" href="%s"><small>%s</small>%s</a>' % (area_url(AREAS[ai - 1], lang), L(lang, '← Área anterior', '← Previous area'), esc(AREAS[ai - 1][lang]))) if ai > 0 else '<span></span>',
                 ('<a class="next" href="%s"><small>%s</small>%s</a>' % (area_url(AREAS[ai + 1], lang), L(lang, 'Área siguiente →', 'Next area →'), esc(AREAS[ai + 1][lang]))) if ai < len(AREAS) - 1 else '<span></span>')
             body += nav
-            write(path, page(path, lang, a[lang], (a['ds'] if lang == 'es' else a['de']) + L(lang, ' 8 fichas con fuentes.', ' 8 topics with sources.'), body, area_url(a, other), og_img('a-' + a['id']),
+            write(path, page(path, lang, a[lang], (a['ds'] if lang == 'es' else a['de']) + L(lang, ' %d fichas con fuentes.' % len(a['topics']), ' %d topics with sources.' % len(a['topics'])), body, area_url(a, other), og_img('a-' + a['id']),
                              'CollectionPage', crumbs=crumbs_home(lang) + [(L(lang, 'Temas', 'Topics'), u('temas', lang)), (a[lang], path)]))
 
 # ---------- blog ----------
@@ -409,12 +421,12 @@ def build_casos():
             esc(AREA[c['area']][lang]) if c.get('area') in AREA else '', caso_url(c, lang), esc(tx(c, lang)['titulo']), esc(tx(c, lang)['resumen']), caso_url(c, lang), L(lang, 'Leer el caso', 'Read the case')) for c in CASOS)
         body = '<header class="phead wrap split"><div><p class="eyebrow">%s</p><h1>%s</h1><p class="lead">%s</p></div>%s</header>' % (
             L(lang, 'Consulta, contexto y continuidad', 'Consultation, context and continuity'), L(lang, 'Casos educativos', 'Teaching cases'),
-            L(lang, '16 situaciones ficticias centradas en el proceso asistencial: qué se pregunta el equipo, cómo se aborda y qué se aprende. No son recomendaciones para una persona concreta.',
-                  '16 fictional situations focused on the care process: what the team asks, how it is approached and what we learn. They are not recommendations for any individual.'),
+            L(lang, '%d situaciones ficticias' % len(CASOS) + ' centradas en el proceso asistencial: qué se pregunta el equipo, cómo se aborda y qué se aprende. No son recomendaciones para una persona concreta.',
+                  '%d fictional situations' % len(CASOS) + ' focused on the care process: what the team asks, how it is approached and what we learn. They are not recommendations for any individual.'),
             figure('s-casos', lang, 'fig side-fig', eager=True, ratio='4/3'))
         body += '<div class="wrap grid">%s</div>' % items
         path = u('casos', lang)
-        write(path, page(path, lang, L(lang, 'Casos educativos', 'Teaching cases'), L(lang, '16 casos educativos ficticios de atención primaria.', '16 fictional primary care teaching cases.'), body, u('casos', other), og_img('s-casos'), 'CollectionPage',
+        write(path, page(path, lang, L(lang, 'Casos educativos', 'Teaching cases'), L(lang, '%d casos educativos ficticios de atención primaria.' % len(CASOS), '%d fictional primary care teaching cases.' % len(CASOS)), body, u('casos', other), og_img('s-casos'), 'CollectionPage',
                          crumbs=crumbs_home(lang) + [(L(lang, 'Casos', 'Cases'), path)]))
 
 # ---------- equipo ----------
@@ -762,7 +774,7 @@ def build_home():
                   'Clinical care, nursing, prevention and community. A website to understand and improve first-contact care, with a whole-person view of individuals, families and places.'),
             u('buscar', lang), L(lang, 'Buscar', 'Search'), L(lang, 'Busca un tema: diabetes, caídas, duelo, vacunas…', 'Search a topic: diabetes, falls, grief, vaccines…'), L(lang, 'Buscar', 'Search'),
             ''.join('<a class="chip" href="%s">%s</a>' % (ficha_url(FICHA[s], lang), esc(tx(FICHA[s], lang)['titulo'])) for s in ['vacunacion-a-lo-largo-de-la-vida', 'hipertension-arterial', 'multimorbilidad', 'insomnio', 'prevencion-de-caidas', 'polifarmacia-y-deprescripcion'] if s in FICHA),
-            u('temas', lang), L(lang, 'Explorar los 160 temas', 'Explore all 160 topics'), u('preparar', lang), L(lang, 'Preparar mi visita', 'Prepare my visit'),
+            u('temas', lang), L(lang, 'Explorar los %d temas' % nf, 'Explore all %d topics' % nf), u('preparar', lang), L(lang, 'Preparar mi visita', 'Prepare my visit'),
             L(lang, 'Cuadro «The Doctor»: un médico vela a una niña enferma', 'The Doctor painting: a doctor watches over a sick child'),
             L(lang, 'La presencia también forma parte del cuidado.', 'Being there is part of care.'),
             L(lang, 'Una imagen histórica de la atención en el domicilio. Hoy, esa relación se apoya en evidencia, equipos y participación de la persona. ', 'A historical image of home care. Today that relationship rests on evidence, teams and people’s participation. '),
@@ -834,8 +846,8 @@ def build_home():
         body = hero + principles + routes + activity + team + areas + casos + tools + guias + blog + hist + net + faq
         script = '<script>window.ACTS=%s;window.LANG="%s";</script>' % (json.dumps([{'t': a['title'][i], 'd': a['desc'][i], 's': [s[i] for s in a['steps']]} for a in acts], ensure_ascii=False), lang)
         path = u('home', lang)
-        desc = L(lang, 'Portal educativo de atención primaria de salud: 160 fichas, equipo, casos, guías comentadas, blog y formación. Clínica, cuidados, prevención y comunidad con fuentes actuales.',
-                 'Educational website on primary health care: 160 topics, the team, cases, guideline summaries, blog and learning. Clinical care, nursing, prevention and community with current sources.')
+        desc = L(lang, 'Portal educativo de atención primaria de salud: %d fichas' % len(FICHA) + ', equipo, casos, guías comentadas, blog y formación. Clínica, cuidados, prevención y comunidad con fuentes actuales.',
+                 'Educational website on primary health care: %d topics' % len(FICHA) + ', the team, cases, guideline summaries, blog and learning. Clinical care, nursing, prevention and community with current sources.')
         write(path, page(path, lang, NAME if lang == 'es' else NAME, desc, body, u('home', other), SITE + '/assets/img/the-doctor-fildes.jpg', scripts=script))
 
 def build_404():

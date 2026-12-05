@@ -1,0 +1,946 @@
+[
+ {
+  "slug_es": "errores-de-medicacion",
+  "img_query": "pharmacist checking medication",
+  "foto": {
+   "id": "cw2Zn2ZQ9YQ",
+   "raw": "https://images.unsplash.com/photo-1580281658223-9b93f18ae9ae?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8cGhhcm1hY2lzdCUyMGNoZWNraW5nJTIwbWVkaWNpbmV8ZW58MXwwfHx8MTc5NjQyODkzNXwy&ixlib=rb-4.1.0",
+   "alt_en": "A pharmacist selecting a medicine from a display case in a pharmacy",
+   "alt_es": "Un farmacéutico selecciona un medicamento de una vitrina en una farmacia",
+   "author": "National Cancer Institute",
+   "author_url": "https://unsplash.com/@nci",
+   "page": "https://unsplash.com/photos/man-in-white-dress-shirt-holding-white-paper-cw2Zn2ZQ9YQ",
+   "w": 3000,
+   "h": 2000
+  },
+  "es": {
+   "titulo": "Errores de medicación",
+   "resumen": "Qué son los errores de medicación, por qué ocurren en atención primaria y qué pueden hacer equipo y paciente para usar los medicamentos con seguridad.",
+   "lead": "Un error de medicación es cualquier fallo evitable en el proceso de prescribir, dispensar, preparar, administrar o tomar un medicamento que puede causar daño. La mayoría no llega a producirlo, pero aprender de ellos y diseñar sistemas más seguros es una de las prioridades de la seguridad del paciente.",
+   "claves": [
+    "Los errores de medicación pueden ocurrir en cualquier paso: al prescribir, al dispensar, al administrar, al tomar el medicamento en casa o al pasar de un nivel asistencial a otro.",
+    "La OMS impulsa el reto mundial «Medicación sin daño» y dedicó un volumen de su serie sobre atención primaria más segura a los errores de medicación.",
+    "La mayoría de los errores se deben a fallos del sistema (información incompleta, envases parecidos, prisas) más que a descuidos individuales.",
+    "Una lista de medicación actualizada y revisada con el equipo es una de las herramientas más sencillas y eficaces.",
+    "Notificar los errores y las reacciones adversas, sin buscar culpables, permite aprender y evitar que se repitan."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablamos de error de medicación cuando algo falla en el uso de un medicamento y ese fallo era evitable: un fármaco equivocado, una dosis o frecuencia incorrecta, una duración inadecuada, una vía de administración errónea, una interacción o alergia conocida que no se tuvo en cuenta, o una toma duplicada porque la persona tiene dos envases con distinto nombre comercial del mismo principio activo.",
+      "No todos los errores causan daño. Muchos se detectan a tiempo (los llamados «casi errores») y otros no tienen consecuencias. Pero todos aportan información valiosa sobre cómo hacer más seguro el sistema."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La mayor parte de los medicamentos se prescriben y se toman fuera del hospital. La serie técnica de la OMS sobre atención primaria más segura (2016) subraya que casi toda la investigación sobre errores de medicación procede de los hospitales, aunque en primaria los problemas clínicos, los fármacos y la organización son distintos, por lo que los riesgos y las soluciones también pueden serlo.",
+      "Las personas mayores con varias enfermedades y muchos medicamentos, las que cambian de nivel asistencial (por ejemplo, al salir del hospital) y quienes toman fármacos de alto riesgo, como anticoagulantes, insulinas u opioides, son especialmente vulnerables. La Estrategia de Seguridad del Paciente del SNS 2025-2035 incluye el uso seguro del medicamento entre sus líneas prioritarias."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La prevención combina buenas prácticas individuales con sistemas que hagan difícil equivocarse y fácil acertar."
+     ],
+     "ul": [
+      "Receta electrónica y alertas del sistema informático ante alergias registradas, duplicidades o interacciones relevantes.",
+      "Conciliación de la medicación en cada transición: comparar lo que la persona toma realmente con lo que figura en informes y recetas.",
+      "Revisión periódica de tratamientos, sobre todo en polifarmacia, apoyada en herramientas como los criterios STOPP/START.",
+      "Explicación clara de cada cambio y entrega de un plan de medicación escrito y comprensible.",
+      "Atención especial a medicamentos de alto riesgo, con controles y educación específicos.",
+      "Notificación de incidentes y de sospechas de reacciones adversas para aprender de ellos."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Llevar a cada consulta una lista actualizada de todo lo que toma, incluidos medicamentos sin receta, plantas medicinales y suplementos.",
+      "Preguntar para qué sirve cada medicamento, cómo y cuándo tomarlo y durante cuánto tiempo.",
+      "Comprobar en la farmacia que el medicamento coincide con lo que le explicaron; si el envase cambia de aspecto, preguntar.",
+      "Usar pastilleros o recordatorios si toma varios fármacos, y no compartir medicamentos con otras personas.",
+      "Avisar si cree que algo no está bien: una dosis que parece distinta, un efecto inesperado o dos envases que podrían ser lo mismo."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia y pediatría prescriben y revisan; enfermería administra, educa y detecta problemas en el domicilio; la farmacia comunitaria y los farmacéuticos de atención primaria revisan tratamientos y resuelven dudas; administración y admisión cuidan que los datos de identificación y las citas sean correctos.",
+      "Una cultura de seguridad en el equipo, en la que hablar de errores no sea motivo de culpa, es lo que permite detectarlos, analizarlos y cambiar los procesos. La guía NICE NG5 sobre optimización de medicamentos recomienda sistemas de notificación y aprendizaje en todas las organizaciones."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Llame al 112 si tras tomar un medicamento aparece hinchazón de labios, lengua o garganta, dificultad para respirar, mareo intenso o pérdida de conocimiento.",
+      "Llame al 112 o al Servicio de Información Toxicológica si se ha tomado una dosis muy superior a la pautada o un niño ha ingerido medicamentos.",
+      "Consulte pronto si ha tomado una dosis doble de un medicamento de alto riesgo, como un anticoagulante o la insulina, o si nota sangrados, somnolencia o confusión nuevos.",
+      "Consulte si tiene dudas sobre un cambio de tratamiento o sobre envases que parecen iguales.",
+      "Pida una revisión si toma muchos medicamentos y no tiene claro para qué sirve cada uno."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: los errores de medicación los cometen profesionales descuidados. Realidad: la mayoría se deben a fallos del sistema que pueden afectar a cualquiera; por eso la prevención se centra en los procesos.",
+      "Mito: si un medicamento es de venta libre, no puede causar problemas. Realidad: también puede interaccionar o causar efectos adversos, y debe figurar en la lista de medicación.",
+      "Mito: notificar un error es buscar un culpable. Realidad: los sistemas de notificación son confidenciales y su objetivo es aprender.",
+      "Mito: preguntar al profesional es desconfiar. Realidad: la participación activa de la persona es una de las barreras de seguridad más eficaces."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué hago si me doy cuenta de que me he equivocado con una dosis?",
+     "a": "No tome una dosis extra para compensar salvo que se lo hayan indicado. Consulte el prospecto y, si tiene dudas o se trata de un medicamento de alto riesgo, llame a su centro de salud, a su farmacia o, si hay síntomas graves, al 112."
+    },
+    {
+     "q": "¿Puedo notificar yo un problema con un medicamento?",
+     "a": "Sí. En España la ciudadanía puede notificar sospechas de reacciones adversas a la Agencia Española de Medicamentos y Productos Sanitarios a través del formulario NotificaRAM. También puede comentarlo con su equipo de atención primaria."
+    },
+    {
+     "q": "¿Por qué me cambian a veces la marca del medicamento?",
+     "a": "Por motivos de disponibilidad o de precio, la farmacia puede dispensar un medicamento equivalente con otro nombre o aspecto. Contiene el mismo principio activo, pero conviene comprobarlo para no tomar dos veces lo mismo."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Medication errors",
+   "resumen": "What medication errors are, why they happen in primary care, how everyone can help prevent them and what you can do to take your medicines safely.",
+   "lead": "A medication error is any preventable failure in prescribing, dispensing, preparing, giving or taking a medicine that can cause harm. Most never do, but learning from them and designing safer systems is a patient safety priority.",
+   "claves": [
+    "Medication errors can occur at any step: prescribing, dispensing, administering, taking the medicine at home or moving between care settings.",
+    "WHO leads the global challenge ‘Medication Without Harm’ and devoted a volume of its safer primary care series to medication errors.",
+    "Most errors stem from system failures (incomplete information, look-alike packs, time pressure) rather than individual carelessness.",
+    "An up-to-date medicines list reviewed with the team is one of the simplest and most effective tools.",
+    "Reporting errors and adverse reactions, without blame, makes it possible to learn and prevent repeats."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A medication error is a preventable failure in the use of a medicine: the wrong drug, the wrong dose or frequency, an inappropriate duration, the wrong route, a known interaction or allergy that was overlooked, or a double dose because the person has two packs of the same active ingredient under different brand names.",
+      "Not all errors cause harm. Many are caught in time (so-called ‘near misses’) and others have no consequences. But all of them provide valuable information about how to make the system safer."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most medicines are prescribed and taken outside hospital. WHO's technical series on safer primary care (2016) points out that almost all research on medication errors comes from hospitals, although clinical problems, drugs and organisation differ in primary care, so risks and solutions may differ too.",
+      "Older people with several conditions and many medicines, people moving between care settings (for example, after leaving hospital) and those taking high-risk drugs such as anticoagulants, insulins or opioids are especially vulnerable. Spain's National Health System Patient Safety Strategy 2025-2035 includes safe medication use among its priority lines."
+     ]
+    },
+    {
+     "h": "How it is managed at the health centre",
+     "p": [
+      "Prevention combines good individual practice with systems that make it hard to get things wrong and easy to get them right."
+     ],
+     "ul": [
+      "Electronic prescribing and computer alerts for recorded allergies, duplications or relevant interactions.",
+      "Medicines reconciliation at every transition: comparing what the person actually takes with what appears in letters and prescriptions.",
+      "Regular medication reviews, especially with polypharmacy, supported by tools such as the STOPP/START criteria.",
+      "Clear explanation of every change and a written, understandable medicines plan.",
+      "Extra care with high-risk medicines, with specific checks and education.",
+      "Reporting incidents and suspected adverse reactions in order to learn from them."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Bring an up-to-date list of everything you take to every appointment, including over-the-counter medicines, herbal remedies and supplements.",
+      "Ask what each medicine is for, how and when to take it and for how long.",
+      "Check at the pharmacy that the medicine matches what you were told; if the pack looks different, ask.",
+      "Use pill organisers or reminders if you take several medicines, and do not share medicines with others.",
+      "Speak up if something seems wrong: a dose that looks different, an unexpected effect or two packs that might be the same thing."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors and paediatricians prescribe and review; nurses give medicines, educate and spot problems at home; community pharmacists and primary care pharmacists review treatments and answer questions; reception and administrative staff make sure identification details and appointments are correct.",
+      "A team safety culture in which talking about errors does not lead to blame is what allows them to be detected, analysed and processes changed. NICE guideline NG5 on medicines optimisation recommends reporting and learning systems in all organisations."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Call your local emergency number (112 in Europe) if, after taking a medicine, you get swelling of the lips, tongue or throat, difficulty breathing, severe dizziness or loss of consciousness.",
+      "Call the emergency number or a poisons information service if a much higher dose than prescribed has been taken or a child has swallowed medicines.",
+      "Seek prompt advice if you have taken a double dose of a high-risk medicine, such as an anticoagulant or insulin, or notice new bleeding, drowsiness or confusion.",
+      "Ask your health centre if you are unsure about a change in treatment or about packs that look alike.",
+      "Request a review if you take many medicines and are not sure what each one is for."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: medication errors are made by careless professionals. Fact: most result from system failures that can affect anyone, which is why prevention focuses on processes.",
+      "Myth: if a medicine is sold without prescription, it cannot cause problems. Fact: it can still interact or cause side effects and should be on your medicines list.",
+      "Myth: reporting an error means looking for someone to blame. Fact: reporting systems are confidential and aim to learn.",
+      "Myth: asking questions shows distrust. Fact: the person's active involvement is one of the most effective safety barriers."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What should I do if I realise I have taken the wrong dose?",
+     "a": "Do not take an extra dose to make up for it unless you have been told to. Check the leaflet and, if in doubt or if it is a high-risk medicine, call your health centre or pharmacy, or the emergency number if there are serious symptoms."
+    },
+    {
+     "q": "Can I report a problem with a medicine myself?",
+     "a": "Yes. In Spain members of the public can report suspected adverse reactions to the Spanish Agency of Medicines and Medical Devices using the NotificaRAM form. Many other countries have similar schemes. You can also tell your primary care team."
+    },
+    {
+     "q": "Why does the brand of my medicine sometimes change?",
+     "a": "For supply or cost reasons, the pharmacy may dispense an equivalent medicine with a different name or appearance. It contains the same active ingredient, but it is worth checking so that you do not take the same thing twice."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Medication errors: technical series on safer primary care",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2016,
+    "url": "https://www.who.int/publications/i/item/9789241511643"
+   },
+   {
+    "t": "Medication without harm: policy brief",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2023,
+    "url": "https://www.who.int/publications/i/item/9789240062764"
+   },
+   {
+    "t": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Periodo 2025-2035",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/docs/estrategia_seguridad_paciente_T25_35.pdf"
+   },
+   {
+    "t": "Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes (NG5)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2015,
+    "url": "https://www.nice.org.uk/guidance/NG5/chapter/finding-more-information-and-committee-details"
+   },
+   {
+    "t": "Campaña para incentivar la notificación de sospechas de reacciones adversas a los medicamentos (NotificaRAM)",
+    "org": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+    "year": 2024,
+    "url": "https://www.aemps.gob.es/comunicacion/campana-para-incentivar-la-notificacion-de-sospechas-de-reacciones-adversas-a-los-medicamentos/"
+   }
+  ],
+  "relacionadas": [
+   "uso-prudente-de-medicamentos",
+   "conciliacion-de-la-medicacion",
+   "polifarmacia-y-deprescripcion",
+   "receta-y-plan-de-medicacion",
+   "seguridad-del-paciente"
+  ]
+ },
+ {
+  "slug_es": "notificacion-de-incidentes",
+  "img_query": "healthcare incident report form",
+  "foto": {
+   "id": "IPeGLFSyhzg",
+   "raw": "https://images.unsplash.com/photo-1762341104168-63ddb56e9805?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8bnVyc2UlMjB3cml0aW5nJTIwcmVwb3J0JTIwY2xpcGJvYXJkfGVufDF8MHx8fDE3OTY0Mjg5MzV8Mg&ixlib=rb-4.1.0",
+   "alt_en": "Hands writing on a clipboard with a pen",
+   "alt_es": "Unas manos escriben con un bolígrafo sobre una carpeta con pinza",
+   "author": "Zulfugar Karimov",
+   "author_url": "https://unsplash.com/@zulfugarkarimov",
+   "page": "https://unsplash.com/photos/hands-writing-on-a-clipboard-with-a-pen-IPeGLFSyhzg",
+   "w": 6000,
+   "h": 4000
+  },
+  "es": {
+   "titulo": "Notificación de incidentes",
+   "resumen": "Por qué y cómo se notifican los incidentes de seguridad en atención primaria, qué es el SiNASP y cómo un error se convierte en aprendizaje para el equipo.",
+   "lead": "Notificar un incidente de seguridad es contar, de forma voluntaria y sin buscar culpables, algo que causó o pudo causar daño a una persona atendida. Bien utilizada, la notificación es una de las herramientas más potentes para que los equipos aprendan y la atención sea cada vez más segura.",
+   "claves": [
+    "Un incidente es cualquier suceso que causó o pudo causar daño a un paciente; incluye los «casi errores» que se detectaron a tiempo.",
+    "En España, el Ministerio de Sanidad impulsa el SiNASP, un sistema de notificación voluntario y confidencial para hospitales y centros de atención primaria.",
+    "El objetivo no es sancionar, sino entender qué falló en el sistema y cambiarlo.",
+    "Notificar solo tiene sentido si después se analiza, se aprende y se devuelve información al equipo.",
+    "La ciudadanía también puede notificar sospechas de reacciones adversas a medicamentos a través de NotificaRAM."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Un incidente de seguridad del paciente es un suceso o circunstancia que ha ocasionado, o podría haber ocasionado, un daño innecesario a una persona. Pueden ser errores de medicación, de identificación, de comunicación, retrasos diagnósticos, caídas, problemas con pruebas o con citas, entre otros.",
+      "Los sistemas de notificación y aprendizaje recogen estos sucesos para analizarlos. El Sistema de Notificación y Aprendizaje para la Seguridad del Paciente (SiNASP) del Ministerio de Sanidad se desarrolló en el marco de la Estrategia de Seguridad del Paciente, con apoyo técnico del Instituto Universitario Avedis Donabedian. Es un sistema genérico, voluntario, disponible para hospitales y centros de atención primaria, en el que notifican profesionales de centros adheridos. Algunas comunidades autónomas tienen sistemas propios con el mismo enfoque."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Atención primaria atiende a muchísimas personas, con procesos que pasan por muchas manos: consulta, pruebas, recetas, derivaciones, avisos a domicilio. Cada traspaso es una oportunidad de error. Sin notificación, los incidentes se quedan en anécdotas personales y los mismos fallos se repiten.",
+      "El Plan de Acción Mundial para la Seguridad del Paciente 2021-2030 de la OMS incluye entre sus siete objetivos estratégicos los sistemas de alta fiabilidad y la información, investigación y gestión de riesgos. La Estrategia de Seguridad del Paciente del SNS 2025-2035 refuerza la cultura de seguridad y la gestión de riesgos. El Ministerio publica además informes periódicos de los incidentes notificados al SiNASP."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "p": [
+      "El circuito de la notificación tiene varios pasos, y todos importan."
+     ],
+     "ul": [
+      "Detectar: cualquier profesional que observa un incidente o un casi error puede notificarlo.",
+      "Notificar: se describe qué pasó, dónde, qué factores contribuyeron y qué consecuencias tuvo, sin datos que identifiquen a pacientes ni, en general, a profesionales.",
+      "Analizar: un equipo o una persona referente en seguridad estudia el caso con métodos como el análisis causa-raíz o el análisis de los factores contribuyentes.",
+      "Actuar: se proponen cambios concretos en procesos, sistemas informáticos, formación o comunicación.",
+      "Devolver: se informa al equipo de lo aprendido; sin retorno, la gente deja de notificar.",
+      "Comunicar con la persona afectada: cuando un incidente le ha causado daño, explicarle lo ocurrido con honestidad forma parte de una buena práctica."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Que su centro de salud tenga una cultura en la que se reconozcan los errores y se trabaje para evitarlos.",
+      "Una explicación clara y honesta si ha sufrido un incidente, y la posibilidad de hacer preguntas.",
+      "Que sus sugerencias y reclamaciones se usen también para mejorar, a través de los cauces del servicio de atención al paciente.",
+      "Poder notificar directamente sospechas de reacciones adversas a medicamentos mediante NotificaRAM, de la Agencia Española de Medicamentos y Productos Sanitarios.",
+      "Que sus datos personales se protejan en todo el proceso."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "El principal obstáculo es el miedo: a ser juzgado, a las consecuencias legales o a «señalar» a un compañero. Por eso es clave que los sistemas sean confidenciales, no punitivos y orientados al aprendizaje, y que los responsables del equipo den ejemplo.",
+      "Otros retos son la falta de tiempo para notificar y analizar, la ausencia de retorno y la tendencia a notificar solo los incidentes graves. Los casi errores, precisamente porque no causaron daño, son una fuente muy rica de aprendizaje."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Si cree que ha sufrido un error en su atención, coméntelo con su médico, médica o enfermera, o con la dirección del centro; tiene derecho a recibir información.",
+      "Si un medicamento le ha causado un efecto inesperado, consulte con su equipo y valore notificarlo a través de NotificaRAM.",
+      "Si quiere dejar constancia formal, utilice el servicio de atención al paciente de su centro o de su comunidad autónoma.",
+      "Llame al 112 si un posible error de tratamiento le provoca síntomas graves, como dificultad para respirar, dolor torácico, sangrado abundante o pérdida de conocimiento."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: notificar es denunciar a un compañero. Realidad: los sistemas de notificación buscan causas en el sistema, no culpables individuales.",
+      "Mito: si no hubo daño, no vale la pena notificar. Realidad: los casi errores muestran dónde está el riesgo antes de que alguien salga perjudicado.",
+      "Mito: un equipo que notifica mucho es un equipo que se equivoca mucho. Realidad: notificar más suele reflejar mejor cultura de seguridad, no peor calidad.",
+      "Mito: notificar no sirve para nada. Realidad: sirve cuando se analiza y se devuelve información; ese es el compromiso de un buen sistema."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Quién puede notificar en el SiNASP?",
+     "a": "Los profesionales de los centros sanitarios que están dados de alta en el sistema. La notificación es voluntaria y está pensada para hospitales y centros de atención primaria."
+    },
+    {
+     "q": "¿Se puede notificar de forma anónima?",
+     "a": "Los sistemas como el SiNASP están diseñados para proteger la confidencialidad y no identificar a pacientes. Las opciones concretas de anonimato dependen de cada sistema y de cada comunidad autónoma."
+    },
+    {
+     "q": "Como paciente, ¿cómo puedo contribuir?",
+     "a": "Comentando con su equipo cualquier situación que le haya parecido insegura, utilizando el servicio de atención al paciente y notificando sospechas de reacciones adversas a medicamentos en NotificaRAM."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Incident reporting",
+   "resumen": "Why and how patient safety incidents are reported in primary care, what Spain's SiNASP system is, and how an error becomes learning for the whole team.",
+   "lead": "Reporting a safety incident means sharing, voluntarily and without blame, something that caused or could have caused harm to a patient. Used well, reporting is one of the most powerful tools for teams to learn and make care steadily safer.",
+   "claves": [
+    "An incident is any event that caused or could have caused harm to a patient; it includes ‘near misses’ caught in time.",
+    "In Spain, the Ministry of Health promotes SiNASP, a voluntary, confidential reporting system for hospitals and primary care centres.",
+    "The aim is not to punish but to understand what went wrong in the system and change it.",
+    "Reporting only makes sense if it is followed by analysis, learning and feedback to the team.",
+    "Members of the public can also report suspected adverse drug reactions through NotificaRAM."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A patient safety incident is an event or circumstance that caused, or could have caused, unnecessary harm to a person. Examples include medication errors, identification errors, communication failures, diagnostic delays, falls, and problems with tests or appointments.",
+      "Reporting and learning systems collect these events for analysis. The Spanish Ministry of Health's Reporting and Learning System for Patient Safety (SiNASP) was developed under the national Patient Safety Strategy, with technical support from the Avedis Donabedian University Institute. It is a generic, voluntary system for hospitals and primary care centres, used by professionals in participating centres. Some Spanish regions run their own systems with the same approach."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care sees very large numbers of people, through processes that pass through many hands: consultations, tests, prescriptions, referrals, home visits. Every handover is an opportunity for error. Without reporting, incidents stay as personal anecdotes and the same failures recur.",
+      "WHO's Global Patient Safety Action Plan 2021-2030 includes high-reliability systems and information, research and risk management among its seven strategic objectives. Spain's Patient Safety Strategy 2025-2035 strengthens safety culture and risk management, and the Ministry publishes periodic reports on incidents reported to SiNASP."
+     ]
+    },
+    {
+     "h": "How it works",
+     "p": [
+      "The reporting cycle has several steps, and all of them matter."
+     ],
+     "ul": [
+      "Detect: any professional who sees an incident or a near miss can report it.",
+      "Report: describe what happened, where, which factors contributed and what the consequences were, without details that identify patients or, usually, staff.",
+      "Analyse: a safety lead or team studies the case using methods such as root cause analysis or contributory factor analysis.",
+      "Act: concrete changes are proposed in processes, IT systems, training or communication.",
+      "Feed back: the team is told what was learned; without feedback, people stop reporting.",
+      "Talk to the person affected: when an incident has caused harm, explaining honestly what happened is part of good practice."
+     ]
+    },
+    {
+     "h": "What people can expect",
+     "ul": [
+      "That their health centre has a culture in which errors are acknowledged and work is done to prevent them.",
+      "A clear, honest explanation if they have been affected by an incident, and the chance to ask questions.",
+      "That their suggestions and complaints are also used for improvement, through patient services.",
+      "To be able to report suspected adverse drug reactions directly; in Spain this is done through NotificaRAM, run by the Spanish Agency of Medicines and Medical Devices.",
+      "That their personal data are protected throughout."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "The main obstacle is fear: of being judged, of legal consequences or of ‘pointing the finger’ at a colleague. That is why systems must be confidential, non-punitive and focused on learning, and why team leaders need to set the example.",
+      "Other challenges are lack of time to report and analyse, absence of feedback and the tendency to report only serious incidents. Near misses, precisely because they caused no harm, are a very rich source of learning."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "If you think an error occurred in your care, raise it with your doctor or nurse, or with the practice management; you have the right to information.",
+      "If a medicine has caused an unexpected effect, talk to your team and consider reporting it to your national medicines agency.",
+      "If you want to make a formal record, use the patient services office of your centre or region.",
+      "Call your local emergency number (112 in Europe) if a possible treatment error causes serious symptoms such as difficulty breathing, chest pain, heavy bleeding or loss of consciousness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: reporting means informing on a colleague. Fact: reporting systems look for causes in the system, not individual culprits.",
+      "Myth: if there was no harm, it is not worth reporting. Fact: near misses show where the risk lies before anyone is hurt.",
+      "Myth: a team that reports a lot makes a lot of mistakes. Fact: more reporting usually reflects a better safety culture, not worse quality.",
+      "Myth: reporting achieves nothing. Fact: it works when cases are analysed and feedback is given; that is the commitment of a good system."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who can report to SiNASP?",
+     "a": "Professionals working in health centres registered with the system. Reporting is voluntary and designed for hospitals and primary care centres."
+    },
+    {
+     "q": "Can reports be anonymous?",
+     "a": "Systems such as SiNASP are designed to protect confidentiality and not identify patients. Specific anonymity options depend on each system and region."
+    },
+    {
+     "q": "As a patient, how can I help?",
+     "a": "By telling your team about any situation that seemed unsafe, using patient services and reporting suspected adverse drug reactions to your medicines agency (NotificaRAM in Spain)."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Sistema de Notificación y Aprendizaje para la Seguridad del Paciente (SiNASP). Incidentes de seguridad notificados en 2022",
+    "org": "Ministerio de Sanidad",
+    "year": 2024,
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/proyectos/financiacionEstudios/sistemasInformacionNotificacion/incidentesEASNS/docs/SINASP2022.pdf"
+   },
+   {
+    "t": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Periodo 2025-2035",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/docs/estrategia_seguridad_paciente_T25_35.pdf"
+   },
+   {
+    "t": "Global Patient Safety Action Plan 2021-2030: towards eliminating avoidable harm in health care",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2021,
+    "url": "https://www.who.int/publications-detail-redirect/9789240032705"
+   },
+   {
+    "t": "Campaña para incentivar la notificación de sospechas de reacciones adversas a los medicamentos (NotificaRAM)",
+    "org": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+    "year": 2024,
+    "url": "https://www.aemps.gob.es/comunicacion/campana-para-incentivar-la-notificacion-de-sospechas-de-reacciones-adversas-a-los-medicamentos/"
+   }
+  ],
+  "relacionadas": [
+   "seguridad-del-paciente",
+   "mejora-continua",
+   "trabajo-en-equipo-y-liderazgo",
+   "bienestar-profesional",
+   "conciliacion-de-la-medicacion"
+  ]
+ },
+ {
+  "slug_es": "seguridad-diagnostica",
+  "img_query": "stethoscope primary care diagnosis",
+  "foto": {
+   "id": "g3PsF4_y7ZY",
+   "raw": "https://images.unsplash.com/photo-1655313719493-16ebe4906441?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8Z2VuZXJhbCUyMHByYWN0aXRpb25lciUyMHN0ZXRob3Njb3BlJTIwZXhhbWluYXRpb258ZW58MXwwfHx8MTc5NjQyODk0OHwy&ixlib=rb-4.1.0",
+   "alt_en": "A black stethoscope on a light blue background",
+   "alt_es": "Un fonendoscopio negro sobre un fondo azul claro",
+   "author": "Etactics Inc",
+   "author_url": "https://unsplash.com/@etactics",
+   "page": "https://unsplash.com/photos/stethoscope-on-blue-medical-background-g3PsF4_y7ZY",
+   "w": 5108,
+   "h": 3405
+  },
+  "es": {
+   "titulo": "Seguridad diagnóstica",
+   "resumen": "Por qué se producen errores y retrasos diagnósticos en atención primaria y cómo reducirlos: seguimiento, red de seguridad y buena comunicación.",
+   "lead": "Hacer un diagnóstico en atención primaria es trabajar a menudo con síntomas iniciales, poco específicos y cambiantes. La seguridad diagnóstica busca que los diagnósticos sean correctos, se hagan a tiempo y se expliquen bien, y reconoce que el proceso depende tanto del sistema como de la consulta.",
+   "claves": [
+    "Un error diagnóstico puede ser un diagnóstico equivocado, retrasado o no comunicado a la persona.",
+    "La OMS publicó en 2016 un monográfico sobre errores diagnósticos dentro de su serie sobre atención primaria más segura.",
+    "Muchos errores surgen en el sistema: resultados que no llegan, derivaciones que se pierden o seguimientos que no se programan.",
+    "La «red de seguridad» (explicar qué vigilar, cuándo volver y cerrar el circuito de las pruebas) es una herramienta clave.",
+    "La persona puede ayudar contando su historia completa, preguntando por los resultados y volviendo si algo cambia."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La seguridad diagnóstica es la parte de la seguridad del paciente que se ocupa del proceso de diagnóstico: escuchar e interpretar los síntomas, explorar, decidir qué pruebas pedir, interpretar sus resultados, comunicar una explicación y hacer seguimiento. Hablamos de error diagnóstico cuando no se establece a tiempo una explicación correcta del problema de salud o cuando esa explicación no se comunica a la persona.",
+      "No todo diagnóstico que cambia con el tiempo es un error: muchas enfermedades se manifiestan poco a poco y el diagnóstico se va afinando. Lo que importa es que el proceso sea razonable, que haya un plan de seguimiento y que se revise cuando la evolución no es la esperada."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La OMS describe los errores diagnósticos como causa de daño por pruebas o tratamientos equivocados o tardíos y como una prioridad emergente en seguridad del paciente. Su monográfico de 2016 analiza los tipos de error más frecuentes en atención primaria y posibles soluciones.",
+      "En el centro de salud se atiende un volumen muy alto de consultas, con poco tiempo y con síntomas que a menudo son leves y autolimitados. Distinguir los pocos casos graves entre muchos benignos, sin sobrediagnosticar ni pedir pruebas innecesarias, es uno de los mayores retos de la especialidad."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La seguridad diagnóstica combina habilidades clínicas con sistemas que eviten que la información se pierda."
+     ],
+     "ul": [
+      "Entrevista clínica cuidadosa, con tiempo para escuchar la historia y las preocupaciones de la persona.",
+      "Pensar en diagnósticos alternativos, sobre todo cuando algo no encaja, y preguntarse qué no se puede pasar por alto.",
+      "Uso de guías de sospecha y derivación, como la NICE NG12 para el cáncer, que ayudan a reconocer síntomas de alarma.",
+      "Red de seguridad: explicar qué síntomas vigilar, cuándo volver y qué hacer si empeora, y dejarlo registrado.",
+      "Circuitos para que todo resultado de prueba sea revisado y comunicado, y alertas para seguimientos pendientes; existen herramientas electrónicas de red de seguridad que se han evaluado en atención primaria.",
+      "Continuidad asistencial: ver a la misma persona a lo largo del tiempo ayuda a detectar cambios."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Contar la historia completa, incluyendo cómo empezó, cómo ha cambiado y qué le preocupa.",
+      "Preguntar qué se sospecha, qué otras posibilidades hay y qué se espera que pase.",
+      "Preguntar cómo y cuándo recibirá los resultados de las pruebas; si no tiene noticias, no dé por hecho que son normales.",
+      "Volver a consultar si los síntomas no mejoran como le dijeron o aparecen síntomas nuevos.",
+      "Llevar consigo informes y pruebas de otros centros cuando acuda a una consulta."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería comparten la responsabilidad de escuchar, reconocer signos de alarma y hacer seguimiento. El personal administrativo cuida que los resultados lleguen, las citas se programen y las derivaciones no se pierdan. La comunicación fluida con los servicios hospitalarios y de urgencias cierra el circuito.",
+      "Revisar casos en equipo, con espíritu de aprendizaje y sin culpabilizar, ayuda a reconocer patrones y a mejorar los procesos. El Plan de Acción Mundial para la Seguridad del Paciente 2021-2030 de la OMS incluye la seguridad de los procesos clínicos entre sus objetivos."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Vuelva a consultar si un síntoma persiste más de lo que le indicaron, empeora o cambia.",
+      "Consulte pronto si aparece pérdida de peso sin explicación, sangrado inesperado, un bulto nuevo o cansancio intenso que no se justifica.",
+      "Pregunte si no ha recibido el resultado de una prueba en el plazo esperado.",
+      "Llame al 112 ante dolor torácico intenso, dificultad para respirar, signos de ictus (debilidad de un lado, dificultad para hablar, desviación de la boca), confusión brusca o un dolor de cabeza súbito y muy intenso."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: más pruebas significan diagnósticos más seguros. Realidad: las pruebas innecesarias pueden generar falsos positivos, más pruebas y daño; lo seguro es pedir la prueba adecuada con una pregunta clara.",
+      "Mito: si no me llaman, la prueba ha salido bien. Realidad: conviene confirmar siempre cómo se comunican los resultados.",
+      "Mito: un buen médico nunca cambia de diagnóstico. Realidad: revisar el diagnóstico ante nueva información es señal de buena práctica.",
+      "Mito: los errores diagnósticos dependen solo del profesional. Realidad: el sistema (tiempo, circuitos, información) influye mucho."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es la red de seguridad?",
+     "a": "Es el conjunto de explicaciones y acciones que se acuerdan al final de una consulta cuando hay incertidumbre: qué síntomas vigilar, cuándo volver, qué hacer si empeora y cómo se hará el seguimiento de las pruebas."
+    },
+    {
+     "q": "¿Puedo pedir una segunda opinión?",
+     "a": "Sí. Es un derecho reconocido en el sistema sanitario. Comentarlo con su equipo suele ser el mejor punto de partida; a veces una nueva valoración en el mismo centro o una derivación resuelven la duda."
+    },
+    {
+     "q": "¿Qué hago si creo que mi diagnóstico se retrasó?",
+     "a": "Hable con su equipo para entender lo ocurrido. Si lo desea, puede dirigirse al servicio de atención al paciente. Compartir su experiencia ayuda a mejorar los procesos."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Diagnostic safety",
+   "resumen": "How diagnostic errors and delays happen in primary care and how clinicians and patients can reduce them: follow-up, safety-netting and communication.",
+   "lead": "Making a diagnosis in primary care often means working with early, vague and changing symptoms. Diagnostic safety aims for diagnoses that are accurate, timely and well explained, and recognises that the process depends on the system as much as on the consultation.",
+   "claves": [
+    "A diagnostic error can be a wrong, delayed or uncommunicated diagnosis.",
+    "In 2016 WHO published a monograph on diagnostic errors in its series on safer primary care.",
+    "Many errors arise in the system: results that never arrive, lost referrals or follow-ups that are not booked.",
+    "Safety-netting (explaining what to look out for, when to come back and closing the loop on tests) is a key tool.",
+    "Patients can help by giving their full story, asking about results and coming back if things change."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Diagnostic safety is the part of patient safety that deals with the diagnostic process: listening to and interpreting symptoms, examining, deciding which tests to order, interpreting results, communicating an explanation and following up. A diagnostic error occurs when an accurate explanation of the health problem is not established in time or is not communicated to the person.",
+      "Not every diagnosis that changes over time is an error: many illnesses reveal themselves gradually and the diagnosis is refined. What matters is that the process is reasonable, that there is a follow-up plan and that it is reviewed when things do not go as expected."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "WHO describes diagnostic errors as a cause of harm from wrong or delayed tests or treatment and as an emerging global priority in patient safety. Its 2016 monograph examines the commonest types of error in primary care and possible solutions.",
+      "Health centres handle a very high volume of consultations, with little time and with symptoms that are often mild and self-limiting. Telling the few serious cases apart from the many benign ones, without overdiagnosing or ordering unnecessary tests, is one of the biggest challenges in the specialty."
+     ]
+    },
+    {
+     "h": "How it is managed at the health centre",
+     "p": [
+      "Diagnostic safety combines clinical skills with systems that stop information getting lost."
+     ],
+     "ul": [
+      "Careful history-taking, with time to hear the person's story and concerns.",
+      "Considering alternative diagnoses, especially when something does not fit, and asking what must not be missed.",
+      "Using recognition and referral guidelines, such as NICE NG12 for suspected cancer, which help identify warning symptoms.",
+      "Safety-netting: explaining which symptoms to watch for, when to return and what to do if things get worse, and recording it.",
+      "Systems to make sure every test result is reviewed and communicated, and alerts for pending follow-ups; electronic safety-netting tools have been evaluated in primary care.",
+      "Continuity of care: seeing the same person over time helps spot changes."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Tell your full story, including how it started, how it has changed and what worries you.",
+      "Ask what is suspected, what else it could be and what is expected to happen.",
+      "Ask how and when you will get test results; if you hear nothing, do not assume they are normal.",
+      "Come back if symptoms do not improve as expected or new ones appear.",
+      "Bring letters and results from other services to your appointments."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Doctors and nurses share responsibility for listening, recognising warning signs and following up. Administrative staff make sure results arrive, appointments are booked and referrals are not lost. Good communication with hospital and emergency services closes the loop.",
+      "Reviewing cases as a team, in a learning spirit and without blame, helps recognise patterns and improve processes. WHO's Global Patient Safety Action Plan 2021-2030 includes the safety of clinical processes among its objectives."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Go back if a symptom lasts longer than you were told, gets worse or changes.",
+      "Seek prompt advice for unexplained weight loss, unexpected bleeding, a new lump or severe unexplained tiredness.",
+      "Ask if you have not received a test result within the expected time.",
+      "Call your local emergency number (112 in Europe) for severe chest pain, difficulty breathing, signs of stroke (one-sided weakness, slurred speech, drooping face), sudden confusion or a sudden, very severe headache."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: more tests mean safer diagnoses. Fact: unnecessary tests can produce false positives, more tests and harm; safe practice is the right test for a clear question.",
+      "Myth: if nobody calls, the result was fine. Fact: always check how results will be communicated.",
+      "Myth: a good doctor never changes the diagnosis. Fact: revising the diagnosis in light of new information is good practice.",
+      "Myth: diagnostic errors depend only on the clinician. Fact: the system (time, pathways, information) has a big influence."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is safety-netting?",
+     "a": "It is the set of explanations and actions agreed at the end of a consultation when there is uncertainty: what symptoms to look out for, when to come back, what to do if things get worse and how test results will be followed up."
+    },
+    {
+     "q": "Can I ask for a second opinion?",
+     "a": "Yes. It is a recognised right in the Spanish health system and in many others. Discussing it with your team is usually the best starting point; sometimes a fresh assessment at the same centre or a referral resolves the doubt."
+    },
+    {
+     "q": "What should I do if I think my diagnosis was delayed?",
+     "a": "Talk to your team to understand what happened. If you wish, you can contact patient services. Sharing your experience helps improve processes."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Diagnostic errors: technical series on safer primary care",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2016,
+    "url": "https://www.who.int/publications/i/item/diagnostic-errors"
+   },
+   {
+    "t": "Global Patient Safety Action Plan 2021-2030: towards eliminating avoidable harm in health care",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2021,
+    "url": "https://www.who.int/publications-detail-redirect/9789240032705"
+   },
+   {
+    "t": "Suspected cancer: recognition and referral (NG12)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2026,
+    "url": "https://www.nice.org.uk/guidance/ng12"
+   },
+   {
+    "t": "CASNET2: evaluation of an electronic safety netting cancer toolkit for the primary care electronic health record",
+    "org": "BMJ Open (PubMed Central)",
+    "year": 2020,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449309/"
+   },
+   {
+    "t": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Periodo 2025-2035",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/docs/estrategia_seguridad_paciente_T25_35.pdf"
+   }
+  ],
+  "relacionadas": [
+   "sintomas-sin-diagnostico-cerrado",
+   "seguimiento-y-red-de-seguridad",
+   "pruebas-con-una-pregunta",
+   "entrevista-clinica",
+   "seguridad-del-paciente"
+  ]
+ },
+ {
+  "slug_es": "alergias-e-interacciones",
+  "img_query": "medicine blister packs",
+  "foto": {
+   "id": "m1Hq4ibP9rc",
+   "raw": "https://images.unsplash.com/photo-1577401132921-cb39bb0adcff?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8cGlsbCUyMGJsaXN0ZXIlMjBwYWNrcyUyMG1lZGljYXRpb258ZW58MXwwfHx8MTc5NjQyODkzNXwy&ixlib=rb-4.1.0",
+   "alt_en": "A pile of blister packs of colourful medicine tablets",
+   "alt_es": "Un montón de blísteres con comprimidos de colores",
+   "author": "Volodymyr Hryshchenko",
+   "author_url": "https://unsplash.com/@lunarts",
+   "page": "https://unsplash.com/photos/pile-of-blister-packs-of-colorful-medicine-tablets-m1Hq4ibP9rc",
+   "w": 5472,
+   "h": 3648
+  },
+  "es": {
+   "titulo": "Alergias e interacciones",
+   "resumen": "Alergias a medicamentos e interacciones entre fármacos, alimentos y plantas: cómo se registran, se previenen y se revisan en atención primaria.",
+   "lead": "Saber a qué medicamentos es alérgica una persona y qué combinaciones pueden interferir entre sí es básico para tratar con seguridad. Un registro claro y actualizado, compartido entre todos los profesionales, evita muchos problemas; y una etiqueta de alergia mal puesta también puede hacer daño.",
+   "claves": [
+    "No todo efecto adverso es una alergia: las náuseas o la diarrea con un antibiótico, por ejemplo, suelen ser efectos secundarios, no reacciones alérgicas.",
+    "La guía NICE CG183 recomienda documentar con detalle cada sospecha de alergia: medicamento, tipo de reacción, fecha y quién la diagnosticó.",
+    "Una etiqueta de alergia a la penicilina sin confirmar puede llevar a usar antibióticos menos adecuados; a veces conviene revisarla.",
+    "Las interacciones pueden darse entre medicamentos, pero también con alimentos, alcohol, plantas medicinales y suplementos.",
+    "Llevar una lista de medicación y alergias actualizada y revisarla con el equipo es la mejor prevención."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Una alergia a un medicamento es una reacción del sistema inmunitario frente a un fármaco. Puede ser inmediata (urticaria, hinchazón, dificultad para respirar o anafilaxia en minutos u horas) o tardía (erupciones que aparecen días después y, raramente, reacciones graves de la piel o de órganos internos). Es distinta de los efectos adversos previsibles, de la intolerancia y de la sobredosis.",
+      "Una interacción ocurre cuando un medicamento modifica el efecto de otro, o cuando un alimento, el alcohol, una planta o un suplemento cambia cómo actúa el fármaco. El resultado puede ser más efecto (por ejemplo, más riesgo de sangrado), menos efecto (un tratamiento que deja de funcionar) o efectos nuevos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Atención primaria es el lugar donde se reúne toda la medicación de una persona, también la prescrita en el hospital o por otros especialistas. Por eso es clave para registrar alergias y detectar interacciones. La guía NICE CG183 sobre alergia a medicamentos pide mejorar el conocimiento de las personas sobre sus alergias y asegurar que queden bien recogidas en la historia clínica.",
+      "Las interacciones son más probables cuantos más medicamentos se toman. La OMS, en su informe técnico sobre seguridad de la medicación en la polifarmacia, y en su reto «Medicación sin daño», señala la revisión estructurada de tratamientos como una estrategia clave."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El registro y la revisión son tareas continuas, no algo que se hace una sola vez."
+     ],
+     "ul": [
+      "Registrar cada alergia o sospecha con el nombre del medicamento, la reacción, la fecha y su gravedad, y distinguirla de las intolerancias.",
+      "Explicar a la persona su alergia y entregarle información por escrito.",
+      "Revisar etiquetas de alergia antiguas o dudosas y, cuando proceda, derivar a alergología para estudio, especialmente en el caso de los antibióticos betalactámicos.",
+      "Usar las alertas del sistema de prescripción, sin depender solo de ellas: el juicio clínico sigue siendo necesario.",
+      "Preguntar siempre por medicamentos sin receta, plantas y suplementos en las revisiones de tratamiento.",
+      "Notificar las sospechas de reacciones adversas al Sistema Español de Farmacovigilancia."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Saber el nombre exacto del medicamento al que es alérgica y qué reacción tuvo; anotarlo y llevarlo siempre encima.",
+      "Avisar de sus alergias en cada consulta, en la farmacia, en el dentista y antes de cualquier prueba o intervención.",
+      "No iniciar medicamentos sin receta, plantas medicinales o suplementos sin consultar si toma otros tratamientos.",
+      "Leer el prospecto, en especial los apartados de interacciones y de alimentos y bebidas.",
+      "Preguntar si una alergia antigua sigue siendo cierta: a veces se puede confirmar o descartar con un estudio.",
+      "Notificar las sospechas de reacciones adversas en NotificaRAM o comentándolas con su equipo."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería de familia registran alergias, revisan tratamientos y explican riesgos. La farmacia comunitaria y la farmacia de atención primaria detectan interacciones en la dispensación y en las revisiones. Alergología confirma o descarta alergias cuando es necesario.",
+      "La historia clínica compartida entre niveles asistenciales permite que una alergia registrada en un sitio sea visible en otro, aunque conviene comprobar siempre la información con la propia persona."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Llame al 112 si tras tomar un medicamento aparece hinchazón de cara, labios o lengua, dificultad para respirar o tragar, mareo intenso o desmayo: puede ser una anafilaxia.",
+      "Acuda con urgencia si aparece una erupción extensa con ampollas, despegamiento de la piel o llagas en la boca y los ojos, sobre todo con fiebre.",
+      "Consulte pronto si aparece una erupción o picor tras empezar un medicamento nuevo; no lo vuelva a tomar sin consultar.",
+      "Consulte si nota sangrados, somnolencia excesiva o síntomas nuevos tras añadir un medicamento, una planta o un suplemento.",
+      "Pida revisar sus alergias registradas si cree que no son correctas."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si me sentó mal un medicamento, soy alérgico. Realidad: muchos efectos adversos no son alérgicos; distinguirlos evita limitar opciones de tratamiento sin necesidad.",
+      "Mito: una alergia a la penicilina es para toda la vida. Realidad: muchas etiquetas antiguas no se confirman al estudiarlas, y la sensibilidad puede perderse con el tiempo.",
+      "Mito: lo natural no interacciona. Realidad: algunas plantas medicinales y suplementos tienen interacciones importantes con medicamentos.",
+      "Mito: el ordenador avisa de todas las interacciones. Realidad: las alertas ayudan, pero no sustituyen la revisión con la persona y el juicio profesional."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cómo sé si soy realmente alérgico a la penicilina?",
+     "a": "Coméntelo con su equipo de atención primaria. Según la reacción que tuvo y cuándo ocurrió, pueden proponerle un estudio en alergología, que en muchos casos permite retirar la etiqueta y usar los antibióticos más adecuados."
+    },
+    {
+     "q": "¿El zumo de pomelo interacciona con medicamentos?",
+     "a": "Puede hacerlo con algunos medicamentos concretos. El prospecto indica si hay que evitar ciertos alimentos o bebidas; si tiene dudas, pregunte en la farmacia o en su centro de salud."
+    },
+    {
+     "q": "¿Debo llevar una pulsera o tarjeta de alergias?",
+     "a": "En alergias graves puede ser útil llevar una identificación o una tarjeta con la información, para que se conozca incluso si no puede comunicarse. Su equipo le puede orientar."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Allergies and drug interactions",
+   "resumen": "Drug allergies and interactions between medicines, foods and herbal products: how primary care records, prevents and reviews them.",
+   "lead": "Knowing which medicines a person is allergic to and which combinations may interfere with each other is essential for safe treatment. A clear, up-to-date record shared by all professionals prevents many problems; and a wrongly applied allergy label can also do harm.",
+   "claves": [
+    "Not every side effect is an allergy: nausea or diarrhoea with an antibiotic, for example, are usually side effects, not allergic reactions.",
+    "NICE guideline CG183 recommends documenting each suspected allergy in detail: the drug, type of reaction, date and who diagnosed it.",
+    "An unconfirmed penicillin allergy label can lead to less suitable antibiotics being used; sometimes it is worth reviewing.",
+    "Interactions can occur between medicines, but also with food, alcohol, herbal remedies and supplements.",
+    "Keeping an up-to-date list of medicines and allergies and reviewing it with your team is the best prevention."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A drug allergy is an immune system reaction to a medicine. It can be immediate (hives, swelling, breathing difficulty or anaphylaxis within minutes or hours) or delayed (rashes appearing days later and, rarely, severe skin or internal organ reactions). It differs from predictable side effects, intolerance and overdose.",
+      "An interaction happens when one medicine changes the effect of another, or when food, alcohol, a herbal product or a supplement changes how a drug works. The result may be a stronger effect (for example, a higher bleeding risk), a weaker effect (a treatment that stops working) or new effects."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care is where all of a person's medicines come together, including those started in hospital or by other specialists. That makes it central to recording allergies and spotting interactions. NICE guideline CG183 on drug allergy calls for improving people's understanding of their allergies and making sure they are properly recorded in the medical record.",
+      "Interactions become more likely the more medicines someone takes. WHO, in its technical report on medication safety in polypharmacy and its ‘Medication Without Harm’ challenge, highlights structured medication review as a key strategy."
+     ]
+    },
+    {
+     "h": "How it is managed at the health centre",
+     "p": [
+      "Recording and reviewing are ongoing tasks, not one-off events."
+     ],
+     "ul": [
+      "Recording every allergy or suspected allergy with the drug name, the reaction, the date and its severity, and distinguishing it from intolerance.",
+      "Explaining the allergy to the person and giving written information.",
+      "Reviewing old or doubtful allergy labels and, where appropriate, referring to an allergy service, especially for beta-lactam antibiotics.",
+      "Using prescribing system alerts without relying on them alone: clinical judgement is still needed.",
+      "Always asking about over-the-counter medicines, herbal products and supplements during medication reviews.",
+      "Reporting suspected adverse reactions to the national pharmacovigilance system."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Know the exact name of the medicine you are allergic to and what reaction you had; write it down and carry it with you.",
+      "Mention your allergies at every appointment, at the pharmacy, at the dentist and before any test or procedure.",
+      "Do not start over-the-counter medicines, herbal remedies or supplements without checking if you take other treatments.",
+      "Read the leaflet, especially the sections on interactions and on food and drink.",
+      "Ask whether an old allergy is still accurate: sometimes it can be confirmed or ruled out with testing.",
+      "Report suspected side effects to your medicines agency (NotificaRAM in Spain) or tell your team."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors and nurses record allergies, review treatments and explain risks. Community and primary care pharmacists pick up interactions at dispensing and during reviews. Allergy specialists confirm or rule out allergies when needed.",
+      "Shared health records across care settings mean an allergy recorded in one place can be seen in another, although it is always worth checking the information with the person."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Call your local emergency number (112 in Europe) if, after taking a medicine, you get swelling of the face, lips or tongue, difficulty breathing or swallowing, severe dizziness or fainting: it may be anaphylaxis.",
+      "Seek urgent care for a widespread rash with blisters, peeling skin or sores in the mouth and eyes, especially with fever.",
+      "Seek prompt advice if a rash or itching appears after starting a new medicine; do not take it again without checking.",
+      "See your health centre if you notice bleeding, excessive drowsiness or new symptoms after adding a medicine, herbal product or supplement.",
+      "Ask for your recorded allergies to be reviewed if you think they are wrong."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if a medicine disagreed with me, I am allergic. Fact: many side effects are not allergic; telling them apart avoids needlessly limiting treatment options.",
+      "Myth: a penicillin allergy is for life. Fact: many old labels are not confirmed on testing, and sensitivity can fade over time.",
+      "Myth: natural products do not interact. Fact: some herbal remedies and supplements have important interactions with medicines.",
+      "Myth: the computer flags every interaction. Fact: alerts help, but they do not replace review with the person and professional judgement."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I know if I am really allergic to penicillin?",
+     "a": "Talk to your primary care team. Depending on the reaction you had and when it happened, they may suggest allergy testing, which in many cases allows the label to be removed and the most suitable antibiotics to be used."
+    },
+    {
+     "q": "Does grapefruit juice interact with medicines?",
+     "a": "It can with some specific medicines. The leaflet says whether certain foods or drinks should be avoided; if in doubt, ask your pharmacist or health centre."
+    },
+    {
+     "q": "Should I wear an allergy bracelet or carry a card?",
+     "a": "For severe allergies, wearing identification or carrying a card can help so the information is known even if you cannot communicate. Your team can advise you."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Drug allergy: diagnosis and management (CG183)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2014,
+    "url": "https://www.nice.org.uk/guidance/CG183/resources"
+   },
+   {
+    "t": "Medication safety in polypharmacy: technical report",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2019,
+    "url": "https://www.who.int/publications/i/item/medication-safety-in-polypharmacy-technical-report"
+   },
+   {
+    "t": "Medication without harm: policy brief",
+    "org": "Organización Mundial de la Salud (OMS/WHO)",
+    "year": 2023,
+    "url": "https://www.who.int/publications/i/item/9789240062764"
+   },
+   {
+    "t": "Campaña para incentivar la notificación de sospechas de reacciones adversas a los medicamentos (NotificaRAM)",
+    "org": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+    "year": 2024,
+    "url": "https://www.aemps.gob.es/comunicacion/campana-para-incentivar-la-notificacion-de-sospechas-de-reacciones-adversas-a-los-medicamentos/"
+   },
+   {
+    "t": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Periodo 2025-2035",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/docs/estrategia_seguridad_paciente_T25_35.pdf"
+   }
+  ],
+  "relacionadas": [
+   "uso-prudente-de-medicamentos",
+   "polifarmacia-y-deprescripcion",
+   "antibioticos-con-prudencia",
+   "historia-clinica-compartida",
+   "conciliacion-de-la-medicacion"
+  ]
+ }
+]

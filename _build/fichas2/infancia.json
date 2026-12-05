@@ -1,0 +1,912 @@
+[
+ {
+  "slug_es": "lactancia-materna",
+  "img_query": "mother breastfeeding baby",
+  "foto": {
+   "id": "eTv7ASrouvU",
+   "raw": "https://images.unsplash.com/photo-1751890855898-0f6f53d5477d?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8bW90aGVyJTIwYnJlYXN0ZmVlZGluZyUyMGJhYnl8ZW58MXwwfHx8MTc5NjQyODkyOXwy&ixlib=rb-4.1.0",
+   "alt_en": "A baby breastfeeding in its mother's arms",
+   "alt_es": "Un bebé mamando en brazos de su madre",
+   "author": "Blond Fox",
+   "author_url": "https://unsplash.com/@iamblondfox",
+   "page": "https://unsplash.com/photos/a-baby-breastfeeds-clinging-to-its-mother-eTv7ASrouvU",
+   "w": 6000,
+   "h": 4000
+  },
+  "es": {
+   "titulo": "Lactancia materna",
+   "resumen": "Lactancia materna: qué recomienda la OMS, cómo apoya el centro de salud, dificultades frecuentes y cuándo consultar sin esperar.",
+   "lead": "La leche materna es el alimento de referencia para los bebés y la lactancia es también un vínculo, una decisión y, a veces, un reto. El centro de salud acompaña a cada familia, sin juicios, para que la lactancia funcione el tiempo que la madre y el bebé deseen.",
+   "claves": [
+    "La OMS recomienda lactancia materna exclusiva durante los primeros seis meses y mantenerla, junto con otros alimentos, hasta los dos años o más.",
+    "Las primeras semanas son decisivas: una buena posición y un buen agarre previenen buena parte del dolor y de las grietas.",
+    "El dolor intenso, la fiebre con el pecho enrojecido o un bebé que no gana peso son motivos para consultar pronto.",
+    "Enfermería, matronas, pediatría, medicina de familia y los grupos de apoyo trabajan juntos en el seguimiento.",
+    "Cada familia decide; el papel del equipo es informar con rigor y apoyar, también a quien no amamanta o lo deja."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La lactancia materna consiste en alimentar al bebé con leche de la madre, directamente del pecho o extraída. La Organización Mundial de la Salud (OMS) habla de lactancia materna exclusiva cuando el bebé recibe solo leche materna, sin otros líquidos ni sólidos, ni siquiera agua, salvo suero de rehidratación oral y gotas o jarabes de vitaminas, minerales o medicamentos.",
+      "La recomendación de la OMS es mantener la lactancia exclusiva durante seis meses y, a partir de entonces, introducir una alimentación complementaria adecuada y segura sin abandonar el pecho, hasta los dos años o más si la madre y el bebé lo desean."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La lactancia protege frente a infecciones, especialmente las gastrointestinales, y aporta beneficios también a la madre. La OMS señala que solo alrededor de la mitad de los bebés menores de seis meses en el mundo reciben lactancia materna exclusiva, de modo que el margen de mejora es grande.",
+      "La mayoría de los abandonos no deseados se producen en las primeras semanas por dolor, dudas sobre si el bebé come suficiente o falta de apoyo. Ahí el centro de salud está en una posición privilegiada: ve al recién nacido en los primeros días tras el alta, conoce a la familia y puede ofrecer seguimiento cercano. PrevInfad/PAPPS incluye el apoyo a la lactancia en las revisiones de salud infantil."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El apoyo empieza en el embarazo, en la educación maternal, y continúa en la primera visita del recién nacido, idealmente en los primeros días tras el alta."
+     ],
+     "ul": [
+      "Observación de una toma: postura de la madre y del bebé, agarre (boca bien abierta, labios evertidos, mentón pegado al pecho), deglución y comodidad.",
+      "Control del peso del bebé, del número de pañales mojados y de las deposiciones, que ayudan a saber si come lo suficiente.",
+      "Valoración del pecho: grietas, ingurgitación (pecho muy lleno y duro), obstrucciones o signos de mastitis.",
+      "Revisión de la medicación de la madre: la mayoría de los fármacos son compatibles con la lactancia, y existen recursos especializados para comprobarlo.",
+      "Información sobre extracción y conservación de leche, vuelta al trabajo y derechos laborales.",
+      "Derivación a grupos de apoyo a la lactancia o a consultas específicas cuando hace falta."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la familia",
+     "ul": [
+      "Ofrecer el pecho a demanda, atendiendo a las señales tempranas de hambre (llevarse las manos a la boca, buscar, chupetear) antes de que llegue el llanto.",
+      "Favorecer el contacto piel con piel, sobre todo en los primeros días.",
+      "Pedir ayuda pronto si hay dolor: dar el pecho no debería doler de forma intensa ni continuada.",
+      "Repartir tareas en casa: la pareja y la familia pueden encargarse de todo lo demás para que la madre descanse.",
+      "Acudir a las revisiones del recién nacido y apuntar las dudas que vayan surgiendo."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería pediátrica y familiar y las matronas suelen liderar el apoyo práctico; pediatría y medicina de familia valoran el crecimiento del bebé y la salud de la madre, incluida su salud emocional en el posparto. Trabajo social puede intervenir si hay dificultades económicas o laborales que condicionan la lactancia. La coordinación con el hospital (muchos se acreditan en la Iniciativa para la Humanización de la Asistencia al Nacimiento y la Lactancia, IHAN) y con los grupos comunitarios da continuidad al apoyo.",
+      "El equipo también acompaña a las familias que no amamantan o que deciden dejarlo, con información sobre la alimentación con fórmula segura y sin culpabilizar."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita pronto si el dolor al amamantar no mejora tras corregir la postura, si hay grietas que sangran o si el pecho está muy duro y no se vacía.",
+      "Consulte en el día si aparece una zona del pecho roja, caliente y dolorosa con fiebre o malestar general, por la posibilidad de mastitis.",
+      "Consulte en el día si el recién nacido moja pocos pañales, hace muy pocas deposiciones, está amarillo, muy dormido o no se despierta para comer.",
+      "Llame al 112 si el bebé tiene dificultad para respirar, está pálido, azulado o muy decaído, no responde con normalidad o tiene una convulsión."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: hay madres que tienen leche que no alimenta. Realidad: la leche materna se adapta al bebé; si no gana peso, suele deberse a un problema de agarre o de frecuencia de tomas que tiene solución.",
+      "Mito: el bebé necesita agua cuando hace calor. Realidad: durante la lactancia exclusiva la leche materna cubre sus necesidades de líquidos.",
+      "Mito: si la madre toma medicación tiene que dejar de amamantar. Realidad: la mayoría de los medicamentos son compatibles; hay que consultarlo antes de suspender la lactancia."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cómo sé si mi bebé come suficiente?",
+     "a": "Las señales más útiles son la ganancia de peso en las revisiones, varios pañales mojados al día y deposiciones frecuentes en las primeras semanas, además de un bebé que se despierta para comer y queda tranquilo tras las tomas."
+    },
+    {
+     "q": "¿Puedo combinar pecho y biberón?",
+     "a": "Sí, la lactancia mixta es una opción. Conviene planificarla con el equipo para mantener la producción de leche si se desea seguir amamantando."
+    },
+    {
+     "q": "¿Qué hago cuando vuelva al trabajo?",
+     "a": "Se puede mantener la lactancia extrayendo y conservando leche. En la consulta le explicarán cómo hacerlo y qué permisos laborales existen."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Breastfeeding",
+   "resumen": "Breastfeeding: what the WHO recommends, how the health centre helps, common difficulties and when to seek advice without waiting.",
+   "lead": "Breast milk is the reference food for babies, and breastfeeding is also a bond, a choice and sometimes a challenge. The health centre supports every family, without judgement, so that breastfeeding works for as long as mother and baby wish.",
+   "claves": [
+    "The WHO recommends exclusive breastfeeding for the first six months and continuing it, alongside other foods, up to two years or beyond.",
+    "The first weeks are decisive: good positioning and attachment prevent much of the pain and nipple damage.",
+    "Severe pain, fever with a red breast or a baby who is not gaining weight are reasons to seek advice early.",
+    "Nurses, midwives, paediatricians, family doctors and support groups work together on follow-up.",
+    "Each family decides; the team's role is to inform accurately and support, including those who do not breastfeed or stop."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Breastfeeding means feeding the baby with the mother's milk, directly from the breast or expressed. The World Health Organization (WHO) defines exclusive breastfeeding as the baby receiving only breast milk, with no other liquids or solids, not even water, apart from oral rehydration solution and drops or syrups of vitamins, minerals or medicines.",
+      "The WHO recommends exclusive breastfeeding for six months and then introducing adequate, safe complementary foods while continuing to breastfeed up to two years or beyond, if mother and baby wish."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Breastfeeding protects against infections, particularly gastrointestinal ones, and also benefits the mother. The WHO reports that only around half of infants under six months worldwide are exclusively breastfed, so there is plenty of room for improvement.",
+      "Most unwanted early stops happen in the first weeks because of pain, doubts about whether the baby is getting enough, or lack of support. The health centre is well placed to help: it sees the newborn in the first days after discharge, knows the family and can offer close follow-up. PrevInfad/PAPPS includes breastfeeding support in child health check-ups."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Support begins in pregnancy, through antenatal education, and continues at the newborn's first visit, ideally in the first days after discharge."
+     ],
+     "ul": [
+      "Observing a feed: the mother's and baby's position, attachment (mouth wide open, lips turned out, chin against the breast), swallowing and comfort.",
+      "Checking the baby's weight and the number of wet and dirty nappies, which help show whether they are feeding enough.",
+      "Examining the breasts: nipple damage, engorgement (very full, hard breasts), blocked ducts or signs of mastitis.",
+      "Reviewing the mother's medicines: most are compatible with breastfeeding, and specialist resources exist to check.",
+      "Information on expressing and storing milk, returning to work and employment rights.",
+      "Referral to breastfeeding support groups or specialist clinics when needed."
+     ]
+    },
+    {
+     "h": "What families can do",
+     "ul": [
+      "Feed responsively, watching for early hunger cues (hands to mouth, rooting, sucking) before crying starts.",
+      "Encourage skin-to-skin contact, especially in the first days.",
+      "Ask for help early if there is pain: breastfeeding should not hurt severely or constantly.",
+      "Share the load at home: partners and family can take on everything else so the mother can rest.",
+      "Attend newborn check-ups and note down questions as they arise."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Paediatric and family nurses and midwives usually lead practical support; paediatricians and family doctors assess the baby's growth and the mother's health, including her emotional wellbeing after birth. Social workers can step in when financial or work difficulties affect breastfeeding. Coordination with the hospital (many are accredited under the Baby-Friendly Initiative, known in Spain as IHAN) and with community groups keeps support continuous.",
+      "The team also supports families who do not breastfeed or decide to stop, with information on safe formula feeding and without blame."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Book an early appointment if breastfeeding pain does not improve after correcting position, if nipples are cracked and bleeding, or if the breast is very hard and does not empty.",
+      "Seek same-day advice if part of the breast becomes red, hot and painful with fever or feeling unwell, as it may be mastitis.",
+      "Seek same-day advice if the newborn has few wet nappies, very few stools, looks yellow, is very sleepy or does not wake to feed.",
+      "Call your local emergency number (112 in Europe) if the baby has difficulty breathing, is pale, blue or very floppy, is not responding normally or has a seizure."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: some mothers have milk that is not nourishing. Fact: breast milk adapts to the baby; poor weight gain is usually due to attachment or feeding frequency, which can be fixed.",
+      "Myth: babies need water when it is hot. Fact: during exclusive breastfeeding, breast milk meets their fluid needs.",
+      "Myth: a mother taking medication must stop breastfeeding. Fact: most medicines are compatible; ask before stopping."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I know my baby is getting enough?",
+     "a": "The most useful signs are weight gain at check-ups, several wet nappies a day and frequent stools in the first weeks, plus a baby who wakes to feed and is settled after feeds."
+    },
+    {
+     "q": "Can I combine breast and bottle?",
+     "a": "Yes, mixed feeding is an option. It is worth planning with the team to protect milk supply if you want to keep breastfeeding."
+    },
+    {
+     "q": "What happens when I go back to work?",
+     "a": "Breastfeeding can continue by expressing and storing milk. The team will explain how and what employment leave is available."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Exclusive breastfeeding for six months best for babies everywhere",
+    "org": "Organización Mundial de la Salud",
+    "year": 2011,
+    "url": "https://www.who.int/news-room/detail/15-01-2011-exclusive-breastfeeding-for-six-months-best-for-babies-everywhere"
+   },
+   {
+    "t": "48 percent of infants under 6 months old are exclusively breastfed",
+    "org": "Organización Mundial de la Salud",
+    "year": 2023,
+    "url": "https://www.who.int/multi-media/details/48-percent-of-infants-under-6-months-old-are-exclusively-breastfed"
+   },
+   {
+    "t": "Infant and young child feeding (health topic)",
+    "org": "OMS, Oficina Regional del Pacífico Occidental",
+    "year": 2024,
+    "url": "https://www.who.int/westernpacific/health-topics/infant-nutrition"
+   },
+   {
+    "t": "Guía de actividades preventivas por grupos de edad",
+    "org": "Grupo PrevInfad / PAPPS Infancia y Adolescencia (AEPap–semFYC)",
+    "year": 2014,
+    "url": "https://previnfad.aepap.org/sites/default/files/2017-04/previnfad_actividades.pdf"
+   },
+   {
+    "t": "Memoria anual PrevInfad 2024 (incluye el Resumen PAPPS Infancia y Adolescencia 2024)",
+    "org": "Asociación Española de Pediatría de Atención Primaria (AEPap)",
+    "year": 2025,
+    "url": "https://aepap.org/wp-content/uploads/2025/10/MEMORIA-ANUAL-PREVINFAD-2024.pdf"
+   }
+  ],
+  "relacionadas": [
+   "apoyo-a-la-crianza",
+   "seguimiento-del-desarrollo",
+   "embarazo-y-atencion-primaria",
+   "alimentacion-a-lo-largo-de-la-vida",
+   "infancia-y-familia"
+  ]
+ },
+ {
+  "slug_es": "infecciones-respiratorias-en-la-infancia",
+  "img_query": "sick child resting in bed",
+  "foto": {
+   "id": "ebiDpT4pYdw",
+   "raw": "https://images.unsplash.com/photo-1616408621507-88179d36a3a0?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8c2ljayUyMGNoaWxkJTIwaW4lMjBiZWQlMjB3aXRoJTIwY29sZHxlbnwxfDB8fHwxNzk2NDI4OTMwfDI&ixlib=rb-4.1.0",
+   "alt_en": "A child with a fever resting on a white blanket with a teddy bear",
+   "alt_es": "Una niña con fiebre descansando sobre una manta blanca con un osito de peluche",
+   "author": "Vitolda Klein",
+   "author_url": "https://unsplash.com/@little_klein",
+   "page": "https://unsplash.com/photos/girl-in-white-and-blue-floral-dress-lying-on-white-fur-textile-ebiDpT4pYdw",
+   "w": 4242,
+   "h": 2828
+  },
+  "es": {
+   "titulo": "Infecciones respiratorias en la infancia",
+   "resumen": "Catarros, otitis, bronquiolitis y tos en la infancia: cuánto duran, qué ayuda en casa, cuándo consultar y cuándo llamar al 112.",
+   "lead": "Los catarros, las otitis, la tos y la bronquiolitis son los motivos de consulta más frecuentes en pediatría de atención primaria. Casi siempre los causan virus y se curan solos, pero conviene saber cuánto suelen durar y qué señales indican que hay que consultar.",
+   "claves": [
+    "La mayoría de las infecciones respiratorias infantiles son víricas y mejoran sin antibióticos.",
+    "Duran más de lo que solemos pensar: la tos puede prolongarse dos o tres semanas sin que eso signifique que algo va mal.",
+    "Los lavados nasales, ofrecer líquidos y el descanso son la base del cuidado en casa.",
+    "La dificultad para respirar, el rechazo de tomas en bebés o un niño muy decaído son señales de alarma.",
+    "Las vacunas del calendario y las medidas de higiene reducen las infecciones graves."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Las infecciones respiratorias afectan a la nariz, la garganta, los oídos, los bronquios o los pulmones. Incluyen el resfriado común, la faringitis, la otitis media aguda, la laringitis (crup), la bronquiolitis en lactantes y, con menos frecuencia, la neumonía.",
+      "En los primeros años de vida es normal tener varios episodios al año, sobre todo al empezar la guardería o el colegio: el sistema inmunitario está conociendo los virus por primera vez."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Estas infecciones generan muchas consultas, preocupación familiar y días de escuela y trabajo perdidos. Una revisión sistemática publicada en el BMJ en 2013 estimó cuánto tardan en resolverse los síntomas en el 90 % de los niños: hasta unos 7-8 días el dolor de oído, hasta 15 días el resfriado, hasta 21 días la bronquiolitis y hasta 25 días la tos aguda. Saberlo evita consultas repetidas y tratamientos innecesarios.",
+      "La pediatría de atención primaria tiene un papel clave en usar con prudencia los antibióticos, que no sirven frente a los virus, y en detectar a tiempo los pocos casos que necesitan valoración hospitalaria. La guía NICE sobre bronquiolitis (NG9, actualizada en 2021) ayuda a decidir qué bebés pueden cuidarse en casa y cuáles deben ir al hospital."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Valoración del estado general: cómo respira el niño, si come y bebe, si moja pañales, su nivel de alerta y su color.",
+      "Exploración de oídos, garganta y pulmones; medición de la temperatura, la frecuencia respiratoria y, cuando está indicado, la saturación de oxígeno.",
+      "Uso de criterios clínicos y, en algunos casos, de pruebas rápidas (por ejemplo, para el estreptococo en la faringitis de niños mayores).",
+      "Antibiótico solo cuando hay indicación clara; a veces se pacta una prescripción diferida que se usa solo si el niño no mejora.",
+      "Explicación de la evolución esperada y de las señales de alarma, con un plan de revisión si hace falta (lo que se conoce como red de seguridad)."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la familia",
+     "ul": [
+      "Hacer lavados nasales con suero fisiológico antes de las tomas y de dormir, sobre todo en lactantes.",
+      "Ofrecer líquidos y tomas más pequeñas y frecuentes si come peor.",
+      "Usar antitérmicos solo para aliviar el malestar, siguiendo las indicaciones del equipo; la fiebre en sí no es peligrosa.",
+      "Mantener un ambiente sin humo de tabaco: el humo empeora y prolonga las infecciones respiratorias.",
+      "Lavarse las manos con frecuencia y enseñar a toser en el codo.",
+      "Mantener al día el calendario de vacunación, que protege frente a varias infecciones respiratorias graves."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Pediatría y enfermería pediátrica valoran al niño, enseñan técnicas como los lavados nasales y hacen seguimiento telefónico o presencial cuando es necesario. Medicina de familia atiende a los niños en los cupos sin pediatra y a la familia en conjunto. La coordinación con los servicios de urgencias y con el hospital permite actuar rápido cuando aparece un signo de gravedad. El centro también participa en campañas de vacunación y en la educación sanitaria en escuelas infantiles."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si la fiebre dura más de unos días, si el dolor de oído no mejora en dos o tres días, o si la tos se prolonga más de tres o cuatro semanas.",
+      "Consulte en el día si un lactante come menos de la mitad de lo habitual o moja muchos menos pañales.",
+      "Consulte sin demora si un bebé menor de 3 meses tiene fiebre.",
+      "Llame al 112 si el niño respira muy rápido o con mucho esfuerzo (se le marcan las costillas, se hunde el hueco del cuello, mueve las aletas de la nariz), hace pausas en la respiración, tiene los labios azulados, está muy decaído o cuesta despertarle, o hace ruido al respirar en reposo."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si los mocos son verdes hace falta antibiótico. Realidad: el color del moco no distingue entre virus y bacterias.",
+      "Mito: la tos que dura más de una semana es mala señal. Realidad: tras un catarro o una bronquiolitis la tos puede durar dos o tres semanas; lo importante es cómo está el niño.",
+      "Mito: salir a la calle con frío provoca catarros. Realidad: los catarros los causan virus; se contagian más en espacios cerrados y con mucha gente."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Por qué mi hijo se resfría tanto desde que va a la guardería?",
+     "a": "Porque entra en contacto con muchos virus nuevos. Es habitual tener varios catarros al año en los primeros cursos; con el tiempo, la frecuencia disminuye."
+    },
+    {
+     "q": "¿Sirven los jarabes para la tos?",
+     "a": "En niños pequeños no han demostrado beneficio y algunos pueden tener efectos adversos. Pregunte al equipo antes de dar cualquier medicamento."
+    },
+    {
+     "q": "¿Qué es la bronquiolitis?",
+     "a": "Es una infección vírica de los bronquios más pequeños que afecta a menores de dos años. Suele ser leve, pero en bebés pequeños puede dificultar la respiración y la alimentación, por lo que conviene vigilarla de cerca."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Respiratory infections in childhood",
+   "resumen": "Colds, ear infections, bronchiolitis and cough in children: how long they last, what helps at home and when to seek urgent help.",
+   "lead": "Colds, ear infections, cough and bronchiolitis are the most common reasons for paediatric primary care visits. They are almost always caused by viruses and get better on their own, but it helps to know how long they usually last and which signs mean you should seek advice.",
+   "claves": [
+    "Most childhood respiratory infections are viral and improve without antibiotics.",
+    "They last longer than we tend to think: a cough can go on for two or three weeks without meaning something is wrong.",
+    "Saline nasal drops, offering fluids and rest are the basis of care at home.",
+    "Difficulty breathing, refusing feeds in babies or a very unwell child are warning signs.",
+    "Routine vaccines and hygiene measures reduce serious infections."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Respiratory infections affect the nose, throat, ears, airways or lungs. They include the common cold, sore throat, acute otitis media, croup, bronchiolitis in infants and, less often, pneumonia.",
+      "In the first years of life it is normal to have several episodes a year, especially when starting nursery or school: the immune system is meeting these viruses for the first time."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "These infections cause many consultations, family worry and lost days of school and work. A systematic review published in the BMJ in 2013 estimated how long symptoms take to resolve in 90% of children: up to about 7-8 days for earache, up to 15 days for a cold, up to 21 days for bronchiolitis and up to 25 days for acute cough. Knowing this avoids repeat visits and unnecessary treatment.",
+      "Primary care paediatrics plays a key role in prudent antibiotic use, since antibiotics do not work against viruses, and in spotting the few cases that need hospital assessment. The NICE bronchiolitis guideline (NG9, updated in 2021) helps decide which babies can be cared for at home and which should go to hospital."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "ul": [
+      "Assessing general condition: how the child is breathing, eating and drinking, wet nappies, alertness and colour.",
+      "Examining ears, throat and chest; measuring temperature, breathing rate and, where indicated, oxygen saturation.",
+      "Using clinical criteria and, in some cases, rapid tests (for example for streptococcus in older children with sore throat).",
+      "Antibiotics only when clearly indicated; sometimes a delayed prescription is agreed, used only if the child does not improve.",
+      "Explaining the expected course and the warning signs, with a review plan if needed (known as safety-netting)."
+     ]
+    },
+    {
+     "h": "What families can do",
+     "ul": [
+      "Use saline nasal drops or rinses before feeds and sleep, especially in babies.",
+      "Offer fluids and smaller, more frequent feeds if the child is eating less.",
+      "Use fever medicines only to relieve discomfort, following the team's advice; fever itself is not dangerous.",
+      "Keep the home smoke-free: tobacco smoke worsens and prolongs respiratory infections.",
+      "Wash hands often and teach children to cough into their elbow.",
+      "Keep vaccinations up to date, as they protect against several serious respiratory infections."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Paediatricians and paediatric nurses assess the child, teach techniques such as nasal rinsing and follow up by phone or in person when needed. Family doctors care for children on lists without a paediatrician and for the family as a whole. Coordination with emergency services and hospitals allows quick action when a sign of severity appears. The centre also takes part in vaccination campaigns and health education in nurseries."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Seek advice if fever lasts more than a few days, if earache does not improve in two or three days, or if a cough lasts more than three or four weeks.",
+      "Seek same-day advice if a baby is taking less than half their usual feeds or has far fewer wet nappies.",
+      "Seek advice without delay if a baby under 3 months has a fever.",
+      "Call your local emergency number (112 in Europe) if the child is breathing very fast or with great effort (ribs sucking in, the hollow of the neck pulling in, nostrils flaring), has pauses in breathing, has bluish lips, is very drowsy or hard to wake, or makes a noise when breathing at rest."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: green mucus means antibiotics are needed. Fact: the colour of mucus does not distinguish viruses from bacteria.",
+      "Myth: a cough lasting more than a week is a bad sign. Fact: after a cold or bronchiolitis a cough can last two or three weeks; what matters is how the child is.",
+      "Myth: going out in the cold causes colds. Fact: colds are caused by viruses, which spread more in crowded indoor spaces."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why does my child catch so many colds since starting nursery?",
+     "a": "Because they meet many new viruses. Several colds a year are common in the first years of nursery and school; they become less frequent over time."
+    },
+    {
+     "q": "Do cough syrups work?",
+     "a": "In young children they have not been shown to help and some can cause side effects. Ask the team before giving any medicine."
+    },
+    {
+     "q": "What is bronchiolitis?",
+     "a": "It is a viral infection of the smallest airways that affects children under two. It is usually mild, but in young babies it can make breathing and feeding difficult, so it needs close watching."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Bronchiolitis in children: diagnosis and management (NG9)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/ng9"
+   },
+   {
+    "t": "Duration of symptoms of respiratory tract infections in children: systematic review (BMJ 2013)",
+    "org": "BMJ / PMC",
+    "year": 2013,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3898587"
+   },
+   {
+    "t": "Fever in under 5s: assessment and initial management (NG143)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/NG143/resources"
+   },
+   {
+    "t": "Cough (acute): antimicrobial prescribing (NG120)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2019,
+    "url": "https://www.nice.org.uk/guidance/ng120"
+   },
+   {
+    "t": "Antimicrobial resistance (fact sheet)",
+    "org": "Organización Mundial de la Salud",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+   }
+  ],
+  "relacionadas": [
+   "fiebre-en-la-infancia",
+   "antibioticos-con-prudencia",
+   "tos-y-sintomas-respiratorios",
+   "consulta-del-nino-y-adolescente",
+   "vacunacion-a-lo-largo-de-la-vida"
+  ]
+ },
+ {
+  "slug_es": "sueno-infantil",
+  "img_query": "child sleeping in bed",
+  "foto": {
+   "id": "86KXmkRWAMA",
+   "raw": "https://images.unsplash.com/photo-1530455623052-e8441ae826f7?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8Y2hpbGQlMjBzbGVlcGluZyUyMHBlYWNlZnVsbHl8ZW58MXwwfHx8MTc5NjQyODkyOXwy&ixlib=rb-4.1.0",
+   "alt_en": "A young child asleep on a bed",
+   "alt_es": "Un niño pequeño dormido en una cama",
+   "author": "Annie Spratt",
+   "author_url": "https://unsplash.com/@anniespratt",
+   "page": "https://unsplash.com/photos/kid-sleeping-on-red-and-gray-bed-86KXmkRWAMA",
+   "w": 7207,
+   "h": 4518
+  },
+  "es": {
+   "titulo": "Sueño infantil",
+   "resumen": "Cuánto duermen los niños según la edad, rutinas que ayudan, problemas frecuentes del sueño y cuándo consultar en el centro de salud.",
+   "lead": "Dormir bien es tan importante para el desarrollo infantil como comer bien o jugar. Las dudas sobre el sueño son muy frecuentes en las consultas de pediatría y casi siempre tienen respuesta en hábitos sencillos y en conocer qué es normal a cada edad.",
+   "claves": [
+    "Las necesidades de sueño cambian mucho con la edad: un lactante puede necesitar entre 12 y 16 horas diarias, siestas incluidas, y un adolescente entre 8 y 10.",
+    "Despertarse por la noche es normal en los primeros años; lo que importa es si el niño descansa y la familia lo lleva bien.",
+    "Las rutinas regulares, un dormitorio tranquilo y apagar las pantallas antes de dormir son las medidas más eficaces.",
+    "Los ronquidos fuertes con pausas respiratorias merecen valoración.",
+    "El descanso de las familias también cuenta: el equipo puede ayudar cuando el cansancio desborda."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El sueño infantil madura con la edad. Los recién nacidos duermen en periodos cortos repartidos entre el día y la noche; poco a poco el sueño se concentra por la noche, las siestas disminuyen y aparecen ritmos más parecidos a los del adulto.",
+      "La Academia Estadounidense de Medicina del Sueño (AASM), con el respaldo de la Academia Estadounidense de Pediatría, recomienda, por cada 24 horas y contando siestas: de 12 a 16 horas entre los 4 y 12 meses; de 11 a 14 horas entre 1 y 2 años; de 10 a 13 horas entre 3 y 5 años; de 9 a 12 horas entre 6 y 12 años, y de 8 a 10 horas entre 13 y 18 años. Son rangos orientativos: cada niño tiene su propio patrón."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Dormir poco o mal se relaciona con problemas de atención, de conducta, de estado de ánimo y de aprendizaje, y con más riesgo de exceso de peso. Además, el agotamiento de madres y padres afecta a la salud de toda la familia.",
+      "Las revisiones del programa de salud infantil son una oportunidad para preguntar por el sueño, explicar lo que es normal a cada edad y detectar trastornos como la apnea obstructiva del sueño. La OMS incluye el sueño, junto con la actividad física y el tiempo sedentario, en sus recomendaciones de 2019 para menores de cinco años."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Preguntas sencillas en cada revisión: a qué hora se acuesta y se levanta, cuánto tarda en dormirse, cuántas veces se despierta y cómo está durante el día.",
+      "Agenda o diario de sueño de una o dos semanas, que ayuda a ver patrones.",
+      "Revisión de hábitos: horarios, cenas, pantallas, cafeína en adolescentes (refrescos y bebidas energéticas), actividad física y luz natural.",
+      "Valoración de ronquidos, pausas respiratorias, respiración por la boca o somnolencia diurna, que pueden indicar apnea del sueño.",
+      "Orientación sobre técnicas conductuales adaptadas a la edad y a los valores de la familia.",
+      "Derivación a unidades de sueño o a otras especialidades cuando la sospecha lo justifica."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la familia",
+     "ul": [
+      "Mantener horarios regulares de acostarse y levantarse, también el fin de semana, con poca diferencia.",
+      "Crear una rutina previa al sueño, tranquila y predecible: baño, pijama, cuento, luz tenue.",
+      "Apagar pantallas al menos una hora antes de dormir y dejarlas fuera del dormitorio.",
+      "Favorecer el juego activo y la luz natural durante el día.",
+      "En los bebés, acostarlos boca arriba, en una superficie firme y sin objetos blandos alrededor.",
+      "Pedir ayuda cuando el cansancio de la familia es grande: no es un fracaso, es parte del cuidado."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Enfermería pediátrica y pediatría abordan el sueño en las revisiones y en consultas específicas, con educación sanitaria adaptada a cada etapa. Medicina de familia valora el impacto en madres y padres, incluido su propio sueño y su salud mental. Psicología, cuando está disponible en atención primaria, apoya en los problemas de conducta asociados. Si se sospecha apnea, se coordina con otorrinolaringología o con las unidades de sueño."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si el niño ronca fuerte casi todas las noches, hace pausas al respirar o duerme con la boca abierta y está cansado o irritable de día.",
+      "Consulte si los problemas de sueño afectan al rendimiento escolar, a la conducta o al bienestar de la familia.",
+      "Consulte si un adolescente duerme muy poco, tiene mucha somnolencia diurna o cambios de ánimo marcados.",
+      "Llame al 112 si un bebé deja de respirar, se pone azulado o pálido y no responde con normalidad, o si un niño tiene una convulsión."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si se acuesta más tarde, dormirá más por la mañana. Realidad: acostarse tarde suele acortar el sueño total y empeorar el descanso.",
+      "Mito: un bebé que se despierta por la noche tiene un problema. Realidad: los despertares nocturnos son normales en los primeros años.",
+      "Mito: ver la tele ayuda a relajarse antes de dormir. Realidad: las pantallas retrasan el inicio del sueño."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿A qué edad deja un niño la siesta?",
+     "a": "Varía mucho. Muchos niños la mantienen hasta los 3 o 4 años y otros la dejan antes. Si duerme bien por la noche y está descansado, no hay que forzar ni retirar la siesta."
+    },
+    {
+     "q": "¿Son normales los terrores nocturnos?",
+     "a": "Sí, son frecuentes en preescolares: el niño parece despierto y asustado pero no responde y no lo recuerda. Suelen desaparecer con la edad. Consulte si son muy frecuentes o hay movimientos repetitivos."
+    },
+    {
+     "q": "¿Es buena idea dar melatonina?",
+     "a": "No debe darse sin valoración profesional. En la mayoría de los niños los cambios de hábitos son más eficaces y seguros."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Children's sleep",
+   "resumen": "How much children sleep by age, routines that help, common sleep problems and when to seek advice at the health centre.",
+   "lead": "Good sleep is as important for child development as eating well or playing. Questions about sleep are very common in paediatric clinics and are usually answered by simple habits and knowing what is normal at each age.",
+   "claves": [
+    "Sleep needs change a lot with age: an infant may need 12 to 16 hours a day including naps, and a teenager 8 to 10.",
+    "Waking at night is normal in the early years; what matters is whether the child is rested and the family is coping.",
+    "Regular routines, a calm bedroom and switching off screens before bed are the most effective measures.",
+    "Loud snoring with pauses in breathing should be assessed.",
+    "Parents' rest matters too: the team can help when exhaustion becomes overwhelming."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Children's sleep matures with age. Newborns sleep in short periods spread across day and night; gradually sleep becomes concentrated at night, naps decrease and rhythms become more adult-like.",
+      "The American Academy of Sleep Medicine (AASM), endorsed by the American Academy of Pediatrics, recommends per 24 hours, including naps: 12 to 16 hours from 4 to 12 months; 11 to 14 hours from 1 to 2 years; 10 to 13 hours from 3 to 5 years; 9 to 12 hours from 6 to 12 years; and 8 to 10 hours from 13 to 18 years. These are guide ranges: each child has their own pattern."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Too little or poor sleep is linked to problems with attention, behaviour, mood and learning, and to a higher risk of excess weight. Parental exhaustion also affects the whole family's health.",
+      "Child health check-ups are a chance to ask about sleep, explain what is normal at each age and spot disorders such as obstructive sleep apnoea. The WHO includes sleep, alongside physical activity and sedentary time, in its 2019 recommendations for children under five."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "ul": [
+      "Simple questions at each check-up: bedtime and waking time, how long it takes to fall asleep, how often the child wakes and how they are during the day.",
+      "A one- or two-week sleep diary, which helps reveal patterns.",
+      "Reviewing habits: schedules, evening meals, screens, caffeine in teenagers (soft drinks and energy drinks), physical activity and daylight.",
+      "Assessing snoring, pauses in breathing, mouth breathing or daytime sleepiness, which may suggest sleep apnoea.",
+      "Guidance on behavioural techniques suited to the child's age and the family's values.",
+      "Referral to sleep services or other specialties when suspicion warrants it."
+     ]
+    },
+    {
+     "h": "What families can do",
+     "ul": [
+      "Keep regular bedtimes and waking times, including at weekends, with little variation.",
+      "Create a calm, predictable bedtime routine: bath, pyjamas, story, dim light.",
+      "Switch off screens at least an hour before bed and keep them out of the bedroom.",
+      "Encourage active play and daylight during the day.",
+      "Put babies to sleep on their back, on a firm surface with no soft objects around them.",
+      "Ask for help when family tiredness is severe: it is not failure, it is part of caring."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Paediatric nurses and paediatricians address sleep at check-ups and in dedicated appointments, with health education suited to each stage. Family doctors consider the impact on parents, including their own sleep and mental health. Psychologists, where available in primary care, support associated behavioural problems. If apnoea is suspected, care is coordinated with ear, nose and throat services or sleep units."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Seek advice if your child snores loudly most nights, has pauses in breathing or sleeps with their mouth open and is tired or irritable during the day.",
+      "Seek advice if sleep problems affect school performance, behaviour or family wellbeing.",
+      "Seek advice if a teenager sleeps very little, is very sleepy in the day or has marked mood changes.",
+      "Call your local emergency number (112 in Europe) if a baby stops breathing, turns blue or pale and is not responding normally, or if a child has a seizure."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a later bedtime means they will sleep in. Fact: going to bed late usually shortens total sleep and worsens rest.",
+      "Myth: a baby who wakes at night has a problem. Fact: night waking is normal in the early years.",
+      "Myth: watching TV helps children wind down. Fact: screens delay sleep onset."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "At what age do children give up naps?",
+     "a": "It varies widely. Many keep a nap until 3 or 4 years and others stop earlier. If your child sleeps well at night and is rested, there is no need to force or remove the nap."
+    },
+    {
+     "q": "Are night terrors normal?",
+     "a": "Yes, they are common in pre-schoolers: the child seems awake and frightened but does not respond and does not remember. They usually fade with age. Seek advice if they are very frequent or there are repetitive movements."
+    },
+    {
+     "q": "Is melatonin a good idea?",
+     "a": "It should not be given without professional assessment. For most children, changing habits is more effective and safer."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Recommended Amount of Sleep for Pediatric Populations: A Consensus Statement of the American Academy of Sleep Medicine",
+    "org": "American Academy of Sleep Medicine / Journal of Clinical Sleep Medicine",
+    "year": 2016,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27250809/"
+   },
+   {
+    "t": "AASM publishes consensus statement for pediatric sleep durations",
+    "org": "American Academy of Sleep Medicine",
+    "year": 2016,
+    "url": "https://aasm.org/aasm-publishes-consensus-statement-for-pediatric-sleep-durations/"
+   },
+   {
+    "t": "Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age",
+    "org": "Organización Mundial de la Salud",
+    "year": 2019,
+    "url": "https://www.who.int/publications/i/item/9789241550536"
+   },
+   {
+    "t": "Guía de actividades preventivas por grupos de edad",
+    "org": "Grupo PrevInfad / PAPPS Infancia y Adolescencia (AEPap–semFYC)",
+    "year": 2014,
+    "url": "https://previnfad.aepap.org/sites/default/files/2017-04/previnfad_actividades.pdf"
+   }
+  ],
+  "relacionadas": [
+   "insomnio",
+   "apoyo-a-la-crianza",
+   "seguimiento-del-desarrollo",
+   "salud-escolar",
+   "consulta-del-nino-y-adolescente"
+  ]
+ },
+ {
+  "slug_es": "pantallas-y-salud-infantil",
+  "img_query": "child using tablet",
+  "foto": {
+   "id": "tQPgM1k6EbQ",
+   "raw": "https://images.unsplash.com/photo-1495654794940-1c0cd2aeedc1?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8Y2hpbGQlMjB1c2luZyUyMHRhYmxldHxlbnwxfDB8fHwxNzk2NDI4OTI5fDI&ixlib=rb-4.1.0",
+   "alt_en": "A young boy sitting at a table using a tablet",
+   "alt_es": "Un niño pequeño sentado a la mesa usando una tableta",
+   "author": "Kelly Sikkema",
+   "author_url": "https://unsplash.com/@kellysikkema",
+   "page": "https://unsplash.com/photos/boy-sitting-on-chair-beside-table-using-tablet-computer-tQPgM1k6EbQ",
+   "w": 3000,
+   "h": 1543
+  },
+  "es": {
+   "titulo": "Pantallas y salud infantil",
+   "resumen": "Pantallas en la infancia: qué recomiendan la OMS y la AEP, cómo afectan al sueño y al desarrollo, y cómo hacer un plan digital familiar.",
+   "lead": "Móviles, tabletas, televisión y videojuegos forman parte de la vida de las familias. La pregunta no es solo cuánto tiempo, sino a qué edad, con qué contenidos, en qué momentos y qué dejan de hacer los niños mientras están frente a una pantalla.",
+   "claves": [
+    "La OMS no recomienda pantallas antes del primer año y aconseja limitar a menos de una hora diaria el tiempo sedentario frente a pantallas entre los 2 y los 4 años.",
+    "La Asociación Española de Pediatría endureció en 2024 sus recomendaciones y propone evitar los dispositivos digitales hasta los seis años.",
+    "Las pantallas antes de dormir retrasan el sueño; mejor fuera del dormitorio.",
+    "El ejemplo de los adultos y un plan digital familiar pactado funcionan mejor que las prohibiciones aisladas.",
+    "El juego activo, la lectura compartida y la conversación son insustituibles para el desarrollo."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablamos de pantallas para referirnos al uso de televisión, móviles, tabletas, ordenadores y consolas, tanto para ocio como para comunicarse o aprender. Su impacto depende de la edad, del tiempo, del contenido, del momento del día y de si el uso es solitario o acompañado.",
+      "En la infancia temprana el cerebro aprende sobre todo de la interacción con personas, del juego y del movimiento. Por eso las recomendaciones son más estrictas cuanto menor es el niño."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Las guías de la OMS de 2019 para menores de cinco años establecieron por primera vez límites de tiempo de pantalla: ninguno antes del año y no más de una hora al día de tiempo sedentario frente a pantallas entre los 2 y los 4 años, y cuanto menos mejor. La OMS resumió el mensaje en que, para crecer sanos, los niños necesitan estar menos sentados y jugar más.",
+      "En España, la Asociación Española de Pediatría (AEP) impulsa el Plan Digital Familiar, apoyado por la Agencia Española de Protección de Datos, y en diciembre de 2024 actualizó sus recomendaciones para proponer restringir por completo el uso de dispositivos digitales hasta los seis años. El exceso de pantallas se ha relacionado con peor sueño, menos actividad física, más ingesta durante las comidas frente a la pantalla y molestias visuales. Las revisiones del programa de salud infantil son el lugar natural para hablar de ello sin culpabilizar."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Preguntas abiertas en las revisiones: qué dispositivos hay en casa, cuánto tiempo y en qué momentos los usa el niño, si los usa solo o acompañado.",
+      "Atención a señales de uso problemático: irritabilidad al retirar el dispositivo, pérdida de interés por otras actividades, problemas de sueño o de rendimiento escolar.",
+      "Consejo adaptado a la edad, basado en las recomendaciones de la OMS y la AEP.",
+      "Propuesta de elaborar un plan digital familiar con normas pactadas.",
+      "En adolescentes, conversación sobre redes sociales, privacidad, ciberacoso, contenidos inadecuados y bienestar emocional, con espacio para hablar a solas.",
+      "Coordinación con el colegio y, si hace falta, con salud mental infantojuvenil."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la familia",
+     "ul": [
+      "Evitar pantallas en menores de dos años y no usarlas como «niñera» o para calmar el llanto.",
+      "Fijar zonas y momentos sin pantallas: comidas, dormitorio y la hora previa a dormir.",
+      "Elegir contenidos de calidad y adecuados a la edad, y verlos juntos siempre que se pueda.",
+      "Revisar el propio uso: los niños imitan lo que ven en los adultos.",
+      "Apagar los dispositivos que nadie esté usando y evitar usar dos pantallas a la vez.",
+      "Retrasar la edad del primer móvil propio y pactar las normas antes de entregarlo."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Pediatría y enfermería pediátrica incluyen el uso de pantallas en la educación sanitaria de cada revisión. Medicina de familia acompaña a madres y padres, que a menudo también necesitan revisar su relación con el móvil. Trabajo social y los recursos comunitarios ayudan a encontrar alternativas de ocio, como bibliotecas, ludotecas o actividades deportivas, cuando las condiciones de vivienda o de horarios lo dificultan. Psicología y salud mental intervienen si hay uso problemático o malestar emocional."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si el uso de pantallas interfiere con el sueño, los estudios, la alimentación o las relaciones familiares.",
+      "Consulte si su hijo o hija reacciona con mucha agresividad al limitar el tiempo o abandona actividades que antes le gustaban.",
+      "Consulte si sospecha ciberacoso, contacto con desconocidos o exposición a contenidos que le perturban.",
+      "Llame al 112 si un niño o adolescente expresa ideas de hacerse daño o de suicidio con un plan concreto, o si está en peligro inmediato. También puede llamar a la línea 024 de atención a la conducta suicida."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: los vídeos educativos aceleran el aprendizaje de los bebés. Realidad: a esa edad se aprende mucho más de la interacción con personas.",
+      "Mito: si el contenido es infantil, el tiempo no importa. Realidad: el tiempo cuenta porque desplaza el sueño, el juego y la actividad física.",
+      "Mito: prohibir es la única solución. Realidad: las normas pactadas, el ejemplo adulto y el acompañamiento funcionan mejor."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Las videollamadas con los abuelos cuentan como pantalla?",
+     "a": "Son un uso distinto, interactivo y social. Las recomendaciones suelen considerarlas aceptables, mejor con un adulto acompañando."
+    },
+    {
+     "q": "¿A qué edad debería tener su primer móvil?",
+     "a": "No hay una edad única, pero las sociedades pediátricas aconsejan retrasarla y acordar antes normas de uso, privacidad y horarios."
+    },
+    {
+     "q": "¿Qué es el Plan Digital Familiar?",
+     "a": "Es una herramienta de la AEP que ayuda a las familias a pactar normas sobre tiempos, espacios, contenidos y ejemplo adulto en el uso de la tecnología."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Screens and children's health",
+   "resumen": "Screens in childhood: what the WHO and Spanish paediatricians recommend, effects on sleep and development, and how to make a family media plan.",
+   "lead": "Phones, tablets, television and video games are part of family life. The question is not only how much time, but at what age, with what content, at what times, and what children stop doing while they are in front of a screen.",
+   "claves": [
+    "The WHO does not recommend screen time before the age of one and advises less than one hour a day of sedentary screen time between ages 2 and 4.",
+    "The Spanish Association of Paediatrics tightened its advice in 2024, proposing that digital devices be avoided until age six.",
+    "Screens before bed delay sleep; keep them out of the bedroom.",
+    "Adult example and an agreed family media plan work better than one-off bans.",
+    "Active play, shared reading and conversation are irreplaceable for development."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Screen use covers television, phones, tablets, computers and consoles, for leisure, communication or learning. Its impact depends on age, time, content, time of day and whether use is solitary or shared.",
+      "In early childhood the brain learns mainly through interaction with people, play and movement. That is why recommendations are stricter the younger the child."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The 2019 WHO guidelines for children under five set screen-time limits for the first time: none before age one and no more than one hour a day of sedentary screen time between ages 2 and 4, with less being better. The WHO summed up the message as children needing to sit less and play more to grow up healthy.",
+      "In Spain, the Spanish Association of Paediatrics (AEP) promotes the Family Digital Plan, supported by the Spanish Data Protection Agency, and in December 2024 updated its recommendations to propose fully restricting digital device use until age six. Excessive screen use has been linked to poorer sleep, less physical activity, eating more during screen-time meals and eye strain. Child health check-ups are the natural place to discuss this without blame."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "ul": [
+      "Open questions at check-ups: which devices are at home, how long and when the child uses them, alone or with others.",
+      "Watching for signs of problematic use: irritability when the device is removed, loss of interest in other activities, sleep or school problems.",
+      "Age-appropriate advice based on WHO and AEP recommendations.",
+      "Suggesting a family media plan with agreed rules.",
+      "With teenagers, talking about social media, privacy, cyberbullying, harmful content and emotional wellbeing, with time to talk alone.",
+      "Coordination with the school and, if needed, child and adolescent mental health services."
+     ]
+    },
+    {
+     "h": "What families can do",
+     "ul": [
+      "Avoid screens for children under two and do not use them as a babysitter or to soothe crying.",
+      "Set screen-free zones and times: meals, bedrooms and the hour before bed.",
+      "Choose good-quality, age-appropriate content and watch together whenever possible.",
+      "Review your own use: children copy what they see adults do.",
+      "Switch off devices nobody is using and avoid using two screens at once.",
+      "Delay the age of a first personal phone and agree rules before handing it over."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Paediatricians and paediatric nurses include screen use in health education at each check-up. Family doctors support parents, who often need to review their own relationship with their phones. Social workers and community resources help find alternative activities, such as libraries, play centres or sports, when housing or schedules make this difficult. Psychology and mental health services step in if there is problematic use or emotional distress."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Seek advice if screen use interferes with sleep, schoolwork, eating or family relationships.",
+      "Seek advice if your child reacts very aggressively when time is limited or gives up activities they used to enjoy.",
+      "Seek advice if you suspect cyberbullying, contact with strangers or exposure to distressing content.",
+      "Call your local emergency number (112 in Europe) if a child or teenager talks about harming themselves or suicide with a specific plan, or is in immediate danger. In Spain you can also call the 024 suicide prevention line."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: educational videos speed up babies' learning. Fact: at that age they learn far more from interaction with people.",
+      "Myth: if the content is for children, time does not matter. Fact: time counts because it displaces sleep, play and physical activity.",
+      "Myth: banning is the only solution. Fact: agreed rules, adult example and shared use work better."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do video calls with grandparents count as screen time?",
+     "a": "They are a different, interactive and social use. Recommendations generally consider them acceptable, ideally with an adult present."
+    },
+    {
+     "q": "At what age should a child get their first phone?",
+     "a": "There is no single age, but paediatric societies advise delaying it and agreeing rules on use, privacy and times beforehand."
+    },
+    {
+     "q": "What is the Family Digital Plan?",
+     "a": "It is an AEP tool that helps families agree rules on time, places, content and adult example in the use of technology."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age",
+    "org": "Organización Mundial de la Salud",
+    "year": 2019,
+    "url": "https://www.who.int/publications/i/item/9789241550536"
+   },
+   {
+    "t": "To grow up healthy, children need to sit less and play more",
+    "org": "Organización Mundial de la Salud",
+    "year": 2019,
+    "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"
+   },
+   {
+    "t": "La AEPD apoya el Plan Digital Familiar de la Asociación Española de Pediatría",
+    "org": "Agencia Española de Protección de Datos (AEPD)",
+    "year": 2023,
+    "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-apoya-el-plan-digital-familiar-de-la-asociacion"
+   },
+   {
+    "t": "Los pediatras actualizan sus recomendaciones sobre el uso de pantallas en menores",
+    "org": "Psiquiatria.com (sobre la actualización de la Asociación Española de Pediatría)",
+    "year": 2024,
+    "url": "https://psiquiatria.com/salud-mental/los-pediatras-actualizan-sus-recomendaciones-sobre-el-uso-de-pantallas-en-menores"
+   },
+   {
+    "t": "Memoria anual PrevInfad 2024 (incluye el Resumen PAPPS Infancia y Adolescencia 2024)",
+    "org": "Asociación Española de Pediatría de Atención Primaria (AEPap)",
+    "year": 2025,
+    "url": "https://aepap.org/wp-content/uploads/2025/10/MEMORIA-ANUAL-PREVINFAD-2024.pdf"
+   }
+  ],
+  "relacionadas": [
+   "apoyo-a-la-crianza",
+   "bienestar-emocional-en-adolescentes",
+   "actividad-fisica-y-alimentacion",
+   "salud-escolar",
+   "informacion-de-salud-en-internet"
+  ]
+ }
+]

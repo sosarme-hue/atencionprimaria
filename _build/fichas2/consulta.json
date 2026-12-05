@@ -1,0 +1,960 @@
+[
+ {
+  "slug_es": "personas-que-consultan-con-frecuencia",
+  "img_query": "family doctor reviewing patient record",
+  "es": {
+   "titulo": "Personas que consultan con frecuencia",
+   "resumen": "Por qué algunas personas acuden muy a menudo al centro de salud y cómo puede el equipo acompañarlas mejor, sin juicios y con un plan compartido.",
+   "lead": "En todos los centros de salud hay personas que piden cita muchas veces al año. Detrás de esa frecuencia suele haber enfermedades crónicas, malestar emocional, soledad o dificultades sociales. Entender qué hay detrás permite ofrecer una atención más útil para la persona y más sostenible para el equipo.",
+   "claves": [
+    "Consultar a menudo no es un defecto de la persona: suele reflejar necesidades de salud, emocionales o sociales.",
+    "No existe una definición única de «hiperfrecuentación»; los estudios usan criterios distintos.",
+    "La continuidad con el mismo equipo es una de las herramientas más útiles.",
+    "Un plan acordado, con citas programadas, suele dar más seguridad que las consultas a demanda sueltas.",
+    "Es importante no atribuir a la frecuencia un síntoma nuevo que puede ser relevante."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "En atención primaria se habla de personas que consultan con frecuencia (en inglés, frequent attenders) para referirse a quienes acuden al centro de salud muchas más veces que la media de su edad y sexo. Antes se usaba la palabra «hiperfrecuentador», hoy se prefiere un lenguaje que no culpabilice.",
+      "La investigación no ha llegado a una definición común: unos trabajos cuentan el número de visitas en un año, otros eligen a la fracción de personas que más consultan. Una revisión sistemática europea centrada en personas mayores encontró que la proporción de mayores que consultan con frecuencia variaba entre el 10 % y el 33 % según el estudio, y subrayó que las definiciones eran muy diferentes."
+     ],
+     "ul": [
+      "Puede ser algo pasajero (un duelo, un diagnóstico reciente, una crisis familiar) o mantenerse durante años.",
+      "Suele combinar varios motivos: síntomas físicos, preocupación, trámites, seguimiento de enfermedades crónicas.",
+      "Afecta a medicina, enfermería, trabajo social y al personal administrativo que recibe la demanda."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Una revisión sistemática de estudios longitudinales publicada en 2021 encontró que la menor edad, el desempleo y los factores de necesidad de salud, como peor salud percibida o enfermedad física, se asociaban a empezar a consultar con frecuencia. Es decir, la frecuencia suele ser una señal de necesidad, no un capricho.",
+      "Para el equipo, estas personas representan una parte importante de la agenda. Si cada visita se atiende de forma aislada, se repiten pruebas, se fragmenta la información y aumenta el riesgo de pasar por alto un problema nuevo. El Marco Estratégico para la Atención Primaria y Comunitaria insiste en la longitudinalidad y la orientación a la persona como base del modelo."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El primer paso es mirar el conjunto: revisar la historia clínica, los motivos de consulta del último año, la medicación y el contexto. Muchas veces aparece un patrón: dolor persistente, ansiedad, soledad, problemas laborales o económicos, varias enfermedades crónicas sin un plan coordinado.",
+      "Después, el profesional de referencia conversa con la persona sobre lo que le preocupa y lo que espera, y acuerdan un plan."
+     ],
+     "ul": [
+      "Un profesional de referencia (médico o enfermera) que coordine y dé continuidad.",
+      "Citas programadas periódicas en lugar de solo consultas urgentes o a demanda.",
+      "Exploración de ideas, preocupaciones y expectativas, y del malestar emocional.",
+      "Revisión de la medicación y de las pruebas ya hechas para evitar repeticiones innecesarias.",
+      "Derivación a trabajo social o a recursos comunitarios cuando hay soledad o problemas sociales.",
+      "Atención a síntomas nuevos: la frecuencia no debe hacer bajar la guardia."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Contar al profesional qué es lo que más le preocupa, aunque no sea un síntoma físico.",
+      "Pedir una cita más larga o programada si tiene varios temas pendientes.",
+      "Llevar una lista de síntomas, dudas y medicamentos para aprovechar cada visita.",
+      "Acordar con su equipo cómo y cuándo contactar (teléfono, consulta de enfermería, cita programada).",
+      "Valorar actividades de su barrio, grupos o asociaciones si se siente solo o sola."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Ninguna profesión puede sola. Enfermería aporta seguimiento y educación para la salud; trabajo social, la mirada a la vivienda, los ingresos y los apoyos; el personal administrativo ayuda a canalizar la demanda hacia la persona adecuada. Las sesiones de equipo para revisar casos complejos ayudan a repartir la carga y a mantener un mensaje coherente.",
+      "También es importante cuidar a los profesionales: las consultas repetidas pueden generar frustración. Hablarlo en equipo y tener un plan claro reduce el desgaste y mejora la relación con la persona."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita programada si siente que necesita venir muy a menudo y quiere ordenar sus problemas de salud con su equipo.",
+      "Consulte siempre ante un síntoma nuevo o diferente de los habituales, aunque acuda con frecuencia.",
+      "Llame al 112 si tiene dolor en el pecho intenso, dificultad grave para respirar, pérdida de fuerza o del habla, desmayo o ideas de hacerse daño."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: quien consulta mucho exagera. Realidad: los estudios relacionan la frecuencia con más necesidades de salud y sociales.",
+      "Mito: la solución es poner límites estrictos. Realidad: suele funcionar mejor un plan acordado con continuidad y citas programadas.",
+      "Mito: si viene tanto, no le pasará nada nuevo. Realidad: estas personas también pueden tener enfermedades nuevas, y hay que valorarlas con el mismo cuidado."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Me van a tratar peor por venir mucho?",
+     "a": "No debería ser así. El objetivo del equipo es entender sus necesidades y organizar mejor la atención, no juzgarle."
+    },
+    {
+     "q": "¿Puedo pedir que me vea siempre el mismo profesional?",
+     "a": "En la sanidad pública tiene asignado un médico y una enfermera de familia. Pedir verles a ellos favorece la continuidad; consulte cómo organizarlo en su centro."
+    },
+    {
+     "q": "¿Qué pasa si lo que me ocurre es más social que médico?",
+     "a": "Es muy habitual. El trabajo social del centro de salud y los recursos comunitarios pueden ayudar con soledad, vivienda, cuidados o problemas económicos."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Frequent attenders",
+   "resumen": "Why some people visit their health centre very often and how the team can support them better, without judgement and with a shared plan.",
+   "lead": "Every health centre has people who book appointments many times a year. Behind that frequency there are often long-term conditions, emotional distress, loneliness or social difficulties. Understanding what lies behind it allows care that is more useful for the person and more sustainable for the team.",
+   "claves": [
+    "Attending often is not a personal failing: it usually reflects health, emotional or social needs.",
+    "There is no single definition of frequent attendance; studies use different criteria.",
+    "Continuity with the same team is one of the most useful tools.",
+    "An agreed plan with scheduled appointments often gives more security than scattered same-day visits.",
+    "A new symptom should never be dismissed because of how often someone attends."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "In primary care, frequent attenders are people who visit their health centre far more often than average for their age and sex. Older labels that blamed the patient are now avoided in favour of neutral language.",
+      "Research has not agreed on a common definition: some studies count visits per year, others select the fraction of people who attend most. A European systematic review of older adults found that the proportion of frequent attenders ranged from 10% to 33% depending on the study, and highlighted how much the definitions differed."
+     ],
+     "ul": [
+      "It can be temporary (a bereavement, a recent diagnosis, a family crisis) or last for years.",
+      "It usually combines several reasons: physical symptoms, worry, paperwork, follow-up of long-term conditions.",
+      "It involves doctors, nurses, social workers and the reception staff who handle requests."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "A 2021 systematic review of longitudinal studies found that younger age, unemployment and health need factors, such as poorer self-rated health and physical illness, were associated with becoming a frequent attender. In other words, frequency is usually a sign of need, not a whim.",
+      "For the team, these people account for a large share of appointments. If each visit is handled in isolation, tests are repeated, information is fragmented and the risk of missing a new problem rises. Spain’s Strategic Framework for Primary and Community Care stresses continuity and person-centred care as the foundation of the model."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "The first step is to look at the whole picture: review the record, the reasons for attending over the past year, medicines and context. A pattern often emerges: persistent pain, anxiety, loneliness, work or money problems, several long-term conditions without a coordinated plan.",
+      "Then the named clinician talks with the person about their concerns and expectations, and together they agree a plan."
+     ],
+     "ul": [
+      "A named clinician (doctor or nurse) who coordinates and provides continuity.",
+      "Regular scheduled appointments rather than only urgent or same-day visits.",
+      "Exploring ideas, concerns and expectations, and emotional distress.",
+      "Reviewing medicines and previous tests to avoid unnecessary repetition.",
+      "Referral to social work or community resources when loneliness or social problems are present.",
+      "Attention to new symptoms: frequent attendance must not lower vigilance."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Tell the clinician what worries you most, even if it is not a physical symptom.",
+      "Ask for a longer or scheduled appointment if you have several issues to discuss.",
+      "Bring a list of symptoms, questions and medicines to make the most of each visit.",
+      "Agree with your team how and when to get in touch (phone, nurse clinic, scheduled review).",
+      "Consider local activities, groups or associations if you feel lonely."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "No single profession can do it alone. Nurses provide follow-up and health education; social workers look at housing, income and support; reception staff help direct requests to the right person. Team meetings to review complex cases share the load and keep the message consistent.",
+      "Looking after professionals matters too: repeated visits can cause frustration. Talking it through as a team and having a clear plan reduces burnout and improves the relationship with the person."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book a scheduled appointment if you feel you need to come very often and want to organise your health problems with your team.",
+      "Always seek help for a new symptom or one different from usual, even if you attend often.",
+      "Call your local emergency number (112 in Europe) for severe chest pain, serious difficulty breathing, sudden weakness or loss of speech, fainting or thoughts of harming yourself."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: people who attend often are exaggerating. Fact: studies link frequent attendance to greater health and social needs.",
+      "Myth: the answer is strict limits. Fact: an agreed plan with continuity and scheduled reviews usually works better.",
+      "Myth: if they come so often, nothing new will be wrong. Fact: frequent attenders can develop new illnesses too and deserve the same careful assessment."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Will I be treated worse for coming often?",
+     "a": "It should not be that way. The team’s aim is to understand your needs and organise your care better, not to judge you."
+    },
+    {
+     "q": "Can I ask to see the same clinician every time?",
+     "a": "In most public systems you have a named family doctor and nurse. Asking to see them supports continuity; ask your centre how to arrange it."
+    },
+    {
+     "q": "What if my problem is more social than medical?",
+     "a": "That is very common. The health centre’s social worker and community resources can help with loneliness, housing, caring or financial problems."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Determinants of Frequent Attendance in Primary Care. A Systematic Review of Longitudinal Studies",
+    "org": "Frontiers in Medicine (PubMed Central)",
+    "year": 2021,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7901229/"
+   },
+   {
+    "t": "Frequent attenders in late life in primary care: a systematic review of European studies",
+    "org": "BMC Family Practice (PubMed Central)",
+    "year": 2017,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5738881/"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad (Boletín Oficial del Estado)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   },
+   {
+    "t": "Patient experience in adult NHS services: improving the experience of care for people using adult NHS services (CG138)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429"
+   }
+  ],
+  "relacionadas": [
+   "multimorbilidad",
+   "malestar-de-la-vida-cotidiana",
+   "soledad-y-aislamiento",
+   "agendas-y-continuidad",
+   "sintomas-sin-diagnostico-cerrado"
+  ],
+  "foto": {
+   "id": "vHm47nsCBkM",
+   "raw": "https://images.unsplash.com/photo-1758691461888-b74515208d7a?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8b2xkZXIlMjBtYW4lMjB0YWxraW5nJTIwd2l0aCUyMGRvY3RvciUyMGRlc2t8ZW58MXwwfHx8MTc5NjQyODk2N3wy&ixlib=rb-4.1.0",
+   "alt_en": "Doctor typing on a computer at a desk in a clinic office",
+   "alt_es": "Médico escribiendo en el ordenador en su despacho de consulta",
+   "author": "Vitaly Gariev",
+   "author_url": "https://unsplash.com/@silverkblack",
+   "page": "https://unsplash.com/photos/doctor-typing-on-computer-in-office-vHm47nsCBkM",
+   "w": 3840,
+   "h": 2160
+  }
+ },
+ {
+  "slug_es": "incapacidad-temporal-y-salud-laboral",
+  "img_query": "person resting at home recovery",
+  "es": {
+   "titulo": "Incapacidad temporal y salud laboral",
+   "resumen": "Qué es la baja médica en España, cómo se gestiona desde el centro de salud y cómo se relaciona el trabajo con la salud y la recuperación.",
+   "lead": "La incapacidad temporal, conocida como baja médica, protege a la persona trabajadora cuando una enfermedad o un accidente le impiden trabajar durante un tiempo. En atención primaria es una tarea frecuente que va más allá del papeleo: implica valorar cómo afecta el trabajo a la salud, acompañar la recuperación y planificar la vuelta.",
+   "claves": [
+    "La baja médica la emite el médico o la médica cuando la persona no puede desempeñar su trabajo por motivos de salud.",
+    "Desde 2023 la duración estimada marca el calendario de revisiones y la empresa recibe los datos por vía electrónica.",
+    "Las bajas por accidente de trabajo o enfermedad profesional siguen un circuito distinto, normalmente a través de la mutua.",
+    "La baja forma parte del tratamiento: sirve para recuperarse, no solo para justificar una ausencia.",
+    "Planificar la vuelta al trabajo es tan importante como iniciar la baja."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La incapacidad temporal es la situación en la que una persona trabajadora no puede trabajar durante un tiempo por enfermedad o accidente y recibe asistencia sanitaria y una prestación económica de la Seguridad Social. El parte de baja lo emite el médico de familia del servicio público de salud cuando el origen es común (enfermedad común o accidente no laboral).",
+      "El Real Decreto 1060/2022, publicado en el BOE en enero de 2023, modificó la gestión de los primeros 365 días de la incapacidad temporal. Los partes se emiten según la duración que estima el profesional, con revisiones periódicas, y la Administración comunica los datos a la empresa por vía electrónica, de modo que la persona ya no tiene que entregar una copia en papel."
+     ],
+     "ul": [
+      "Procesos muy cortos: la baja y el alta pueden emitirse en el mismo acto.",
+      "Procesos más largos: se fija una fecha de revisión y se emiten partes de confirmación mientras dure.",
+      "Contingencias profesionales (accidente de trabajo, enfermedad profesional): las gestiona habitualmente la mutua colaboradora."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El trabajo es un determinante de la salud: puede protegerla (ingresos, rutinas, relaciones) o dañarla (riesgos físicos, carga mental, precariedad, acoso). Los problemas musculoesqueléticos y de salud mental figuran entre los motivos habituales de baja y requieren un enfoque que combine tratamiento, educación y adaptación.",
+      "Además, una baja demasiado corta puede empeorar la recuperación, y una baja prolongada sin plan puede alejar a la persona del empleo. La medicina de familia tiene la ventaja de conocer a la persona y su contexto a lo largo del tiempo."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La consulta valora la limitación real para el puesto concreto, no solo el diagnóstico. Dos personas con el mismo dolor lumbar pueden necesitar decisiones distintas si una conduce un camión y la otra trabaja en una oficina con posibilidad de adaptar tareas."
+     ],
+     "ul": [
+      "Entrevista sobre el puesto de trabajo, sus exigencias físicas y psicológicas y los riesgos.",
+      "Valoración de la capacidad funcional y del pronóstico de recuperación.",
+      "Plan de tratamiento y de actividad: en muchas dolencias, mantenerse activo ayuda a recuperarse.",
+      "Revisiones según la duración estimada y ajuste del plan.",
+      "Preparación de la vuelta: adaptación de tareas, reincorporación progresiva cuando la empresa lo permita, coordinación con el servicio de prevención.",
+      "Sospecha de origen laboral: orientación hacia la mutua y registro adecuado."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Explicar con detalle en qué consiste su trabajo y qué tareas no puede hacer ahora.",
+      "Seguir el tratamiento y las recomendaciones de actividad, y acudir a las revisiones.",
+      "Avisar si cree que su problema tiene relación con el trabajo (un accidente, una exposición, el estrés laboral).",
+      "Hablar con la empresa o el servicio de prevención sobre posibles adaptaciones para volver.",
+      "Consultar si la vuelta resulta más difícil de lo esperado, en lugar de esperar a que empeore."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Además de la medicina de familia, intervienen enfermería (curas, educación, seguimiento), fisioterapia de atención primaria, trabajo social cuando hay dificultades económicas o laborales, y el personal administrativo en la gestión de partes y citas. Fuera del centro, la inspección médica, el Instituto Nacional de la Seguridad Social, las mutuas y los servicios de prevención de riesgos laborales tienen funciones definidas.",
+      "La Ley 31/1995 de Prevención de Riesgos Laborales establece la obligación de las empresas de proteger la seguridad y la salud de su plantilla, incluida la vigilancia de la salud. La coordinación entre atención primaria y salud laboral mejora la detección de enfermedades relacionadas con el trabajo."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita si un problema de salud le impide trabajar o si cree que el trabajo está dañando su salud.",
+      "Consulte antes de la fecha prevista si empeora o aparecen síntomas nuevos durante la baja.",
+      "Llame al 112 ante un accidente grave, dolor torácico intenso, dificultad grave para respirar o ideas de hacerse daño."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: estar de baja significa guardar reposo absoluto. Realidad: en muchas dolencias se recomienda mantenerse activo dentro de lo posible.",
+      "Mito: la empresa recibe el diagnóstico. Realidad: la información clínica es confidencial y la empresa solo conoce los datos necesarios para la gestión.",
+      "Mito: el médico de familia gestiona todas las bajas. Realidad: si el origen es laboral, el circuito habitual es la mutua."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Tengo que llevar el parte a la empresa?",
+     "a": "Desde la reforma de 2023 la Administración comunica los datos a la empresa por vía electrónica. Aun así, conviene avisar a su empresa de que está de baja."
+    },
+    {
+     "q": "¿Puedo salir de casa estando de baja?",
+     "a": "Sí, si su situación lo permite y no perjudica su recuperación. Lo importante es seguir el tratamiento y las indicaciones del profesional."
+    },
+    {
+     "q": "¿Qué hago si creo que mi enfermedad la ha causado el trabajo?",
+     "a": "Coménteselo a su médico de familia. Puede orientarle hacia la mutua para valorar si se trata de una contingencia profesional."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Sick leave and occupational health",
+   "resumen": "What medical sick leave is in Spain, how the health centre manages it and how work relates to health and recovery.",
+   "lead": "Temporary incapacity, commonly called sick leave, protects workers when illness or injury stops them working for a while. In primary care it is a frequent task that goes beyond paperwork: it involves assessing how work affects health, supporting recovery and planning the return to work.",
+   "claves": [
+    "Sick leave is certified by the doctor when the person cannot do their job for health reasons.",
+    "Since 2023 the estimated duration sets the review schedule, and employers receive the data electronically.",
+    "Leave due to work accidents or occupational disease follows a different pathway, usually through the mutual insurer.",
+    "Sick leave is part of treatment: it is for recovery, not just to justify absence.",
+    "Planning the return to work matters as much as starting the leave."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Temporary incapacity is when a worker cannot work for a period because of illness or injury and receives healthcare and a Social Security benefit. In Spain, the sick note is issued by the family doctor of the public health service when the cause is non-occupational (common illness or a non-work accident).",
+      "Royal Decree 1060/2022, published in the Official State Gazette in January 2023, changed how the first 365 days of temporary incapacity are managed. Certificates are issued according to the duration the clinician estimates, with periodic reviews, and the administration sends the data to the employer electronically, so the person no longer has to hand in a paper copy."
+     ],
+     "ul": [
+      "Very short episodes: the start and end of leave can be certified at the same visit.",
+      "Longer episodes: a review date is set and confirmation certificates are issued while it lasts.",
+      "Occupational causes (work accident, occupational disease): usually managed by the employer’s mutual insurer."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Work is a determinant of health: it can protect it (income, routine, relationships) or harm it (physical hazards, mental load, insecurity, harassment). Musculoskeletal and mental health problems are among the common reasons for sick leave and need an approach that combines treatment, education and adjustment.",
+      "Leave that is too short can slow recovery, while long leave without a plan can distance a person from employment. Family medicine has the advantage of knowing the person and their context over time."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "The consultation assesses the real limitation for the specific job, not just the diagnosis. Two people with the same low back pain may need different decisions if one drives a lorry and the other works in an office where tasks can be adapted."
+     ],
+     "ul": [
+      "Questions about the job, its physical and psychological demands and its hazards.",
+      "Assessment of functional capacity and the likely course of recovery.",
+      "A treatment and activity plan: for many conditions, staying active aids recovery.",
+      "Reviews according to the estimated duration, adjusting the plan.",
+      "Preparing the return: adapted duties, a phased return where the employer allows, coordination with the occupational health service.",
+      "Suspected occupational cause: referral to the mutual insurer and proper recording."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Explain in detail what your job involves and which tasks you cannot do now.",
+      "Follow the treatment and activity advice, and attend reviews.",
+      "Say if you think your problem is related to work (an accident, an exposure, work stress).",
+      "Talk to your employer or occupational health service about possible adjustments for your return.",
+      "Seek help if returning is harder than expected rather than waiting for things to get worse."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Alongside family doctors, nurses (wound care, education, follow-up), primary care physiotherapists, social workers when there are financial or work difficulties, and reception staff handling certificates and appointments all play a part. Outside the centre, medical inspectors, the National Social Security Institute, mutual insurers and occupational risk prevention services have defined roles.",
+      "Spain’s Occupational Risk Prevention Act (Law 31/1995) requires employers to protect the safety and health of their staff, including health surveillance. Coordination between primary care and occupational health improves the detection of work-related illness."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book an appointment if a health problem stops you working or you think work is harming your health.",
+      "Seek help before your review date if you get worse or new symptoms appear during leave.",
+      "Call your local emergency number (112 in Europe) after a serious accident, or for severe chest pain, serious difficulty breathing or thoughts of harming yourself."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: being on sick leave means complete bed rest. Fact: for many conditions, staying as active as possible is recommended.",
+      "Myth: the employer is told the diagnosis. Fact: clinical information is confidential and the employer only receives what is needed for administration.",
+      "Myth: the family doctor handles all sick leave. Fact: if the cause is occupational, the usual pathway is the mutual insurer."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I have to take the sick note to my employer?",
+     "a": "Since the 2023 reform in Spain, the administration sends the data to the employer electronically. It is still sensible to let your employer know you are on leave."
+    },
+    {
+     "q": "Can I leave the house while on sick leave?",
+     "a": "Yes, if your condition allows and it does not hinder your recovery. What matters is following the treatment and your clinician’s advice."
+    },
+    {
+     "q": "What should I do if I think work caused my illness?",
+     "a": "Tell your family doctor. They can direct you to the mutual insurer to assess whether it is an occupational condition."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Real Decreto 1060/2022, de 27 de diciembre, por el que se modifica el Real Decreto 625/2014, de 18 de julio, por el que se regulan determinados aspectos de la gestión y control de los procesos por incapacidad temporal en los primeros trescientos sesenta y cinco días de su duración",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2023,
+    "url": "https://www.boe.es/boe/dias/2023/01/05/pdfs/BOE-A-2023-160.pdf"
+   },
+   {
+    "t": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 1995,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2023,
+    "url": "https://boe.gob.es/buscar/pdf/2002/BOE-A-2002-22188-consolidado.pdf"
+   },
+   {
+    "t": "Resolución de 26 de abril de 2019 por la que se publica el Marco Estratégico para la Atención Primaria y Comunitaria",
+    "org": "Ministerio de Sanidad (Boletín Oficial del Estado)",
+    "year": 2019,
+    "url": "https://boe.gob.es/boe/dias/2019/05/07/pdfs/BOE-A-2019-6761.pdf"
+   }
+  ],
+  "relacionadas": [
+   "salud-y-precariedad",
+   "dolor-de-espalda",
+   "ansiedad-y-sintomas-emocionales",
+   "administracion-sanitaria",
+   "recuperacion-tras-enfermedad"
+  ],
+  "foto": {
+   "id": "9r9rYEJwWJQ",
+   "raw": "https://images.unsplash.com/photo-1767258274339-88201110baa9?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8b2ZmaWNlJTIwd29ya2VyJTIwcmVzdGluZyUyMGF0JTIwaG9tZXxlbnwxfDB8fHwxNzk2NDI4OTMyfDI&ixlib=rb-4.1.0",
+   "alt_en": "Person relaxing on a couch with their feet up",
+   "alt_es": "Persona descansando en el sofá con los pies en alto",
+   "author": "Annie Spratt",
+   "author_url": "https://unsplash.com/@anniespratt",
+   "page": "https://unsplash.com/photos/person-relaxing-on-couch-with-feet-up-9r9rYEJwWJQ",
+   "w": 6000,
+   "h": 4500
+  }
+ },
+ {
+  "slug_es": "comentar-resultados-de-pruebas",
+  "img_query": "person reading medical letter at home",
+  "es": {
+   "titulo": "Comentar resultados de pruebas",
+   "resumen": "Cómo se comunican y se explican los resultados de análisis e imágenes en atención primaria, y qué puede hacer la persona para que ninguno se pierda.",
+   "lead": "Hacerse una prueba es solo la mitad del camino: la otra mitad es recibir el resultado, entender qué significa y decidir qué hacer. En atención primaria se piden muchas pruebas cada día, y organizar bien su seguimiento y su explicación es una cuestión de calidad y de seguridad.",
+   "claves": [
+    "Todo resultado necesita un responsable que lo revise y decida si hay que actuar.",
+    "Las revisiones científicas muestran que una parte de los resultados no recibe el seguimiento previsto.",
+    "Un valor fuera del rango de referencia no siempre significa enfermedad.",
+    "Conviene acordar desde el principio cómo y cuándo se comunicará el resultado.",
+    "Ver los informes en la carpeta de salud digital es útil, pero no sustituye la explicación profesional."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Comentar resultados de pruebas es el proceso de revisar un análisis, una radiografía, una ecografía u otra exploración, interpretarlo en el contexto de la persona, comunicárselo de forma comprensible y acordar los siguientes pasos. Incluye tanto los resultados normales como los alterados.",
+      "Un resultado no tiene sentido aislado. Los valores de referencia del laboratorio se calculan para que una pequeña parte de las personas sanas quede fuera del rango, y muchas alteraciones leves no tienen consecuencias. Por eso la interpretación depende de la pregunta que motivó la prueba, de los síntomas y de los resultados previos."
+     ],
+     "ul": [
+      "Resultado normal: confirma que no hay que hacer nada más o permite descartar una sospecha.",
+      "Resultado alterado leve: puede requerir repetir la prueba o simplemente vigilar.",
+      "Resultado alterado relevante: exige contactar con la persona sin demora y planificar.",
+      "Hallazgo incidental: algo que aparece sin que se buscara y que hay que valorar con prudencia."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Una revisión sistemática publicada en 2011 en el Journal of General Internal Medicine, que analizó estudios de 1995 a 2010 en consultas ambulatorias, encontró que la proporción de resultados sin seguimiento variaba entre el 6,8 % y el 62 % en los análisis de laboratorio y entre el 1,0 % y el 35,7 % en radiología, y relacionó estos fallos con diagnósticos de cáncer retrasados.",
+      "Una auditoría en 57 consultas de medicina general del Reino Unido, con 2.572 pacientes, halló que en el 47 % no constaba en la historia clínica que se hubiera comunicado el resultado de la analítica, incluso cuando era anormal. Estudios cualitativos describen responsabilidades poco claras y la falta de sistemas para detectar resultados que no llegan."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Los equipos que funcionan bien tienen un circuito definido: quién recibe cada resultado, en qué plazo se revisa, cómo se avisa a la persona y cómo se registra. La historia clínica electrónica ayuda, pero no basta por sí sola."
+     ],
+     "ul": [
+      "Pedir pruebas con una pregunta clara y explicar para qué sirven antes de hacerlas.",
+      "Acordar en la misma consulta cómo se dará el resultado: cita presencial, llamada, consulta telefónica o mensaje.",
+      "Revisar todos los resultados, también los normales, y dejar constancia.",
+      "Priorizar la llamada a la persona cuando el resultado exige actuar pronto.",
+      "Explicar el resultado con palabras sencillas, en bloques cortos, comprobando lo entendido.",
+      "Dar por escrito o en la carpeta digital lo esencial y el plan acordado."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar para qué es la prueba, cuándo estará el resultado y cómo se lo comunicarán.",
+      "No dar por hecho que «si no me llaman, está bien»: si pasa el plazo, pregunte.",
+      "Mantener actualizado su teléfono y su dirección en el centro de salud.",
+      "Si ve el informe en la carpeta de salud antes de la consulta, anote sus dudas y no se alarme por un asterisco aislado.",
+      "Llevar resultados de otras consultas o centros privados para que consten en su historia."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "El personal administrativo y de enfermería suele gestionar citas, avisos y la recepción de informes; el profesional que pidió la prueba es responsable de revisarla o de delegar esa revisión de forma explícita. Cuando la prueba la pide otro servicio, hay que aclarar quién la comentará con la persona para que no quede en tierra de nadie.",
+      "La Ley 41/2002 de autonomía del paciente reconoce el derecho a recibir información clínica comprensible y a acceder a la propia historia, lo que incluye los resultados."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pregunte en su centro si ha pasado el plazo acordado y no sabe nada de un resultado.",
+      "Pida cita si no entiende un informe o si le preocupa algo de lo que ha leído.",
+      "Llame al 112 si, mientras espera un resultado, aparecen síntomas graves como dolor torácico intenso, dificultad grave para respirar, pérdida de conciencia o sangrado abundante."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si no me llaman, todo está bien. Realidad: lo más seguro es acordar siempre cómo se comunicará el resultado y preguntar si no llega.",
+      "Mito: un valor marcado con asterisco es una enfermedad. Realidad: muchas pequeñas desviaciones no tienen importancia clínica.",
+      "Mito: cuantas más pruebas, más seguridad. Realidad: las pruebas sin una pregunta clara generan hallazgos dudosos y nuevas pruebas."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo ver mis resultados en internet?",
+     "a": "En muchas comunidades autónomas los informes están disponibles en la carpeta de salud digital. Es útil, pero conviene comentarlos con su profesional para interpretarlos."
+    },
+    {
+     "q": "¿Por qué me repiten un análisis que ya me hicieron?",
+     "a": "A veces un valor alterado leve se repite para confirmar si persiste antes de tomar decisiones. Pregunte el motivo si no lo tiene claro."
+    },
+    {
+     "q": "¿Me pueden dar un resultado por teléfono?",
+     "a": "Sí, en muchos casos. Los resultados con implicaciones importantes se suelen comentar en persona o en una cita dedicada."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Discussing test results",
+   "resumen": "How blood test and imaging results are communicated and explained in primary care, and what people can do so that none slip through the net.",
+   "lead": "Having a test is only half the journey: the other half is receiving the result, understanding what it means and deciding what to do. Primary care orders many tests every day, and organising their follow-up and explanation well is a matter of both quality and safety.",
+   "claves": [
+    "Every result needs someone responsible for reviewing it and deciding whether action is needed.",
+    "Systematic reviews show that some results do not receive the intended follow-up.",
+    "A value outside the reference range does not always mean disease.",
+    "It is wise to agree at the outset how and when the result will be communicated.",
+    "Seeing reports in an online health record is useful but does not replace a professional explanation."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Discussing test results is the process of reviewing a blood test, X-ray, ultrasound or other investigation, interpreting it in the context of the person, explaining it understandably and agreeing next steps. It covers normal as well as abnormal results.",
+      "A result makes no sense in isolation. Laboratory reference ranges are set so that a small proportion of healthy people fall outside them, and many mild abnormalities have no consequences. Interpretation therefore depends on the question behind the test, the symptoms and previous results."
+     ],
+     "ul": [
+      "Normal result: confirms nothing more is needed or rules out a suspicion.",
+      "Mildly abnormal result: may need repeating or simply monitoring.",
+      "Significantly abnormal result: the person should be contacted promptly and a plan made.",
+      "Incidental finding: something found without being looked for, to be assessed with care."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "A 2011 systematic review in the Journal of General Internal Medicine, covering studies from 1995 to 2010 in ambulatory settings, found that the share of results not followed up ranged from 6.8% to 62% for laboratory tests and from 1.0% to 35.7% for radiology, and linked these failures to delayed cancer diagnoses.",
+      "An audit of 57 UK general practices covering 2,572 patients found that 47% had no documented evidence in the record that their blood test result had been communicated, even when abnormal. Qualitative studies describe unclear responsibilities and a lack of systems to trace missing results."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Well-functioning teams have a defined pathway: who receives each result, how quickly it is reviewed, how the person is told and how it is recorded. Electronic records help but are not enough on their own."
+     ],
+     "ul": [
+      "Order tests with a clear question and explain their purpose beforehand.",
+      "Agree in the same consultation how the result will be given: face-to-face, phone call, telephone appointment or message.",
+      "Review every result, including normal ones, and record it.",
+      "Prioritise calling the person when a result needs prompt action.",
+      "Explain the result in plain words, in short chunks, checking understanding.",
+      "Provide the key points and agreed plan in writing or in the online record."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask what the test is for, when the result will be ready and how you will be told.",
+      "Do not assume that no news is good news: if the agreed time passes, ask.",
+      "Keep your phone number and address up to date with the health centre.",
+      "If you see the report online before your appointment, note your questions and do not be alarmed by a single flagged value.",
+      "Bring results from other clinics or private providers so they are added to your record."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Reception and nursing staff usually manage appointments, reminders and incoming reports; the clinician who ordered the test is responsible for reviewing it or explicitly delegating that review. When another service orders a test, it should be clear who will discuss it with the person so it does not fall between the cracks.",
+      "Spain’s Patient Autonomy Act (Law 41/2002) recognises the right to understandable clinical information and access to one’s own record, including results."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Contact your centre if the agreed time has passed and you have heard nothing about a result.",
+      "Book an appointment if you do not understand a report or something you have read worries you.",
+      "Call your local emergency number (112 in Europe) if, while waiting for a result, you develop serious symptoms such as severe chest pain, serious difficulty breathing, loss of consciousness or heavy bleeding."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if they do not call me, everything is fine. Fact: it is safest to always agree how results will be communicated and to ask if one does not arrive.",
+      "Myth: a value marked with an asterisk means disease. Fact: many small deviations have no clinical importance.",
+      "Myth: more tests mean more safety. Fact: tests without a clear question generate uncertain findings and further tests."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I see my results online?",
+     "a": "In many regions reports are available in your online health record. That is useful, but it is best to discuss them with your clinician to interpret them."
+    },
+    {
+     "q": "Why are they repeating a blood test I already had?",
+     "a": "A mildly abnormal value is sometimes repeated to see whether it persists before making decisions. Ask the reason if it is not clear."
+    },
+    {
+     "q": "Can I be given a result over the phone?",
+     "a": "Yes, in many cases. Results with important implications are usually discussed in person or in a dedicated appointment."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Failure to Follow-Up Test Results for Ambulatory Patients: A Systematic Review",
+    "org": "Journal of General Internal Medicine (PubMed Central)",
+    "year": 2011,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3445672"
+   },
+   {
+    "t": "Patient safety in actioning and communicating blood test results in primary care: a UK-wide audit",
+    "org": "AHRQ Patient Safety Network (PSNet)",
+    "year": 2024,
+    "url": "https://psnet.ahrq.gov/issue/patient-safety-actioning-and-communicating-blood-test-results-primary-care-uk-wide-audit"
+   },
+   {
+    "t": "Test result communication in primary care: clinical and office staff perspectives",
+    "org": "AHRQ Patient Safety Network (PSNet)",
+    "year": 2014,
+    "url": "https://psnet.ahrq.gov/issue/test-result-communication-primary-care-clinical-and-office-staff-perspectives"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2023,
+    "url": "https://boe.gob.es/buscar/pdf/2002/BOE-A-2002-22188-consolidado.pdf"
+   },
+   {
+    "t": "Patient experience in adult NHS services: improving the experience of care for people using adult NHS services (CG138)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-pdf-35109517087429"
+   }
+  ],
+  "relacionadas": [
+   "pruebas-con-una-pregunta",
+   "seguimiento-y-red-de-seguridad",
+   "historia-clinica-compartida",
+   "comunicar-malas-noticias",
+   "seguridad-del-paciente"
+  ],
+  "foto": {
+   "id": "qwNqHsCu_8A",
+   "raw": "https://images.unsplash.com/photo-1758523419018-b3a112f7f770?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8cGVyc29uJTIwcmVhZGluZyUyMGxldHRlciUyMGF0JTIwdGFibGV8ZW58MXwwfHx8MTc5NjQyODk2MXwy&ixlib=rb-4.1.0",
+   "alt_en": "Man reading a letter at a kitchen table",
+   "alt_es": "Hombre leyendo una carta en la mesa de la cocina",
+   "author": "Vitaly Gariev",
+   "author_url": "https://unsplash.com/@silverkblack",
+   "page": "https://unsplash.com/photos/man-reading-a-letter-at-a-kitchen-table-qwNqHsCu_8A",
+   "w": 3840,
+   "h": 2160
+  }
+ },
+ {
+  "slug_es": "explicar-riesgos-y-probabilidades",
+  "img_query": "dice probability",
+  "es": {
+   "titulo": "Explicar riesgos y probabilidades",
+   "resumen": "Cómo hablar de riesgos y probabilidades en la consulta para que las cifras se entiendan y ayuden a decidir, sin asustar ni tranquilizar en falso.",
+   "lead": "Muchas decisiones de salud dependen de probabilidades: la de tener una enfermedad, la de que un tratamiento ayude o la de sufrir un efecto adverso. Explicarlas bien es difícil y entenderlas también. Usar formatos claros, como las frecuencias naturales y los riesgos absolutos, hace que la información sirva de verdad para decidir.",
+   "claves": [
+    "Los riesgos absolutos («de 100 personas como usted…») se entienden mejor que los relativos («reduce un 30 %»).",
+    "Las frecuencias naturales ayudan especialmente a interpretar pruebas diagnósticas y cribados.",
+    "Hay que hablar a la vez de beneficios y de daños, con el mismo formato y el mismo denominador.",
+    "Las palabras como «raro» o «frecuente» significan cosas distintas para cada persona.",
+    "Las herramientas de ayuda a la decisión mejoran el conocimiento y la participación de las personas."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Explicar riesgos es traducir la evidencia científica a información que la persona pueda usar. Por ejemplo, no es lo mismo decir que un medicamento «reduce el riesgo a la mitad» que decir que «de cada 100 personas como usted que lo tomen durante 10 años, 2 evitarán un infarto en lugar de 1» (cifras ilustrativas). La primera frase es un riesgo relativo; la segunda, un riesgo absoluto expresado en frecuencias.",
+      "El psicólogo Gerd Gigerenzer y otros investigadores han mostrado que las frecuencias naturales, que describen cuántas personas de un grupo concreto tienen o no un resultado, facilitan los cálculos que necesitamos para interpretar una prueba. Una revisión Cochrane citada en ese debate concluyó que probablemente se entienden mejor que los porcentajes en el contexto de pruebas diagnósticas o de cribado, y que los riesgos relativos tienden a percibirse como más grandes y más persuasivos."
+     ],
+     "ul": [
+      "Riesgo absoluto: probabilidad de que algo ocurra en un periodo, por ejemplo «5 de cada 100 en 10 años».",
+      "Riesgo relativo: cuánto cambia el riesgo comparado con otra opción, por ejemplo «un 20 % menos».",
+      "Número necesario a tratar: cuántas personas deben recibir un tratamiento para que una se beneficie.",
+      "Falsos positivos y falsos negativos: resultados de pruebas que no coinciden con la realidad."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "En la consulta de familia se habla de riesgo todos los días: riesgo cardiovascular, cribados de cáncer, vacunas, medicamentos preventivos, efectos adversos, pronóstico de una enfermedad. Las personas tienen derecho a decidir con información comprensible, y la ley española (Ley 41/2002) exige información adecuada para el consentimiento.",
+      "La guía NICE NG197 sobre toma de decisiones compartida recomienda comentar riesgos, beneficios y consecuencias de cada opción de forma personalizada y usar herramientas que lo faciliten. Una revisión Cochrane actualizada en 2024 encontró que las ayudas a la decisión mejoran el conocimiento de las opciones y la percepción exacta de los riesgos."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Una buena explicación de riesgos parte de lo que la persona ya sabe y teme, y se adapta a su forma de entender los números."
+     ],
+     "ul": [
+      "Usar riesgos absolutos y frecuencias naturales con un denominador constante (de cada 100 o de cada 1.000).",
+      "Indicar el periodo de tiempo al que se refiere el riesgo.",
+      "Presentar beneficios y daños de todas las opciones, incluida la de no hacer nada.",
+      "Apoyarse en gráficos de pictogramas (por ejemplo, 100 figuras con algunas coloreadas).",
+      "Evitar solo palabras vagas como «raro» o «muy poco probable» sin dar una cifra aproximada.",
+      "Comprobar lo entendido pidiendo a la persona que lo explique con sus palabras.",
+      "Reconocer la incertidumbre: las cifras son estimaciones de grupos, no certezas individuales."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar: «¿De cada 100 personas como yo, a cuántas les pasa esto con y sin tratamiento?».",
+      "Pedir que le expliquen también los posibles daños y molestias, no solo los beneficios.",
+      "Preguntar durante cuánto tiempo se aplican esas cifras.",
+      "Pedir material escrito o una herramienta de ayuda a la decisión si existe.",
+      "Tomarse tiempo para decidir cuando la decisión no es urgente y comentarla con su familia si lo desea."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina, enfermería, farmacia y matronas explican riesgos en distintos momentos: cribados, vacunación, tratamientos crónicos, embarazo. Usar los mismos formatos y materiales en todo el equipo evita mensajes contradictorios. La formación en comunicación del riesgo forma parte de las habilidades de entrevista clínica y de la medicina basada en la evidencia.",
+      "Las calculadoras de riesgo (por ejemplo, de riesgo cardiovascular) son útiles si se acompañan de una explicación y se relacionan con lo que importa a la persona."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida una cita para comentar una decisión si no ha entendido los riesgos y beneficios de un tratamiento o un cribado.",
+      "Consulte si una noticia o una web le ha generado miedo sobre un riesgo concreto.",
+      "Llame al 112 ante síntomas graves como dolor torácico intenso, dificultad grave para respirar o pérdida brusca de fuerza o del habla."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: un riesgo reducido a la mitad siempre es mucho. Realidad: depende del riesgo de partida; pasar de 2 a 1 de cada 100 es una diferencia absoluta pequeña.",
+      "Mito: una prueba positiva significa tener la enfermedad. Realidad: depende de lo frecuente que sea la enfermedad y de la precisión de la prueba; puede haber falsos positivos.",
+      "Mito: a la gente no le interesan los números. Realidad: muchas personas quieren cifras si se presentan de forma clara."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es mejor, un porcentaje o «1 de cada 100»?",
+     "a": "Ambos son equivalentes, pero las frecuencias («1 de cada 100») suelen entenderse mejor, sobre todo si siempre se usa el mismo denominador."
+    },
+    {
+     "q": "¿Por qué el médico no me dice si me va a pasar o no?",
+     "a": "Porque las cifras describen lo que ocurre en grupos de personas parecidas. Nadie puede saber con certeza qué ocurrirá a una persona concreta."
+    },
+    {
+     "q": "¿Qué es una herramienta de ayuda a la decisión?",
+     "a": "Es un material, en papel o digital, que presenta las opciones con sus beneficios y riesgos y le ayuda a pensar qué valora más."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Communicating risk",
+   "resumen": "How to talk about risk and probability in the consultation so figures are understood and help decisions, without frightening or falsely reassuring.",
+   "lead": "Many health decisions depend on probabilities: the chance of having a disease, of a treatment helping, or of a side effect. Explaining them well is hard, and so is understanding them. Clear formats such as natural frequencies and absolute risks make the information genuinely useful for deciding.",
+   "claves": [
+    "Absolute risks (out of 100 people like you…) are understood better than relative risks (cuts risk by 30%).",
+    "Natural frequencies particularly help people interpret diagnostic and screening tests.",
+    "Benefits and harms should be described together, in the same format and with the same denominator.",
+    "Words like rare or common mean different things to different people.",
+    "Decision aids improve people’s knowledge and involvement."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Communicating risk means translating scientific evidence into information a person can use. For example, saying a medicine halves the risk is not the same as saying that out of every 100 people like you who take it for 10 years, 2 will avoid a heart attack instead of 1 (illustrative figures). The first is a relative risk; the second an absolute risk expressed as frequencies.",
+      "The psychologist Gerd Gigerenzer and other researchers have shown that natural frequencies, which describe how many people in a defined group do or do not have an outcome, make the calculations needed to interpret a test easier. A Cochrane review cited in that debate concluded that they are probably understood better than percentages for diagnostic or screening tests, and that relative risks tend to be perceived as larger and more persuasive."
+     ],
+     "ul": [
+      "Absolute risk: the chance of something happening over a period, for example 5 in 100 over 10 years.",
+      "Relative risk: how much risk changes compared with another option, for example 20% lower.",
+      "Number needed to treat: how many people must receive a treatment for one to benefit.",
+      "False positives and false negatives: test results that do not match reality."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Family practice discusses risk every day: cardiovascular risk, cancer screening, vaccines, preventive medicines, side effects, the outlook of an illness. People have the right to decide with understandable information, and Spanish law (Law 41/2002) requires adequate information for consent.",
+      "NICE guideline NG197 on shared decision making recommends discussing the risks, benefits and consequences of each option in a personalised way and using tools that help. A Cochrane review updated in 2024 found that decision aids improve knowledge of options and accurate risk perception."
+     ]
+    },
+    {
+     "h": "How it is handled in the health centre",
+     "p": [
+      "Good risk communication starts from what the person already knows and fears, and adapts to how they understand numbers."
+     ],
+     "ul": [
+      "Use absolute risks and natural frequencies with a constant denominator (per 100 or per 1,000).",
+      "State the time period the risk refers to.",
+      "Present the benefits and harms of every option, including doing nothing.",
+      "Use pictograms (for example, 100 figures with some shaded).",
+      "Avoid relying only on vague words such as rare or very unlikely without an approximate figure.",
+      "Check understanding by asking the person to explain it in their own words.",
+      "Acknowledge uncertainty: figures are estimates for groups, not individual certainties."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask: out of 100 people like me, how many will this happen to with and without treatment?",
+      "Ask to hear about possible harms and inconveniences too, not just benefits.",
+      "Ask over what period those figures apply.",
+      "Ask for written material or a decision aid if one exists.",
+      "Take time to decide when the decision is not urgent, and discuss it with family if you wish."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Doctors, nurses, pharmacists and midwives explain risk at different moments: screening, vaccination, long-term treatment, pregnancy. Using the same formats and materials across the team avoids contradictory messages. Training in risk communication is part of clinical interviewing and evidence-based practice skills.",
+      "Risk calculators (for example for cardiovascular risk) are useful when accompanied by an explanation and linked to what matters to the person."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book an appointment to discuss a decision if you have not understood the risks and benefits of a treatment or screening test.",
+      "Seek advice if a news story or website has made you afraid of a particular risk.",
+      "Call your local emergency number (112 in Europe) for serious symptoms such as severe chest pain, serious difficulty breathing or sudden weakness or loss of speech."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: halving a risk is always a lot. Fact: it depends on the starting risk; going from 2 to 1 in 100 is a small absolute difference.",
+      "Myth: a positive test means you have the disease. Fact: it depends on how common the disease is and how accurate the test is; false positives happen.",
+      "Myth: people are not interested in numbers. Fact: many people want figures when they are presented clearly."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which is better, a percentage or 1 in 100?",
+     "a": "They are equivalent, but frequencies (1 in 100) are usually easier to understand, especially if the same denominator is always used."
+    },
+    {
+     "q": "Why won’t the doctor tell me whether it will happen to me?",
+     "a": "Because the figures describe what happens in groups of similar people. Nobody can know for certain what will happen to one individual."
+    },
+    {
+     "q": "What is a decision aid?",
+     "a": "It is a paper or digital tool that sets out the options with their benefits and risks and helps you think about what matters most to you."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "What are natural frequencies?",
+    "org": "BMJ (Gigerenzer G.)",
+    "year": 2011,
+    "url": "https://pure.mpg.de/pubman/item/item_2099208_9/component/file_3562683/Gigerenzer_What_2011_VerlPDF_final_LS.pdf"
+   },
+   {
+    "t": "Shared decision making (NICE guideline NG197)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2021,
+    "url": "https://www.nice.org.uk/guidance/NG197/chapter/finding-more-information-and-committee-details"
+   },
+   {
+    "t": "Decision aids for people facing health treatment or screening decisions",
+    "org": "Cochrane Database of Systematic Reviews",
+    "year": 2024,
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001431.pub6/information"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica (texto consolidado)",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2023,
+    "url": "https://boe.gob.es/buscar/pdf/2002/BOE-A-2002-22188-consolidado.pdf"
+   }
+  ],
+  "relacionadas": [
+   "decisiones-compartidas",
+   "cribados-con-criterio",
+   "riesgo-cardiovascular",
+   "alfabetizacion-en-salud",
+   "prevencion-de-la-sobremedicalizacion"
+  ],
+  "foto": {
+   "id": "uKlneQRwaxY",
+   "raw": "https://images.unsplash.com/photo-1605870445919-838d190e8e1b?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8ZGljZSUyMHByb2JhYmlsaXR5fGVufDF8MHx8fDE3OTY0Mjg5MzF8Mg&ixlib=rb-4.1.0",
+   "alt_en": "Two white dice on a blue surface",
+   "alt_es": "Dos dados blancos sobre una superficie azul",
+   "author": "Edge2Edge Media",
+   "author_url": "https://unsplash.com/@edge2edgemedia",
+   "page": "https://unsplash.com/photos/2-white-dices-on-blue-surface-uKlneQRwaxY",
+   "w": 4256,
+   "h": 2832
+  }
+ }
+]

@@ -1,0 +1,900 @@
+[
+ {
+  "slug_es": "medicina-de-familia-en-el-mundo",
+  "img_query": "world globe",
+  "foto": {
+   "id": "nXt5HtLmlgE",
+   "raw": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8d29ybGQlMjBtYXAlMjBnbG9iZXxlbnwxfDB8fHwxNzk2NDI4OTIyfDI&ixlib=rb-4.1.0",
+   "alt_en": "A desk globe on a table",
+   "alt_es": "Un globo terráqueo sobre una mesa",
+   "author": "Kyle Glenn",
+   "author_url": "https://unsplash.com/@kylejglenn",
+   "page": "https://unsplash.com/photos/desk-globe-on-table-nXt5HtLmlgE",
+   "w": 5760,
+   "h": 3840
+  },
+  "es": {
+   "titulo": "Medicina de familia en el mundo",
+   "resumen": "Cómo se organiza la medicina de familia en distintos países, qué comparten los sistemas con atención primaria fuerte y qué compromisos la sostienen.",
+   "lead": "En casi todos los países existe alguien que atiende a las personas en su primer contacto con el sistema sanitario, pero la forma de hacerlo cambia mucho. Conocer otros modelos ayuda a entender el nuestro y a ver qué funciona en distintos contextos.",
+   "claves": [
+    "La medicina de familia o medicina general es la especialidad del primer contacto, la continuidad y la atención integral a lo largo de la vida.",
+    "La Declaración de Astaná (2018), aprobada en la Conferencia Mundial sobre Atención Primaria de Salud, renovó el compromiso de Alma-Ata de 1978.",
+    "Los sistemas con una atención primaria fuerte se asocian a mejores resultados en salud y a una distribución más equitativa de la salud.",
+    "Los modelos varían: en algunos países el médico de familia es la puerta de entrada obligatoria al especialista y en otros el acceso es directo.",
+    "WONCA reúne a las organizaciones de medicina de familia; su rama europea actualizó en 2023 la definición de la especialidad."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La medicina de familia, llamada medicina general en muchos países, es la disciplina médica que atiende a las personas en su primer contacto con el sistema, sin limitarse a una edad, un sexo o un órgano, y que acompaña a lo largo del tiempo a personas, familias y comunidades. La definición europea de WONCA, revisada en 2023, destaca su orientación a la persona, la continuidad, la coordinación y, como novedad, la salud planetaria y el enfoque One Health.",
+      "Aunque el núcleo es común, cada país la organiza a su manera: duración de la formación, tamaño de los cupos, trabajo en solitario o en equipo, forma de pago o papel de la enfermería. En España es especialidad desde 1978, con residencia en unidades docentes y trabajo en equipos de atención primaria."
+     ]
+    },
+    {
+     "h": "Por qué importa",
+     "p": [
+      "La revisión de Starfield, Shi y Macinko (2005) relacionó una atención primaria fuerte con menor mortalidad, menos desigualdades y un uso más eficiente de los recursos. Sus cuatro atributos, primer contacto, longitudinalidad, integralidad y coordinación, sirven para comparar sistemas muy diferentes.",
+      "En 2018, en la Conferencia Mundial sobre Atención Primaria de Salud celebrada en Astaná (Kazajistán), los Estados miembros de la OMS respaldaron por unanimidad una declaración que sitúa la atención primaria como base de la cobertura sanitaria universal. En ese contexto, el director general de la OMS recordó que al menos la mitad de la población mundial no tiene acceso a servicios de salud esenciales."
+     ]
+    },
+    {
+     "h": "Modelos en distintos países",
+     "p": [
+      "Sin entrar en cifras que cambian cada año, se pueden reconocer algunos rasgos que se repiten."
+     ],
+     "ul": [
+      "Puerta de entrada: en países como Reino Unido, Países Bajos o España, la persona necesita normalmente que su médico de familia la derive al especialista; en otros puede acudir directamente.",
+      "Población asignada: muchos sistemas asignan a cada persona un médico o una práctica de referencia, lo que favorece la continuidad.",
+      "Trabajo en equipo: el modelo español de equipo de atención primaria, con medicina, enfermería, pediatría, trabajo social y administración, comparte rasgos con los centros de salud de otros países europeos y latinoamericanos.",
+      "Formación: casi todos los países de Europa exigen una formación específica tras el grado de Medicina, de duración variable.",
+      "Comunidad: en muchos países de ingresos bajos y medios, la atención primaria se apoya en agentes comunitarios de salud que trabajan junto a los equipos."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Si viaja o vive en otro país, informarse de cómo se accede al médico de familia y de si necesita inscribirse en una práctica.",
+      "Saber que, en casi todos los sistemas, el médico de familia es quien conoce su historia y coordina el resto de la atención.",
+      "En la Unión Europea, la Tarjeta Sanitaria Europea facilita la atención necesaria durante una estancia temporal.",
+      "En cualquier país, ante una emergencia, llamar al número local; en Europa, el 112."
+     ]
+    },
+    {
+     "h": "Retos globales",
+     "p": [
+      "Muchos países comparten problemas: dificultades para atraer profesionales a la medicina de familia, envejecimiento de la población y de las plantillas, zonas rurales con poca cobertura, aumento de la demanda y presión burocrática. La Declaración de Astaná pide sistemas sostenibles, con personas y comunidades empoderadas y con la acción de todos los sectores sobre los determinantes de la salud.",
+      "Otro reto es medir. El marco de la OMS y UNICEF para medir la atención primaria propone indicadores comunes para comparar países y seguir su evolución, siempre desagregados para detectar desigualdades."
+     ]
+    },
+    {
+     "h": "El papel de las organizaciones",
+     "p": [
+      "WONCA, la Organización Mundial de Médicos de Familia, agrupa a sociedades científicas de todo el mundo, entre ellas la semFYC española. Sus redes de residentes y jóvenes médicos de familia facilitan intercambios formativos entre países. Estas organizaciones elaboran definiciones de la especialidad, promueven la investigación en atención primaria y defienden su papel ante gobiernos y organismos internacionales."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la medicina de familia es igual en todas partes. Realidad: comparte valores, pero su organización, formación y financiación varían mucho entre países.",
+      "Mito: los países ricos no necesitan atención primaria fuerte. Realidad: la evidencia muestra que también en ellos una atención primaria sólida mejora los resultados y la equidad.",
+      "Mito: Astaná sustituye a Alma-Ata. Realidad: la Declaración de Astaná reafirma Alma-Ata y la adapta a los retos actuales."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué diferencia hay entre médico de familia y médico general?",
+     "a": "En muchos países son sinónimos. En España, «médico de familia» designa al especialista en Medicina Familiar y Comunitaria, formado durante una residencia de cuatro años."
+    },
+    {
+     "q": "¿Qué es WONCA?",
+     "a": "Es la Organización Mundial de Médicos de Familia, que agrupa a organizaciones nacionales de medicina de familia. Su rama europea, WONCA Europe, publica la definición europea de la especialidad."
+    },
+    {
+     "q": "¿Puedo ir a un médico de familia si estoy en otro país europeo?",
+     "a": "Durante una estancia temporal en la Unión Europea, la Tarjeta Sanitaria Europea permite recibir la atención necesaria en el sistema público del país, en sus mismas condiciones. Infórmese antes de viajar."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Family medicine around the world",
+   "resumen": "How family medicine is organised in different countries, what systems with strong primary care have in common and which global commitments support it.",
+   "lead": "Almost every country has someone who sees people at their first contact with the health system, but how that works varies greatly. Learning about other models helps us understand our own and see what works in different settings.",
+   "claves": [
+    "Family medicine, or general practice, is the specialty of first contact, continuity and comprehensive care throughout life.",
+    "The Declaration of Astana (2018), adopted at the Global Conference on Primary Health Care, renewed the commitment of Alma-Ata in 1978.",
+    "Systems with strong primary care are associated with better health outcomes and a fairer distribution of health.",
+    "Models vary: in some countries the family doctor is the compulsory gateway to specialists, while in others access is direct.",
+    "WONCA brings together family medicine organisations; its European branch updated the definition of the specialty in 2023."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Family medicine, called general practice in many countries, is the medical discipline that sees people at their first contact with the system, without limiting itself to an age, sex or organ, and that accompanies individuals, families and communities over time. WONCA Europe’s definition, revised in 2023, highlights its person-centred approach, continuity and coordination and, as a new element, planetary health and the One Health approach.",
+      "Although the core is shared, each country organises it in its own way: length of training, list size, working alone or in teams, payment methods or the role of nurses. In Spain it has been a specialty since 1978, with residency training in teaching units and work in primary care teams."
+     ]
+    },
+    {
+     "h": "Why it matters",
+     "p": [
+      "The review by Starfield, Shi and Macinko (2005) linked strong primary care with lower mortality, fewer inequalities and more efficient use of resources. Its four attributes, first contact, continuity, comprehensiveness and coordination, are useful for comparing very different systems.",
+      "In 2018, at the Global Conference on Primary Health Care in Astana (Kazakhstan), WHO Member States unanimously endorsed a declaration placing primary health care at the heart of universal health coverage. In that context, the WHO Director-General noted that at least half the world’s population lacks access to essential health services."
+     ]
+    },
+    {
+     "h": "Models in different countries",
+     "p": [
+      "Without going into figures that change every year, some recurring features can be recognised."
+     ],
+     "ul": [
+      "Gatekeeping: in countries such as the United Kingdom, the Netherlands or Spain, people usually need a referral from their family doctor to see a specialist; elsewhere they can go directly.",
+      "Registered lists: many systems assign each person a named doctor or practice, which supports continuity.",
+      "Teamwork: the Spanish primary care team model, with doctors, nurses, paediatricians, social workers and administrative staff, shares features with health centres in other European and Latin American countries.",
+      "Training: almost every European country requires specific postgraduate training after medical school, of varying length.",
+      "Community: in many low- and middle-income countries, primary care relies on community health workers working alongside clinical teams."
+     ]
+    },
+    {
+     "h": "What people can expect",
+     "ul": [
+      "If you travel or live abroad, find out how to access a family doctor and whether you need to register with a practice.",
+      "Know that, in almost every system, the family doctor is the person who knows your history and coordinates the rest of your care.",
+      "Within the European Union, the European Health Insurance Card makes it easier to get necessary care during a temporary stay.",
+      "In any country, in an emergency, call the local emergency number; in Europe, 112."
+     ]
+    },
+    {
+     "h": "Global challenges",
+     "p": [
+      "Many countries share problems: difficulty attracting doctors into family medicine, an ageing population and workforce, rural areas with poor coverage, rising demand and bureaucratic pressure. The Declaration of Astana calls for sustainable systems, empowered individuals and communities, and action across all sectors on the determinants of health.",
+      "Measurement is another challenge. The WHO and UNICEF primary health care measurement framework proposes common indicators for comparing countries and tracking progress, always disaggregated to reveal inequalities."
+     ]
+    },
+    {
+     "h": "The role of organisations",
+     "p": [
+      "WONCA, the World Organization of Family Doctors, brings together scientific societies from around the world, including Spain’s semFYC. Its networks of trainees and young family doctors support training exchanges between countries. These organisations produce definitions of the specialty, promote primary care research and advocate for its role with governments and international bodies."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: family medicine is the same everywhere. Fact: it shares values, but its organisation, training and funding vary widely between countries.",
+      "Myth: rich countries do not need strong primary care. Fact: evidence shows that strong primary care improves outcomes and equity there too.",
+      "Myth: Astana replaced Alma-Ata. Fact: the Declaration of Astana reaffirms Alma-Ata and adapts it to today’s challenges."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the difference between a family doctor and a GP?",
+     "a": "In many countries the terms are interchangeable. In Spain, family doctor refers to a specialist in Family and Community Medicine who has completed a four-year residency."
+    },
+    {
+     "q": "What is WONCA?",
+     "a": "It is the World Organization of Family Doctors, which brings together national family medicine organisations. Its European branch, WONCA Europe, publishes the European definition of the specialty."
+    },
+    {
+     "q": "Can I see a family doctor in another European country?",
+     "a": "During a temporary stay in the European Union, the European Health Insurance Card entitles you to necessary care in the country’s public system on the same terms as residents. Check before you travel."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Declaration of Astana",
+    "org": "Organización Mundial de la Salud (OMS) y UNICEF",
+    "year": 2018,
+    "url": "https://www.who.int/publications/i/item/WHO-HIS-SDS-2018.61"
+   },
+   {
+    "t": "New global commitment to primary health care for all at Astana conference",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2018,
+    "url": "https://www.who.int/news/item/25-10-2018-new-global-commitment-to-primary-health-care-for-all-at-astana-conference"
+   },
+   {
+    "t": "The European Definition of General Practice / Family Medicine. WONCA Europe 2023 Edition",
+    "org": "WONCA Europe",
+    "year": 2023,
+    "url": "https://www.woncaeurope.org/kb/european-definition-gp-fm-2023"
+   },
+   {
+    "t": "Contribution of primary care to health systems and health",
+    "org": "The Milbank Quarterly (Starfield B, Shi L, Macinko J)",
+    "year": 2005,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16202000/"
+   },
+   {
+    "t": "Primary health care measurement framework and indicators: monitoring health systems through a primary health care lens",
+    "org": "Organización Mundial de la Salud (OMS) y UNICEF",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240044210"
+   },
+   {
+    "t": "Real Decreto 3303/1978, de 29 de diciembre, de regulación de la medicina de familia y comunitaria como especialidad de la profesión médica",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 1978,
+    "url": "https://www.boe.es/eli/es/rd/1978/12/29/3303"
+   }
+  ],
+  "relacionadas": [
+   "la-especialidad-de-medicina-de-familia",
+   "historia-de-la-medicina-de-familia",
+   "docencia-y-residencia",
+   "determinantes-sociales",
+   "acceso-y-demanda"
+  ]
+ },
+ {
+  "slug_es": "prescripcion-enfermera",
+  "img_query": "nurse writing notes",
+  "foto": {
+   "id": "xDNwySMfR5I",
+   "raw": "https://images.unsplash.com/photo-1758691462814-485c3672e447?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8bnVyc2UlMjB3cml0aW5nJTIwcHJlc2NyaXB0aW9ufGVufDF8MHx8fDE3OTY0Mjg5MjJ8Mg&ixlib=rb-4.1.0",
+   "alt_en": "A clinician’s hand writing on a clipboard",
+   "alt_es": "La mano de una profesional sanitaria escribe en una carpeta",
+   "author": "Vitaly Gariev",
+   "author_url": "https://unsplash.com/@silverkblack",
+   "page": "https://unsplash.com/photos/doctor-writing-on-clipboard-in-office-xDNwySMfR5I",
+   "w": 3840,
+   "h": 2160
+  },
+  "es": {
+   "titulo": "Prescripción enfermera",
+   "resumen": "Qué medicamentos y productos sanitarios pueden indicar las enfermeras en España, cómo se regula y qué cambia para la persona.",
+   "lead": "Las enfermeras de atención primaria curan heridas, vacunan y siguen a personas con enfermedades crónicas. Poder indicar los medicamentos y productos que necesitan esas tareas evita idas y venidas, da continuidad a los cuidados y aprovecha mejor las competencias del equipo.",
+   "claves": [
+    "En España, la «prescripción enfermera» se regula como indicación, uso y autorización de dispensación de medicamentos y productos sanitarios por enfermeras.",
+    "El Real Decreto 954/2015, modificado por el Real Decreto 1302/2018, es la norma básica.",
+    "Los medicamentos no sujetos a prescripción médica y los productos sanitarios se pueden indicar de forma autónoma; los sujetos a prescripción, según protocolos y guías validados.",
+    "La enfermera necesita una acreditación emitida por el órgano competente de su comunidad autónoma.",
+    "La reforma de 2018 se alcanzó por consenso entre profesiones en el Foro Profesional previsto en la Ley 44/2003."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La prescripción enfermera es la capacidad de las enfermeras para decidir qué medicamento o producto sanitario necesita una persona en el marco de sus cuidados y autorizar que se le dispense. En España la normativa no usa la palabra «prescripción», sino «indicación, uso y autorización de dispensación».",
+      "El Real Decreto 954/2015 distingue dos situaciones. Los medicamentos no sujetos a prescripción médica y los productos sanitarios, como apósitos, material de cura o tiras reactivas, pueden indicarse de forma autónoma. Los medicamentos sujetos a prescripción médica pueden indicarse en el marco de protocolos y guías de práctica clínica y asistencial validados, que concretan cuándo hace falta un diagnóstico y una prescripción médica previos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Muchas tareas enfermeras necesitan medicamentos o productos: la cura de una úlcera, la vacunación, el control de una anticoagulación o el ajuste de un tratamiento crónico ya pautado. Si cada cambio exige pasar por otra consulta, se pierde tiempo, se fragmenta la atención y aumenta la carga del médico de familia.",
+      "La aplicación de la norma de 2015 generó desacuerdos sobre los ámbitos de cada profesión. Para resolverlos, el Real Decreto 1302/2018 se elaboró tras buscar una solución consensuada en el Foro Profesional previsto en el artículo 47 de la Ley 44/2003 de ordenación de las profesiones sanitarias. El resultado remite a los protocolos y guías la concreción de los casos que necesitan validación médica y de las tareas que medicina y enfermería hacen de forma colaborativa en el seguimiento."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "ul": [
+      "Acreditación: la enfermera debe estar acreditada por el órgano competente de su comunidad autónoma para indicar medicamentos.",
+      "Protocolos y guías: se elaboran de forma conjunta y se validan oficialmente; definen la situación clínica, los medicamentos y los criterios de derivación.",
+      "Receta: la indicación queda registrada en la historia clínica y, cuando procede, en la receta electrónica, para que la farmacia pueda dispensar.",
+      "Seguimiento: la enfermera revisa la evolución y comparte la información con el resto del equipo.",
+      "Coordinación: ante dudas, efectos adversos o criterios de derivación, se consulta con la médica o el médico de familia."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Recibir de su enfermera el material de cura o los productos que necesita sin una consulta médica adicional.",
+      "Que la enfermera le explique para qué sirve cada producto o medicamento, cómo usarlo y qué vigilar.",
+      "Que la información quede en su historia clínica y la conozca todo el equipo.",
+      "Que, si su situación lo requiere, se coordine con su médico o médica sin que usted tenga que hacer de intermediario.",
+      "Poder preguntar siempre quién ha indicado un tratamiento y por qué."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La prescripción enfermera funciona cuando el equipo comparte objetivos y confía en las competencias de cada profesión. Medicina y enfermería pactan circuitos, revisan juntos los casos complejos y usan los mismos protocolos. La farmacia comunitaria y los servicios de farmacia de atención primaria colaboran en la seguridad, por ejemplo vigilando interacciones o duplicidades.",
+      "Otros países, como el Reino Unido, cuentan con modelos de prescripción enfermera más amplios y con larga trayectoria; la experiencia internacional muestra que la formación, la acreditación y los protocolos claros son claves para la seguridad."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte con su enfermera si una herida no mejora, aumenta el dolor o el material indicado le causa molestias.",
+      "Consulte si nota efectos que le preocupan tras empezar un medicamento o producto nuevo.",
+      "Llame al 112 si tiene una reacción alérgica grave tras un medicamento o una vacuna: hinchazón de cara o lengua, dificultad para respirar o mareo intenso."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: las enfermeras pueden recetar cualquier medicamento. Realidad: los sujetos a prescripción médica solo pueden indicarse según protocolos y guías validados y con acreditación.",
+      "Mito: la prescripción enfermera resta papel al médico. Realidad: ordena el trabajo compartido y libera tiempo médico para los problemas que lo necesitan.",
+      "Mito: es menos seguro. Realidad: la norma exige formación, acreditación, protocolos conjuntos y registro en la historia clínica."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puede mi enfermera darme una receta?",
+     "a": "Puede indicar y autorizar la dispensación de medicamentos no sujetos a prescripción y de productos sanitarios. Para medicamentos sujetos a prescripción médica, solo en los supuestos de protocolos y guías validados y si está acreditada."
+    },
+    {
+     "q": "¿Qué es la acreditación enfermera para indicar medicamentos?",
+     "a": "Es el reconocimiento, emitido por la comunidad autónoma, de que la enfermera cumple los requisitos del Real Decreto 954/2015 para indicar, usar y autorizar la dispensación de medicamentos."
+    },
+    {
+     "q": "¿Cambia algo para mí en la farmacia?",
+     "a": "Normalmente no. La farmacia dispensa con la orden enfermera o la receta electrónica correspondiente, igual que con una receta médica."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Nurse prescribing",
+   "resumen": "Which medicines and medical devices nurses in Spain can authorise, how Royal Decrees 954/2015 and 1302/2018 regulate this and what it means for patients.",
+   "lead": "Primary care nurses dress wounds, vaccinate and follow up people with long-term conditions. Being able to authorise the medicines and products those tasks require avoids back-and-forth, gives continuity to care and makes better use of the team’s skills.",
+   "claves": [
+    "In Spain, nurse prescribing is regulated as the indication, use and authorisation of dispensing of medicines and medical devices by nurses.",
+    "Royal Decree 954/2015, amended by Royal Decree 1302/2018, is the core regulation.",
+    "Non-prescription medicines and medical devices can be indicated autonomously; prescription-only medicines, according to validated protocols and guidelines.",
+    "Nurses need accreditation issued by the competent authority of their region.",
+    "The 2018 reform was reached by consensus between professions in the Professional Forum set up under Law 44/2003."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Nurse prescribing is the ability of nurses to decide which medicine or medical device a person needs as part of their care and to authorise its dispensing. Spanish law does not use the word prescription but rather indication, use and authorisation of dispensing.",
+      "Royal Decree 954/2015 distinguishes two situations. Non-prescription medicines and medical devices, such as dressings, wound care materials or test strips, can be indicated autonomously. Prescription-only medicines can be indicated within validated clinical and care protocols and guidelines, which specify when a prior medical diagnosis and prescription are needed."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Many nursing tasks need medicines or products: dressing an ulcer, vaccinating, monitoring anticoagulation or adjusting an established long-term treatment. If every change requires another appointment, time is lost, care is fragmented and the family doctor’s workload grows.",
+      "Implementation of the 2015 regulation led to disagreements over each profession’s scope. To resolve them, Royal Decree 1302/2018 was drafted after seeking a consensus solution in the Professional Forum provided for in Article 47 of Law 44/2003 on the health professions. The result leaves it to protocols and guidelines to specify which cases need medical validation and which follow-up tasks doctors and nurses carry out collaboratively."
+     ]
+    },
+    {
+     "h": "How it works",
+     "ul": [
+      "Accreditation: nurses must be accredited by their region’s competent authority to indicate medicines.",
+      "Protocols and guidelines: drawn up jointly and officially validated; they define the clinical situation, the medicines and the referral criteria.",
+      "Prescription: the indication is recorded in the clinical record and, where applicable, in the e-prescription system so the pharmacy can dispense.",
+      "Follow-up: the nurse reviews progress and shares information with the rest of the team.",
+      "Coordination: for doubts, adverse effects or referral criteria, the nurse consults the family doctor."
+     ]
+    },
+    {
+     "h": "What people can expect",
+     "ul": [
+      "To receive wound care materials or other products they need from their nurse without an extra medical appointment.",
+      "For the nurse to explain what each product or medicine is for, how to use it and what to watch for.",
+      "For the information to be recorded in their clinical record and known to the whole team.",
+      "That, if their situation requires it, the nurse coordinates with the doctor without the patient acting as go-between.",
+      "To be able to ask at any time who started a treatment and why."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Nurse prescribing works when the team shares goals and trusts each profession’s skills. Doctors and nurses agree pathways, review complex cases together and use the same protocols. Community pharmacies and primary care pharmacy services contribute to safety, for example by checking for interactions or duplications.",
+      "Other countries, such as the United Kingdom, have broader and long-established nurse prescribing models; international experience shows that training, accreditation and clear protocols are key to safety."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "See your nurse if a wound is not healing, pain increases or the prescribed material causes discomfort.",
+      "Seek advice if you notice worrying effects after starting a new medicine or product.",
+      "Call your local emergency number (112 in Europe) if you have a severe allergic reaction after a medicine or vaccine: swelling of the face or tongue, difficulty breathing or severe dizziness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: nurses can prescribe any medicine. Fact: prescription-only medicines can only be indicated under validated protocols and guidelines and with accreditation.",
+      "Myth: nurse prescribing diminishes the doctor’s role. Fact: it organises shared work and frees medical time for problems that need it.",
+      "Myth: it is less safe. Fact: the regulation requires training, accreditation, joint protocols and recording in the clinical record."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can my nurse give me a prescription?",
+     "a": "Nurses can indicate and authorise dispensing of non-prescription medicines and medical devices. For prescription-only medicines, only in the situations covered by validated protocols and guidelines and if they are accredited."
+    },
+    {
+     "q": "What is nurse accreditation to indicate medicines?",
+     "a": "It is recognition, issued by the regional authority, that the nurse meets the requirements of Royal Decree 954/2015 to indicate, use and authorise dispensing of medicines."
+    },
+    {
+     "q": "Does anything change for me at the pharmacy?",
+     "a": "Usually not. The pharmacy dispenses on the basis of the nurse’s order or the corresponding e-prescription, just as with a doctor’s prescription."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Real Decreto 954/2015, de 23 de octubre, por el que se regula la indicación, uso y autorización de dispensación de medicamentos y productos sanitarios de uso humano por parte de los enfermeros (texto consolidado)",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2015,
+    "url": "https://www.boe.es/eli/es/rd/2015/10/23/954/con"
+   },
+   {
+    "t": "Real Decreto 1302/2018, de 22 de octubre, por el que se modifica el Real Decreto 954/2015, de 23 de octubre, por el que se regula la indicación, uso y autorización de dispensación de medicamentos y productos sanitarios de uso humano por parte de los enfermeros",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2018,
+    "url": "https://www.boe.es/eli/es/rd/2018/10/22/1302"
+   },
+   {
+    "t": "Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2003,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21340"
+   },
+   {
+    "t": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2003,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715"
+   }
+  ],
+  "relacionadas": [
+   "enfermeria-y-cronicidad",
+   "curas-y-heridas",
+   "uso-prudente-de-medicamentos",
+   "receta-y-plan-de-medicacion",
+   "trabajo-con-enfermeria-y-equipo"
+  ]
+ },
+ {
+  "slug_es": "medicina-basada-en-la-evidencia",
+  "img_query": "medical research papers",
+  "foto": {
+   "id": "snNHKZ-mGfE",
+   "raw": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8c3RhY2slMjBvZiUyMHNjaWVudGlmaWMlMjBwYXBlcnN8ZW58MXwwfHx8MTc5NjQyODkyNHwy&ixlib=rb-4.1.0",
+   "alt_en": "Stacks of paper documents and file folders",
+   "alt_es": "Pilas de documentos y carpetas",
+   "author": "Wesley Tingey",
+   "author_url": "https://unsplash.com/@wesleyphotography",
+   "page": "https://unsplash.com/photos/stacks-of-paper-documents-and-file-folders-snNHKZ-mGfE",
+   "w": 6000,
+   "h": 4000
+  },
+  "es": {
+   "titulo": "Medicina basada en la evidencia",
+   "resumen": "Qué es la medicina basada en la evidencia, cómo integra investigación, experiencia clínica y preferencias de la persona y cómo se aplica en consulta.",
+   "lead": "La medicina basada en la evidencia no consiste en seguir recetas ni en obedecer a los ensayos clínicos. Es una forma de decidir que combina la mejor investigación disponible con la experiencia de quien atiende y con los valores de la persona atendida.",
+   "claves": [
+    "Sackett y colaboradores la definieron en 1996 como el uso consciente, explícito y juicioso de la mejor evidencia actual para decidir sobre la atención de cada paciente.",
+    "Integra tres elementos: la investigación de calidad, la experiencia clínica y las preferencias y circunstancias de la persona.",
+    "El método parte de una pregunta clínica bien formulada, busca la evidencia, la evalúa críticamente y la aplica al caso concreto.",
+    "Las guías de práctica clínica y las recomendaciones de «no hacer» son herramientas que resumen la evidencia para el día a día.",
+    "No sustituye el juicio clínico: la evidencia informa, pero la decisión se toma con la persona."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "En un editorial publicado en el BMJ en 1996, David Sackett y su equipo definieron la medicina basada en la evidencia como el uso consciente, explícito y juicioso de la mejor evidencia actual en la toma de decisiones sobre la atención a cada paciente. Explicaron que practicarla supone integrar la experiencia clínica individual con la mejor evidencia externa procedente de la investigación sistemática.",
+      "Por experiencia clínica entendían la competencia y el juicio que cada profesional adquiere con la práctica, y que se nota en diagnósticos más certeros y en una mayor atención a las preferencias de las personas. Por evidencia externa, la investigación clínicamente relevante sobre la precisión de las pruebas diagnósticas, el pronóstico y la eficacia y seguridad de los tratamientos."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "En atención primaria se atienden problemas muy variados, a menudo en fases iniciales y en personas con varias enfermedades a la vez, mientras que muchos ensayos se hacen en poblaciones seleccionadas de hospital. Saber leer la evidencia y adaptarla a cada persona es especialmente importante para evitar tanto la infrautilización de intervenciones eficaces como el exceso de pruebas y tratamientos.",
+      "La variabilidad no justificada en la práctica, documentada en España por el Atlas de Variaciones en la Práctica Médica, y las recomendaciones de «no hacer» de las sociedades científicas dentro del proyecto Compromiso por la Calidad muestran la distancia que a veces hay entre lo que sabemos y lo que hacemos."
+     ]
+    },
+    {
+     "h": "Cómo se aplica: los cinco pasos",
+     "ul": [
+      "Preguntar: convertir la duda en una pregunta estructurada, por ejemplo con el formato PICO (paciente, intervención, comparación y resultado).",
+      "Buscar: empezar por fuentes que ya resumen la evidencia, como guías de práctica clínica de calidad y revisiones sistemáticas, antes que por estudios aislados.",
+      "Evaluar: valorar la validez, la importancia de los resultados y su aplicabilidad mediante lectura crítica.",
+      "Aplicar: integrar la evidencia con la situación clínica, el contexto y las preferencias de la persona, a menudo mediante decisiones compartidas.",
+      "Evaluar el resultado: revisar si la decisión funcionó y aprender para la siguiente vez."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar qué beneficios y qué riesgos tiene una prueba o un tratamiento y qué pasaría si no se hace.",
+      "Pedir que le expliquen los beneficios en cifras comprensibles, como cuántas personas de cada cien se benefician.",
+      "Contar qué le importa: sus objetivos, sus miedos y sus circunstancias forman parte de la decisión.",
+      "Desconfiar de remedios que prometen mucho sin estudios que los respalden.",
+      "Usar fuentes de información de calidad y comentarlas con su equipo de atención primaria."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Las sesiones clínicas, los clubes de lectura y las comisiones de farmacia o de calidad son espacios donde el equipo revisa la evidencia y acuerda cómo aplicarla. El programa formativo de Medicina Familiar y Comunitaria aprobado en 2024 incluye entre las competencias del residente la formación en investigación y el manejo de la información científica.",
+      "Enfermería, fisioterapia, farmacia y el resto de profesiones de atención primaria también basan su práctica en la evidencia; compartir fuentes y criterios evita mensajes contradictorios."
+     ]
+    },
+    {
+     "h": "Límites y críticas",
+     "p": [
+      "La evidencia no siempre existe, a veces es de baja calidad o no incluye a personas como la que se atiende, por ejemplo mayores con multimorbilidad. Las guías pueden contradecirse o estar influidas por conflictos de interés. Y aplicar guías de una en una a una persona con varias enfermedades puede llevar a una polifarmacia excesiva.",
+      "Por eso el propio editorial de 1996 insistía en que la evidencia externa puede informar, pero nunca sustituir, la experiencia clínica individual, que decide si la evidencia se aplica al paciente concreto y cómo integrarla en la decisión."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la medicina basada en la evidencia es «medicina de libro de recetas». Realidad: exige juicio clínico y tener en cuenta las preferencias de cada persona.",
+      "Mito: solo cuentan los ensayos clínicos. Realidad: el mejor diseño depende de la pregunta; para el pronóstico o el diagnóstico se usan otros tipos de estudio.",
+      "Mito: es una herramienta para recortar gastos. Realidad: su objetivo es mejorar la atención; a veces implica hacer menos y otras veces hacer más."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Qué significa «nivel de evidencia» en una guía?",
+     "a": "Indica la confianza que se puede tener en los estudios que apoyan una recomendación. Sistemas como GRADE distinguen además la calidad de la evidencia y la fuerza de la recomendación."
+    },
+    {
+     "q": "¿Por qué cambian las recomendaciones con los años?",
+     "a": "Porque aparecen estudios nuevos que mejoran o corrigen lo que se sabía. Cambiar una recomendación ante nueva evidencia es una señal de rigor, no de improvisación."
+    },
+    {
+     "q": "Si un tratamiento funciona en un estudio, ¿funcionará en mí?",
+     "a": "No necesariamente. Los resultados de los estudios son promedios. Su profesional valora si usted se parece a las personas estudiadas y qué beneficio y riesgo cabe esperar en su caso."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Evidence-based medicine",
+   "resumen": "What evidence-based medicine is, how it combines scientific evidence, clinical expertise and the person’s preferences and how it is used in practice.",
+   "lead": "Evidence-based medicine is not about following recipes or obeying clinical trials. It is a way of making decisions that combines the best available research with the clinician’s expertise and the values of the person being cared for.",
+   "claves": [
+    "Sackett and colleagues defined it in 1996 as the conscientious, explicit and judicious use of current best evidence in making decisions about the care of individual patients.",
+    "It brings together three elements: high-quality research, clinical expertise and the person’s preferences and circumstances.",
+    "The method starts with a well-framed clinical question, searches for evidence, appraises it critically and applies it to the individual case.",
+    "Clinical guidelines and do-not-do recommendations are tools that summarise evidence for everyday practice.",
+    "It does not replace clinical judgement: evidence informs, but decisions are made with the person."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "In an editorial published in the BMJ in 1996, David Sackett and colleagues defined evidence-based medicine as the conscientious, explicit and judicious use of current best evidence in making decisions about the care of individual patients. They explained that practising it means integrating individual clinical expertise with the best available external evidence from systematic research.",
+      "By clinical expertise they meant the proficiency and judgement each clinician acquires through practice, reflected in more accurate diagnosis and greater attention to people’s preferences. By external evidence, clinically relevant research on the accuracy of diagnostic tests, prognosis and the efficacy and safety of treatments."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care deals with a wide range of problems, often at an early stage and in people with several conditions, while many trials are carried out in selected hospital populations. Knowing how to read the evidence and adapt it to each person is especially important to avoid both underuse of effective interventions and excessive tests and treatments.",
+      "Unwarranted variation in practice, documented in Spain by the Atlas of Variations in Medical Practice, and the do-not-do recommendations from scientific societies in the Commitment to Quality project show the gap that sometimes exists between what we know and what we do."
+     ]
+    },
+    {
+     "h": "How it is applied: the five steps",
+     "ul": [
+      "Ask: turn the uncertainty into a structured question, for example using the PICO format (patient, intervention, comparison and outcome).",
+      "Search: start with sources that already summarise the evidence, such as high-quality guidelines and systematic reviews, before individual studies.",
+      "Appraise: assess validity, the importance of the results and their applicability through critical appraisal.",
+      "Apply: integrate the evidence with the clinical situation, the context and the person’s preferences, often through shared decision-making.",
+      "Evaluate: check whether the decision worked and learn for next time."
+     ]
+    },
+    {
+     "h": "What people can do",
+     "ul": [
+      "Ask about the benefits and risks of a test or treatment and what would happen if it is not done.",
+      "Ask for benefits to be explained in understandable figures, such as how many people out of a hundred benefit.",
+      "Say what matters to you: your goals, fears and circumstances are part of the decision.",
+      "Be wary of remedies that promise a lot without studies to back them.",
+      "Use good-quality information sources and discuss them with your primary care team."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Clinical meetings, journal clubs and pharmacy or quality committees are spaces where the team reviews evidence and agrees how to apply it. The Family and Community Medicine training programme approved in Spain in 2024 includes research training and the handling of scientific information among residents’ competences.",
+      "Nurses, physiotherapists, pharmacists and other primary care professionals also base their practice on evidence; sharing sources and criteria avoids contradictory messages."
+     ]
+    },
+    {
+     "h": "Limits and criticisms",
+     "p": [
+      "Evidence does not always exist, is sometimes of low quality or does not include people like the one being cared for, such as older people with multimorbidity. Guidelines can contradict each other or be influenced by conflicts of interest. And applying single-disease guidelines one by one to a person with several conditions can lead to excessive polypharmacy.",
+      "That is why the 1996 editorial itself stressed that external evidence can inform, but never replace, individual clinical expertise, which decides whether the evidence applies to the individual patient and how to integrate it into the decision."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: evidence-based medicine is cookbook medicine. Fact: it requires clinical judgement and attention to each person’s preferences.",
+      "Myth: only clinical trials count. Fact: the best design depends on the question; other study types are used for prognosis or diagnosis.",
+      "Myth: it is a tool for cutting costs. Fact: its aim is better care; sometimes that means doing less, and sometimes doing more."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What does level of evidence mean in a guideline?",
+     "a": "It shows how much confidence can be placed in the studies supporting a recommendation. Systems such as GRADE also distinguish the quality of the evidence from the strength of the recommendation."
+    },
+    {
+     "q": "Why do recommendations change over the years?",
+     "a": "Because new studies improve or correct what was known. Changing a recommendation in light of new evidence is a sign of rigour, not improvisation."
+    },
+    {
+     "q": "If a treatment works in a study, will it work for me?",
+     "a": "Not necessarily. Study results are averages. Your clinician considers whether you resemble the people studied and what benefit and risk you can expect."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Evidence based medicine: what it is and what it isn't",
+    "org": "BMJ (Sackett DL, Rosenberg WMC, Gray JAM, Haynes RB, Richardson WS)",
+    "year": 1996,
+    "url": "https://www.bmj.com/content/312/7023/71"
+   },
+   {
+    "t": "Recomendaciones de las sociedades científicas. Compromiso por la Calidad de las Sociedades Científicas en España",
+    "org": "Ministerio de Sanidad / Portal de Salud de Castilla y León",
+    "year": 2013,
+    "url": "https://www.saludcastillayleon.es/profesionales/en/compromiso-calidad-sociedades-cientificas-espana/recomendaciones-sociedades-cientificas"
+   },
+   {
+    "t": "Atlas VPM: two decades informing on unwarranted variations in health care in Spain",
+    "org": "Atlas de Variaciones en la Práctica Médica (Instituto Aragonés de Ciencias de la Salud)",
+    "year": 2024,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11264760/"
+   },
+   {
+    "t": "Orden PJC/798/2024, de 26 de julio, por la que se aprueba y publica el programa formativo de la especialidad de Medicina Familiar y Comunitaria, los criterios de evaluación de los especialistas en formación y los requisitos de acreditación de las Unidades Docentes Multiprofesionales de Atención Familiar y Comunitaria",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2024,
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15685"
+   },
+   {
+    "t": "The European Definition of General Practice / Family Medicine. WONCA Europe 2023 Edition",
+    "org": "WONCA Europe",
+    "year": 2023,
+    "url": "https://www.woncaeurope.org/kb/european-definition-gp-fm-2023"
+   }
+  ],
+  "relacionadas": [
+   "lectura-critica",
+   "investigacion-en-atencion-primaria",
+   "decisiones-compartidas",
+   "variabilidad-de-la-practica",
+   "recomendaciones-no-hacer"
+  ]
+ },
+ {
+  "slug_es": "tutoria-y-feedback",
+  "img_query": "mentoring conversation",
+  "foto": {
+   "id": "eF7HN40WbAQ",
+   "raw": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8bWVudG9yJTIwY29udmVyc2F0aW9uJTIwdHdvJTIwcGVvcGxlfGVufDF8MHx8fDE3OTY0Mjg5MjJ8Mg&ixlib=rb-4.1.0",
+   "alt_en": "Two women talking while sitting on chairs",
+   "alt_es": "Dos mujeres conversan sentadas",
+   "author": "Christina @ wocintechchat.com M",
+   "author_url": "https://unsplash.com/@wocintechchat",
+   "page": "https://unsplash.com/photos/two-women-sitting-on-chair-eF7HN40WbAQ",
+   "w": 5607,
+   "h": 3738
+  },
+  "es": {
+   "titulo": "Tutoría y feedback",
+   "resumen": "Cómo funciona la tutoría de residentes y estudiantes en atención primaria y cómo dar un feedback útil, concreto y orientado a mejorar.",
+   "lead": "Gran parte de lo que se aprende en atención primaria se aprende en la consulta, al lado de alguien con experiencia. La tutoría da estructura a ese aprendizaje y el feedback bien dado es la herramienta que lo hace avanzar.",
+   "claves": [
+    "El Real Decreto 183/2008 regula la figura del tutor de residentes y el principio de asunción progresiva de responsabilidades.",
+    "La tutoría combina supervisión clínica, planificación del aprendizaje, entrevistas periódicas y evaluación formativa.",
+    "Jack Ende describió en 1983 el feedback como información sobre el desempeño destinada a orientar el desempeño futuro.",
+    "Ende insistió en separar el feedback de la evaluación y en centrarlo en conductas observables, no en la persona.",
+    "Un buen feedback es oportuno, concreto, en pequeñas dosis y con lenguaje no enjuiciador."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La tutoría es la relación docente entre una persona con experiencia y otra en formación, sea estudiante o residente. En la formación sanitaria especializada en España, el Real Decreto 183/2008 establece la figura del tutor, las comisiones de docencia, la evaluación y el principio de asunción progresiva de responsabilidades: el residente va ganando autonomía a medida que demuestra competencia, con una supervisión que se reduce de forma gradual.",
+      "El feedback, o retroalimentación, es una pieza central de la tutoría. En un artículo clásico publicado en JAMA en 1983, Jack Ende lo definió como la información sobre el desempeño de un estudiante o residente que se ofrece con la intención de guiar su desempeño futuro. Señaló que, aunque es clave para adquirir habilidades clínicas, a menudo se omite o se hace mal."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "En la consulta de familia se aprenden cosas que no están en los libros: cómo explorar las preocupaciones de una persona, cómo manejar la incertidumbre, cómo decir que no a una prueba innecesaria o cómo acompañar a lo largo de los años. Estas competencias se adquieren observando, practicando y recibiendo feedback.",
+      "El programa formativo de Medicina Familiar y Comunitaria aprobado en 2024 refuerza la evaluación formativa a lo largo de los cuatro años de residencia, y la tutoría también es esencial para estudiantes de grado y para residentes de enfermería familiar y comunitaria y de otras especialidades que rotan por los centros de salud."
+     ]
+    },
+    {
+     "h": "Cómo se da un buen feedback",
+     "p": [
+      "A partir del trabajo de Ende y de modelos posteriores, como las reglas de Pendleton, se han difundido algunas pautas prácticas."
+     ],
+     "ul": [
+      "Acordar objetivos de aprendizaje al principio, para que el feedback tenga un marco común.",
+      "Observar directamente: consultas presenciales, grabadas con consentimiento o revisión de historias clínicas.",
+      "Darlo pronto y en un lugar adecuado, sin pacientes delante y con tiempo suficiente.",
+      "Empezar preguntando a la persona cómo lo ha vivido y qué cambiaría.",
+      "Describir conductas concretas y observables, no rasgos de personalidad: «interrumpiste a la paciente al minuto» en lugar de «eres impaciente».",
+      "Limitarse a pocos puntos en cada ocasión y acordar un plan de mejora concreto."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona atendida",
+     "ul": [
+      "Que se le pida permiso para que una persona en formación esté presente o la atienda.",
+      "Poder decir que no, sin que eso afecte a su atención.",
+      "Que la persona en formación esté supervisada y que la responsabilidad final esté clara.",
+      "Que, si se graba una consulta con fines docentes, se le informe y se pida su consentimiento por escrito."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La tutoría no es solo cosa del tutor. Todo el equipo de atención primaria, incluidos enfermería, trabajo social y personal administrativo, enseña con su ejemplo y puede dar feedback útil. Los centros acreditados para la docencia cuentan con unidades docentes que coordinan la formación y apoyan a los tutores.",
+      "La Ley 44/2003 de ordenación de las profesiones sanitarias reconoce la docencia como una función de los profesionales. Reconocer el tiempo de tutoría en las agendas y formar a los tutores en técnicas docentes es clave para que la tutoría no dependa solo del voluntarismo."
+     ]
+    },
+    {
+     "h": "Retos y errores frecuentes",
+     "ul": [
+      "Confundir feedback con evaluación final: el feedback es para aprender, no para poner nota.",
+      "El «sándwich» automático, en el que la crítica queda escondida entre elogios genéricos y no se entiende.",
+      "Feedback vago, como «muy bien» o «tienes que mejorar», que no dice qué hacer distinto.",
+      "Falta de tiempo y de observación directa, que lleva a opinar sin datos.",
+      "No pedir feedback al tutor: la relación docente mejora cuando la retroalimentación va en ambas direcciones."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: dar feedback es criticar. Realidad: también es reconocer lo que se hace bien para que se repita.",
+      "Mito: el residente aprende solo viendo pacientes. Realidad: sin supervisión y feedback, se repiten los errores y se pierde aprendizaje.",
+      "Mito: un buen clínico es automáticamente un buen tutor. Realidad: enseñar es una competencia que también se aprende y se entrena."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo negarme a que me atienda un residente o estudiante?",
+     "a": "Sí. Tiene derecho a decidir si una persona en formación está presente o le atiende, y su decisión no afectará a la calidad de la atención que reciba."
+    },
+    {
+     "q": "¿Qué diferencia hay entre feedback y evaluación?",
+     "a": "El feedback es información continua para mejorar, centrada en conductas concretas. La evaluación resume el progreso en un momento dado y puede tener consecuencias formales."
+    },
+    {
+     "q": "¿Quién supervisa a un residente de medicina de familia?",
+     "a": "Su tutor o tutora y el resto de especialistas del equipo, con una supervisión que disminuye de forma progresiva según el año de residencia y la competencia demostrada."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Mentoring and feedback",
+   "resumen": "How mentoring of trainees and students works in primary care and how to give useful feedback: specific, based on observation and aimed at improvement.",
+   "lead": "Much of what is learnt in primary care is learnt in the consulting room, alongside someone with experience. Mentoring gives that learning structure, and well-delivered feedback is the tool that moves it forward.",
+   "claves": [
+    "Spain’s Royal Decree 183/2008 regulates the role of the trainee’s tutor and the principle of progressively increasing responsibility.",
+    "Mentoring combines clinical supervision, learning plans, regular meetings and formative assessment.",
+    "In 1983 Jack Ende described feedback as information about performance intended to guide future performance.",
+    "Ende stressed separating feedback from evaluation and focusing it on observable behaviours, not on the person.",
+    "Good feedback is timely, specific, given in small amounts and in non-judgemental language."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Mentoring, or clinical tutoring, is the teaching relationship between an experienced professional and someone in training, whether a student or a resident. In Spanish specialty training, Royal Decree 183/2008 sets out the role of the tutor, teaching committees, assessment and the principle of progressively increasing responsibility: residents gain autonomy as they demonstrate competence, with supervision reduced gradually.",
+      "Feedback is a central part of mentoring. In a classic article published in JAMA in 1983, Jack Ende defined it as information about a student’s or resident’s performance offered with the intention of guiding their future performance. He noted that, although it is key to acquiring clinical skills, it is often omitted or handled poorly."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "The family practice consultation teaches things that are not in textbooks: how to explore a person’s concerns, how to manage uncertainty, how to say no to an unnecessary test or how to accompany someone over the years. These skills are acquired by observing, practising and receiving feedback.",
+      "The Family and Community Medicine training programme approved in Spain in 2024 strengthens formative assessment throughout the four years of residency, and mentoring is also essential for medical students and for family and community nursing residents and trainees from other specialties who rotate through health centres."
+     ]
+    },
+    {
+     "h": "How to give good feedback",
+     "p": [
+      "Building on Ende’s work and later models such as Pendleton’s rules, several practical guidelines have become widespread."
+     ],
+     "ul": [
+      "Agree learning goals at the outset so that feedback has a shared framework.",
+      "Observe directly: live consultations, recordings made with consent, or review of clinical records.",
+      "Give it promptly and in a suitable setting, without patients present and with enough time.",
+      "Start by asking the learner how it went for them and what they would change.",
+      "Describe specific, observable behaviours rather than personality traits: you interrupted the patient after a minute, rather than you are impatient.",
+      "Limit yourself to a few points each time and agree a concrete improvement plan."
+     ]
+    },
+    {
+     "h": "What patients can expect",
+     "ul": [
+      "To be asked for permission before a trainee is present or sees them.",
+      "To be able to say no without it affecting their care.",
+      "That the trainee is supervised and final responsibility is clear.",
+      "That, if a consultation is recorded for teaching, they are informed and asked for written consent."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Mentoring is not only the tutor’s job. The whole primary care team, including nurses, social workers and administrative staff, teaches by example and can give useful feedback. Centres accredited for training are supported by teaching units that coordinate training and help tutors.",
+      "Spain’s Law 44/2003 on the health professions recognises teaching as one of the functions of health professionals. Protecting teaching time in schedules and training tutors in educational techniques are key so that mentoring does not depend on goodwill alone."
+     ]
+    },
+    {
+     "h": "Challenges and common mistakes",
+     "ul": [
+      "Confusing feedback with final assessment: feedback is for learning, not for grading.",
+      "The automatic feedback sandwich, where criticism is hidden between generic praise and gets lost.",
+      "Vague feedback, such as very good or you need to improve, which does not say what to do differently.",
+      "Lack of time and direct observation, leading to opinions without data.",
+      "Not asking the tutor for feedback: the teaching relationship improves when feedback flows both ways."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: giving feedback means criticising. Fact: it also means recognising what is done well so that it is repeated.",
+      "Myth: trainees learn just by seeing patients. Fact: without supervision and feedback, mistakes are repeated and learning is lost.",
+      "Myth: a good clinician is automatically a good tutor. Fact: teaching is a skill that can be learnt and practised."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I refuse to be seen by a trainee or student?",
+     "a": "Yes. You have the right to decide whether a trainee is present or sees you, and your decision will not affect the quality of your care."
+    },
+    {
+     "q": "What is the difference between feedback and assessment?",
+     "a": "Feedback is ongoing information for improvement, focused on specific behaviours. Assessment summarises progress at a given point and may have formal consequences."
+    },
+    {
+     "q": "Who supervises a family medicine resident?",
+     "a": "Their tutor and the other specialists in the team, with supervision decreasing progressively according to the year of training and the competence demonstrated."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Feedback in clinical medical education",
+    "org": "JAMA (Ende J)",
+    "year": 1983,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6876333/"
+   },
+   {
+    "t": "Real Decreto 183/2008, de 8 de febrero, por el que se determinan y clasifican las especialidades en Ciencias de la Salud y se desarrollan determinados aspectos del sistema de formación sanitaria especializada",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2008,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-3176"
+   },
+   {
+    "t": "Orden PJC/798/2024, de 26 de julio, por la que se aprueba y publica el programa formativo de la especialidad de Medicina Familiar y Comunitaria, los criterios de evaluación de los especialistas en formación y los requisitos de acreditación de las Unidades Docentes Multiprofesionales de Atención Familiar y Comunitaria",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2024,
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15685"
+   },
+   {
+    "t": "Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2003,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21340"
+   }
+  ],
+  "relacionadas": [
+   "docencia-y-residencia",
+   "la-especialidad-de-medicina-de-familia",
+   "entrevista-clinica",
+   "bienestar-profesional",
+   "trabajo-en-equipo-y-liderazgo"
+  ]
+ }
+]

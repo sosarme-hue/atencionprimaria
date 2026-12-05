@@ -1,0 +1,932 @@
+[
+ {
+  "slug_es": "acuerdos-de-gestion-clinica",
+  "img_query": "healthcare team meeting",
+  "foto": {
+   "id": "O2o1hzDA7iE",
+   "raw": "https://images.unsplash.com/photo-1551135049-8a33b5883817?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8dGVhbSUyMG1lZXRpbmclMjBzaWduaW5nJTIwYWdyZWVtZW50fGVufDF8MHx8fDE3OTY0Mjg5MTZ8Mg&ixlib=rb-4.1.0",
+   "alt_en": "A team reviewing a document together around a table",
+   "alt_es": "Un equipo revisa un documento en torno a una mesa",
+   "author": "Sebastian Herrmann",
+   "author_url": "https://unsplash.com/@officestock",
+   "page": "https://unsplash.com/photos/four-men-looking-to-the-paper-on-table-O2o1hzDA7iE",
+   "w": 5184,
+   "h": 3456
+  },
+  "es": {
+   "titulo": "Acuerdos de gestión clínica",
+   "resumen": "Qué son los acuerdos de gestión y contratos programa en atención primaria, qué objetivos fijan y cómo usarlos para mejorar sin distorsionar la práctica.",
+   "lead": "Cada año, muchos equipos de atención primaria pactan con su dirección unos objetivos, unos indicadores y unos recursos. Bien diseñados, estos acuerdos ordenan prioridades y dan voz a los profesionales; mal diseñados, convierten la consulta en una carrera por cifras.",
+   "claves": [
+    "Un acuerdo de gestión clínica es un compromiso pactado, normalmente anual, entre un equipo de atención primaria y su dirección, con objetivos, indicadores y recursos.",
+    "En España reciben nombres distintos según la comunidad: acuerdos de gestión clínica, contratos programa, acuerdos de gestión y resultados o pactos de objetivos.",
+    "El ciclo típico incluye análisis de la situación, fijación de objetivos, seguimiento a mitad de periodo y evaluación final.",
+    "Los objetivos deben combinar accesibilidad, calidad clínica, seguridad, eficiencia y experiencia de las personas, no solo actividad.",
+    "Si los incentivos dependen solo de cifras, aumenta el riesgo de efectos no deseados como el sobretratamiento o la selección de a quién se registra."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Un acuerdo de gestión clínica es un documento en el que un equipo de atención primaria y la dirección de su área o distrito se comprometen a alcanzar unos resultados concretos durante un periodo, casi siempre un año. Recoge un análisis del punto de partida, los objetivos priorizados, los indicadores con los que se medirán y, a menudo, los recursos o incentivos asociados.",
+      "La idea de fondo es acercar las decisiones de gestión a quienes atienden a la población. En vez de que la organización imponga metas desde arriba, el equipo participa en elegirlas y asume la responsabilidad de su seguimiento. En Aragón, por ejemplo, los acuerdos de gestión clínica de atención primaria se rigen por el Decreto 174/2010 y se pactan para un año; en Andalucía, el Servicio Andaluz de Salud firma un contrato programa con cada distrito, que a su vez firma acuerdos con sus unidades de gestión clínica."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria tiene que equilibrar muchas tareas a la vez: atender la demanda del día, seguir a las personas con enfermedades crónicas, hacer prevención, atender en domicilio y trabajar con la comunidad. Sin prioridades explícitas, lo urgente desplaza a lo importante. Un buen acuerdo ayuda a decidir qué se quiere mejorar este año y cómo se sabrá si se ha conseguido.",
+      "La Ley 16/2003 de cohesión y calidad del Sistema Nacional de Salud sitúa la mejora de la calidad y la evaluación de resultados entre los fines del sistema. El marco de medición de la atención primaria de la OMS y UNICEF (2022) recuerda que los indicadores deben servir para mejorar y para vigilar la equidad, no solo para rendir cuentas."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "p": [
+      "El ciclo se repite cada año y, cuando funciona bien, se parece mucho a un ciclo de mejora continua."
+     ],
+     "ul": [
+      "Análisis de la situación: población asignada, recursos, resultados del año anterior y problemas detectados por el propio equipo.",
+      "Negociación de objetivos: se eligen pocos objetivos, relevantes y alcanzables, con su indicador, su meta y su fuente de datos.",
+      "Seguimiento a mitad de periodo: se revisan los datos y se corrigen desviaciones sin esperar al final.",
+      "Evaluación final: se valoran los resultados, se explican las diferencias y se extraen lecciones para el siguiente acuerdo.",
+      "Comunicación: algunos servicios de salud prevén informar y escuchar al consejo de salud de la zona."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Que los objetivos del centro incluyan aspectos que le afectan directamente, como el tiempo hasta la cita o la continuidad con su profesional de referencia.",
+      "Que una prueba o un tratamiento se le proponga porque le conviene a usted, no para cumplir un indicador.",
+      "Poder conocer, a través del consejo de salud o de la información pública del servicio de salud, en qué está trabajando su centro.",
+      "Que el equipo le explique los cambios organizativos que se deriven del acuerdo, como nuevos circuitos o consultas de enfermería."
+     ]
+    },
+    {
+     "h": "Retos y riesgos",
+     "p": [
+      "El principal riesgo es confundir el acuerdo con una lista de metas numéricas vinculadas a dinero. Cuando el incentivo pesa más que el sentido clínico, pueden aparecer efectos indeseados: tratar de forma más intensa de lo que conviene a personas mayores o frágiles, registrar más que atender o descuidar lo que no se mide, como la continuidad o la atención a la complejidad.",
+      "Otro reto es la comparación injusta entre equipos con poblaciones muy distintas. Un centro en un barrio con más pobreza o más carga de enfermedad partirá de cifras peores. Ajustar por las características de la población y combinar indicadores de proceso, de resultado y de experiencia reduce ese sesgo. Por último, si el equipo no participa de verdad en la negociación, el acuerdo se vive como una imposición y pierde su valor."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Accesibilidad: reducir los días de espera para cita con la médica o la enfermera de referencia.",
+      "Cronicidad: revisar la medicación de las personas con muchos fármacos, con prioridad para las mayores de 75 años.",
+      "Prevención: mejorar la cobertura de vacunación frente a la gripe en grupos de riesgo de la zona básica.",
+      "Uso adecuado: disminuir pruebas de imagen de bajo valor en el dolor lumbar sin signos de alarma.",
+      "Experiencia: incorporar una breve encuesta de experiencia y comentar los resultados en sesión de equipo."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: un acuerdo de gestión sirve para recortar. Realidad: su finalidad es ordenar prioridades y mejorar resultados; puede incluir también más recursos o cambios organizativos.",
+      "Mito: cuantos más objetivos, mejor. Realidad: un acuerdo con decenas de indicadores dispersa el esfuerzo; pocos y bien elegidos funcionan mejor.",
+      "Mito: si se cumple el 100 % de los objetivos, la atención es excelente. Realidad: hay aspectos clave, como la confianza o la continuidad, que los indicadores captan mal."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Quién firma un acuerdo de gestión clínica?",
+     "a": "Normalmente la dirección de atención primaria del área, distrito o gerencia y el equipo o unidad de gestión clínica, representado por su dirección o coordinación. El nombre y el procedimiento cambian entre comunidades autónomas."
+    },
+    {
+     "q": "¿Cobran más los profesionales si cumplen los objetivos?",
+     "a": "En algunos servicios de salud una parte de la retribución variable depende del grado de cumplimiento. Por eso es importante que los objetivos estén bien diseñados y no premien hacer más sin beneficio para la persona."
+    },
+    {
+     "q": "¿Puedo opinar sobre los objetivos de mi centro de salud?",
+     "a": "Sí. Los consejos de salud de zona y otros órganos de participación son el cauce para conocer y comentar las prioridades del centro. También puede hacer llegar sugerencias por los canales de atención a la ciudadanía."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Clinical management agreements",
+   "resumen": "What management agreements and programme contracts in primary care are, which goals they set and how to use them to improve without distorting practice.",
+   "lead": "Every year, many primary care teams agree a set of objectives, indicators and resources with their management. Well designed, these agreements order priorities and give clinicians a voice; poorly designed, they turn the consultation into a race for numbers.",
+   "claves": [
+    "A clinical management agreement is a negotiated commitment, usually annual, between a primary care team and its management, with objectives, indicators and resources.",
+    "In Spain they go by different names depending on the region: clinical management agreements, programme contracts, management and results agreements or objective pacts.",
+    "The typical cycle includes a situation analysis, goal setting, a mid-period review and a final evaluation.",
+    "Objectives should combine access, clinical quality, safety, efficiency and patient experience, not just activity.",
+    "If incentives depend only on figures, the risk of unintended effects such as overtreatment or selective recording increases."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A clinical management agreement is a document in which a primary care team and the management of its area or district commit to specific results over a period, almost always a year. It sets out the starting point, the prioritised objectives, the indicators that will measure them and, often, the related resources or incentives.",
+      "The underlying idea is to bring management decisions closer to the people who care for the population. Rather than the organisation imposing targets from above, the team helps choose them and takes responsibility for monitoring them. In Aragon, for example, primary care clinical management agreements are governed by Decree 174/2010 and agreed for one year; in Andalusia, the Andalusian Health Service signs a programme contract with each district, which in turn signs agreements with its clinical management units."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care has to balance many tasks at once: same-day demand, follow-up of people with long-term conditions, prevention, home visits and community work. Without explicit priorities, the urgent crowds out the important. A good agreement helps decide what to improve this year and how the team will know whether it has succeeded.",
+      "Spain’s Law 16/2003 on the cohesion and quality of the National Health System places quality improvement and outcome evaluation among the system’s aims. The WHO and UNICEF primary health care measurement framework (2022) stresses that indicators should support improvement and equity monitoring, not just accountability."
+     ]
+    },
+    {
+     "h": "How it works",
+     "p": [
+      "The cycle repeats each year and, when it works well, closely resembles a continuous improvement cycle."
+     ],
+     "ul": [
+      "Situation analysis: assigned population, resources, last year’s results and problems identified by the team itself.",
+      "Negotiating objectives: a few relevant, achievable goals are chosen, each with an indicator, a target and a data source.",
+      "Mid-period review: data are checked and deviations corrected without waiting until the end.",
+      "Final evaluation: results are assessed, differences explained and lessons drawn for the next agreement.",
+      "Communication: some health services plan to inform and consult the local health council."
+     ]
+    },
+    {
+     "h": "What people can expect",
+     "ul": [
+      "That the practice’s objectives include things that affect them directly, such as waiting time for an appointment or continuity with their usual clinician.",
+      "That a test or treatment is offered because it suits them, not to meet an indicator.",
+      "To be able to learn, through the health council or public information from the health service, what their practice is working on.",
+      "That the team explains any organisational changes arising from the agreement, such as new pathways or nurse-led clinics."
+     ]
+    },
+    {
+     "h": "Challenges and risks",
+     "p": [
+      "The main risk is confusing the agreement with a list of numerical targets tied to money. When the incentive weighs more than clinical sense, unintended effects can appear: treating frail older people more intensively than is good for them, recording rather than caring, or neglecting what is not measured, such as continuity or care for complex needs.",
+      "Another challenge is unfair comparison between teams serving very different populations. A practice in a more deprived neighbourhood or with a higher disease burden will start from worse figures. Adjusting for population characteristics and combining process, outcome and experience indicators reduces that bias. Finally, if the team does not genuinely take part in the negotiation, the agreement feels imposed and loses its value."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "Access: reducing the wait for an appointment with the named doctor or nurse.",
+      "Long-term conditions: reviewing medication for people taking many drugs, prioritising those over 75.",
+      "Prevention: improving flu vaccine uptake in at-risk groups in the practice area.",
+      "Appropriate use: reducing low-value imaging for low back pain without red flags.",
+      "Experience: introducing a short experience survey and discussing the results at a team meeting."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a management agreement is a way to cut costs. Fact: its purpose is to set priorities and improve outcomes; it may also bring more resources or organisational change.",
+      "Myth: the more objectives, the better. Fact: an agreement with dozens of indicators scatters effort; a few well-chosen ones work better.",
+      "Myth: meeting 100% of the objectives means excellent care. Fact: key aspects such as trust or continuity are poorly captured by indicators."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who signs a clinical management agreement?",
+     "a": "Usually the primary care management of the area or district and the team or clinical management unit, represented by its lead. The name and procedure vary between Spanish regions."
+    },
+    {
+     "q": "Do clinicians earn more if they meet the objectives?",
+     "a": "In some health services part of variable pay depends on the degree of achievement. That is why objectives must be well designed and must not reward doing more without benefit to the person."
+    },
+    {
+     "q": "Can I have a say in my practice’s objectives?",
+     "a": "Yes. Local health councils and other participation bodies are the channel for learning about and commenting on the practice’s priorities. You can also send suggestions through patient services."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Acuerdos de Gestión Clínica en Atención Primaria (Decreto 174/2010)",
+    "org": "Servicio Aragonés de Salud (Gobierno de Aragón)",
+    "year": 2010,
+    "url": "https://aragon.es/documents/d/guest/acuerdos-de-gestion-clinica-pdf"
+   },
+   {
+    "t": "Contrato Programa 2018",
+    "org": "Servicio Andaluz de Salud (Junta de Andalucía)",
+    "year": 2018,
+    "url": "https://cdn.juntadeandalucia.es/sites/default/files/2020-03/Contrato%20Programa%202018%20firmado.pdf"
+   },
+   {
+    "t": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2003,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715"
+   },
+   {
+    "t": "Primary health care measurement framework and indicators: monitoring health systems through a primary health care lens",
+    "org": "Organización Mundial de la Salud (OMS) y UNICEF",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240044210"
+   },
+   {
+    "t": "Contribution of primary care to health systems and health",
+    "org": "The Milbank Quarterly (Starfield B, Shi L, Macinko J)",
+    "year": 2005,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16202000/"
+   }
+  ],
+  "relacionadas": [
+   "indicadores-con-contexto",
+   "participacion-en-la-gestion",
+   "mejora-continua",
+   "trabajo-en-equipo-y-liderazgo",
+   "cartera-de-servicios"
+  ]
+ },
+ {
+  "slug_es": "auditoria-clinica",
+  "img_query": "clinical audit checklist",
+  "foto": {
+   "id": "weJ7qyjHYwk",
+   "raw": "https://images.unsplash.com/photo-1754039985008-a15410211b67?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8Y2hlY2tsaXN0JTIwY2xpcGJvYXJkJTIwcmV2aWV3fGVufDF8MHx8fDE3OTY0Mjg5MTZ8Mg&ixlib=rb-4.1.0",
+   "alt_en": "A hand with a pen ticking off items on a checklist",
+   "alt_es": "Una mano con un bolígrafo marca tareas en una lista de comprobación",
+   "author": "Jakub Żerdzicki",
+   "author_url": "https://unsplash.com/@jakubzerdzicki",
+   "page": "https://unsplash.com/photos/someone-is-checking-items-off-a-checklist-weJ7qyjHYwk",
+   "w": 3000,
+   "h": 1958
+  },
+  "es": {
+   "titulo": "Auditoría clínica",
+   "resumen": "Qué es una auditoría clínica, cómo se hace en un centro de salud en cinco etapas y por qué sirve para aprender, no para buscar culpables.",
+   "lead": "Una auditoría clínica compara lo que hacemos con lo que habíamos acordado que debíamos hacer. Es una herramienta sencilla y potente para que un equipo de atención primaria descubra dónde mejorar, cambie algo y compruebe si el cambio ha funcionado.",
+   "claves": [
+    "La auditoría clínica revisa una práctica, un proceso o unos resultados frente a criterios acordados de antemano.",
+    "El NICE describió en 2002 cinco etapas: preparar, seleccionar criterios, medir, mejorar y mantener la mejora.",
+    "Su valor está en cerrar el ciclo: medir, cambiar y volver a medir.",
+    "No es una inspección ni una evaluación individual; su finalidad es aprender en equipo.",
+    "En atención primaria se puede auditar casi todo: prescripción, seguimiento de crónicos, uso de pruebas o seguridad."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Según los principios de buena práctica publicados por el National Institute for Clinical Excellence (NICE) del Reino Unido en 2002, la auditoría clínica es la revisión de un proceso, una práctica o unos resultados frente a un conjunto de estándares acordados previamente, como parte del proceso de mejora de la calidad.",
+      "La diferencia con un estudio de investigación es clara: la investigación busca saber qué es lo mejor; la auditoría comprueba si estamos haciendo lo que ya sabemos que es lo mejor. Por eso empieza casi siempre con una recomendación de una guía de práctica clínica o con un criterio pactado por el propio equipo."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Los equipos de atención primaria toman miles de decisiones cada semana y es fácil que, sin darse cuenta, la práctica real se aleje de lo que el equipo considera correcto. La variabilidad no justificada, documentada en España por el Atlas de Variaciones en la Práctica Médica, es un ejemplo de ello.",
+      "La auditoría convierte esa intuición en datos, permite discutirlos sin culpabilizar y da pie a cambios concretos. Además, implica a todo el equipo: medicina, enfermería, administración y otros perfiles pueden participar en elegir el tema, recoger datos y proponer mejoras."
+     ]
+    },
+    {
+     "h": "Cómo se hace: las cinco etapas",
+     "p": [
+      "El documento del NICE organiza la auditoría en cinco etapas y da mucha importancia a crear una estructura y una cultura que la favorezcan."
+     ],
+     "ul": [
+      "Preparar: elegir un tema relevante (frecuente, de riesgo, costoso o con margen de mejora), definir el objetivo y quién participa.",
+      "Seleccionar criterios: enunciados claros y medibles basados en la evidencia, con el nivel de cumplimiento esperado y las excepciones justificadas.",
+      "Medir: definir la muestra, el periodo y la fuente (normalmente la historia clínica) y recoger los datos de forma homogénea.",
+      "Mejorar: analizar las causas de las diferencias y acordar cambios concretos, con responsables y plazos.",
+      "Mantener la mejora: volver a medir tras el cambio y vigilar que el resultado se sostenga en el tiempo."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Que su historia clínica pueda revisarse con fines de mejora, con confidencialidad y por personal autorizado.",
+      "Que los resultados se analicen de forma agregada, sin identificar a pacientes concretos.",
+      "Que las mejoras derivadas le lleguen en forma de seguimientos más ordenados, menos pruebas innecesarias o tratamientos más seguros.",
+      "Que se respeten sus preferencias aunque no coincidan con el criterio auditado."
+     ]
+    },
+    {
+     "h": "Retos y errores frecuentes",
+     "p": [
+      "El error más común es medir y no cambiar nada: una auditoría que termina en un informe guardado en un cajón no mejora la atención. También es frecuente elegir criterios poco claros, muestras demasiado pequeñas o temas que no preocupan al equipo, lo que reduce la implicación.",
+      "Otro riesgo es usar la auditoría para señalar a profesionales concretos. Cuando se percibe como inspección, la gente se defiende en lugar de aprender. El propio documento del NICE reconoce que la auditoría ha tenido un historial desigual, y lo atribuye en buena parte a la falta de apoyo organizativo y de cultura de mejora."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Dolor lumbar: proporción de radiografías lumbares solicitadas sin signos de alarma registrados; el Royal College of Radiologists propone una auditoría con este enfoque.",
+      "Antibióticos: infecciones respiratorias de vías altas tratadas con antibiótico frente a lo recomendado en la guía local.",
+      "Diabetes: personas con revisión anual de pies y de fondo de ojo registrada.",
+      "Seguridad: personas que toman anticoagulantes y antiinflamatorios a la vez sin una justificación anotada.",
+      "Domicilio: personas inmovilizadas con valoración del riesgo de úlceras por presión en el último año."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la auditoría es cosa de inspectores. Realidad: la auditoría clínica la diseñan y la hacen los propios profesionales para mejorar su práctica.",
+      "Mito: hace falta un gran sistema informático. Realidad: muchas auditorías útiles se hacen con una muestra pequeña de historias y una hoja de cálculo.",
+      "Mito: si el resultado es malo, alguien ha hecho algo mal. Realidad: casi siempre las causas están en el sistema: circuitos, registros, tiempo o información."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿En qué se diferencia una auditoría clínica de un indicador?",
+     "a": "Un indicador es una medida que se sigue de forma continua. La auditoría es un proyecto con principio y fin: elige un tema, mide frente a criterios, introduce cambios y vuelve a medir."
+    },
+    {
+     "q": "¿Quién puede revisar mi historia clínica en una auditoría?",
+     "a": "Solo profesionales autorizados del servicio de salud, con deber de confidencialidad y conforme a la normativa de protección de datos. Los resultados se presentan de forma agregada."
+    },
+    {
+     "q": "¿Cuánto dura una auditoría en un centro de salud?",
+     "a": "Depende del tema. Muchas se completan en pocos meses: unas semanas para preparar y medir, un periodo para introducir cambios y una segunda medición posterior."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Clinical audit",
+   "resumen": "What a clinical audit is, how a practice carries one out in five stages and why it is for learning, not for finding someone to blame.",
+   "lead": "A clinical audit compares what we do with what we agreed we should do. It is a simple and powerful tool that helps a primary care team find where to improve, change something and check whether the change has worked.",
+   "claves": [
+    "Clinical audit reviews a practice, process or outcome against criteria agreed in advance.",
+    "In 2002 NICE described five stages: preparing, selecting criteria, measuring, improving and sustaining improvement.",
+    "Its value lies in closing the loop: measure, change and measure again.",
+    "It is not an inspection or an individual appraisal; its purpose is team learning.",
+    "Almost anything can be audited in primary care: prescribing, long-term condition reviews, use of tests or safety."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "According to the principles for best practice published by the UK’s National Institute for Clinical Excellence (NICE) in 2002, clinical audit is the review of a process, practice or outcome against a pre-agreed set of standards, as part of the quality improvement process.",
+      "The difference from research is clear: research seeks to find out what is best; audit checks whether we are doing what we already know is best. That is why it almost always starts from a clinical guideline recommendation or a criterion agreed by the team itself."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care teams make thousands of decisions every week, and real practice can easily drift away from what the team considers right without anyone noticing. Unwarranted variation, documented in Spain by the Atlas of Variations in Medical Practice, is one example.",
+      "Audit turns that hunch into data, allows it to be discussed without blame and leads to concrete changes. It also involves the whole team: doctors, nurses, administrative staff and other professionals can help choose the topic, collect data and propose improvements."
+     ]
+    },
+    {
+     "h": "How it is done: the five stages",
+     "p": [
+      "The NICE document organises audit into five stages and places great emphasis on creating the structures and culture that support it."
+     ],
+     "ul": [
+      "Prepare: choose a relevant topic (common, high-risk, costly or with room for improvement), define the aim and who takes part.",
+      "Select criteria: clear, measurable, evidence-based statements, with the expected level of compliance and justified exceptions.",
+      "Measure: define the sample, period and source (usually the clinical record) and collect data consistently.",
+      "Improve: analyse the reasons for any gap and agree specific changes, with named leads and deadlines.",
+      "Sustain improvement: re-measure after the change and check that the result holds over time."
+     ]
+    },
+    {
+     "h": "What people can expect",
+     "ul": [
+      "That their clinical record may be reviewed for improvement purposes, confidentially and by authorised staff.",
+      "That results are analysed in aggregate, without identifying individual patients.",
+      "That the resulting improvements reach them as better-organised follow-up, fewer unnecessary tests or safer treatment.",
+      "That their preferences are respected even when they do not match the audited criterion."
+     ]
+    },
+    {
+     "h": "Challenges and common mistakes",
+     "p": [
+      "The most common mistake is measuring and changing nothing: an audit that ends as a report in a drawer does not improve care. Vague criteria, samples that are too small or topics the team does not care about are also common and reduce engagement.",
+      "Another risk is using audit to single out individual clinicians. When it is perceived as an inspection, people defend themselves instead of learning. The NICE document itself acknowledges that audit has had a mixed record, largely because of a lack of organisational support and improvement culture."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "Low back pain: proportion of lumbar spine X-rays requested without recorded red flags; the Royal College of Radiologists offers an audit along these lines.",
+      "Antibiotics: upper respiratory tract infections treated with antibiotics compared with the local guideline.",
+      "Diabetes: people with a recorded annual foot check and retinal screening.",
+      "Safety: people taking anticoagulants and anti-inflammatory drugs together without a recorded reason.",
+      "Home care: housebound people with a pressure ulcer risk assessment in the past year."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: audit is for inspectors. Fact: clinical audit is designed and carried out by clinicians themselves to improve their own practice.",
+      "Myth: you need a big IT system. Fact: many useful audits are done with a small sample of records and a spreadsheet.",
+      "Myth: a poor result means someone did something wrong. Fact: the causes almost always lie in the system: pathways, recording, time or information."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How is a clinical audit different from an indicator?",
+     "a": "An indicator is a measure tracked continuously. An audit is a project with a beginning and an end: it chooses a topic, measures against criteria, introduces changes and measures again."
+    },
+    {
+     "q": "Who can look at my record during an audit?",
+     "a": "Only authorised health service staff, bound by confidentiality and data protection law. Results are presented in aggregate."
+    },
+    {
+     "q": "How long does an audit take in a practice?",
+     "a": "It depends on the topic. Many are completed within a few months: a few weeks to prepare and measure, a period to make changes and a second measurement afterwards."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Principles for Best Practice in Clinical Audit",
+    "org": "National Institute for Clinical Excellence (NICE)",
+    "year": 2002,
+    "url": "https://www.pslhub.org/learn/improving-patient-safety/clinical-governance-and-audits/principles-for-best-practice-in-clinical-audit-r5042/"
+   },
+   {
+    "t": "An audit of lumbar spine radiography for low back pain",
+    "org": "The Royal College of Radiologists",
+    "year": 2022,
+    "url": "https://www.rcr.ac.uk/career-development/audit-quality-improvement/auditlive-radiology-templates/an-audit-of-lumbar-spine-radiography-for-low-back-pain/"
+   },
+   {
+    "t": "Atlas VPM: two decades informing on unwarranted variations in health care in Spain",
+    "org": "Atlas de Variaciones en la Práctica Médica (Instituto Aragonés de Ciencias de la Salud)",
+    "year": 2024,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11264760/"
+   },
+   {
+    "t": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2003,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715"
+   },
+   {
+    "t": "Primary health care measurement framework and indicators: monitoring health systems through a primary health care lens",
+    "org": "Organización Mundial de la Salud (OMS) y UNICEF",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240044210"
+   }
+  ],
+  "relacionadas": [
+   "mejora-continua",
+   "indicadores-con-contexto",
+   "variabilidad-de-la-practica",
+   "seguridad-del-paciente",
+   "antibioticos-con-prudencia"
+  ]
+ },
+ {
+  "slug_es": "acreditacion-de-centros",
+  "img_query": "health centre building",
+  "foto": {
+   "id": "z80oYRIouuI",
+   "raw": "https://images.unsplash.com/photo-1764885517559-b427ca4bd9c1?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8bW9kZXJuJTIwaGVhbHRoJTIwY2VudHJlJTIwYnVpbGRpbmd8ZW58MXwwfHx8MTc5NjQyODkxNnwy&ixlib=rb-4.1.0",
+   "alt_en": "Modern medical centre building with a glass facade",
+   "alt_es": "Edificio moderno de un centro sanitario con fachada de cristal",
+   "author": "LEDC",
+   "author_url": "https://unsplash.com/@ledc",
+   "page": "https://unsplash.com/photos/modern-medical-centre-building-with-glass-facade-z80oYRIouuI",
+   "w": 7008,
+   "h": 4672
+  },
+  "es": {
+   "titulo": "Acreditación de centros",
+   "resumen": "Qué significa que un centro de salud o una unidad esté acreditada, cómo funciona la evaluación externa con estándares y qué aporta a pacientes y equipos.",
+   "lead": "La acreditación es un reconocimiento externo de que un centro o una unidad cumple unos estándares de calidad. Más allá del sello, el proceso obliga al equipo a mirarse con detalle, ordenar lo que hace y planificar mejoras.",
+   "claves": [
+    "Acreditar es comprobar, mediante una evaluación externa, que un centro o unidad cumple un conjunto de estándares de calidad publicados.",
+    "El proceso suele empezar con una autoevaluación del propio equipo, sigue con una visita de evaluadores y termina con un informe y un nivel de acreditación.",
+    "En Andalucía, la Agencia de Calidad Sanitaria acredita unidades de gestión clínica, también de atención primaria, con un manual de estándares cuya octava edición es de 2022.",
+    "Los manuales de estándares también pueden someterse a evaluación internacional, como la de ISQua.",
+    "La acreditación es útil si impulsa la mejora continua; si se vive como un trámite, aporta poco."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La acreditación sanitaria es un proceso voluntario o regulado mediante el que una entidad independiente evalúa si un centro, servicio o unidad cumple unos estándares de calidad definidos y públicos. Los estándares describen lo que se espera: desde los derechos de las personas y la seguridad clínica hasta la organización de la atención, la gestión de la información o la formación del equipo.",
+      "No debe confundirse con la autorización sanitaria de funcionamiento, que es obligatoria y comprueba requisitos mínimos para abrir un centro. La acreditación va más allá: mide el grado de desarrollo hacia la excelencia y suele otorgarse en varios niveles."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Los centros de salud atienden a toda la población durante toda la vida, y su calidad depende de muchos procesos invisibles: cómo se gestiona la agenda, cómo se conserva una vacuna, cómo se notifica un incidente o cómo se coordina el alta hospitalaria. La acreditación ofrece un marco ordenado para revisar todos esos procesos a la vez.",
+      "La Ley 16/2003 de cohesión y calidad incluye la evaluación externa y la mejora de la calidad entre los elementos de la infraestructura de calidad del Sistema Nacional de Salud. En España conviven distintos modelos de acreditación y certificación, y cada comunidad autónoma decide cuál impulsa."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "p": [
+      "El modelo andaluz es un buen ejemplo. La Agencia de Calidad Sanitaria de Andalucía publica manuales de estándares para distintos tipos de centros y unidades. Su manual para unidades de gestión sanitaria, en su octava edición de 2022, se elaboró con profesionales de atención primaria y hospitalaria y cuenta con la certificación de la International Society for Quality in Health Care External Evaluation Association (ISQua-IEEA). En 2013, el programa de acreditación de unidades de gestión clínica contaba con 109 estándares, según la prensa sanitaria de ese año."
+     ],
+     "ul": [
+      "Solicitud y preparación: el equipo designa responsables y conoce el manual.",
+      "Autoevaluación: el equipo analiza cada estándar, aporta evidencias y detecta áreas de mejora.",
+      "Evaluación externa: personas evaluadoras revisan documentación, visitan el centro y hablan con profesionales.",
+      "Informe y nivel: se emite un informe con el grado de cumplimiento y, si procede, un nivel de acreditación.",
+      "Seguimiento: la acreditación tiene una vigencia limitada y exige mantener y demostrar la mejora."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Que en un centro acreditado se hayan revisado aspectos como la información que recibe, la protección de su intimidad y la seguridad de los procedimientos.",
+      "Que existan circuitos para recoger sus sugerencias y reclamaciones y responder a ellas.",
+      "Que el centro mida y publique algunos resultados y trabaje para mejorarlos.",
+      "Que la acreditación no garantice que todo sea perfecto, pero sí que hay un sistema para detectar problemas y corregirlos."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "La acreditación consume tiempo y esfuerzo, sobre todo en equipos con poca plantilla o mucha presión asistencial. Si se reduce a reunir documentos para la visita, se convierte en una carga burocrática y pierde su sentido.",
+      "También hay que evitar que los estándares premien lo que es fácil de demostrar por escrito frente a lo que más importa a las personas, como la continuidad, el trato o la capacidad de resolver. El marco de la OMS y UNICEF (2022) insiste en medir también la experiencia y la equidad."
+     ]
+    },
+    {
+     "h": "Ejemplos prácticos",
+     "ul": [
+      "Revisar el plan de acogida de nuevos profesionales y residentes.",
+      "Comprobar la cadena de frío de vacunas y su registro diario.",
+      "Establecer un sistema de notificación y análisis de incidentes de seguridad.",
+      "Organizar la información a la persona sobre derechos, instrucciones previas y procedimiento de reclamaciones.",
+      "Medir la accesibilidad telefónica y presencial y fijar objetivos de mejora."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: un centro sin acreditación es de peor calidad. Realidad: la acreditación es en gran parte voluntaria y depende de cada servicio de salud; muchos centros de calidad no la han solicitado.",
+      "Mito: acreditarse es aprobar un examen una vez. Realidad: la acreditación caduca y exige demostrar mejora continua.",
+      "Mito: es cosa de la dirección. Realidad: sin la implicación de todo el equipo, incluida el área administrativa, el proceso no avanza."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cómo sé si mi centro de salud está acreditado?",
+     "a": "Las agencias de calidad suelen publicar la lista de centros y unidades acreditados. También puede preguntar en su centro o consultar la web de su servicio de salud."
+    },
+    {
+     "q": "¿Es lo mismo acreditación que certificación ISO?",
+     "a": "No exactamente. La certificación según normas ISO comprueba un sistema de gestión con una norma genérica; la acreditación sanitaria usa estándares específicos del ámbito de la salud. Algunos centros tienen ambas."
+    },
+    {
+     "q": "¿Participan los pacientes en la acreditación?",
+     "a": "Los estándares suelen incluir los derechos y la experiencia de las personas, y los evaluadores pueden revisar encuestas, reclamaciones y la información que se ofrece a la ciudadanía."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Accreditation of health centres",
+   "resumen": "What it means for a health centre or unit to be accredited, how external evaluation against standards works and what it offers patients and teams.",
+   "lead": "Accreditation is external recognition that a centre or unit meets a set of quality standards. Beyond the badge, the process makes the team take a close look at itself, organise what it does and plan improvements.",
+   "claves": [
+    "Accreditation means checking, through external evaluation, that a centre or unit meets a published set of quality standards.",
+    "The process usually begins with a team self-assessment, continues with a visit by assessors and ends with a report and an accreditation level.",
+    "In Andalusia, the Health Quality Agency accredits clinical management units, including primary care units, using a standards manual whose eighth edition dates from 2022.",
+    "Standards manuals can themselves undergo international evaluation, such as that of ISQua.",
+    "Accreditation is useful when it drives continuous improvement; treated as paperwork, it adds little."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Healthcare accreditation is a voluntary or regulated process in which an independent body assesses whether a centre, service or unit meets defined, public quality standards. Standards describe what is expected: from people’s rights and clinical safety to how care is organised, how information is managed and how the team is trained.",
+      "It should not be confused with the licence to operate, which is compulsory and checks minimum requirements to open a centre. Accreditation goes further: it measures progress towards excellence and is often awarded at several levels."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Health centres care for the whole population throughout life, and their quality depends on many invisible processes: how appointments are managed, how vaccines are stored, how incidents are reported and how hospital discharges are coordinated. Accreditation provides an orderly framework for reviewing all these processes together.",
+      "Spain’s Law 16/2003 on cohesion and quality includes external evaluation and quality improvement among the components of the National Health System’s quality infrastructure. Different accreditation and certification models coexist in Spain, and each region decides which one to promote."
+     ]
+    },
+    {
+     "h": "How it works",
+     "p": [
+      "The Andalusian model is a good example. The Andalusian Health Quality Agency publishes standards manuals for different types of centres and units. Its manual for health management units, in its eighth edition from 2022, was drawn up with primary and hospital care professionals and is certified by the International Society for Quality in Health Care External Evaluation Association (ISQua-IEEA). In 2013 the clinical management unit accreditation programme had 109 standards, according to health press reports at the time."
+     ],
+     "ul": [
+      "Application and preparation: the team appoints leads and gets to know the manual.",
+      "Self-assessment: the team reviews each standard, gathers evidence and identifies areas for improvement.",
+      "External assessment: assessors review documents, visit the centre and talk to staff.",
+      "Report and level: a report states the degree of compliance and, where appropriate, an accreditation level.",
+      "Follow-up: accreditation lasts for a limited time and requires improvement to be maintained and demonstrated."
+     ]
+    },
+    {
+     "h": "What people can expect",
+     "ul": [
+      "That an accredited centre has reviewed matters such as the information people receive, protection of privacy and the safety of procedures.",
+      "That there are processes for collecting and responding to suggestions and complaints.",
+      "That the centre measures and publishes some results and works to improve them.",
+      "That accreditation does not guarantee perfection, but does mean there is a system to detect and fix problems."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "Accreditation takes time and effort, especially for understaffed or very busy teams. If it is reduced to gathering documents for the visit, it becomes a bureaucratic burden and loses its point.",
+      "Standards must also avoid rewarding what is easy to prove on paper over what matters most to people, such as continuity, respectful care or the ability to resolve problems. The WHO and UNICEF framework (2022) stresses measuring experience and equity too."
+     ]
+    },
+    {
+     "h": "Practical examples",
+     "ul": [
+      "Reviewing the induction plan for new staff and trainees.",
+      "Checking the vaccine cold chain and its daily record.",
+      "Setting up a system for reporting and analysing safety incidents.",
+      "Organising information for people about their rights, advance directives and the complaints procedure.",
+      "Measuring telephone and in-person access and setting improvement goals."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a centre without accreditation is lower quality. Fact: accreditation is largely voluntary and depends on each health service; many high-quality centres have not applied.",
+      "Myth: getting accredited is passing a one-off exam. Fact: accreditation expires and requires evidence of continuous improvement.",
+      "Myth: it is a job for management. Fact: without the whole team on board, including administrative staff, the process stalls."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I know if my health centre is accredited?",
+     "a": "Quality agencies usually publish lists of accredited centres and units. You can also ask at your centre or check your health service’s website."
+    },
+    {
+     "q": "Is accreditation the same as ISO certification?",
+     "a": "Not exactly. ISO certification checks a management system against a generic standard; healthcare accreditation uses standards specific to health care. Some centres have both."
+    },
+    {
+     "q": "Do patients take part in accreditation?",
+     "a": "Standards usually cover people’s rights and experience, and assessors may review surveys, complaints and the information offered to the public."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Manual de Estándares. Unidades de Gestión Sanitaria (ME 5 1_08)",
+    "org": "Agencia de Calidad Sanitaria de Andalucía (ACSA)",
+    "year": 2022,
+    "url": "https://www.sspa.juntadeandalucia.es/agenciadecalidadsanitaria/wp-content/uploads/2025/07/Manual-de-Unidades-de-Gestion-Sanitaria-logo-IEEA-alta_compressed.pdf"
+   },
+   {
+    "t": "ACSA acredita la Unidad de Críticos del Hospital de Pozoblanco",
+    "org": "Redacción Médica",
+    "year": 2013,
+    "url": "https://www.redaccionmedica.com/autonomias/andalucia/20130917/acsa-acredita-la-unidad-de-criticos-del-hospital-pozoblanco/322073_0.html"
+   },
+   {
+    "t": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2003,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715"
+   },
+   {
+    "t": "Primary health care measurement framework and indicators: monitoring health systems through a primary health care lens",
+    "org": "Organización Mundial de la Salud (OMS) y UNICEF",
+    "year": 2022,
+    "url": "https://www.who.int/publications/i/item/9789240044210"
+   }
+  ],
+  "relacionadas": [
+   "mejora-continua",
+   "seguridad-del-paciente",
+   "experiencia-de-las-personas",
+   "indicadores-con-contexto",
+   "cartera-de-servicios"
+  ]
+ },
+ {
+  "slug_es": "pruebas-de-imagen-adecuadas",
+  "img_query": "x-ray film",
+  "foto": {
+   "id": "ouyjDk-KdfY",
+   "raw": "https://images.unsplash.com/photo-1516069677018-378515003435?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8eC1yYXklMjByYWRpb2dyYXBofGVufDF8MHx8fDE3OTY0Mjg5MTZ8Mg&ixlib=rb-4.1.0",
+   "alt_en": "X-ray films on a light box",
+   "alt_es": "Radiografías sobre un negatoscopio",
+   "author": "Harlie Raethel",
+   "author_url": "https://unsplash.com/@harlsta",
+   "page": "https://unsplash.com/photos/human-x-ray-result-chart-ouyjDk-KdfY",
+   "w": 2316,
+   "h": 1446
+  },
+  "es": {
+   "titulo": "Pruebas de imagen adecuadas",
+   "resumen": "Cuándo una radiografía, ecografía o resonancia aporta valor en atención primaria, por qué hay que justificarlas y qué preguntar antes de pedir una.",
+   "lead": "Las pruebas de imagen son muy útiles cuando responden a una pregunta clínica concreta. Pedirlas «por si acaso» no siempre tranquiliza: puede exponer a radiación innecesaria, descubrir hallazgos sin importancia que generan más pruebas y retrasar lo que de verdad ayuda.",
+   "claves": [
+    "Una prueba de imagen está indicada cuando su resultado puede cambiar lo que se va a hacer.",
+    "La guía NICE NG59 recomienda no ofrecer de forma rutinaria pruebas de imagen en atención no especializada a las personas con dolor lumbar, con o sin ciática.",
+    "En España, el Real Decreto 601/2019 exige que toda exposición médica a radiaciones ionizantes esté justificada, con especial atención a la infancia y el embarazo.",
+    "La ecografía y la resonancia no usan radiación ionizante, pero también pueden producir hallazgos casuales y sobrediagnóstico.",
+    "Los signos de alarma cambian la situación: ante ellos, la prueba adecuada puede ser urgente."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablar de pruebas de imagen adecuadas es hablar de pedir la prueba correcta, a la persona correcta y en el momento correcto. Incluye radiografías, ecografías, tomografías (TAC) y resonancias. Cada una tiene sus ventajas, sus limitaciones y, en algunos casos, sus riesgos, como la radiación ionizante de la radiografía y el TAC.",
+      "La clave es la pregunta clínica: ¿qué espero encontrar? ¿Cambiaría el tratamiento o el seguimiento? Si la respuesta es no, la prueba probablemente no aporta valor y puede añadir daño, coste y espera para otras personas que la necesitan."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria es la puerta de entrada de la mayoría de las consultas por dolor de espalda, de rodilla o de hombro, cefalea o tos. Muchos de estos problemas mejoran en semanas y el diagnóstico se basa en la entrevista y la exploración. La guía NICE NG59 sobre dolor lumbar y ciática recomienda no ofrecer de forma rutinaria pruebas de imagen en el ámbito no especializado y considerar la imagen especializada solo si el resultado puede cambiar el manejo.",
+      "Las sociedades científicas españolas, dentro del proyecto Compromiso por la Calidad, y la iniciativa internacional Choosing Wisely han incluido varias recomendaciones de «no hacer» sobre pruebas de imagen de bajo valor. El Atlas de Variaciones en la Práctica Médica ha mostrado que el uso de algunos procedimientos varía mucho entre territorios sin que lo expliquen las necesidades de la población."
+     ]
+    },
+    {
+     "h": "Cómo se decide en el centro de salud",
+     "p": [
+      "El Real Decreto 601/2019, que traslada al derecho español la Directiva 2013/59/Euratom, establece que toda exposición médica debe estar justificada, de forma genérica o individualizada, y que en este último caso la justificación conste en la historia clínica. Se aplica a pacientes, a personas sanas en programas de cribado y a quienes las acompañan o cuidan."
+     ],
+     "ul": [
+      "Formular la pregunta clínica y anotar en la petición los datos relevantes y la sospecha.",
+      "Buscar signos de alarma que obliguen a actuar antes o con otra prueba.",
+      "Elegir la técnica con mejor relación entre beneficio y riesgo; a veces una ecografía clínica en la consulta responde la duda.",
+      "Tener en cuenta un posible embarazo y extremar la justificación en la infancia.",
+      "Comprobar si ya existe una prueba reciente en la historia clínica compartida antes de repetirla.",
+      "Explicar a la persona qué se espera de la prueba y qué pasará según el resultado."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar: ¿para qué sirve esta prueba?, ¿qué cambiaría según el resultado?, ¿hay alternativas?, ¿qué pasa si espero?",
+      "Informar si está o puede estar embarazada antes de cualquier prueba con radiación.",
+      "Avisar de las pruebas que se ha hecho en otros centros para no repetirlas.",
+      "Entender que no pedir una prueba no es negar atención, sino evitar riesgos sin beneficio.",
+      "Volver a consultar si los síntomas cambian o no mejoran en el plazo acordado."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia, pediatría, fisioterapia y enfermería comparten mensajes coherentes: por ejemplo, en el dolor lumbar sin signos de alarma, mantenerse activo y el ejercicio guiado suelen ayudar más que una radiografía. Los servicios de radiología pueden colaborar con criterios de derivación consensuados y con la revisión de peticiones.",
+      "Las auditorías clínicas sobre peticiones de imagen, como la que propone el Royal College of Radiologists para la radiografía lumbar, ayudan al equipo a ver su propia práctica y a mejorarla."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte en su centro de salud si un dolor no mejora en el plazo acordado, empeora o cambia de características.",
+      "Consulte pronto si tiene fiebre sin causa clara, pérdida de peso no explicada o antecedentes de cáncer junto con dolor nuevo.",
+      "Llame al 112 o acuda a urgencias si tras un golpe fuerte no puede apoyar o mover una extremidad, o si nota debilidad brusca en las piernas.",
+      "Es urgente la pérdida de control de la orina o las heces o el adormecimiento de la zona genital junto con dolor de espalda: llame al 112 o acuda a urgencias."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: una radiografía siempre aclara la causa del dolor de espalda. Realidad: muchos cambios degenerativos aparecen también en personas sin dolor y no explican los síntomas.",
+      "Mito: si no me piden una prueba, no me toman en serio. Realidad: la exploración y el seguimiento son la base del diagnóstico; la prueba se pide cuando aporta.",
+      "Mito: la resonancia no tiene riesgos. Realidad: no usa radiación ionizante, pero puede mostrar hallazgos casuales que llevan a más pruebas y preocupación."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Por qué mi médica no me pide una radiografía para el dolor de espalda?",
+     "a": "Porque, sin signos de alarma, la radiografía rara vez cambia el tratamiento y supone radiación. Las guías recomiendan valorar, aconsejar actividad y revisar la evolución; si aparecen signos de alarma, se replantea."
+    },
+    {
+     "q": "¿Es peligrosa la radiación de una radiografía?",
+     "a": "Las dosis de una radiografía simple son bajas, pero la normativa exige que toda exposición esté justificada porque los efectos se suman a lo largo de la vida, con especial cuidado en la infancia y el embarazo."
+    },
+    {
+     "q": "¿Puedo pedir yo mismo una resonancia?",
+     "a": "En el sistema público las pruebas se solicitan tras una valoración clínica. Si le preocupa, comente sus dudas con su profesional: juntos pueden valorar el beneficio, los riesgos y las alternativas."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Appropriate imaging",
+   "resumen": "When an X-ray, ultrasound or MRI adds value in primary care, why imaging must be justified and what to ask before having a scan.",
+   "lead": "Imaging tests are very useful when they answer a specific clinical question. Ordering them just in case does not always reassure: it can mean unnecessary radiation, reveal unimportant findings that trigger more tests and delay what actually helps.",
+   "claves": [
+    "An imaging test is indicated when its result could change what is going to be done.",
+    "NICE guideline NG59 advises against routinely offering imaging in a non-specialist setting for people with low back pain, with or without sciatica.",
+    "In Spain, Royal Decree 601/2019 requires every medical exposure to ionising radiation to be justified, with particular care in childhood and pregnancy.",
+    "Ultrasound and MRI do not use ionising radiation, but they can also produce incidental findings and overdiagnosis.",
+    "Red flags change the picture: when present, the right test may be urgent."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Appropriate imaging means ordering the right test, for the right person, at the right time. It covers X-rays, ultrasound, computed tomography (CT) and magnetic resonance imaging (MRI). Each has advantages, limitations and, in some cases, risks, such as the ionising radiation of X-rays and CT.",
+      "The key is the clinical question: what do I expect to find? Would it change treatment or follow-up? If the answer is no, the test probably adds no value and may add harm, cost and waiting time for others who need it."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care is the first point of contact for most consultations about back, knee or shoulder pain, headache or cough. Many of these problems improve within weeks, and diagnosis rests on history and examination. NICE guideline NG59 on low back pain and sciatica recommends not routinely offering imaging in a non-specialist setting and considering specialist imaging only if the result is likely to change management.",
+      "Spanish scientific societies, through the Commitment to Quality project, and the international Choosing Wisely initiative have included several do-not-do recommendations on low-value imaging. The Atlas of Variations in Medical Practice has shown that the use of some procedures varies widely between areas in ways not explained by population need."
+     ]
+    },
+    {
+     "h": "How decisions are made at the practice",
+     "p": [
+      "Royal Decree 601/2019, which transposes Directive 2013/59/Euratom into Spanish law, states that every medical exposure must be justified, either generically or individually, and that in the latter case the justification must be recorded in the clinical record. It applies to patients, to healthy people in screening programmes and to those who accompany or care for them."
+     ],
+     "ul": [
+      "Frame the clinical question and include relevant information and the suspected diagnosis on the request.",
+      "Look for red flags that call for faster action or a different test.",
+      "Choose the technique with the best balance of benefit and risk; sometimes point-of-care ultrasound in the consultation answers the question.",
+      "Consider possible pregnancy and take extra care to justify imaging in children.",
+      "Check the shared clinical record for a recent test before repeating it.",
+      "Explain to the person what the test is expected to show and what will happen depending on the result."
+     ]
+    },
+    {
+     "h": "What people can do",
+     "ul": [
+      "Ask: what is this test for? What would change depending on the result? Are there alternatives? What happens if I wait?",
+      "Say if you are or could be pregnant before any test involving radiation.",
+      "Mention tests done at other centres so they are not repeated.",
+      "Understand that not ordering a test is not denying care, but avoiding risk without benefit.",
+      "Come back if symptoms change or do not improve within the agreed time."
+     ]
+    },
+    {
+     "h": "The team’s role",
+     "p": [
+      "Family doctors, paediatricians, physiotherapists and nurses share consistent messages: for instance, in low back pain without red flags, staying active and guided exercise usually help more than an X-ray. Radiology departments can contribute through agreed referral criteria and request review.",
+      "Clinical audits of imaging requests, such as the one proposed by the Royal College of Radiologists for lumbar spine X-rays, help the team see and improve its own practice."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "See your practice if pain does not improve within the agreed time, gets worse or changes in character.",
+      "Seek help soon if you have unexplained fever, unexplained weight loss or a history of cancer together with new pain.",
+      "Call your local emergency number (112 in Europe) or go to A&E if after a heavy blow you cannot bear weight or move a limb, or if you notice sudden weakness in your legs.",
+      "Loss of bladder or bowel control or numbness around the genitals together with back pain is urgent: call your local emergency number (112 in Europe) or go to A&E."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: an X-ray always shows the cause of back pain. Fact: many degenerative changes also appear in people without pain and do not explain symptoms.",
+      "Myth: if I am not sent for a test, I am not being taken seriously. Fact: examination and follow-up are the basis of diagnosis; a test is ordered when it adds something.",
+      "Myth: MRI has no risks. Fact: it uses no ionising radiation, but it may show incidental findings that lead to more tests and worry."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why won’t my doctor order an X-ray for my back pain?",
+     "a": "Because, without red flags, an X-ray rarely changes treatment and involves radiation. Guidelines recommend assessment, advice to stay active and review of progress; if red flags appear, the plan is reconsidered."
+    },
+    {
+     "q": "Is the radiation from an X-ray dangerous?",
+     "a": "Doses from a plain X-ray are low, but the law requires every exposure to be justified because effects add up over a lifetime, with special care in childhood and pregnancy."
+    },
+    {
+     "q": "Can I request an MRI myself?",
+     "a": "In the public system tests are requested after a clinical assessment. If you are worried, discuss it with your clinician: together you can weigh the benefits, risks and alternatives."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Low back pain and sciatica in over 16s: assessment and management (NG59)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2016,
+    "url": "https://www.nice.org.uk/guidance/ng59/chapter/Recommendation"
+   },
+   {
+    "t": "Real Decreto 601/2019, de 18 de octubre, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas",
+    "org": "BOE (Boletín Oficial del Estado)",
+    "year": 2019,
+    "url": "https://www.boe.es/boe/dias/2019/10/31/pdfs/BOE-A-2019-15604.pdf"
+   },
+   {
+    "t": "An audit of lumbar spine radiography for low back pain",
+    "org": "The Royal College of Radiologists",
+    "year": 2022,
+    "url": "https://www.rcr.ac.uk/career-development/audit-quality-improvement/auditlive-radiology-templates/an-audit-of-lumbar-spine-radiography-for-low-back-pain/"
+   },
+   {
+    "t": "Recomendaciones de las sociedades científicas. Compromiso por la Calidad de las Sociedades Científicas en España",
+    "org": "Ministerio de Sanidad / Portal de Salud de Castilla y León",
+    "year": 2013,
+    "url": "https://www.saludcastillayleon.es/profesionales/en/compromiso-calidad-sociedades-cientificas-espana/recomendaciones-sociedades-cientificas"
+   },
+   {
+    "t": "Choosing Wisely: More Good Clinical Recommendations to Improve Health Care Quality and Reduce Harm",
+    "org": "American Family Physician (AAFP)",
+    "year": 2013,
+    "url": "https://www.aafp.org/pubs/afp/issues/2013/0801/p164.html"
+   },
+   {
+    "t": "Atlas VPM: two decades informing on unwarranted variations in health care in Spain",
+    "org": "Atlas de Variaciones en la Práctica Médica (Instituto Aragonés de Ciencias de la Salud)",
+    "year": 2024,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11264760/"
+   }
+  ],
+  "relacionadas": [
+   "pruebas-con-una-pregunta",
+   "recomendaciones-no-hacer",
+   "dolor-de-espalda",
+   "ecografia-clinica",
+   "prevencion-de-la-sobremedicalizacion"
+  ]
+ }
+]

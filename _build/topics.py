@@ -84,6 +84,10 @@ def load():
         a = dict(id=c['id'], es=c['es'], en=c['en'], ds=c['ds'], de=c['de'],
                  slug_es=AREA_SLUG_ES[c['id']], slug_en=AREA_SLUG_EN[c['id']], img=AREA_IMG[c['id']], topics=[])
         allt = [(t['es'], t['en'], t['ds'], t['de']) for t in c['topics']] + EXTRA[c['id']]
+        p2 = os.path.join(os.path.dirname(__file__), 'fichas2', c['id'] + '.json')
+        if os.path.exists(p2):
+            for x in json.load(open(p2)):
+                allt.append((x['es']['titulo'], x['en']['titulo'], x['es']['resumen'], x['en']['resumen']))
         for es, en, ds, de in allt:
             a['topics'].append(dict(es=es, en=en, ds=ds, de=de, slug_es=slug(es), slug_en=slug(en), area=c['id']))
         areas.append(a)

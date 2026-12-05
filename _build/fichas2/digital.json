@@ -1,0 +1,946 @@
+[
+ {
+  "slug_es": "aplicaciones-de-salud",
+  "img_query": "health app smartphone",
+  "foto": {
+   "id": "L8tWZT4CcVQ",
+   "raw": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8aGVhbHRoJTIwYXBwJTIwc21hcnRwaG9uZXxlbnwxfDB8fHwxNzk2NDI4OTQzfDI&ixlib=rb-4.1.0",
+   "alt_en": "Health professional with a stethoscope looking at a mobile phone",
+   "alt_es": "Profesional sanitario con fonendoscopio consultando un teléfono móvil",
+   "author": "National Cancer Institute",
+   "author_url": "https://unsplash.com/@nci",
+   "page": "https://unsplash.com/photos/person-wearing-lavatory-gown-with-green-stethoscope-on-neck-using-phone-while-standing-L8tWZT4CcVQ",
+   "w": 5184,
+   "h": 3456
+  },
+  "es": {
+   "titulo": "Aplicaciones de salud",
+   "resumen": "Cómo elegir y usar aplicaciones de salud con criterio: qué pueden aportar, qué riesgos tienen y cómo hablar de ellas con tu equipo de atención primaria.",
+   "lead": "En el móvil caben un diario de glucosa, un recordatorio de pastillas, un programa para dejar de fumar o un contador de pasos. Algunas aplicaciones ayudan de verdad; otras prometen más de lo que demuestran o hacen con tus datos algo que no esperas. Elegir bien es parte del autocuidado.",
+   "claves": [
+    "Una aplicación de salud es una herramienta, no un diagnóstico: complementa la relación con tu equipo, no la sustituye.",
+    "Si una app pretende diagnosticar, tratar o calcular dosis, en la Unión Europea puede ser un producto sanitario y debe llevar marcado CE.",
+    "Antes de instalarla, revisa quién la ha hecho, en qué se basa y qué hace con tus datos.",
+    "Las más útiles en atención primaria son las que apoyan hábitos, registro de síntomas y adherencia, compartidas con el equipo.",
+    "Si la app te genera ansiedad, alarmas confusas o mensajes contradictorios, coméntalo en consulta."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Llamamos aplicaciones de salud a los programas para móvil, tableta o reloj inteligente que registran, analizan o dan consejos sobre aspectos de la salud: actividad física, sueño, alimentación, tensión arterial, glucosa, estado de ánimo, ciclo menstrual o medicación. Las hay de bienestar general y las hay con finalidad médica.",
+      "Esa diferencia importa. Cuando un software está destinado a diagnosticar, prevenir, vigilar o tratar una enfermedad, la normativa europea de productos sanitarios (Reglamento (UE) 2017/745) puede considerarlo producto sanitario, con requisitos de seguridad, eficacia y vigilancia. En España la autoridad competente es la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), que en 2025 difundió guías europeas sobre la clasificación del software y sobre las responsabilidades de las tiendas de aplicaciones."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Muchas personas llegan a la consulta con datos de su móvil: registros de tensión, horas de sueño, pasos o una alerta de ritmo cardiaco. Bien utilizados, esos datos ayudan a ver la vida real entre consulta y consulta y a tomar decisiones compartidas. Mal interpretados, generan preocupaciones innecesarias, pruebas de más o una falsa tranquilidad.",
+      "Además, la oferta es enorme y desigual. Organismos como el NICE británico han desarrollado marcos para valorar la evidencia que debe acompañar a cada tecnología digital en función de su riesgo: no se exige lo mismo a una app que recuerda beber agua que a una que ajusta un tratamiento."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "El equipo no tiene por qué conocer todas las aplicaciones, pero sí puede ayudarte a valorar si una concreta encaja con tus objetivos y con tu situación. Algunos servicios de salud ofrecen sus propias apps oficiales para cita, receta o informes, y otras recomendadas para programas concretos."
+     ],
+     "ul": [
+      "Preguntar para qué la usas y qué esperas de ella.",
+      "Revisar juntos los datos que registra, en lugar de mirar solo la última cifra.",
+      "Comprobar si dispositivos asociados, como tensiómetros, están validados.",
+      "Acordar qué valores deben motivar una consulta y cuáles no.",
+      "Desaconsejar apps que prometen diagnósticos o curas sin respaldo."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Mira quién la ha desarrollado: un organismo sanitario, una sociedad científica, un hospital o una empresa identificable.",
+      "Si pretende diagnosticar o tratar, busca el marcado CE y la información del fabricante.",
+      "Lee qué datos recoge, con quién los comparte y si puedes borrarlos. Desconfía si pide permisos que no necesita (contactos, ubicación continua).",
+      "Empieza por un objetivo concreto y sencillo: registrar la tensión una semana, caminar más o recordar una toma.",
+      "Lleva a consulta un resumen (gráfica o exportación) y no solo pantallazos sueltos.",
+      "Deja de usarla si te angustia o te hace revisar constantemente tus datos."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina y enfermería familiar integran los datos de la app en el plan de cuidados y ayudan a interpretarlos. La enfermería suele acompañar el aprendizaje del manejo de dispositivos y el autocontrol; fisioterapia puede recomendar programas de ejercicio supervisado; trabajo social detecta a quienes no tienen acceso o habilidades digitales para que nadie quede atrás.",
+      "El equipo también tiene una responsabilidad ética: no imponer la tecnología, respetar a quien prefiere el papel y proteger la confidencialidad cuando se intercambian datos fuera de los canales oficiales del servicio de salud."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulta si la app te muestra cifras persistentemente fuera de lo que habéis acordado con tu equipo.",
+      "Pide cita si una alerta (por ejemplo, de ritmo irregular) se repite o se acompaña de síntomas.",
+      "No esperes a la app: ante dolor en el pecho, falta de aire intensa, pérdida de fuerza o del habla, o desmayo, llama al 112 aunque el móvil diga que todo está normal.",
+      "Si una app de salud mental detecta ideas de hacerte daño, busca ayuda inmediata: 112 o la línea 024."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si está en la tienda de aplicaciones, está comprobada. Realidad: estar publicada no garantiza evidencia ni seguridad.",
+      "Mito: cuantos más datos registre, mejor. Realidad: medir de más puede generar ansiedad; importan pocos datos bien elegidos.",
+      "Mito: la app sabe más que el médico. Realidad: ofrece información parcial; la interpretación necesita contexto clínico.",
+      "Mito: las apps gratuitas no tienen coste. Realidad: a veces el precio son tus datos; revisa la política de privacidad."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Mi centro de salud puede ver los datos de mi app?",
+     "a": "Normalmente no, salvo que se trate de una aplicación oficial integrada con tu historia clínica. Puedes enseñar o exportar los datos en consulta si quieres que se valoren."
+    },
+    {
+     "q": "¿Cómo sé si una aplicación es un producto sanitario?",
+     "a": "Si su finalidad es diagnosticar, vigilar o tratar una enfermedad, el fabricante debe indicarlo y llevar marcado CE. Si tienes dudas, pregunta a tu equipo o a tu farmacia."
+    },
+    {
+     "q": "¿Hay aplicaciones recomendadas por el sistema público?",
+     "a": "Varias comunidades autónomas tienen apps oficiales para cita, receta o informes, y algunos programas recomiendan apps concretas. Pregunta en tu centro cuáles se usan en tu comunidad."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Health apps",
+   "resumen": "How to choose and use health apps wisely: what they can offer, what risks they carry and how to discuss them with your primary care team.",
+   "lead": "Your phone can hold a glucose diary, a pill reminder, a stop-smoking programme or a step counter. Some apps genuinely help; others promise more than they can show, or do things with your data you would not expect. Choosing well is part of self-care.",
+   "claves": [
+    "A health app is a tool, not a diagnosis: it complements your relationship with your care team rather than replacing it.",
+    "If an app claims to diagnose, treat or calculate doses, in the European Union it may be a medical device and must carry a CE mark.",
+    "Before installing, check who made it, what it is based on and what it does with your data.",
+    "The most useful apps in primary care support habits, symptom tracking and taking medicines as agreed, shared with the team.",
+    "If an app causes anxiety, confusing alerts or contradictory messages, mention it at your appointment."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Health apps are programs for phones, tablets or smartwatches that record, analyse or give advice on aspects of health: physical activity, sleep, diet, blood pressure, glucose, mood, menstrual cycle or medication. Some are about general wellbeing; others have a medical purpose.",
+      "That difference matters. When software is intended to diagnose, prevent, monitor or treat a disease, European medical device rules (Regulation (EU) 2017/745) may classify it as a medical device, with requirements for safety, performance and surveillance. In Spain the competent authority is the Spanish Agency of Medicines and Medical Devices (AEMPS), which in 2025 circulated European guidance on classifying software and on the responsibilities of app stores."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Many people arrive at the surgery with data from their phone: blood pressure readings, hours of sleep, steps or a heart rhythm alert. Used well, this data shows real life between appointments and supports shared decisions. Misread, it can cause needless worry, extra tests or false reassurance.",
+      "The market is also huge and uneven. Bodies such as NICE in the UK have developed frameworks to judge the evidence each digital technology should have according to its risk: an app reminding you to drink water is not held to the same standard as one that adjusts treatment."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "The team does not need to know every app, but can help you judge whether a particular one fits your goals and situation. Some health services offer their own official apps for appointments, prescriptions or reports, and recommend others for specific programmes."
+     ],
+     "ul": [
+      "Asking what you use it for and what you expect from it.",
+      "Reviewing the recorded data together, rather than only the latest number.",
+      "Checking whether linked devices, such as blood pressure monitors, are validated.",
+      "Agreeing which readings should prompt a consultation and which should not.",
+      "Advising against apps that promise diagnoses or cures without evidence."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Check who developed it: a health body, a professional society, a hospital or an identifiable company.",
+      "If it claims to diagnose or treat, look for the CE mark and the manufacturer's information.",
+      "Read what data it collects, who it shares it with and whether you can delete it. Be wary of unnecessary permissions (contacts, constant location).",
+      "Start with one simple goal: recording blood pressure for a week, walking more or remembering a dose.",
+      "Bring a summary (chart or export) to your appointment, not just scattered screenshots.",
+      "Stop using it if it distresses you or makes you check your data constantly."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors and nurses integrate app data into the care plan and help interpret it. Nurses often support learning to use devices and self-monitoring; physiotherapists may recommend supervised exercise programmes; social workers identify people without digital access or skills so that nobody is left behind.",
+      "The team also has an ethical responsibility: not to impose technology, to respect those who prefer paper, and to protect confidentiality when data is exchanged outside the health service's official channels."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book an appointment if the app keeps showing readings outside what you agreed with your team.",
+      "Seek advice if an alert (for example, an irregular rhythm) recurs or comes with symptoms.",
+      "Do not wait for the app: for chest pain, severe breathlessness, weakness, loss of speech or fainting, call your local emergency number (112 in Europe) even if your phone says everything is normal.",
+      "If a mental health app flags thoughts of harming yourself, seek help immediately through your local emergency number (112 in Europe) or a crisis line (024 in Spain)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if it is in the app store, it has been checked. Fact: being published does not guarantee evidence or safety.",
+      "Myth: the more data, the better. Fact: over-measuring can cause anxiety; a few well-chosen readings matter more.",
+      "Myth: the app knows more than the doctor. Fact: it provides partial information; interpretation needs clinical context.",
+      "Myth: free apps cost nothing. Fact: sometimes the price is your data; read the privacy policy."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can my health centre see my app data?",
+     "a": "Usually not, unless it is an official app linked to your health record. You can show or export the data at your appointment if you would like it reviewed."
+    },
+    {
+     "q": "How do I know if an app is a medical device?",
+     "a": "If its purpose is to diagnose, monitor or treat a disease, the manufacturer must say so and it should carry a CE mark. If unsure, ask your team or pharmacist."
+    },
+    {
+     "q": "Does the public health service recommend any apps?",
+     "a": "Several Spanish regions have official apps for appointments, prescriptions or reports, and some programmes recommend specific apps. Ask your health centre which ones are used locally."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Evidence standards framework for digital health technologies (ECD7)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2022,
+    "url": "https://www.nice.org.uk/corporate/ecd7"
+   },
+   {
+    "t": "Hoy comienza a aplicarse en la Unión Europea el nuevo Reglamento de productos sanitarios",
+    "org": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+    "year": 2021,
+    "url": "https://www.aemps.gob.es/informa/notasinformativas/productossanitarios/2021-productossanitarios/hoy-comienza-a-aplicarse-en-la-union-europea-el-nuevo-reglamento-de-productos-sanitarios/"
+   },
+   {
+    "t": "Boletín sobre productos sanitarios abril-junio 2025",
+    "org": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+    "year": 2025,
+    "url": "https://www.aemps.gob.es/informa/boletines-aemps/boletin-sobre-productos-sanitarios-abril-junio-2025/"
+   },
+   {
+    "t": "Global strategy on digital health 2020-2027",
+    "org": "Organización Mundial de la Salud",
+    "year": 2025,
+    "url": "https://www.who.int/publications/i/item/9789240116870"
+   },
+   {
+    "t": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+    "org": "Boletín Oficial del Estado",
+    "year": 2018,
+    "url": "https://www.boe.es/eli/es/lo/2018/12/05/3/con"
+   }
+  ],
+  "relacionadas": [
+   "informacion-de-salud-en-internet",
+   "privacidad-y-uso-de-datos",
+   "brecha-digital",
+   "telemonitorizacion",
+   "autocuidado-acompanado"
+  ]
+ },
+ {
+  "slug_es": "ciberseguridad-en-el-centro-de-salud",
+  "img_query": "cybersecurity padlock laptop",
+  "foto": {
+   "id": "C5pXRFEjq3w",
+   "raw": "https://images.unsplash.com/photo-1614064548237-096f735f344f?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8Y3liZXJzZWN1cml0eSUyMGxhcHRvcCUyMGxvY2t8ZW58MXwwfHx8MTc5NjQyODk0M3wy&ixlib=rb-4.1.0",
+   "alt_en": "Padlock resting on a laptop keyboard with light trails",
+   "alt_es": "Candado sobre el teclado de un portátil con estelas de luz",
+   "author": "FlyD",
+   "author_url": "https://unsplash.com/@flyd2069",
+   "page": "https://unsplash.com/photos/padlock-on-laptop-with-light-trails-C5pXRFEjq3w",
+   "w": 7952,
+   "h": 5304
+  },
+  "es": {
+   "titulo": "Ciberseguridad en el centro de salud",
+   "resumen": "Por qué la ciberseguridad es parte de la seguridad del paciente en atención primaria y qué pueden hacer profesionales y ciudadanía para proteger los datos.",
+   "lead": "Un centro de salud depende hoy de sistemas informáticos para casi todo: citas, historia clínica, receta electrónica, resultados o teleconsulta. Un ciberataque no es solo un problema técnico; puede retrasar diagnósticos, bloquear tratamientos y exponer información muy íntima. Proteger los sistemas es proteger a las personas.",
+   "claves": [
+    "La información sanitaria es especialmente sensible y valiosa para los ciberdelincuentes.",
+    "Según la agencia europea ENISA, el ransomware fue la principal amenaza en el sector sanitario entre 2021 y 2023.",
+    "Las administraciones públicas sanitarias deben cumplir el Esquema Nacional de Seguridad (Real Decreto 311/2022).",
+    "La mayoría de incidentes empiezan con un error humano evitable: un correo engañoso, una contraseña débil o un equipo sin actualizar.",
+    "Los servicios de salud nunca piden por teléfono, SMS o correo tus contraseñas ni claves de acceso."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La ciberseguridad es el conjunto de medidas técnicas, organizativas y de formación que protegen los sistemas de información frente a accesos indebidos, robos, alteraciones o interrupciones. En sanidad persigue tres objetivos: que los datos sean confidenciales, que sean íntegros (que nadie los cambie sin permiso) y que estén disponibles cuando hacen falta.",
+      "En España, los sistemas de las administraciones públicas, incluidos los servicios de salud, deben cumplir el Esquema Nacional de Seguridad, regulado por el Real Decreto 311/2022, que fija principios básicos, requisitos mínimos, auditorías y la obligación de notificar incidentes. A ello se suman el Reglamento General de Protección de Datos y la Ley Orgánica 3/2018."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El informe de ENISA sobre amenazas en el sector sanitario analizó 215 incidentes públicos en la Unión Europea y países vecinos entre enero de 2021 y marzo de 2023. El ransomware (programas que cifran los datos y piden un rescate) supuso el 54 % de las amenazas; los proveedores de asistencia, sobre todo hospitales, fueron los más afectados, y los datos de pacientes, incluida la historia clínica, el activo más buscado (30 %).",
+      "El mismo trabajo encontró que solo el 27 % de las organizaciones sanitarias encuestadas tenía un programa específico contra ransomware y que el 40 % no ofrecía formación en seguridad a su personal no informático. En atención primaria, con muchos puestos, turnos y accesos simultáneos, esas brechas de formación pesan."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La seguridad informática se gestiona sobre todo desde los servicios centrales de cada comunidad, pero en el día a día depende de hábitos de todo el equipo."
+     ],
+     "ul": [
+      "Acceso con identificación personal (tarjeta o certificado) y cierre de sesión al levantarse del puesto.",
+      "Contraseñas robustas, no compartidas, y doble factor cuando esté disponible.",
+      "Desconfiar de correos, enlaces y adjuntos inesperados, aunque parezcan internos.",
+      "No usar memorias USB personales ni mensajería no corporativa para datos clínicos.",
+      "Comunicar de inmediato cualquier incidente o sospecha al servicio de informática.",
+      "Planes de contingencia ensayados para seguir atendiendo si los sistemas caen."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Accede a tu carpeta de salud solo desde la web o la aplicación oficial de tu servicio de salud.",
+      "No compartas tus claves (certificado digital, Cl@ve, PIN) con nadie, tampoco con quien dice llamar del centro de salud.",
+      "Desconfía de mensajes que piden pagar, actualizar datos o descargar archivos para «desbloquear» una cita o un resultado.",
+      "Mantén actualizado el móvil y usa bloqueo de pantalla.",
+      "Si sospechas un uso indebido de tus datos, comunícalo al servicio de salud y a su delegado de protección de datos."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "El personal administrativo es la primera línea: gestiona llamadas, correos y documentos, y suele ser el blanco de engaños de ingeniería social. Medicina, enfermería y el resto de profesionales protegen la información al documentar, imprimir o enviar informes. La dirección del centro facilita formación periódica, simulacros y un circuito claro de notificación sin culpabilizar, porque comunicar rápido un error limita el daño.",
+      "La ciberseguridad conecta así con la cultura de seguridad del paciente: igual que se notifican incidentes clínicos para aprender de ellos, conviene notificar y analizar los incidentes digitales."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Si recibes una comunicación sospechosa en nombre de tu centro de salud, llama al teléfono oficial del centro para comprobarla.",
+      "Si ves en tu historia accesos o datos que no reconoces, solicita información a tu servicio de salud.",
+      "Si los sistemas del centro están caídos, tu atención urgente no se detiene: ante una urgencia vital llama al 112."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: a un centro de salud pequeño no le van a atacar. Realidad: muchos ataques son automáticos y buscan cualquier puerta abierta.",
+      "Mito: la seguridad es cosa del servicio de informática. Realidad: cada clic cuenta; la formación de todo el equipo es esencial.",
+      "Mito: si hay antivirus, no hay riesgo. Realidad: ayuda, pero no protege frente al engaño de una persona que entrega su contraseña.",
+      "Mito: un ciberataque solo afecta a los datos. Realidad: puede retrasar citas, pruebas y tratamientos."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Mi centro de salud puede llamarme para pedirme claves?",
+     "a": "No. Pueden llamarte para darte cita o información, pero nunca deben pedirte contraseñas, PIN ni códigos que te lleguen por SMS."
+    },
+    {
+     "q": "¿Qué pasa si hay un ciberataque en mi centro?",
+     "a": "Los servicios de salud tienen planes de contingencia para seguir atendiendo, a veces en papel. Las urgencias siguen funcionando y, ante una urgencia vital, el 112 está disponible."
+    },
+    {
+     "q": "¿Me avisarán si mis datos se ven comprometidos?",
+     "a": "La normativa de protección de datos obliga a notificar ciertas brechas a la autoridad de control y, cuando hay alto riesgo para las personas, también a los afectados."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Cybersecurity in the health centre",
+   "resumen": "Why cybersecurity is part of patient safety in primary care, and what professionals and the public can do to protect health data.",
+   "lead": "A health centre now relies on IT for almost everything: appointments, health records, e-prescriptions, results and remote consultations. A cyberattack is not just a technical problem; it can delay diagnoses, block treatments and expose deeply personal information. Protecting systems means protecting people.",
+   "claves": [
+    "Health information is especially sensitive and valuable to cybercriminals.",
+    "According to the EU agency ENISA, ransomware was the leading threat to the health sector between 2021 and 2023.",
+    "Spanish public health services must comply with the National Security Framework (Royal Decree 311/2022).",
+    "Most incidents start with an avoidable human slip: a deceptive email, a weak password or an unpatched computer.",
+    "Health services never ask for your passwords or access codes by phone, text or email."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Cybersecurity is the set of technical, organisational and training measures that protect information systems against unauthorised access, theft, tampering or disruption. In healthcare it has three aims: keeping data confidential, keeping it intact (nobody changes it without permission) and keeping it available when needed.",
+      "In Spain, public administration systems, including health services, must comply with the National Security Framework (Esquema Nacional de Seguridad), set out in Royal Decree 311/2022, which lays down basic principles, minimum requirements, audits and incident reporting. The EU General Data Protection Regulation and Spain's Organic Law 3/2018 also apply."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "ENISA's health threat landscape report analysed 215 publicly reported incidents in the EU and neighbouring countries between January 2021 and March 2023. Ransomware (software that encrypts data and demands payment) accounted for 54% of threats; healthcare providers, especially hospitals, were most affected, and patient data, including health records, was the most targeted asset (30%).",
+      "The same work found that only 27% of health organisations surveyed had a dedicated ransomware defence programme and 40% offered no security awareness training to non-IT staff. In primary care, with many workstations, shifts and simultaneous logins, these training gaps matter."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "IT security is mostly run centrally by each regional health service, but day to day it depends on the habits of the whole team."
+     ],
+     "ul": [
+      "Personal log-in (smart card or certificate) and locking the session when leaving the desk.",
+      "Strong, unshared passwords and two-factor authentication where available.",
+      "Caution with unexpected emails, links and attachments, even if they look internal.",
+      "No personal USB sticks or non-corporate messaging apps for clinical data.",
+      "Reporting any incident or suspicion to IT straight away.",
+      "Rehearsed contingency plans to keep seeing patients if systems go down."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Use your patient portal only through your health service's official website or app.",
+      "Never share your credentials (digital certificate, Cl@ve, PIN) with anyone, including someone claiming to call from the surgery.",
+      "Be wary of messages asking you to pay, update details or download files to unlock an appointment or result.",
+      "Keep your phone updated and use a screen lock.",
+      "If you suspect misuse of your data, tell your health service and its data protection officer."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Administrative staff are the front line: they handle calls, emails and documents, and are often targeted by social engineering. Doctors, nurses and other professionals protect information when they document, print or send reports. Centre managers provide regular training, drills and a clear, blame-free reporting route, because reporting a mistake quickly limits the damage.",
+      "Cybersecurity therefore links with patient safety culture: just as clinical incidents are reported in order to learn from them, digital incidents should be reported and analysed too."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "If you receive a suspicious message in your health centre's name, call the centre's official number to check it.",
+      "If you see access or data in your record that you do not recognise, ask your health service for information.",
+      "If the centre's systems are down, urgent care does not stop: in a life-threatening emergency call your local emergency number (112 in Europe)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: nobody would attack a small health centre. Fact: many attacks are automated and look for any open door.",
+      "Myth: security is IT's job. Fact: every click counts; training for the whole team is essential.",
+      "Myth: antivirus software means no risk. Fact: it helps, but cannot stop someone being tricked into giving away a password.",
+      "Myth: a cyberattack only affects data. Fact: it can delay appointments, tests and treatment."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Could my health centre call me to ask for passwords?",
+     "a": "No. They may call to give you an appointment or information, but should never ask for passwords, PINs or codes sent to you by text."
+    },
+    {
+     "q": "What happens if my health centre suffers a cyberattack?",
+     "a": "Health services have contingency plans to keep providing care, sometimes on paper. Emergency services keep working, and in a life-threatening emergency 112 is available."
+    },
+    {
+     "q": "Will I be told if my data is compromised?",
+     "a": "Data protection law requires certain breaches to be reported to the supervisory authority and, where there is high risk to people, to those affected as well."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad",
+    "org": "Boletín Oficial del Estado",
+    "year": 2022,
+    "url": "https://www.boe.es/buscar/pdf/2022/BOE-A-2022-7191-consolidado.pdf"
+   },
+   {
+    "t": "Checking-up on Health: Ransomware Accounts for 54% of Cybersecurity Threats",
+    "org": "Agencia de la Unión Europea para la Ciberseguridad (ENISA)",
+    "year": 2023,
+    "url": "https://www.enisa.europa.eu/node/11067"
+   },
+   {
+    "t": "ENISA Threat Landscape: Health Sector",
+    "org": "Agencia de la Unión Europea para la Ciberseguridad (ENISA)",
+    "year": 2023,
+    "url": "https://www.enisa.europa.eu/sites/default/files/publications/Health%20Threat%20Landscape.pdf"
+   },
+   {
+    "t": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+    "org": "Boletín Oficial del Estado",
+    "year": 2018,
+    "url": "https://www.boe.es/eli/es/lo/2018/12/05/3/con"
+   },
+   {
+    "t": "Estrategia de Seguridad del Paciente del Sistema Nacional de Salud. Periodo 2025-2035",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://seguridaddelpaciente.sanidad.gob.es/docs/estrategia_seguridad_paciente_T25_35.pdf"
+   }
+  ],
+  "relacionadas": [
+   "privacidad-y-uso-de-datos",
+   "historia-clinica-compartida",
+   "seguridad-del-paciente",
+   "administracion-sanitaria"
+  ]
+ },
+ {
+  "slug_es": "carpeta-de-salud-del-paciente",
+  "img_query": "older woman using tablet",
+  "foto": {
+   "id": "9zsRWXc1xU4",
+   "raw": "https://images.unsplash.com/photo-1661250150188-242c8ab80bfc?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8b2xkZXIlMjB3b21hbiUyMHVzaW5nJTIwdGFibGV0fGVufDF8MHx8fDE3OTY0Mjg5NTF8Mg&ixlib=rb-4.1.0",
+   "alt_en": "Older woman learning to use a tablet",
+   "alt_es": "Mujer mayor aprendiendo a usar una tableta",
+   "author": "Layla Ait Laaraj",
+   "author_url": "https://unsplash.com/@megounista",
+   "page": "https://unsplash.com/photos/a-person-holding-a-tablet-9zsRWXc1xU4",
+   "w": 3984,
+   "h": 2656
+  },
+  "es": {
+   "titulo": "Carpeta de salud del paciente",
+   "resumen": "Qué es la carpeta de salud, qué puedes consultar en ella, cómo acceder de forma segura y cómo ayuda a participar en tu propia atención.",
+   "lead": "La carpeta de salud es la puerta digital a tu información sanitaria: informes, resultados, medicación, vacunas o citas. Bien utilizada, te permite llegar mejor preparado a la consulta, evitar repetir pruebas y llevar tu historia contigo si te atienden fuera de tu comunidad.",
+   "claves": [
+    "Cada comunidad autónoma ofrece su carpeta o portal de salud, con contenidos y nombres distintos.",
+    "A través de la Historia Clínica Digital del SNS puedes consultar informes generados en otras comunidades.",
+    "Puedes ver qué profesionales han accedido a tus informes y, en algunos casos, ocultar informes concretos.",
+    "El acceso exige identificación segura: DNI electrónico, certificado digital o Cl@ve, según la comunidad.",
+    "La carpeta complementa la conversación con tu equipo; un resultado leído a solas puede necesitar explicación."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La carpeta de salud (también llamada portal del paciente o área personal de salud) es un espacio web o una aplicación del servicio de salud donde la persona puede consultar su propia información clínica y hacer gestiones. Su base legal es el derecho de acceso a la historia clínica que reconoce la Ley 41/2002 de autonomía del paciente.",
+      "En el nivel estatal, la Historia Clínica Digital del Sistema Nacional de Salud (HCDSNS), desarrollada por el Ministerio de Sanidad con las comunidades autónomas y el INGESA, permite a la ciudadanía consultar los informes disponibles en su comunidad de residencia o en aquellas donde se generaron, ver los accesos realizados y ocultar informes que no quiera que vean profesionales distintos de sus médicos habituales."
+     ],
+     "ul": [
+      "Informes de alta, urgencias, consultas y atención primaria.",
+      "Resultados de análisis y pruebas de imagen.",
+      "Medicación activa y receta electrónica.",
+      "Vacunas, citas y, en algunas comunidades, mensajería con el centro."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria es el lugar donde se acompaña la salud a lo largo de la vida, y la carpeta permite que la persona sea parte activa de ese seguimiento. Revisar la medicación, preparar preguntas o comprobar que un informe del hospital ha llegado mejora la seguridad y la continuidad.",
+      "También tiene límites. No todas las personas tienen dispositivos, conectividad o habilidades digitales, y leer un resultado sin contexto puede generar alarma. Por eso la carpeta debe ofrecerse como una opción más, nunca como la única vía de acceso."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Informar de que existe la carpeta y de cómo obtener la identificación necesaria.",
+      "Ayudar en la primera configuración, especialmente a personas mayores o con poca experiencia digital.",
+      "Explicar qué resultados se publican y cuándo conviene esperar a comentarlos en consulta.",
+      "Usar la carpeta para revisar juntos la lista de medicamentos y los informes recientes.",
+      "Recordar que, si una persona no puede usarla, tiene los mismos derechos por vías presenciales o telefónicas."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Solicita tu identificación digital (Cl@ve, certificado o DNI electrónico) y accede solo desde la web o app oficial de tu servicio de salud.",
+      "Revisa tu medicación activa y comenta en consulta cualquier diferencia con lo que realmente tomas.",
+      "Si te atienden en otra comunidad o en otro país, ten a mano tus informes en la carpeta.",
+      "Consulta el registro de accesos si te preocupa quién ha visto tu información.",
+      "Si autorizas a un familiar, hazlo por los cauces oficiales (por ejemplo, representación o tutoría de menores), no compartiendo tus claves."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "El personal administrativo resuelve muchas dudas de acceso y gestión de citas. Enfermería y medicina ayudan a interpretar resultados y a usar la información para el autocuidado. Trabajo social identifica a quienes necesitan apoyo para no quedar excluidos por la brecha digital.",
+      "Un equipo que escribe informes claros, sin abreviaturas confusas, sabe que hoy la persona puede leerlos: la carpeta invita a escribir pensando también en ella."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pide cita si en la carpeta ves un resultado marcado como anormal y nadie te ha contactado, o si no lo entiendes.",
+      "Consulta si encuentras datos que creas erróneos (alergias, diagnósticos, medicación).",
+      "No uses la mensajería de la carpeta para urgencias: ante síntomas graves llama al 112."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si el resultado ya está en la carpeta, el médico lo ha revisado. Realidad: a veces se publica antes de que el profesional lo valore.",
+      "Mito: la carpeta sustituye a la consulta. Realidad: es un apoyo; las decisiones se toman en conversación con el equipo.",
+      "Mito: dar mis claves a un familiar es lo más práctico. Realidad: compromete tu privacidad; existen vías de autorización seguras.",
+      "Mito: solo sirve a gente joven. Realidad: muchas personas mayores la usan con algo de acompañamiento inicial."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo ver informes de otra comunidad autónoma?",
+     "a": "Sí, a través de la Historia Clínica Digital del SNS, siempre que la comunidad donde se generó el informe lo haya publicado. El contenido disponible varía entre comunidades."
+    },
+    {
+     "q": "¿Puedo ocultar un informe?",
+     "a": "La HCDSNS permite ocultar informes para que no los vean profesionales distintos de tus médicos habituales. Ten en cuenta que ocultar información puede dificultar tu atención en una urgencia."
+    },
+    {
+     "q": "¿Qué hago si no tengo certificado ni Cl@ve?",
+     "a": "Puedes solicitarlos en oficinas de registro o por internet. Mientras tanto, en tu centro de salud pueden darte informes y resultados por vías presenciales."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Patient health portals",
+   "resumen": "What a patient health portal is, what you can see in it, how to access it securely and how it helps you take part in your own care.",
+   "lead": "A patient portal is the digital doorway to your health information: reports, results, medicines, vaccinations and appointments. Used well, it helps you arrive better prepared, avoid repeat tests and carry your record with you if you are treated outside your region.",
+   "claves": [
+    "Each Spanish region offers its own health portal, with different names and content.",
+    "Through the National Health System Digital Health Record you can view reports generated in other regions.",
+    "You can see which professionals have accessed your reports and, in some cases, hide specific reports.",
+    "Access requires secure identification: electronic ID card, digital certificate or Cl@ve, depending on the region.",
+    "The portal complements conversation with your team; a result read alone may need explaining."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A patient portal (also called a personal health area) is a website or app from the health service where people can view their own clinical information and carry out tasks. Its legal basis is the right of access to the health record recognised by Spain's Patient Autonomy Law 41/2002.",
+      "At national level, the National Health System Digital Health Record (HCDSNS), developed by the Ministry of Health with the regions and INGESA, lets citizens view reports available in their region of residence or where they were produced, see who has accessed them and hide reports they do not want seen by professionals other than their usual doctors."
+     ],
+     "ul": [
+      "Discharge, emergency, outpatient and primary care reports.",
+      "Laboratory and imaging results.",
+      "Current medicines and electronic prescriptions.",
+      "Vaccinations, appointments and, in some regions, messaging with the health centre."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care accompanies health across the lifespan, and the portal lets people take an active part in that follow-up. Reviewing medicines, preparing questions or checking that a hospital report has arrived improves safety and continuity.",
+      "It also has limits. Not everyone has devices, connectivity or digital skills, and reading a result without context can cause alarm. The portal should therefore be one option among several, never the only way in."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "ul": [
+      "Letting people know the portal exists and how to get the identification needed.",
+      "Helping with first set-up, especially for older people or those with little digital experience.",
+      "Explaining which results are published and when it is better to wait and discuss them.",
+      "Using the portal to review the medicines list and recent reports together.",
+      "Remembering that people who cannot use it have the same rights through face-to-face or phone channels."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Get your digital identification (Cl@ve, certificate or electronic ID) and log in only through your health service's official website or app.",
+      "Check your current medicines and mention any difference from what you actually take.",
+      "If you are treated in another region or country, keep your reports to hand in the portal.",
+      "Check the access log if you are worried about who has seen your information.",
+      "If you want a relative to help, use official routes (such as representation or parental access for children), not your own passwords."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Administrative staff resolve many access and appointment queries. Nurses and doctors help interpret results and use information for self-care. Social workers identify people who need support so that the digital divide does not exclude them.",
+      "A team that writes clear reports, without confusing abbreviations, knows that people can now read them: the portal is an invitation to write with them in mind."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Book an appointment if you see a result flagged as abnormal and nobody has contacted you, or if you do not understand it.",
+      "Get in touch if you find data you believe is wrong (allergies, diagnoses, medicines).",
+      "Do not use portal messaging for emergencies: for serious symptoms call your local emergency number (112 in Europe)."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if the result is in the portal, the doctor has seen it. Fact: sometimes it is published before a professional has reviewed it.",
+      "Myth: the portal replaces appointments. Fact: it is a support; decisions are made in conversation with the team.",
+      "Myth: giving my password to a relative is easiest. Fact: it compromises your privacy; secure authorisation routes exist.",
+      "Myth: it is only for young people. Fact: many older people use it with a little initial support."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I see reports from another region?",
+     "a": "Yes, through the National Health System Digital Health Record, as long as the region where the report was produced has published it. Available content varies between regions."
+    },
+    {
+     "q": "Can I hide a report?",
+     "a": "The HCDSNS lets you hide reports from professionals other than your usual doctors. Bear in mind that hiding information may make emergency care harder."
+    },
+    {
+     "q": "What if I have no certificate or Cl@ve?",
+     "a": "You can apply for them at registration offices or online. Meanwhile, your health centre can provide reports and results in person."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Historia Clínica Digital del Sistema Nacional de Salud, ¿qué es y cuáles son sus objetivos?",
+    "org": "La Moncloa",
+    "year": 2023,
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/asuntos-economicos/paginas/2023/130723-carpeta-ciudadana-historia-clinica.aspx"
+   },
+   {
+    "t": "Historia Clínica Digital del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/profesionales/hcdsns/home.htm"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+    "org": "Boletín Oficial del Estado",
+    "year": 2002,
+    "url": "https://www.boe.es/eli/es/l/2002/11/14/41/con"
+   },
+   {
+    "t": "Reglamento (UE) 2025/327 del Parlamento Europeo y del Consejo, de 11 de febrero de 2025, relativo al Espacio Europeo de Datos de Salud",
+    "org": "Diario Oficial de la Unión Europea",
+    "year": 2025,
+    "url": "https://boe.es/doue/2025/327/L00001-00096.pdf"
+   },
+   {
+    "t": "Encuesta sobre Equipamiento y Uso de Tecnologías de Información y Comunicación en los Hogares (TIC-H). Año 2025",
+    "org": "Instituto Nacional de Estadística",
+    "year": 2025,
+    "url": "https://www.ine.es/dyngs/Prensa/TICH2025.htm"
+   }
+  ],
+  "relacionadas": [
+   "historia-clinica-compartida",
+   "receta-y-plan-de-medicacion",
+   "brecha-digital",
+   "privacidad-y-uso-de-datos",
+   "alfabetizacion-en-salud"
+  ]
+ },
+ {
+  "slug_es": "interoperabilidad",
+  "img_query": "network cable connection",
+  "foto": {
+   "id": "40XgDxBfYXM",
+   "raw": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8bmV0d29yayUyMGNhYmxlcyUyMHNlcnZlcnxlbnwxfDB8fHwxNzk2NDI4OTQzfDI&ixlib=rb-4.1.0",
+   "alt_en": "Blue network cables plugged into a switch",
+   "alt_es": "Cables de red azules conectados a un conmutador",
+   "author": "Jordan Harrison",
+   "author_url": "https://unsplash.com/@jouwdan",
+   "page": "https://unsplash.com/photos/blue-utp-cord-40XgDxBfYXM",
+   "w": 6000,
+   "h": 4000
+  },
+  "es": {
+   "titulo": "Interoperabilidad",
+   "resumen": "Qué significa que los sistemas sanitarios sean interoperables, cómo se comparte información entre centros, comunidades y países, y qué cambia para ti.",
+   "lead": "Que tu receta se pueda dispensar en otra comunidad, que el hospital vea tu informe de atención primaria o que en un viaje por Europa se conozcan tus alergias depende de algo invisible: que los sistemas informáticos hablen el mismo idioma. Eso es la interoperabilidad.",
+   "claves": [
+    "Interoperabilidad es la capacidad de distintos sistemas para intercambiar información y usarla con el mismo significado.",
+    "En España, el SNS dispone de servicios comunes como la Historia Clínica Digital, la receta electrónica interoperable y la tarjeta sanitaria.",
+    "En Europa, MyHealth@EU permite intercambiar la historia clínica resumida y la receta electrónica entre países participantes.",
+    "El Espacio Europeo de Datos de Salud ampliará ese intercambio de forma escalonada entre 2027 y 2034.",
+    "Compartir datos exige estándares técnicos, pero también reglas claras de privacidad y control por parte de la persona."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Se suele hablar de varios niveles. La interoperabilidad técnica permite que los datos viajen de un sistema a otro; la semántica asegura que significan lo mismo en ambos extremos (por ejemplo, que un diagnóstico o un medicamento se codifiquen con terminologías comunes); y la organizativa y legal define quién puede acceder, para qué y con qué garantías.",
+      "El Ministerio de Sanidad coordina los servicios de interoperabilidad del Sistema Nacional de Salud, entre ellos la base de datos de tarjeta sanitaria, la Historia Clínica Digital del SNS y la receta electrónica interoperable, que permite retirar medicamentos prescritos en una comunidad en farmacias de otra."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La atención primaria coordina la información que se genera en muchos lugares: hospital, urgencias, salud mental, servicios sociales, farmacia o mutualidades. Cuando los sistemas no se entienden, la persona se convierte en mensajera de sus propios papeles, se repiten pruebas y aumenta el riesgo de errores de medicación en las transiciones asistenciales.",
+      "La interoperabilidad no es solo un asunto tecnológico: es una condición para la continuidad asistencial y la seguridad del paciente. Además, cuando los datos están estructurados y son comparables, permiten evaluar resultados y planificar servicios."
+     ]
+    },
+    {
+     "h": "Cómo funciona",
+     "p": [
+      "En el día a día de un centro de salud, la interoperabilidad se nota en procesos concretos:"
+     ],
+     "ul": [
+      "Consultar informes de otras comunidades a través de la HCDSNS, con identificación segura y registro de accesos.",
+      "Prescribir con receta electrónica que se puede dispensar en cualquier comunidad.",
+      "Recibir resultados de laboratorio e imagen directamente en la historia clínica.",
+      "Compartir la historia clínica resumida y la receta con otros países a través de MyHealth@EU, en los países y servicios ya operativos.",
+      "Usar terminologías y estándares comunes para que un dato signifique lo mismo en todos los sistemas."
+     ]
+    },
+    {
+     "h": "Qué puede esperar la persona",
+     "ul": [
+      "Que, si te atienden fuera de tu comunidad, los profesionales autorizados puedan consultar tus informes principales.",
+      "Poder retirar tu medicación con receta electrónica en farmacias de otras comunidades.",
+      "Ver en tu carpeta de salud informes de distintos centros.",
+      "Saber quién ha accedido a tu información y, en algunos casos, ocultar informes concretos.",
+      "Llevar una copia de tus informes clave cuando viajes, porque no todos los países ni servicios están conectados todavía."
+     ]
+    },
+    {
+     "h": "Retos",
+     "p": [
+      "Persisten diferencias entre sistemas autonómicos, documentos que no se publican, terminologías locales y circuitos que dependen todavía del papel o del escáner. A escala europea, según la autoridad danesa de datos sanitarios, a comienzos de 2026 había 17 países con algún servicio de MyHealth@EU en funcionamiento rutinario.",
+      "El Reglamento (UE) 2025/327 del Espacio Europeo de Datos de Salud obliga a los Estados a avanzar hacia formatos comunes de intercambio y refuerza los derechos de las personas sobre sus datos. El reto para los equipos es que más información no signifique más ruido: los datos compartidos deben estar ordenados y ser útiles."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Comenta en tu centro si un informe de otro centro o comunidad no aparece en tu historia.",
+      "Antes de viajar, pregunta si tu receta electrónica es válida en el destino y lleva un resumen de tu medicación.",
+      "En una urgencia, no esperes a que se compruebe tu historia: llama al 112 e informa de tus alergias y medicamentos principales."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: todos los sistemas sanitarios de España ya comparten toda la información. Realidad: se comparten informes y datos clave, pero la integración no es completa.",
+      "Mito: interoperabilidad significa que cualquiera puede ver mis datos. Realidad: el acceso está limitado a profesionales autorizados y queda registrado.",
+      "Mito: con la receta electrónica puedo comprar mis medicamentos en cualquier país europeo. Realidad: solo en los países y servicios conectados a MyHealth@EU.",
+      "Mito: es un asunto solo de informáticos. Realidad: depende también de cómo registran los profesionales y de las reglas acordadas."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Puedo usar mi receta electrónica en otra comunidad autónoma?",
+     "a": "Sí. La receta electrónica interoperable del SNS permite retirar en farmacias de otras comunidades los medicamentos prescritos en la tuya."
+    },
+    {
+     "q": "¿Y en otro país de la Unión Europea?",
+     "a": "Depende de que tu comunidad y el país de destino estén conectados a MyHealth@EU para la receta electrónica. Pregunta antes de viajar y lleva tus informes."
+    },
+    {
+     "q": "¿Quién decide qué datos se comparten?",
+     "a": "La ley y las normas de cada servicio de salud fijan qué datos se comparten y con quién. Tienes derecho a saber quién accede y, en algunos casos, a limitar el acceso a ciertos informes."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Interoperability",
+   "resumen": "What it means for health systems to be interoperable, how information is shared between centres, regions and countries, and what it changes for you.",
+   "lead": "Whether your prescription can be dispensed in another region, the hospital can read your primary care report, or your allergies are known when you travel in Europe depends on something invisible: computer systems speaking the same language. That is interoperability.",
+   "claves": [
+    "Interoperability is the ability of different systems to exchange information and use it with the same meaning.",
+    "In Spain, the National Health System has shared services such as the Digital Health Record, interoperable e-prescriptions and the health card database.",
+    "In Europe, MyHealth@EU allows patient summaries and e-prescriptions to be exchanged between participating countries.",
+    "The European Health Data Space will extend this exchange in stages between 2027 and 2034.",
+    "Sharing data needs technical standards, but also clear privacy rules and control by the person."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Several levels are usually described. Technical interoperability lets data travel from one system to another; semantic interoperability ensures it means the same at both ends (for example, diagnoses and medicines coded with shared terminologies); and organisational and legal interoperability defines who can access what, for what purpose and with what safeguards.",
+      "Spain's Ministry of Health coordinates the National Health System's interoperability services, including the health card database, the National Health System Digital Health Record (HCDSNS) and interoperable e-prescriptions, which let people collect medicines prescribed in one region at pharmacies in another."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Primary care coordinates information generated in many places: hospital, emergency care, mental health, social services, pharmacy and private insurers. When systems do not understand each other, people become couriers of their own paperwork, tests are repeated and the risk of medication errors at care transitions rises.",
+      "Interoperability is not just a technical matter: it is a condition for continuity of care and patient safety. When data is structured and comparable, it also allows outcomes to be evaluated and services planned."
+     ]
+    },
+    {
+     "h": "How it works",
+     "p": [
+      "In day-to-day health centre work, interoperability shows up in specific processes:"
+     ],
+     "ul": [
+      "Viewing reports from other regions through the HCDSNS, with secure identification and an access log.",
+      "Prescribing electronically so the prescription can be dispensed in any region.",
+      "Receiving laboratory and imaging results directly in the health record.",
+      "Sharing patient summaries and prescriptions with other countries through MyHealth@EU, where countries and services are live.",
+      "Using common terminologies and standards so a data item means the same in every system."
+     ]
+    },
+    {
+     "h": "What people can expect",
+     "ul": [
+      "If you are treated outside your region, authorised professionals can view your main reports.",
+      "You can collect medicines on e-prescription at pharmacies in other regions.",
+      "Your patient portal can show reports from different centres.",
+      "You can see who has accessed your information and, in some cases, hide specific reports.",
+      "Carry a copy of key reports when travelling, because not all countries or services are connected yet."
+     ]
+    },
+    {
+     "h": "Challenges",
+     "p": [
+      "Differences remain between regional systems, along with documents that are not published, local terminologies and processes still dependent on paper or scanning. Across Europe, according to the Danish Health Data Authority, at the start of 2026 seventeen countries had at least one MyHealth@EU service in routine operation.",
+      "Regulation (EU) 2025/327 on the European Health Data Space requires Member States to move towards common exchange formats and strengthens people's rights over their data. The challenge for teams is making sure more information does not mean more noise: shared data must be well organised and useful."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Let your health centre know if a report from another centre or region does not appear in your record.",
+      "Before travelling, ask whether your e-prescription is valid at your destination and carry a summary of your medicines.",
+      "In an emergency, do not wait for your record to be checked: call your local emergency number (112 in Europe) and mention your allergies and main medicines."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: all Spanish health systems already share all information. Fact: key reports and data are shared, but integration is not complete.",
+      "Myth: interoperability means anyone can see my data. Fact: access is restricted to authorised professionals and logged.",
+      "Myth: with an e-prescription I can get my medicines in any European country. Fact: only in countries and services connected to MyHealth@EU.",
+      "Myth: it is only for IT people. Fact: it also depends on how professionals record information and on agreed rules."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can I use my e-prescription in another Spanish region?",
+     "a": "Yes. The National Health System's interoperable e-prescription lets you collect medicines prescribed in your region at pharmacies in other regions."
+    },
+    {
+     "q": "What about another EU country?",
+     "a": "It depends on whether your region and the destination country are connected to MyHealth@EU for e-prescriptions. Ask before you travel and take your reports."
+    },
+    {
+     "q": "Who decides what data is shared?",
+     "a": "The law and each health service's rules set what is shared and with whom. You have the right to know who accesses your data and, in some cases, to restrict access to certain reports."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Servicios de interoperabilidad del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/fr/organizacion/sns/e_salud.htm"
+   },
+   {
+    "t": "Historia Clínica Digital del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2026,
+    "url": "https://www.sanidad.gob.es/profesionales/hcdsns/home.htm"
+   },
+   {
+    "t": "Electronic cross-border health services (MyHealth@EU)",
+    "org": "Comisión Europea",
+    "year": 2025,
+    "url": "https://health.ec.europa.eu/ehealth-digital-health-and-care/electronic-cross-border-health-services_en"
+   },
+   {
+    "t": "MyHealth@EU",
+    "org": "Sundhedsdatastyrelsen (Autoridad Danesa de Datos Sanitarios)",
+    "year": 2026,
+    "url": "https://english.sundhedsdatastyrelsen.dk/health-data-and-registers/european-health-data-space/myhealth@eu"
+   },
+   {
+    "t": "Reglamento (UE) 2025/327 del Parlamento Europeo y del Consejo, de 11 de febrero de 2025, relativo al Espacio Europeo de Datos de Salud",
+    "org": "Diario Oficial de la Unión Europea",
+    "year": 2025,
+    "url": "https://boe.es/doue/2025/327/L00001-00096.pdf"
+   },
+   {
+    "t": "Real Decreto 1718/2010, de 17 de diciembre, sobre receta médica y órdenes de dispensación",
+    "org": "Boletín Oficial del Estado",
+    "year": 2010,
+    "url": "https://www.boe.es/eli/es/rd/2010/12/17/1718/con"
+   }
+  ],
+  "relacionadas": [
+   "historia-clinica-compartida",
+   "receta-y-plan-de-medicacion",
+   "transiciones-asistenciales",
+   "continuidad-de-cuidados"
+  ]
+ }
+]

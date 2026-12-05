@@ -1,0 +1,902 @@
+[
+ {
+  "slug_es": "dolor-de-garganta",
+  "img_query": "woman with sore throat drinking tea",
+  "foto": {
+   "id": "SoE_IKP0do8",
+   "raw": "https://images.unsplash.com/photo-1604082196743-b651e6c3c83e?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8d29tYW4lMjB3aXRoJTIwc29yZSUyMHRocm9hdCUyMGRyaW5raW5nJTIwdGVhfGVufDF8MHx8fDE3OTY0Mjg5Mjl8Mg&ixlib=rb-4.1.0",
+   "alt_en": "A woman drinking a warm drink from a clear glass",
+   "alt_es": "Una mujer tomando una bebida caliente en un vaso de cristal",
+   "author": "Thandy Yung",
+   "author_url": "https://unsplash.com/@thandyung",
+   "page": "https://unsplash.com/photos/woman-holding-clear-drinking-glass-with-red-liquid-SoE_IKP0do8",
+   "w": 3936,
+   "h": 2624
+  },
+  "es": {
+   "titulo": "Dolor de garganta",
+   "resumen": "Dolor de garganta: por qué casi nunca necesita antibiótico, cómo se valora con escalas como FeverPAIN o Centor y cuándo es urgente.",
+   "lead": "El dolor de garganta es uno de los motivos de consulta más habituales. En la gran mayoría de los casos lo causa un virus, dura alrededor de una semana y se cura solo. La tarea del centro de salud es aliviar, identificar los pocos casos que necesitan antibiótico y reconocer a tiempo las complicaciones.",
+   "claves": [
+    "La mayoría de las faringitis son víricas y los antibióticos apenas acortan los síntomas.",
+    "Escalas sencillas como FeverPAIN o Centor ayudan a decidir quién puede beneficiarse de un antibiótico o de una prueba rápida.",
+    "El dolor suele durar alrededor de una semana; el alivio sintomático y los líquidos son la base del tratamiento.",
+    "La dificultad para respirar, para tragar la saliva o para abrir la boca son señales de urgencia.",
+    "Usar bien los antibióticos protege a cada persona y frena la resistencia antimicrobiana."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El dolor de garganta suele deberse a una inflamación de la faringe (faringitis) o de las amígdalas (amigdalitis). La causa más frecuente son los virus del resfriado; una parte menor se debe a bacterias, sobre todo al estreptococo del grupo A, más habitual en niños en edad escolar y en adolescentes.",
+      "Suele acompañarse de molestias al tragar, fiebre, ganglios del cuello inflamados o síntomas de catarro como mocos y tos. La presencia de tos y mocos orienta más hacia un virus."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Es un motivo de consulta muy frecuente y uno de los ámbitos donde más antibióticos innecesarios se prescriben. La guía NICE NG84 recuerda que los antibióticos apenas cambian la duración de los síntomas, que no darlos rara vez causa complicaciones y que el dolor de garganta puede durar alrededor de una semana y manejarse con autocuidado.",
+      "La OMS considera la resistencia a los antimicrobianos una de las grandes amenazas para la salud pública, y el Plan Nacional frente a la Resistencia a los Antibióticos (PRAN) 2025-2027 sitúa a la atención primaria en el centro de la prescripción prudente. Hacerlo bien en el dolor de garganta tiene un gran impacto."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La valoración combina la historia, la exploración de la garganta y el cuello y escalas validadas que suman un punto por criterio."
+     ],
+     "ul": [
+      "FeverPAIN: fiebre, exudado purulento en amígdalas, consulta en los primeros 3 días, amígdalas muy inflamadas y ausencia de tos o catarro.",
+      "Centor: exudado amigdalar, ganglios cervicales anteriores dolorosos, fiebre por encima de 38 °C y ausencia de tos.",
+      "Con FeverPAIN 0-1 o Centor 0-2, NICE recomienda no dar antibiótico; con puntuaciones intermedias se puede valorar una receta diferida; con FeverPAIN 4-5 o Centor 3-4 se considera el antibiótico o una receta diferida.",
+      "En muchos centros de salud se dispone de pruebas rápidas de detección de estreptococo que ayudan a confirmar o descartar la infección bacteriana.",
+      "Siempre se explica la evolución esperada y qué señales deben hacer volver a consultar."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Beber líquidos con frecuencia, aunque sea en pequeños sorbos, y descansar.",
+      "Tomar alimentos blandos, templados o fríos si se toleran mejor.",
+      "Usar analgésicos o antitérmicos de uso habitual si los necesita, siguiendo el prospecto o el consejo profesional.",
+      "Evitar el tabaco y los ambientes con humo, que irritan aún más la garganta.",
+      "Lavarse las manos y no compartir vasos ni cubiertos mientras dura la infección.",
+      "Si le han dado una receta diferida, usarla solo si no mejora en el plazo acordado."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia y pediatría valoran y deciden el tratamiento; enfermería atiende muchas consultas por síntomas menores, realiza pruebas rápidas y da consejos de autocuidado. La farmacia comunitaria también orienta y deriva cuando detecta signos de alarma. La consulta telefónica o no presencial puede bastar en casos leves, siempre que la persona sepa cuándo volver. El equipo participa además en programas de optimización del uso de antibióticos (PROA) y revisa sus propios datos de prescripción."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si el dolor no mejora tras 3-4 días, si empeora o si la fiebre es alta y persistente.",
+      "Consulte si tiene amigdalitis de repetición, si el dolor es muy intenso de un solo lado o si tiene las defensas bajas por una enfermedad o un tratamiento.",
+      "Acuda a urgencias si no puede tragar líquidos, si no puede abrir bien la boca o si la voz suena apagada, como de «patata caliente».",
+      "Llame al 112 si tiene dificultad para respirar, hace ruido al respirar, babea porque no puede tragar la saliva, o tiene hinchazón rápida del cuello, la lengua o los labios."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si hay placas blancas, hace falta antibiótico. Realidad: muchos virus también producen exudado; por eso se usan escalas y pruebas.",
+      "Mito: el antibiótico cura el dolor de garganta en un día. Realidad: en la mayoría de los casos apenas acorta los síntomas.",
+      "Mito: conviene guardar los antibióticos sobrantes para la próxima vez. Realidad: nunca se deben tomar sin indicación; los sobrantes se llevan al punto SIGRE de la farmacia."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto dura un dolor de garganta?",
+     "a": "Habitualmente alrededor de una semana. Si dura más, empeora o aparece alguna señal de alarma, conviene consultar."
+    },
+    {
+     "q": "¿Qué es una receta diferida?",
+     "a": "Es una receta de antibiótico que se entrega con la indicación de usarla solo si los síntomas no mejoran o empeoran en el plazo pactado. Reduce el uso innecesario sin dejar a la persona desprotegida."
+    },
+    {
+     "q": "¿Cuándo vuelvo al trabajo o al colegio?",
+     "a": "Cuando se encuentre bien y no tenga fiebre. Si se confirma una infección por estreptococo, pregunte en la consulta cuándo puede volver."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Sore throat",
+   "resumen": "Sore throat: why it rarely needs antibiotics, how scores like FeverPAIN or Centor are used and when it is an emergency.",
+   "lead": "A sore throat is one of the most common reasons for consulting. In the vast majority of cases it is caused by a virus, lasts around a week and gets better on its own. The health centre's job is to relieve symptoms, identify the few cases that need antibiotics and recognise complications in time.",
+   "claves": [
+    "Most sore throats are viral and antibiotics barely shorten symptoms.",
+    "Simple scores such as FeverPAIN or Centor help decide who may benefit from an antibiotic or a rapid test.",
+    "Pain usually lasts around a week; symptom relief and fluids are the basis of treatment.",
+    "Difficulty breathing, swallowing saliva or opening the mouth are emergency signs.",
+    "Using antibiotics well protects each person and slows antimicrobial resistance."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A sore throat is usually due to inflammation of the pharynx (pharyngitis) or tonsils (tonsillitis). The most common cause is cold viruses; a smaller share is due to bacteria, mainly group A streptococcus, more common in school-age children and teenagers.",
+      "It often comes with pain on swallowing, fever, swollen neck glands or cold symptoms such as a runny nose and cough. Cough and runny nose point more towards a virus."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "It is a very common reason for consulting and one of the areas where most unnecessary antibiotics are prescribed. The NICE NG84 guideline notes that antibiotics make little difference to how long symptoms last, that withholding them rarely leads to complications, and that a sore throat can last around a week and be managed with self-care.",
+      "The WHO regards antimicrobial resistance as one of the major threats to public health, and Spain's National Plan against Antibiotic Resistance (PRAN) 2025-2027 places primary care at the centre of prudent prescribing. Getting sore throat right has a big impact."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "Assessment combines history, examination of the throat and neck and validated scores that add one point per criterion."
+     ],
+     "ul": [
+      "FeverPAIN: fever, purulent tonsils, attending within 3 days, severely inflamed tonsils and no cough or coryza.",
+      "Centor: tonsillar exudate, tender anterior neck glands, fever above 38 °C and no cough.",
+      "With FeverPAIN 0-1 or Centor 0-2, NICE advises no antibiotic; with intermediate scores a back-up (delayed) prescription may be considered; with FeverPAIN 4-5 or Centor 3-4 an antibiotic or back-up prescription is considered.",
+      "Many health centres have rapid strep tests that help confirm or rule out bacterial infection.",
+      "The expected course and the signs that should prompt a return are always explained."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Drink fluids often, even in small sips, and rest.",
+      "Eat soft, lukewarm or cold foods if they are easier.",
+      "Use common painkillers or fever medicines if needed, following the leaflet or professional advice.",
+      "Avoid tobacco and smoky environments, which further irritate the throat.",
+      "Wash your hands and do not share glasses or cutlery while infected.",
+      "If you were given a back-up prescription, use it only if you do not improve within the agreed time."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors and paediatricians assess and decide treatment; nurses handle many minor illness consultations, perform rapid tests and give self-care advice. Community pharmacies also advise and refer when they spot warning signs. A phone or remote consultation may be enough in mild cases, as long as the person knows when to come back. The team also takes part in antibiotic stewardship programmes and reviews its own prescribing data."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Seek advice if the pain does not improve after 3-4 days, gets worse or fever is high and persistent.",
+      "Seek advice if you have recurrent tonsillitis, very severe pain on one side, or a weakened immune system due to illness or treatment.",
+      "Go to an emergency department if you cannot swallow fluids, cannot open your mouth properly or your voice sounds muffled, like a hot potato voice.",
+      "Call your local emergency number (112 in Europe) if you have difficulty breathing, noisy breathing, are drooling because you cannot swallow saliva, or have rapid swelling of the neck, tongue or lips."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: white spots mean antibiotics are needed. Fact: many viruses also cause exudate; that is why scores and tests are used.",
+      "Myth: antibiotics cure a sore throat in a day. Fact: in most cases they barely shorten symptoms.",
+      "Myth: leftover antibiotics should be saved for next time. Fact: never take them without a prescription; return leftovers to a pharmacy."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does a sore throat last?",
+     "a": "Usually around a week. If it lasts longer, gets worse or a warning sign appears, seek advice."
+    },
+    {
+     "q": "What is a back-up prescription?",
+     "a": "It is an antibiotic prescription given with advice to use it only if symptoms do not improve or get worse within an agreed time. It reduces unnecessary use without leaving the person unprotected."
+    },
+    {
+     "q": "When can I go back to work or school?",
+     "a": "When you feel well and have no fever. If a streptococcal infection is confirmed, ask the team when you can return."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Sore throat (acute): antimicrobial prescribing (NG84)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2018,
+    "url": "https://www.nice.org.uk/guidance/ng84/resources"
+   },
+   {
+    "t": "Sore throat (acute) in adults: antimicrobial prescribing – visual summary",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2023,
+    "url": "https://www.nice.org.uk/guidance/ng84/resources/sore-throat-acute-in-adults-antimicrobial-prescribing-visual-summary-pdf-11315864557"
+   },
+   {
+    "t": "Antimicrobial resistance (fact sheet)",
+    "org": "Organización Mundial de la Salud",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+   },
+   {
+    "t": "Plan Nacional frente a la Resistencia a los Antibióticos (PRAN) 2025-2027",
+    "org": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+    "year": 2025,
+    "url": "https://resistenciaantibioticos.es/sites/default/files/2025-05/Plan%20Nacional%20frente%20a%20la%20Resistencia%20a%20los%20Antibi%C3%B3ticos%202025-2027%20(Documento%20de%20trabajo).pdf"
+   }
+  ],
+  "relacionadas": [
+   "antibioticos-con-prudencia",
+   "tos-y-sintomas-respiratorios",
+   "muestras-y-pruebas-rapidas",
+   "seguimiento-y-red-de-seguridad",
+   "fiebre-en-la-infancia"
+  ]
+ },
+ {
+  "slug_es": "palpitaciones",
+  "img_query": "heart rate smartwatch",
+  "foto": {
+   "id": "mmfs0e7wtiQ",
+   "raw": "https://images.unsplash.com/photo-1600784694429-aafecca51fab?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8aGVhcnQlMjByYXRlJTIwc21hcnR3YXRjaHxlbnwxfDB8fHwxNzk2NDI4OTI5fDI&ixlib=rb-4.1.0",
+   "alt_en": "A smartwatch showing a heart rate reading on a person's wrist",
+   "alt_es": "Un reloj inteligente que muestra la frecuencia cardiaca en la muñeca de una persona",
+   "author": "Luismi Sánchez",
+   "author_url": "https://unsplash.com/@luismisanchez",
+   "page": "https://unsplash.com/photos/person-wearing-black-and-silver-ring-mmfs0e7wtiQ",
+   "w": 9248,
+   "h": 6936
+  },
+  "es": {
+   "titulo": "Palpitaciones",
+   "resumen": "Palpitaciones: causas frecuentes, cómo se estudian en el centro de salud y qué síntomas obligan a llamar al 112 sin esperar.",
+   "lead": "Notar el corazón latir fuerte, rápido o «a saltos» asusta, pero la mayoría de las palpitaciones son benignas. Aun así, algunas se deben a arritmias que conviene diagnosticar, y unas pocas son una urgencia. Saber distinguirlas es la clave.",
+   "claves": [
+    "Las palpitaciones son la percepción del propio latido; muchas se deben a extrasístoles, ansiedad, cafeína, fiebre o ejercicio.",
+    "Si se acompañan de dolor en el pecho, falta de aire, mareo intenso o desmayo, hay que llamar al 112 de inmediato.",
+    "Registrar un electrocardiograma mientras ocurren es la prueba más útil para saber qué son.",
+    "La fibrilación auricular es la arritmia sostenida más frecuente y aumenta el riesgo de ictus; detectarla a tiempo cambia el pronóstico.",
+    "Anotar cuándo aparecen, cuánto duran y cómo empiezan y terminan ayuda mucho al diagnóstico."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Las palpitaciones son la sensación desagradable de notar el latido del corazón: fuerte, rápido, irregular, como un vuelco o una pausa. Pueden durar segundos u horas y aparecer en reposo o con el esfuerzo.",
+      "Las causas más frecuentes son benignas: extrasístoles (latidos adelantados), taquicardia sinusal por ansiedad, ejercicio, fiebre, anemia, cafeína, alcohol, nicotina o algunos medicamentos, y el hipertiroidismo. Otras veces se deben a arritmias como la fibrilación auricular o las taquicardias supraventriculares, y con menos frecuencia a arritmias ventriculares, que son las más peligrosas."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Es un motivo de consulta frecuente y genera mucha preocupación. El centro de salud permite valorar el contexto de la persona, hacer un electrocardiograma en el momento y decidir con criterio qué estudios son necesarios.",
+      "La fibrilación auricular merece especial atención: las guías de la Sociedad Europea de Cardiología (ESC) de 2024 proponen el modelo AF-CARE, que empieza por tratar los factores de riesgo y las enfermedades asociadas (tensión arterial, peso, alcohol, apnea del sueño, diabetes) y sigue con la prevención del ictus, el control de los síntomas y la reevaluación periódica. Buena parte de ese trabajo se hace en atención primaria. Con la popularización de relojes inteligentes, también llegan a la consulta alertas de ritmo irregular que conviene confirmar con un electrocardiograma."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Historia detallada: cómo empiezan y terminan (bruscas o progresivas), si son regulares o irregulares, cuánto duran, qué las desencadena y qué síntomas las acompañan.",
+      "Antecedentes personales y familiares de enfermedad cardiaca, muerte súbita en familiares jóvenes, consumo de sustancias y medicamentos.",
+      "Exploración: pulso, tensión arterial, auscultación cardiaca y signos de enfermedad tiroidea o anemia.",
+      "Electrocardiograma de 12 derivaciones, y si es posible durante el episodio.",
+      "Análisis de sangre orientados: hemograma, función tiroidea, iones y glucosa, según el caso.",
+      "Si los episodios no se captan, monitorización ambulatoria (Holter u otros registradores) y derivación a cardiología cuando está indicado."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Llevar un diario de episodios: fecha, hora, duración, qué estaba haciendo y qué notó.",
+      "Tomarse el pulso durante el episodio, o anotar los datos del reloj o tensiómetro, y llevarlos a la consulta.",
+      "Reducir cafeína, alcohol, bebidas energéticas y tabaco, y evitar estimulantes.",
+      "Cuidar el sueño y aprender técnicas de manejo del estrés si la ansiedad es un desencadenante.",
+      "No conducir si las palpitaciones se acompañan de mareo o desmayo hasta que lo valore un profesional.",
+      "Si ya tiene diagnosticada una arritmia, seguir el plan acordado y saber cuándo acudir a urgencias."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia lidera la valoración y el seguimiento; enfermería realiza el electrocardiograma, controla la tensión arterial y los factores de riesgo y educa en el autocontrol del pulso. Si se diagnostica una fibrilación auricular, el equipo valora el riesgo de ictus y el tratamiento anticoagulante junto con la persona, y coordina con cardiología cuando hace falta. La atención continuada y los servicios de urgencias atienden los episodios agudos."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "LLAME AL 112 si tiene palpitaciones junto con dolor u opresión en el pecho, falta de aire, sensación de desmayo, mareo intenso o pérdida de conocimiento.",
+      "LLAME AL 112 si las palpitaciones no ceden y se encuentra mal, o si aparecen junto con debilidad o adormecimiento de un lado del cuerpo, dificultad para hablar o desviación de la boca.",
+      "No conduzca hasta urgencias: pida que le lleven o llame al 112. Si una persona pierde el conocimiento y no respira con normalidad, llame al 112 e inicie la reanimación.",
+      "Pida cita preferente si las palpitaciones ya pasaron pero se acompañaron de alguno de esos síntomas, o si tiene antecedentes familiares de muerte súbita.",
+      "Pida cita si se repiten, duran más de unos minutos, empeoran o tiene una enfermedad cardiaca conocida."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si el electrocardiograma es normal, no tengo nada. Realidad: puede ser normal fuera del episodio; a veces hace falta registrar el ritmo mientras ocurre.",
+      "Mito: las palpitaciones por ansiedad no son reales. Realidad: el corazón late de verdad más rápido; reconocer el desencadenante permite tratarlo.",
+      "Mito: el reloj inteligente diagnostica arritmias. Realidad: puede dar una pista útil, pero el diagnóstico requiere un electrocardiograma valorado por un profesional."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Las extrasístoles son peligrosas?",
+     "a": "En personas con corazón sano suelen ser benignas. Si son muy frecuentes, se acompañan de otros síntomas o hay enfermedad cardiaca, se estudian con más detalle."
+    },
+    {
+     "q": "¿Qué es la fibrilación auricular?",
+     "a": "Es una arritmia en la que las aurículas laten de forma desordenada y el pulso se vuelve irregular. Aumenta el riesgo de ictus, por lo que se valora la anticoagulación y se tratan los factores de riesgo."
+    },
+    {
+     "q": "¿Puedo hacer deporte si tengo palpitaciones?",
+     "a": "Depende de la causa. Hasta tener una valoración, evite el esfuerzo intenso si las palpitaciones aparecen con el ejercicio o se acompañan de mareo o dolor."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Palpitations",
+   "resumen": "Palpitations: common causes, how they are assessed at the health centre and which symptoms mean calling the emergency number at once.",
+   "lead": "Feeling your heart pounding, racing or skipping is frightening, but most palpitations are harmless. Even so, some are caused by arrhythmias that should be diagnosed, and a few are an emergency. Telling them apart is the key.",
+   "claves": [
+    "Palpitations are awareness of your own heartbeat; many are due to ectopic beats, anxiety, caffeine, fever or exercise.",
+    "If they come with chest pain, breathlessness, severe dizziness or fainting, call your local emergency number (112 in Europe) immediately.",
+    "Recording an ECG while they are happening is the most useful test to find out what they are.",
+    "Atrial fibrillation is the most common sustained arrhythmia and raises stroke risk; detecting it early changes the outlook.",
+    "Noting when they occur, how long they last and how they start and stop helps diagnosis a great deal."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Palpitations are an unpleasant awareness of the heartbeat: strong, fast, irregular, a flip or a pause. They may last seconds or hours and occur at rest or with exertion.",
+      "The most common causes are harmless: ectopic (early) beats, sinus tachycardia from anxiety, exercise, fever, anaemia, caffeine, alcohol, nicotine or some medicines, and an overactive thyroid. Other times they are due to arrhythmias such as atrial fibrillation or supraventricular tachycardias, and less often ventricular arrhythmias, which are the most dangerous."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "It is a common reason for consulting and causes much worry. The health centre can assess the person's context, record an ECG on the spot and decide sensibly which tests are needed.",
+      "Atrial fibrillation deserves special attention: the 2024 European Society of Cardiology (ESC) guidelines propose the AF-CARE model, which starts with treating risk factors and associated conditions (blood pressure, weight, alcohol, sleep apnoea, diabetes) and continues with stroke prevention, symptom control and regular reassessment. Much of this work happens in primary care. With smartwatches becoming common, irregular rhythm alerts also reach the clinic and should be confirmed with an ECG."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "ul": [
+      "Detailed history: how they start and stop (suddenly or gradually), whether regular or irregular, how long they last, triggers and accompanying symptoms.",
+      "Personal and family history of heart disease, sudden death in young relatives, substance use and medicines.",
+      "Examination: pulse, blood pressure, heart sounds and signs of thyroid disease or anaemia.",
+      "12-lead ECG, during an episode if possible.",
+      "Targeted blood tests: full blood count, thyroid function, electrolytes and glucose, depending on the case.",
+      "If episodes are not captured, ambulatory monitoring (Holter or other recorders) and referral to cardiology when indicated."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Keep an episode diary: date, time, duration, what you were doing and what you felt.",
+      "Take your pulse during an episode, or note the readings from your watch or blood pressure monitor, and bring them to the appointment.",
+      "Cut down on caffeine, alcohol, energy drinks and tobacco, and avoid stimulants.",
+      "Look after your sleep and learn stress management techniques if anxiety is a trigger.",
+      "Do not drive if palpitations come with dizziness or fainting until a professional has assessed you.",
+      "If you already have a diagnosed arrhythmia, follow the agreed plan and know when to go to the emergency department."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors lead assessment and follow-up; nurses record the ECG, monitor blood pressure and risk factors and teach pulse self-checking. If atrial fibrillation is diagnosed, the team assesses stroke risk and anticoagulation together with the person and coordinates with cardiology when needed. Out-of-hours and emergency services handle acute episodes."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "CALL YOUR LOCAL EMERGENCY NUMBER (112 in Europe) if you have palpitations together with chest pain or tightness, breathlessness, feeling faint, severe dizziness or loss of consciousness.",
+      "CALL 112 if the palpitations do not settle and you feel unwell, or if they come with weakness or numbness on one side of the body, difficulty speaking or a drooping mouth.",
+      "Do not drive yourself to hospital: ask someone to take you or call 112. If someone collapses and is not breathing normally, call 112 and start CPR.",
+      "Ask for an urgent appointment if the palpitations have stopped but came with any of those symptoms, or if there is a family history of sudden death.",
+      "Book an appointment if they keep coming back, last more than a few minutes, are getting worse or you have known heart disease."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a normal ECG means nothing is wrong. Fact: it may be normal between episodes; sometimes the rhythm needs recording while it happens.",
+      "Myth: anxiety palpitations are not real. Fact: the heart really does beat faster; recognising the trigger allows treatment.",
+      "Myth: a smartwatch diagnoses arrhythmias. Fact: it can give a useful clue, but diagnosis needs an ECG reviewed by a professional."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Are ectopic beats dangerous?",
+     "a": "In people with a healthy heart they are usually harmless. If they are very frequent, come with other symptoms or there is heart disease, they are investigated further."
+    },
+    {
+     "q": "What is atrial fibrillation?",
+     "a": "It is an arrhythmia in which the upper chambers beat chaotically and the pulse becomes irregular. It raises stroke risk, so anticoagulation is considered and risk factors are treated."
+    },
+    {
+     "q": "Can I exercise if I have palpitations?",
+     "a": "It depends on the cause. Until you have been assessed, avoid intense exertion if palpitations occur with exercise or come with dizziness or pain."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Heart palpitations",
+    "org": "NHS",
+    "year": 2024,
+    "url": "https://www.nhs.uk/conditions/heart-palpitations/"
+   },
+   {
+    "t": "Arrhythmia",
+    "org": "NHS",
+    "year": 2024,
+    "url": "https://www.nhs.uk/conditions/arrhythmia/"
+   },
+   {
+    "t": "2024 ESC Guidelines for the management of atrial fibrillation",
+    "org": "European Society of Cardiology (ESC)",
+    "year": 2024,
+    "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/atrial-fibrillation/"
+   },
+   {
+    "t": "Spotlight on the 2024 ESC/EACTS management of atrial fibrillation guidelines: 10 novel key aspects",
+    "org": "Europace / PMC",
+    "year": 2024,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11666470/"
+   }
+  ],
+  "relacionadas": [
+   "electrocardiograma",
+   "ansiedad-y-sintomas-emocionales",
+   "riesgo-cardiovascular",
+   "monitorizacion-domiciliaria",
+   "atencion-continuada-y-urgencias"
+  ]
+ },
+ {
+  "slug_es": "perdida-de-peso-no-intencionada",
+  "img_query": "bathroom scale",
+  "foto": {
+   "id": "TLEI9o1HdY4",
+   "raw": "https://images.unsplash.com/photo-1646829873498-e874cfa27933?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8YmF0aHJvb20lMjBzY2FsZSUyMGZlZXR8ZW58MXwwfHx8MTc5NjQyODkyOXwy&ixlib=rb-4.1.0",
+   "alt_en": "A bathroom scale on a wooden surface",
+   "alt_es": "Una báscula de baño sobre una superficie de madera",
+   "author": "Joachim Schnürle",
+   "author_url": "https://unsplash.com/@joa70",
+   "page": "https://unsplash.com/photos/a-bathroom-scale-sitting-on-top-of-a-wooden-table-TLEI9o1HdY4",
+   "w": 3888,
+   "h": 2592
+  },
+  "es": {
+   "titulo": "Pérdida de peso no intencionada",
+   "resumen": "Perder peso sin buscarlo es una señal que merece atención: causas posibles, cómo se estudia en atención primaria y cuándo consultar.",
+   "lead": "Adelgazar sin hacer dieta ni cambiar de hábitos no es una buena noticia que haya que celebrar sin más: es una señal que merece una valoración ordenada. Las causas son muy variadas, desde problemas en la boca o el ánimo hasta enfermedades que conviene detectar pronto.",
+   "claves": [
+    "La pérdida de peso no buscada es un síntoma, no un diagnóstico, y conviene registrarla con datos objetivos.",
+    "Las causas más frecuentes incluyen depresión, problemas digestivos, diabetes, hipertiroidismo, efectos de medicamentos, dificultades sociales y, en algunos casos, cáncer.",
+    "En la investigación en atención primaria, la pérdida de peso es un predictor relevante de cáncer, por lo que las guías como NICE NG12 la incluyen entre los motivos de estudio.",
+    "En personas mayores se asocia a fragilidad y malnutrición, y a menudo pasa desapercibida.",
+    "Pesarse en la consulta y comparar con registros previos es sencillo y muy útil."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Hablamos de pérdida de peso no intencionada cuando una persona adelgaza sin proponérselo, sin dieta ni aumento de actividad física. A veces lo nota en la báscula; otras, porque la ropa queda holgada o porque se lo comenta su entorno.",
+      "Las causas se reparten en varios grupos: menor ingesta (falta de apetito, problemas dentales o para tragar, depresión, soledad, dificultades económicas), mala absorción o pérdidas (enfermedad celíaca, enfermedad inflamatoria intestinal, diabetes no controlada), aumento del gasto (hipertiroidismo, infecciones crónicas) y enfermedades como el cáncer, la insuficiencia cardiaca, la EPOC avanzada o la demencia. Los medicamentos también pueden influir."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Una revisión sistemática y metaanálisis de la Universidad de Oxford y la de Exeter, que incluyó 25 estudios con datos de más de 11,5 millones de pacientes, concluyó que la pérdida de peso es un predictor importante de cáncer en atención primaria. Por eso la guía NICE NG12 sobre sospecha de cáncer la incluye en varias de sus recomendaciones de estudio.",
+      "Al mismo tiempo, a menudo pasa inadvertida: un estudio estadounidense de 2023 con unos 29.000 pacientes de atención primaria encontró que alrededor del 1 % cumplía criterios de pérdida de peso no intencionada, pero solo en el 21 % de ellos el equipo médico la había reconocido. Pesar con regularidad y mirar la evolución del peso es una medida sencilla que marca la diferencia."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Confirmar la pérdida con datos: peso actual comparado con registros previos de la historia clínica.",
+      "Historia completa: apetito, alimentación, dificultades para masticar o tragar, síntomas digestivos, fiebre, sudores, tos, cambios de ánimo, consumo de alcohol y medicamentos.",
+      "Contexto social: si vive solo, si puede hacer la compra y cocinar, situación económica.",
+      "Exploración física completa, incluida la boca, los ganglios, el abdomen y la valoración del estado de ánimo y la memoria.",
+      "Pruebas iniciales habituales: análisis de sangre (hemograma, bioquímica, función tiroidea, glucosa) y otras según la sospecha.",
+      "En personas mayores, herramientas de cribado nutricional validadas. Si hay datos de alarma, se activan las vías de diagnóstico rápido."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Pesarse de vez en cuando, en la misma báscula y en condiciones parecidas, y anotarlo.",
+      "Consultar si nota que ha adelgazado sin buscarlo, aunque se encuentre bien.",
+      "Llevar a la consulta la lista de medicamentos y suplementos.",
+      "Contar también lo que pasa en su vida: un duelo, la soledad o problemas económicos influyen en cómo se come.",
+      "Cuidar la boca y revisar las prótesis dentales si dificultan comer.",
+      "Mientras se estudia, intentar comidas frecuentes y nutritivas, con apoyo si hace falta."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia coordina el estudio y decide la derivación; enfermería registra el peso, hace cribado nutricional y seguimiento. Los profesionales de nutrición, donde existen en atención primaria, adaptan la alimentación. Trabajo social interviene ante soledad, dependencia o falta de recursos para alimentarse. Odontología, salud mental y otras especialidades participan según la causa. Una cita de revisión pactada permite ver la evolución."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita si ha perdido peso sin proponérselo en los últimos meses, aunque no tenga otros síntomas.",
+      "Consulte de forma preferente si la pérdida de peso se acompaña de dificultad para tragar, vómitos persistentes, sangre en las heces o heces negras, cambios del ritmo intestinal, tos persistente, sudores nocturnos, fiebre o bultos.",
+      "Consulte si tiene mucha sed, orina mucho y adelgaza, por la posibilidad de diabetes.",
+      "Llame al 112 si vomita sangre, tiene heces negras con mareo o desmayo, dificultad intensa para respirar, confusión o una gran debilidad repentina."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: perder peso sin esfuerzo siempre es buena señal. Realidad: si no se busca, merece valoración.",
+      "Mito: en las personas mayores adelgazar es normal. Realidad: no es parte normal del envejecimiento y se asocia a fragilidad.",
+      "Mito: si es cáncer ya se notaría de otra forma. Realidad: a veces la pérdida de peso es uno de los primeros síntomas; consultar pronto ayuda."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto peso perdido es preocupante?",
+     "a": "Depende del peso de partida y del tiempo. Más que una cifra exacta, lo importante es que sea una pérdida clara y no buscada: consulte y el equipo la valorará con sus registros."
+    },
+    {
+     "q": "¿Me harán muchas pruebas?",
+     "a": "Se empieza por una buena historia, la exploración y unos análisis básicos. Las demás pruebas se piden según lo que se encuentre."
+    },
+    {
+     "q": "¿La ansiedad o la depresión pueden hacer adelgazar?",
+     "a": "Sí, con frecuencia reducen el apetito. Hablarlo en la consulta forma parte del estudio y del tratamiento."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Unintentional weight loss",
+   "resumen": "Losing weight without trying is a sign worth attention: possible causes, how it is investigated in primary care and when to seek advice.",
+   "lead": "Losing weight without dieting or changing habits is not simply good news to celebrate: it is a sign that deserves a structured assessment. The causes vary widely, from mouth problems or low mood to illnesses that are best detected early.",
+   "claves": [
+    "Unintended weight loss is a symptom, not a diagnosis, and should be documented with objective data.",
+    "Common causes include depression, digestive problems, diabetes, an overactive thyroid, medicine side effects, social difficulties and, in some cases, cancer.",
+    "In primary care research, weight loss is an important predictor of cancer, which is why guidelines such as NICE NG12 include it among reasons to investigate.",
+    "In older people it is linked to frailty and malnutrition and often goes unnoticed.",
+    "Weighing at the clinic and comparing with previous records is simple and very useful."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Unintentional weight loss means losing weight without trying, without dieting or more physical activity. Sometimes people see it on the scales; other times their clothes feel loose or others mention it.",
+      "Causes fall into several groups: eating less (poor appetite, dental or swallowing problems, depression, loneliness, financial hardship), malabsorption or losses (coeliac disease, inflammatory bowel disease, uncontrolled diabetes), increased energy use (overactive thyroid, chronic infections) and conditions such as cancer, heart failure, advanced COPD or dementia. Medicines can also play a part."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "A systematic review and meta-analysis by the universities of Oxford and Exeter, including 25 studies with data from more than 11.5 million patients, concluded that weight loss is an important predictor of cancer in primary care. That is why the NICE NG12 guideline on suspected cancer includes it in several of its recommendations for investigation.",
+      "At the same time, it often goes unrecognised: a 2023 US study of about 29,000 primary care patients found that around 1% met criteria for unintentional weight loss, but clinicians had recognised it in only 21% of them. Weighing regularly and looking at weight trends is a simple step that makes a difference."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "ul": [
+      "Confirming the loss with data: current weight compared with earlier records.",
+      "Full history: appetite, diet, chewing or swallowing problems, digestive symptoms, fever, sweats, cough, mood changes, alcohol and medicines.",
+      "Social context: whether the person lives alone, can shop and cook, financial situation.",
+      "Full examination, including the mouth, lymph nodes, abdomen and assessment of mood and memory.",
+      "Usual initial tests: blood tests (full blood count, biochemistry, thyroid function, glucose) and others depending on suspicion.",
+      "In older people, validated nutritional screening tools. If red flags are present, fast-track diagnostic pathways are used."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Weigh yourself now and then, on the same scales and in similar conditions, and note it down.",
+      "Seek advice if you notice you have lost weight without trying, even if you feel well.",
+      "Bring a list of your medicines and supplements to the appointment.",
+      "Mention what is happening in your life too: bereavement, loneliness or money problems affect how we eat.",
+      "Look after your mouth and have dentures checked if they make eating difficult.",
+      "While tests are under way, try frequent, nourishing meals, with support if needed."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors coordinate the investigation and decide on referral; nurses record weight, carry out nutritional screening and follow-up. Dietitians, where available in primary care, adapt the diet. Social workers step in when there is loneliness, dependency or lack of means to eat well. Dentistry, mental health and other specialties contribute depending on the cause. An agreed review appointment shows how things evolve."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "Book an appointment if you have lost weight without trying in recent months, even without other symptoms.",
+      "Seek prompt advice if weight loss comes with difficulty swallowing, persistent vomiting, blood in the stools or black stools, change in bowel habit, persistent cough, night sweats, fever or lumps.",
+      "Seek advice if you are very thirsty, passing a lot of urine and losing weight, as it may be diabetes.",
+      "Call your local emergency number (112 in Europe) if you vomit blood, have black stools with dizziness or fainting, severe difficulty breathing, confusion or sudden severe weakness."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: effortless weight loss is always a good sign. Fact: if you were not trying, it deserves assessment.",
+      "Myth: losing weight is normal in older age. Fact: it is not a normal part of ageing and is linked to frailty.",
+      "Myth: if it were cancer, there would be other obvious signs. Fact: weight loss is sometimes one of the first symptoms; seeking advice early helps."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How much weight loss is worrying?",
+     "a": "It depends on starting weight and the time period. Rather than an exact figure, what matters is a clear, unintended loss: seek advice and the team will assess it against your records."
+    },
+    {
+     "q": "Will I need lots of tests?",
+     "a": "It starts with a good history, examination and some basic blood tests. Further tests are requested based on the findings."
+    },
+    {
+     "q": "Can anxiety or depression cause weight loss?",
+     "a": "Yes, they often reduce appetite. Talking about it in the consultation is part of investigation and treatment."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Suspected cancer: recognition and referral (NG12)",
+    "org": "NICE",
+    "year": 2026,
+    "url": "https://www.nice.org.uk/guidance/ng12"
+   },
+   {
+    "t": "Weight loss is an important predictor of cancer",
+    "org": "Nuffield Department of Primary Care Health Sciences, University of Oxford",
+    "year": 2018,
+    "url": "https://www.phc.ox.ac.uk/news/weight-loss-is-an-important-predictor-of-cancer"
+   },
+   {
+    "t": "New study finds unintentional weight loss often goes unrecognized by primary care physicians",
+    "org": "Case Western Reserve University",
+    "year": 2023,
+    "url": "https://case.edu/news/new-study-finds-unintentional-weight-loss-often-goes-unrecognized-primary-care-physicians"
+   }
+  ],
+  "relacionadas": [
+   "cansancio-y-malestar",
+   "malnutricion-en-personas-mayores",
+   "sintomas-digestivos",
+   "pruebas-con-una-pregunta",
+   "sintomas-sin-diagnostico-cerrado"
+  ]
+ },
+ {
+  "slug_es": "dolor-toracico",
+  "img_query": "doctor stethoscope",
+  "foto": {
+   "id": "jY4a5z0laXY",
+   "raw": "https://images.unsplash.com/photo-1706958580557-ddc88a349a16?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8ZG9jdG9yJTIwbGlzdGVuaW5nJTIwaGVhcnQlMjBzdGV0aG9zY29wZSUyMHBhdGllbnR8ZW58MXwwfHx8MTc5NjQyODkzOHwy&ixlib=rb-4.1.0",
+   "alt_en": "A clinician in a white shirt holding a stethoscope",
+   "alt_es": "Un profesional sanitario con camisa blanca sosteniendo un fonendoscopio",
+   "author": "Felipe Queiroz Alves",
+   "author_url": "https://unsplash.com/@ofelipequeiroz",
+   "page": "https://unsplash.com/photos/a-person-in-a-white-shirt-holding-a-stethoscope-jY4a5z0laXY",
+   "w": 5184,
+   "h": 3456
+  },
+  "es": {
+   "titulo": "Dolor torácico",
+   "resumen": "Dolor en el pecho: cuándo llamar al 112 sin esperar, causas frecuentes y cómo se valora en el centro de salud un dolor que ya ha pasado.",
+   "lead": "La mayoría de los dolores en el pecho no se deben al corazón, pero algunos sí, y en esos casos cada minuto cuenta. Ante un dolor torácico intenso o que no cede, la respuesta correcta no es pedir cita: es llamar al 112.",
+   "claves": [
+    "Dolor u opresión en el pecho que dura más de unos minutos, sobre todo si se extiende al brazo, cuello, mandíbula o espalda: llame al 112.",
+    "El infarto puede presentarse con síntomas leves, parecidos a una indigestión, o con sudor frío, náuseas, falta de aire o mareo.",
+    "No conduzca hasta el hospital ni espere a ver si se pasa: el 112 activa la atención más rápida.",
+    "Muchos dolores torácicos se deben a los músculos y costillas, al reflujo o a la ansiedad, y se valoran en el centro de salud.",
+    "Controlar los factores de riesgo cardiovascular es la mejor prevención."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Dolor torácico es cualquier dolor o molestia en el pecho. Puede ser opresivo, punzante, quemante o sordo, y aparecer en reposo, con el esfuerzo o con los movimientos.",
+      "Las causas son muy variadas. Algunas son graves y urgentes: síndrome coronario agudo (infarto o angina inestable), embolia pulmonar, disección de aorta, neumotórax o pericarditis. Otras son mucho más frecuentes y benignas: dolor de la pared torácica (músculos, costillas, cartílagos), reflujo gastroesofágico, ansiedad o crisis de pánico, o infecciones respiratorias. A veces se trata de angina estable, que aparece con el esfuerzo y cede con el reposo."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El dolor torácico es un motivo de consulta frecuente tanto en el centro de salud como en urgencias. La guía NICE CG95 sobre dolor torácico de reciente comienzo de posible origen cardiaco y la guía estadounidense AHA/ACC de 2021 insisten en dos ideas: identificar de inmediato a quien necesita atención urgente y, en el resto, estratificar el riesgo y elegir bien las pruebas, compartiendo las decisiones con la persona.",
+      "El Servicio Nacional de Salud británico (NHS) recuerda que algunas personas solo notan un dolor leve, parecido a una indigestión, y aun así están sufriendo un infarto. Por eso es tan importante que la población conozca los síntomas y sepa que debe llamar al 112 aunque no parezcan graves. En atención primaria, además, se trabaja cada día en la prevención: tensión arterial, colesterol, diabetes, tabaco y actividad física."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Si una persona llega al centro de salud con dolor torácico activo, se le atiende de inmediato: electrocardiograma en minutos, constantes vitales y activación del 112 si se sospecha un síndrome coronario agudo u otra causa grave. Cuando el dolor ya ha pasado o es de larga evolución, la valoración es más pausada."
+     ],
+     "ul": [
+      "Historia detallada: tipo de dolor, localización, irradiación, duración, desencadenantes (esfuerzo, comidas, movimientos, respiración) y síntomas acompañantes.",
+      "Factores de riesgo: edad, tabaco, tensión arterial, colesterol, diabetes, antecedentes familiares y enfermedad cardiovascular previa.",
+      "Exploración física y electrocardiograma.",
+      "Decisión compartida sobre el siguiente paso: derivación urgente, estudio preferente en cardiología con pruebas como la angio-TC coronaria o pruebas funcionales, o manejo en atención primaria si la causa no es cardiaca.",
+      "Plan claro de qué hacer si el dolor vuelve."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Conocer los síntomas de alarma y compartirlos con su familia.",
+      "Ante un dolor sospechoso, dejar lo que esté haciendo, sentarse y llamar al 112; no conducir.",
+      "Si tiene un tratamiento pautado para la angina, usarlo como le han indicado y llamar al 112 si el dolor no cede.",
+      "No tomar medicamentos por su cuenta salvo indicación del 112 o de su médico.",
+      "Dejar de fumar, controlar la tensión arterial, el colesterol y la glucosa, y mantenerse activo.",
+      "Si el dolor ya ha pasado, pedir cita y anotar cómo fue para contarlo en la consulta."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "En el centro de salud, enfermería y medicina de familia actúan de forma coordinada ante un dolor torácico agudo: electrocardiograma, monitorización y contacto con el 112. El personal administrativo está formado para reconocer por teléfono o en el mostrador los síntomas que requieren atención inmediata. Después de un evento coronario, el equipo acompaña la rehabilitación cardiaca, el ajuste de la medicación y el control de los factores de riesgo, en coordinación con cardiología."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "LLAME AL 112 si tiene dolor, presión u opresión en el pecho que dura más de unos minutos o que va y viene, especialmente si se extiende al brazo, el cuello, la mandíbula, la espalda o el estómago.",
+      "LLAME AL 112 si el dolor en el pecho se acompaña de sudor frío, náuseas o vómitos, falta de aire, mareo, palpitaciones o sensación de muerte inminente, aunque el dolor parezca leve.",
+      "LLAME AL 112 si aparece una falta de aire brusca, un dolor intenso y desgarrador que pasa a la espalda, o si la persona pierde el conocimiento. Si no responde y no respira con normalidad, inicie la reanimación cardiopulmonar siguiendo las indicaciones del 112.",
+      "No conduzca usted mismo ni espere a ver si se pasa.",
+      "Pida cita en el centro de salud si el dolor ya ha desaparecido y fue breve, o si es un dolor que aparece con el esfuerzo y cede con el reposo, para estudiarlo."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: el infarto siempre es un dolor fortísimo. Realidad: puede ser una molestia leve, como una indigestión, sobre todo en mujeres, personas mayores y personas con diabetes.",
+      "Mito: si me duele al apretar, no es el corazón. Realidad: orienta hacia la pared torácica, pero no descarta por sí solo otras causas.",
+      "Mito: es mejor ir en coche al hospital porque es más rápido. Realidad: el 112 inicia la atención desde el primer minuto y avisa al hospital."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cómo distingo un dolor del corazón de uno muscular?",
+     "a": "No siempre es posible distinguirlo uno mismo. Si el dolor es opresivo, dura más de unos minutos o se acompaña de otros síntomas, llame al 112. Si es breve, ya ha pasado y cambia con los movimientos, consulte en su centro de salud."
+    },
+    {
+     "q": "¿La ansiedad puede causar dolor en el pecho?",
+     "a": "Sí, es una causa frecuente. Pero el diagnóstico de ansiedad se hace después de descartar causas graves, no antes."
+    },
+    {
+     "q": "¿Por qué piden un electrocardiograma tan rápido?",
+     "a": "Porque permite detectar en minutos algunos tipos de infarto que necesitan tratamiento inmediato."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Chest pain",
+   "resumen": "Chest pain: when to call the emergency number without waiting, common causes and how pain that has already passed is assessed.",
+   "lead": "Most chest pain is not caused by the heart, but some is, and then every minute counts. For severe chest pain or pain that does not settle, the right response is not to book an appointment: it is to call your local emergency number (112 in Europe).",
+   "claves": [
+    "Chest pain or tightness lasting more than a few minutes, especially if it spreads to the arm, neck, jaw or back: call your local emergency number (112 in Europe).",
+    "A heart attack may cause mild, indigestion-like symptoms, or cold sweats, nausea, breathlessness or dizziness.",
+    "Do not drive to hospital or wait to see if it passes: calling the emergency number brings the fastest care.",
+    "Much chest pain comes from muscles and ribs, reflux or anxiety, and is assessed at the health centre.",
+    "Controlling cardiovascular risk factors is the best prevention."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Chest pain is any pain or discomfort in the chest. It may be tight, stabbing, burning or dull, and occur at rest, on exertion or with movement.",
+      "Causes vary widely. Some are serious and urgent: acute coronary syndrome (heart attack or unstable angina), pulmonary embolism, aortic dissection, pneumothorax or pericarditis. Others are far more common and benign: chest wall pain (muscles, ribs, cartilage), gastro-oesophageal reflux, anxiety or panic attacks, or chest infections. Sometimes it is stable angina, which comes on with exertion and eases with rest."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Chest pain is a common reason for consulting both at the health centre and in emergency departments. The NICE CG95 guideline on recent-onset chest pain of suspected cardiac origin and the 2021 AHA/ACC guideline share two ideas: identify immediately those who need urgent care and, for everyone else, stratify risk and choose tests wisely, sharing decisions with the person.",
+      "The NHS points out that some people only feel mild, indigestion-like pain and are still having a heart attack. That is why it is so important for people to know the symptoms and to call the emergency number even if symptoms do not seem severe. Primary care also works on prevention every day: blood pressure, cholesterol, diabetes, smoking and physical activity."
+     ]
+    },
+    {
+     "h": "How it is handled at the health centre",
+     "p": [
+      "If someone arrives at the health centre with ongoing chest pain, they are seen at once: an ECG within minutes, vital signs and a call to the emergency services if acute coronary syndrome or another serious cause is suspected. When the pain has passed or is long-standing, assessment is more measured."
+     ],
+     "ul": [
+      "Detailed history: type of pain, location, spread, duration, triggers (exertion, meals, movement, breathing) and associated symptoms.",
+      "Risk factors: age, smoking, blood pressure, cholesterol, diabetes, family history and previous cardiovascular disease.",
+      "Examination and ECG.",
+      "Shared decision on the next step: urgent referral, prompt cardiology assessment with tests such as CT coronary angiography or functional testing, or management in primary care if the cause is not cardiac.",
+      "A clear plan for what to do if the pain returns."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Know the warning symptoms and share them with your family.",
+      "With suspicious pain, stop what you are doing, sit down and call the emergency number; do not drive.",
+      "If you have prescribed angina treatment, use it as instructed and call the emergency number if the pain does not ease.",
+      "Do not take medicines on your own initiative unless advised by the emergency service or your doctor.",
+      "Stop smoking, control blood pressure, cholesterol and blood glucose, and stay active.",
+      "If the pain has passed, book an appointment and note what it was like to explain at the visit."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "At the health centre, nurses and family doctors act together in acute chest pain: ECG, monitoring and contact with emergency services. Reception staff are trained to recognise, by phone or at the desk, symptoms that need immediate care. After a coronary event, the team supports cardiac rehabilitation, medication adjustment and risk factor control, in coordination with cardiology."
+     ]
+    },
+    {
+     "h": "When to seek advice (and when it is urgent)",
+     "ul": [
+      "CALL YOUR LOCAL EMERGENCY NUMBER (112 in Europe) if you have chest pain, pressure or tightness lasting more than a few minutes or coming and going, especially if it spreads to the arm, neck, jaw, back or stomach.",
+      "CALL 112 if chest pain comes with cold sweats, nausea or vomiting, breathlessness, dizziness, palpitations or a sense of impending doom, even if the pain seems mild.",
+      "CALL 112 for sudden breathlessness, severe tearing pain going through to the back, or if the person loses consciousness. If they are unresponsive and not breathing normally, start CPR following the emergency operator's instructions.",
+      "Do not drive yourself or wait to see if it passes.",
+      "Book an appointment at the health centre if the pain was brief and has gone, or if it comes on with exertion and eases with rest, so it can be investigated."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a heart attack is always crushing pain. Fact: it can be mild discomfort, like indigestion, especially in women, older people and people with diabetes.",
+      "Myth: if it hurts when I press, it is not my heart. Fact: it points to the chest wall but does not rule out other causes on its own.",
+      "Myth: driving to hospital is quicker. Fact: emergency services start care from the first minute and alert the hospital."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How can I tell heart pain from muscle pain?",
+     "a": "It is not always possible to tell on your own. If the pain is tight, lasts more than a few minutes or comes with other symptoms, call the emergency number. If it was brief, has passed and changes with movement, see your health centre."
+    },
+    {
+     "q": "Can anxiety cause chest pain?",
+     "a": "Yes, it is a common cause. But anxiety is diagnosed after serious causes have been ruled out, not before."
+    },
+    {
+     "q": "Why do they want an ECG so quickly?",
+     "a": "Because it can detect within minutes some types of heart attack that need immediate treatment."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Recent-onset chest pain of suspected cardiac origin: assessment and diagnosis (CG95)",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2016,
+    "url": "https://www.nice.org.uk/guidance/cg95/resources"
+   },
+   {
+    "t": "2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain",
+    "org": "American Heart Association / American College of Cardiology (Circulation)",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34709879/"
+   },
+   {
+    "t": "Chest pain",
+    "org": "NHS",
+    "year": 2024,
+    "url": "https://www.nhs.uk/conditions/chest-pain/"
+   },
+   {
+    "t": "Heart attack: symptoms",
+    "org": "NHS",
+    "year": 2024,
+    "url": "https://www.nhs.uk/conditions/heart-attack/symptoms/"
+   },
+   {
+    "t": "NHS launches lifesaving campaign to help people spot a heart attack",
+    "org": "NHS England",
+    "year": 2023,
+    "url": "https://www.england.nhs.uk/2023/08/nhs-launches-lifesaving-campaign-to-help-people-spot-a-heart-attack/"
+   }
+  ],
+  "relacionadas": [
+   "electrocardiograma",
+   "riesgo-cardiovascular",
+   "atencion-continuada-y-urgencias",
+   "ansiedad-y-sintomas-emocionales",
+   "seguimiento-y-red-de-seguridad"
+  ]
+ }
+]

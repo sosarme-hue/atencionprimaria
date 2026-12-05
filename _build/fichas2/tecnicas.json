@@ -1,0 +1,905 @@
+[
+ {
+  "slug_es": "infiltraciones",
+  "img_query": "joint injection syringe",
+  "foto": {
+   "id": "JnJylmuVofU",
+   "raw": "https://images.unsplash.com/photo-1647853042468-a152e59ab9b2?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8bWVkaWNhbCUyMHN5cmluZ2V8ZW58MXwwfHx8MTc5NjQyODk1MXwy&ixlib=rb-4.1.0",
+   "alt_en": "Medical syringe with clear blue liquid on a light background",
+   "alt_es": "Jeringa médica con líquido azul transparente sobre fondo claro",
+   "author": "Олег Мороз",
+   "author_url": "https://unsplash.com/@tengyart",
+   "page": "https://unsplash.com/photos/a-blue-and-silver-medical-instrument-on-a-white-surface-JnJylmuVofU",
+   "w": 5472,
+   "h": 3648
+  },
+  "es": {
+   "titulo": "Infiltraciones",
+   "resumen": "Qué son las infiltraciones articulares y de partes blandas, cuándo ayudan, qué riesgos tienen y por qué deben acompañar al ejercicio, no sustituirlo.",
+   "lead": "Una infiltración consiste en inyectar un medicamento, habitualmente un corticoide con o sin anestésico local, dentro de una articulación o junto a un tendón o una bolsa sinovial. En el centro de salud es una técnica útil para aliviar el dolor de forma temporal, siempre que haya un diagnóstico claro y un plan que vaya más allá del pinchazo.",
+   "claves": [
+    "La infiltración alivia el dolor durante un tiempo limitado; no cura la artrosis ni repara un tendón.",
+    "La guía NICE de artrosis (NG226) propone considerar el corticoide intraarticular cuando otros tratamientos no funcionan o no son adecuados, sobre todo para facilitar el ejercicio terapéutico.",
+    "NICE desaconseja las inyecciones de ácido hialurónico para la artrosis y las inyecciones en la columna para el dolor lumbar sin ciática.",
+    "Repetir infiltraciones con frecuencia en la misma zona puede causar daño; el número y el intervalo se deciden de forma individual.",
+    "Fiebre, calor intenso o enrojecimiento en la articulación en los días siguientes exige consultar sin demora."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La infiltración es un procedimiento sencillo: tras limpiar la piel, se introduce una aguja fina en el punto elegido y se deposita el medicamento. Las más frecuentes en atención primaria son las de rodilla, hombro (espacio subacromial), codo (epicondilitis), muñeca y mano (túnel carpiano, dedo en resorte, rizartrosis del pulgar) y la bursitis trocantérea de la cadera.",
+      "El corticoide reduce la inflamación local y, con ella, el dolor. El anestésico local añade alivio inmediato y ayuda a confirmar que el dolor procede de la estructura infiltrada. En ocasiones el mismo pinchazo sirve para extraer líquido articular (artrocentesis), lo que alivia la presión y permite analizarlo si hay dudas sobre una infección o una gota."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "El dolor musculoesquelético es uno de los motivos de consulta más frecuentes en el centro de salud. Poder ofrecer una infiltración en la propia consulta evita derivaciones y esperas, y aprovecha que el equipo de familia conoce la historia, la medicación y el contexto de la persona.",
+      "Las guías sitúan la infiltración como un complemento, no como el eje del tratamiento. La guía NICE de artrosis en mayores de 16 años (NG226, 2022) recomienda considerar el corticoide intraarticular cuando otros fármacos no son eficaces o no son adecuados, en especial cuando hace falta un alivio de corta duración para poder hacer ejercicio terapéutico, y recomienda no ofrecer inyecciones de ácido hialurónico. La guía australiana del RACGP recuerda la prudencia ante los posibles daños de su uso repetido. Y NICE, en su guía de dolor lumbar (NG59), desaconseja las inyecciones en la columna para el dolor lumbar sin ciática."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Antes de infiltrar se confirma el diagnóstico con la historia y la exploración y, si hace falta, con una ecografía clínica o una radiografía. Se revisan alergias, tratamiento anticoagulante, diabetes y antecedentes de infiltraciones previas."
+     ],
+     "ul": [
+      "Información y consentimiento: qué se espera conseguir, cuánto puede durar el efecto y qué riesgos tiene (dolor transitorio, enrojecimiento facial, subida pasajera de la glucosa en personas con diabetes, cambios en la piel o, muy raramente, infección).",
+      "Técnica aséptica, con material estéril y la menor dosis eficaz; en algunos centros se guía la aguja con ecografía.",
+      "Observación breve tras el procedimiento y consejos por escrito para los días siguientes.",
+      "Registro en la historia clínica: zona, fármaco, fecha y respuesta, para decidir con datos si tiene sentido repetir.",
+      "Plan de ejercicio o fisioterapia acordado: la infiltración abre una ventana de menos dolor que conviene aprovechar."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Avisar si toma anticoagulantes o antiagregantes, si tiene diabetes, alguna infección activa o fiebre, o si está embarazada.",
+      "Contar cuántas infiltraciones ha recibido antes en esa zona y cómo le fueron.",
+      "Reducir la carga sobre la articulación uno o dos días, sin inmovilizarla del todo, salvo que se indique otra cosa.",
+      "Si tiene diabetes, vigilar la glucosa en los días siguientes, porque puede subir de forma pasajera.",
+      "Retomar y mantener los ejercicios pautados: son los que consolidan la mejoría a medio plazo."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia indica y realiza la técnica, o deriva cuando la articulación es profunda o el diagnóstico no está claro. Enfermería prepara el material, garantiza la asepsia, resuelve dudas y hace el seguimiento de la glucosa o de la piel si hace falta. Fisioterapia de atención primaria diseña el programa de ejercicio que da continuidad al alivio. La formación práctica y las sesiones con traumatología o reumatología ayudan a mantener la competencia y a acordar criterios comunes."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte el mismo día si en las 24-72 horas siguientes aparece fiebre, calor, enrojecimiento o hinchazón creciente de la articulación, o un dolor mucho peor que antes: puede ser una infección.",
+      "Llame al 112 si tras la infiltración nota dificultad para respirar, hinchazón de cara o labios o un desmayo, signos de una reacción alérgica grave.",
+      "Pida cita si el dolor no mejora en unas semanas o vuelve pronto: quizá el diagnóstico o el plan deban revisarse.",
+      "Consulte si la glucosa se mantiene alta varios días en una persona con diabetes."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la infiltración cura la artrosis. Realidad: alivia el dolor un tiempo; el ejercicio, el control del peso y la educación son el tratamiento de fondo.",
+      "Mito: cuantas más infiltraciones, mejor. Realidad: repetirlas a menudo en la misma zona puede dañar tendones y cartílago; se valora caso a caso.",
+      "Mito: el ácido hialurónico es una alternativa probada. Realidad: NICE recomienda no ofrecerlo para la artrosis.",
+      "Mito: si duele después, ha salido mal. Realidad: un aumento de dolor transitorio las primeras horas es frecuente; lo que alerta es la fiebre o el calor creciente."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cuánto dura el efecto?",
+     "a": "Es variable y suele medirse en semanas. Por eso se aconseja aprovechar ese periodo para hacer los ejercicios pautados, que son los que mantienen la mejoría."
+    },
+    {
+     "q": "¿Cuántas infiltraciones me pueden poner?",
+     "a": "No hay un número único válido para todas las personas. Se decide según la respuesta previa, la zona y los riesgos, dejando intervalos amplios entre una y otra."
+    },
+    {
+     "q": "¿Puedo conducir o trabajar después?",
+     "a": "En la mayoría de los casos sí, aunque conviene reducir el esfuerzo con esa articulación uno o dos días. Si se ha usado anestésico en la mano o el pie, pregunte antes de conducir."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Joint and soft tissue injections",
+   "resumen": "What joint and soft tissue injections are, when they help, what risks they carry and why they should support exercise rather than replace it.",
+   "lead": "An injection means placing a medicine, usually a corticosteroid with or without a local anaesthetic, inside a joint or next to a tendon or bursa. In general practice it is a useful way to relieve pain for a while, provided there is a clear diagnosis and a plan that goes beyond the needle.",
+   "claves": [
+    "An injection relieves pain for a limited time; it does not cure osteoarthritis or repair a tendon.",
+    "The NICE osteoarthritis guideline (NG226) suggests considering an intra-articular corticosteroid when other treatments are ineffective or unsuitable, especially to support therapeutic exercise.",
+    "NICE advises against hyaluronan injections for osteoarthritis and against spinal injections for low back pain without sciatica.",
+    "Frequent repeat injections at the same site can cause harm; how many and how often is decided individually.",
+    "Fever, marked warmth or redness of the joint in the following days needs prompt assessment."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "An injection is a simple procedure: after cleaning the skin, a fine needle is inserted at the chosen point and the medicine is deposited. Those most often done in primary care are of the knee, shoulder (subacromial space), elbow (tennis elbow), wrist and hand (carpal tunnel, trigger finger, base-of-thumb arthritis) and trochanteric bursitis of the hip.",
+      "The corticosteroid reduces local inflammation and, with it, pain. The local anaesthetic adds immediate relief and helps confirm that the pain comes from the structure injected. Sometimes the same procedure is used to draw off joint fluid (aspiration), which relieves pressure and allows the fluid to be tested if infection or gout is suspected."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Musculoskeletal pain is one of the commonest reasons for visiting a GP. Being able to offer an injection in the practice avoids referrals and waits, and makes use of the fact that the family team knows the person's history, medicines and circumstances.",
+      "Guidelines place injections as an add-on, not the centre of treatment. The NICE guideline on osteoarthritis in over 16s (NG226, 2022) recommends considering an intra-articular corticosteroid when other medicines are ineffective or unsuitable, particularly when short-term relief is needed to support therapeutic exercise, and recommends not offering hyaluronan injections. The Australian RACGP guideline stresses caution about possible harms of repeated use. And NICE's low back pain guideline (NG59) advises against spinal injections for low back pain without sciatica."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "p": [
+      "Before injecting, the diagnosis is confirmed with the history and examination and, if needed, with point-of-care ultrasound or an X-ray. Allergies, anticoagulant treatment, diabetes and previous injections are reviewed."
+     ],
+     "ul": [
+      "Information and consent: what the aim is, how long the effect may last and the risks (temporary pain, facial flushing, a short rise in blood glucose in people with diabetes, skin changes or, very rarely, infection).",
+      "Aseptic technique, sterile equipment and the lowest effective dose; some practices guide the needle with ultrasound.",
+      "A short period of observation afterwards and written advice for the following days.",
+      "Recording in the clinical notes: site, medicine, date and response, so that any repeat is a data-based decision.",
+      "An agreed exercise or physiotherapy plan: the injection opens a window of less pain that is worth using."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Say if you take anticoagulants or antiplatelets, have diabetes, an active infection or fever, or are pregnant.",
+      "Mention how many injections you have had before at that site and how they worked.",
+      "Reduce load on the joint for a day or two without fully immobilising it, unless told otherwise.",
+      "If you have diabetes, monitor your glucose for a few days, as it may rise temporarily.",
+      "Restart and keep up the agreed exercises: they are what sustains improvement in the medium term."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors decide on and carry out the procedure, or refer when the joint is deep or the diagnosis unclear. Nurses prepare equipment, ensure asepsis, answer questions and follow up glucose or skin when needed. Primary care physiotherapists design the exercise programme that builds on the relief. Hands-on training and joint sessions with orthopaedics or rheumatology help maintain skills and agree shared criteria."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Seek same-day care if within 24-72 hours you develop fever, warmth, redness or increasing swelling of the joint, or pain much worse than before: it may be an infection.",
+      "Call your local emergency number (112 in Europe) if after the injection you have difficulty breathing, swelling of the face or lips, or you faint: signs of a severe allergic reaction.",
+      "Book an appointment if pain has not improved after a few weeks or returns quickly: the diagnosis or plan may need reviewing.",
+      "Get in touch if blood glucose stays high for several days in a person with diabetes."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: an injection cures osteoarthritis. Fact: it relieves pain for a while; exercise, weight management and education are the core treatment.",
+      "Myth: the more injections, the better. Fact: frequent repeats at the same site can damage tendons and cartilage; each case is assessed individually.",
+      "Myth: hyaluronic acid is a proven alternative. Fact: NICE recommends not offering it for osteoarthritis.",
+      "Myth: if it hurts afterwards, something went wrong. Fact: a temporary flare of pain in the first hours is common; what matters is fever or increasing warmth."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does the effect last?",
+     "a": "It varies and is usually measured in weeks. That is why it is best to use that period to do the agreed exercises, which are what keep the improvement going."
+    },
+    {
+     "q": "How many injections can I have?",
+     "a": "There is no single number that fits everyone. It depends on the previous response, the site and the risks, with generous intervals between injections."
+    },
+    {
+     "q": "Can I drive or work afterwards?",
+     "a": "In most cases yes, although it is wise to ease off that joint for a day or two. If local anaesthetic was used in the hand or foot, ask before driving."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Osteoarthritis in over 16s: diagnosis and management (NG226) – research recommendation on intra-articular corticosteroids",
+    "org": "National Institute for Health and Care Excellence (NICE)",
+    "year": 2022,
+    "url": "https://www.nice.org.uk/about/what-we-do/research-and-development/research-recommendations/NG226/11"
+   },
+   {
+    "t": "Guideline for the management of knee and hip osteoarthritis: intra-articular injections",
+    "org": "The Royal Australian College of General Practitioners (RACGP)",
+    "year": 2018,
+    "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/knee-and-hip-osteoarthritis/recommendations/pharmacological-interventions/intra-articular-injections"
+   },
+   {
+    "t": "Low back pain and sciatica in over 16s: assessment and management (NG59)",
+    "org": "NICE",
+    "year": 2020,
+    "url": "https://www.nice.org.uk/guidance/ng59"
+   },
+   {
+    "t": "Cartera de servicios comunes del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2022,
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "dolor-y-limitacion-funcional",
+   "ejercicio-terapeutico",
+   "ecografia-clinica",
+   "cirugia-menor",
+   "fisioterapia-en-atencion-primaria"
+  ]
+ },
+ {
+  "slug_es": "dermatoscopia-y-teledermatologia",
+  "img_query": "dermoscopy skin lesion examination",
+  "foto": {
+   "id": "ix-OafFF5yw",
+   "raw": "https://images.unsplash.com/photo-1786826939680-ef0b0ab15b1a?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8bWFnbmlmeWluZyUyMGdsYXNzJTIwaGFuZHxlbnwxfDB8fHwxNzk2NDI4OTYyfDI&ixlib=rb-4.1.0",
+   "alt_en": "A person in a white shirt holding a small silver magnifying glass",
+   "alt_es": "Persona con camisa blanca sosteniendo una pequeña lupa plateada",
+   "author": "Spencer Liao",
+   "author_url": "https://unsplash.com/@spencerliao",
+   "page": "https://unsplash.com/photos/person-holding-silver-magnifying-glass-ix-OafFF5yw",
+   "w": 5498,
+   "h": 3665
+  },
+  "es": {
+   "titulo": "Dermatoscopia y teledermatología",
+   "resumen": "Cómo la dermatoscopia y el envío de imágenes a dermatología ayudan a valorar lunares y lesiones de piel desde el centro de salud, con rapidez y criterio.",
+   "lead": "La dermatoscopia permite ver la piel con aumento y luz especial, y la teledermatología permite compartir esas imágenes con dermatología sin que la persona tenga que desplazarse. Juntas acercan una segunda opinión experta al centro de salud y ayudan a priorizar lo que de verdad es urgente.",
+   "claves": [
+    "El dermatoscopio es una lupa con iluminación que muestra estructuras de la piel invisibles a simple vista.",
+    "Una revisión Cochrane de 2018 concluyó que la dermatoscopia mejora la precisión frente a la inspección visual sola para diagnosticar melanoma.",
+    "La teledermatología envía fotos clínicas y dermatoscópicas a dermatología, que responde por escrito y decide si hace falta cita presencial.",
+    "Experiencias en centros de salud españoles describen menos derivaciones presenciales y respuestas en pocos días.",
+    "Un lunar que cambia, sangra o es distinto de los demás merece consulta; la foto no sustituye a la valoración profesional."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El dermatoscopio es un instrumento de mano con lente de aumento y luz, a menudo polarizada, que elimina los reflejos de la superficie y deja ver pigmentos y vasos de las capas superficiales de la piel. Con él se reconocen patrones que orientan hacia lesiones benignas (como queratosis seborreicas o nevus comunes) o hacia lesiones que conviene estudiar, como el melanoma o el carcinoma basocelular.",
+      "La teledermatología es el uso de imágenes para consultar con dermatología a distancia. La modalidad más habitual en España es la diferida: el profesional de atención primaria toma fotos de la lesión, a distancia y con dermatoscopio, las adjunta a una interconsulta electrónica con la historia, y dermatología responde con una orientación, un tratamiento o una cita prioritaria."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Las consultas por problemas de piel son muy frecuentes en el centro de salud, y la preocupación por un lunar es una de las más comunes. La revisión Cochrane de Dinnes y colaboradores (2018), con 104 estudios y más de 42.000 lesiones, concluyó que la dermatoscopia es más precisa que la inspección visual sola para diagnosticar melanoma, y que la valoración en persona es más precisa que la basada solo en imágenes. Los autores señalaron también la escasez de estudios hechos en atención primaria y la necesidad de formación.",
+      "La teledermatología responde a otro problema: las listas de espera. Comunicaciones presentadas en congresos de SEMERGEN describen, por ejemplo, que en un área de Almería las derivaciones presenciales a dermatología se redujeron a la mitad en los seis primeros meses, con tiempos de respuesta de pocos días. En 2024, el Servicio Navarro de Salud anunció la extensión a todas sus áreas de un modelo en el que la derivación prioritaria se hace mediante interconsulta no presencial con imagen. Son experiencias locales, pero coinciden en la dirección."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Historia y exploración de toda la piel, no solo de la lesión que preocupa: el lunar distinto a los demás (signo del «patito feo») es una pista útil.",
+      "Dermatoscopia y aplicación de reglas sencillas aprendidas en formación, como la regla ABCDE o listas de comprobación de patrones.",
+      "Fotografías de calidad: una panorámica para situar la lesión, una de cerca y una dermatoscópica, con buena luz y sin datos identificativos innecesarios.",
+      "Interconsulta electrónica con la pregunta clínica clara y la historia relevante (cambios recientes, antecedentes de melanoma, inmunosupresión).",
+      "Seguimiento de la respuesta: tratamiento en el centro, revisión con nuevas fotos o cita preferente en dermatología. Ante sospecha alta, NICE recomienda vías de derivación urgente por sospecha de cáncer."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Revisarse la piel una vez al mes con buena luz y un espejo, o con ayuda, incluidas espalda, cuero cabelludo, plantas y uñas.",
+      "Fijarse en lunares nuevos en la edad adulta, que cambian de tamaño, forma o color, que pican o sangran, o que son distintos de los demás.",
+      "Hacer una foto con una regla al lado puede ayudar a detectar cambios, pero no sustituye a la consulta.",
+      "Protegerse del sol en las horas centrales y evitar las cabinas de bronceado.",
+      "Preguntar quién verá sus imágenes y cómo se guardan: forman parte de la historia clínica y están protegidas."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia y pediatría valoran la lesión, hacen la dermatoscopia y deciden si basta el seguimiento o hace falta consultar. Enfermería participa en la toma de imágenes, en las curas tras una biopsia y en la educación sobre fotoprotección. Dermatología responde a las interconsultas y, cuando se crean espacios de retroalimentación, convierte cada respuesta en aprendizaje para el equipo. Los circuitos funcionan mejor cuando hay acuerdos claros sobre qué casos enviar, con qué imágenes y en qué plazos."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Pida cita pronto si un lunar crece, cambia de forma o de color, tiene bordes irregulares, sangra sin motivo o aparece uno nuevo distinto de los demás.",
+      "Consulte también por una herida o un bulto en la piel que no cicatriza en varias semanas.",
+      "Una lesión de piel casi nunca es una emergencia; llame al 112 solo si se acompaña de signos de alarma generales, como dificultad para respirar, hinchazón rápida de la cara o mal estado general con fiebre alta.",
+      "Si ya tiene una interconsulta enviada y la lesión cambia mientras espera, vuelva a consultar."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: con una foto del móvil basta para saber si un lunar es benigno. Realidad: las imágenes ayudan, pero la valoración en persona sigue siendo más precisa.",
+      "Mito: la teledermatología es una forma de no ver al paciente. Realidad: es una vía para que dermatología vea antes lo prioritario y se eviten desplazamientos innecesarios.",
+      "Mito: la dermatoscopia solo la hace dermatología. Realidad: con formación, es una técnica útil y cada vez más extendida en atención primaria.",
+      "Mito: los lunares no se deben tocar ni fotografiar. Realidad: observarlos y documentarlos ayuda a detectar cambios."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Duele la dermatoscopia?",
+     "a": "No. El dermatoscopio se apoya sobre la piel o se acerca a ella, a veces con un poco de gel o alcohol. Es una exploración de pocos segundos."
+    },
+    {
+     "q": "¿Quién ve mis fotos?",
+     "a": "Los profesionales que participan en su atención, a través de la historia clínica electrónica. Las imágenes son datos de salud protegidos por la normativa de protección de datos."
+    },
+    {
+     "q": "¿Cuánto tarda la respuesta de dermatología?",
+     "a": "Depende de cada servicio de salud. Las experiencias publicadas en España hablan de respuestas en días, y los casos con sospecha alta se citan de forma preferente."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Dermoscopy and teledermatology",
+   "resumen": "How dermoscopy and sending images to dermatology help assess moles and skin lesions from the health centre, quickly and with sound judgement.",
+   "lead": "Dermoscopy lets clinicians see the skin magnified under special light, and teledermatology lets them share those images with dermatologists without the person having to travel. Together they bring an expert second opinion into the health centre and help prioritise what is genuinely urgent.",
+   "claves": [
+    "A dermatoscope is an illuminated magnifier that shows skin structures invisible to the naked eye.",
+    "A 2018 Cochrane review concluded that dermoscopy improves accuracy over visual inspection alone in diagnosing melanoma.",
+    "Teledermatology sends clinical and dermoscopic photos to dermatology, which replies in writing and decides whether a face-to-face appointment is needed.",
+    "Reports from Spanish health centres describe fewer face-to-face referrals and replies within a few days.",
+    "A mole that changes, bleeds or looks different from the rest deserves assessment; a photo does not replace professional evaluation."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A dermatoscope is a handheld instrument with a magnifying lens and light, often polarised, that removes surface glare and reveals pigment and blood vessels in the upper layers of the skin. It allows recognition of patterns suggesting benign lesions (such as seborrhoeic keratoses or common naevi) or lesions that need further study, such as melanoma or basal cell carcinoma.",
+      "Teledermatology is the use of images to consult dermatology remotely. The commonest model in Spain is store-and-forward: the primary care clinician photographs the lesion, at a distance and through the dermatoscope, attaches the images to an electronic referral with the history, and dermatology replies with advice, a treatment or a priority appointment."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Skin problems are very common in general practice, and worry about a mole is among the most frequent. The Cochrane review by Dinnes and colleagues (2018), with 104 studies and more than 42,000 lesions, concluded that dermoscopy is more accurate than visual inspection alone for diagnosing melanoma, and that in-person assessment is more accurate than image-based assessment. The authors also noted the lack of studies in primary care and the need for training.",
+      "Teledermatology addresses another problem: waiting lists. Conference reports from the Spanish primary care society SEMERGEN describe, for example, an area in Almería where face-to-face dermatology referrals halved in the first six months, with replies within a few days. In 2024 the Navarre health service announced the extension to all its areas of a model in which priority referral is made by remote consultation with images. These are local experiences, but they point the same way."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "ul": [
+      "History and examination of the whole skin, not just the worrying lesion: the mole that looks different from the others (the 'ugly duckling' sign) is a useful clue.",
+      "Dermoscopy and simple rules learned in training, such as the ABCDE rule or pattern checklists.",
+      "Good-quality photos: an overview to locate the lesion, a close-up and a dermoscopic image, with good light and no unnecessary identifying details.",
+      "An electronic referral with a clear clinical question and relevant history (recent changes, previous melanoma, immunosuppression).",
+      "Acting on the reply: treatment in the practice, review with new photos or an expedited dermatology appointment. When suspicion is high, NICE recommends suspected cancer pathway referral."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Check your skin once a month in good light with a mirror, or with help, including the back, scalp, soles and nails.",
+      "Look out for new moles in adulthood, or moles that change in size, shape or colour, itch or bleed, or look different from the rest.",
+      "Taking a photo with a ruler beside the mole can help spot changes, but it does not replace an appointment.",
+      "Protect yourself from the midday sun and avoid sunbeds.",
+      "Ask who will see your images and how they are stored: they form part of your health record and are protected."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors and paediatricians assess the lesion, perform dermoscopy and decide whether follow-up is enough or advice is needed. Nurses help take images, care for wounds after a biopsy and educate on sun protection. Dermatologists answer referrals and, where feedback spaces exist, turn each reply into learning for the team. Pathways work best with clear agreements on which cases to send, with which images and within what timeframes."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Book an appointment soon if a mole grows, changes shape or colour, has irregular edges, bleeds for no reason, or a new one appears that looks different from the rest.",
+      "Also seek advice for a skin sore or lump that has not healed after several weeks.",
+      "A skin lesion is almost never an emergency; call your local emergency number (112 in Europe) only if there are general warning signs, such as difficulty breathing, rapid facial swelling or feeling very unwell with high fever.",
+      "If a referral has already been sent and the lesion changes while you wait, get back in touch."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a phone photo is enough to know whether a mole is benign. Fact: images help, but in-person assessment remains more accurate.",
+      "Myth: teledermatology is a way of not seeing the patient. Fact: it is a way for dermatology to see priority cases sooner and avoid unnecessary journeys.",
+      "Myth: only dermatologists do dermoscopy. Fact: with training it is a useful and increasingly common technique in primary care.",
+      "Myth: moles should not be touched or photographed. Fact: observing and documenting them helps detect changes."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does dermoscopy hurt?",
+     "a": "No. The dermatoscope rests on or near the skin, sometimes with a little gel or alcohol. It takes a few seconds."
+    },
+    {
+     "q": "Who sees my photos?",
+     "a": "The professionals involved in your care, through the electronic health record. Images are health data protected by data protection law."
+    },
+    {
+     "q": "How long does dermatology take to reply?",
+     "a": "It depends on each health service. Published Spanish experiences describe replies within days, and highly suspicious cases are given priority appointments."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Dermoscopy, with and without visual inspection, for diagnosing melanoma in adults (Cochrane Database of Systematic Reviews, CD011902)",
+    "org": "Cochrane (Dinnes J et al.)",
+    "year": 2018,
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD011902.pub2"
+   },
+   {
+    "t": "How accurate is dermoscopy compared to visual inspection of the skin for diagnosing skin cancer (melanoma) in adults? (plain language summary)",
+    "org": "Cochrane",
+    "year": 2018,
+    "url": "https://www.cochrane.org/CD011902/SKIN_how-accurate-dermoscopy-compared-visual-inspection-skin-diagnosing-skin-cancer-melanoma-adults"
+   },
+   {
+    "t": "Seis primeros meses de teledermatología (comunicación, 41 Congreso Nacional SEMERGEN)",
+    "org": "SEMERGEN – Medicina de Familia (Elsevier)",
+    "year": 2019,
+    "url": "https://www.elsevier.es/es-revista-medicina-familia-semergen-40-congresos-41-congreso-nacional-semergen-105-sesion-dermatologia-5620-comunicacion-6-primeros-meses-de-teledermatologia-66343-pdf"
+   },
+   {
+    "t": "Melanoma: assessment and management (NG14)",
+    "org": "NICE",
+    "year": 2022,
+    "url": "https://www.nice.org.uk/guidance/ng14"
+   },
+   {
+    "t": "Suspected cancer: recognition and referral (NG12)",
+    "org": "NICE",
+    "year": 2026,
+    "url": "https://www.nice.org.uk/guidance/ng12"
+   }
+  ],
+  "relacionadas": [
+   "problemas-de-piel",
+   "consulta-no-presencial",
+   "derivacion-y-retorno",
+   "cirugia-menor",
+   "historia-clinica-compartida"
+  ]
+ },
+ {
+  "slug_es": "crioterapia",
+  "img_query": "liquid nitrogen cryotherapy",
+  "foto": {
+   "id": "zAv-nWtQJlc",
+   "raw": "https://images.unsplash.com/photo-1501591466560-1bf097b5071d?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8bGlxdWlkJTIwbml0cm9nZW4lMjB2YXBvcnxlbnwxfDB8fHwxNzk2NDI4OTM2fDI&ixlib=rb-4.1.0",
+   "alt_en": "White cold vapour drifting across a glass surface",
+   "alt_es": "Vapor frío y blanco deslizándose sobre una superficie de cristal",
+   "author": "Luke Besley",
+   "author_url": "https://unsplash.com/@besluk",
+   "page": "https://unsplash.com/photos/white-smoke-on-glass-zAv-nWtQJlc",
+   "w": 5472,
+   "h": 3648
+  },
+  "es": {
+   "titulo": "Crioterapia",
+   "resumen": "Qué es la crioterapia con nitrógeno líquido, para qué lesiones de piel se usa en el centro de salud, qué resultados esperar y qué cuidados seguir.",
+   "lead": "La crioterapia destruye lesiones superficiales de la piel congelándolas, casi siempre con nitrógeno líquido. Es rápida, se hace en la consulta y no necesita puntos, pero no es inocua ni siempre necesaria: muchas verrugas desaparecen solas y hay alternativas con evidencia similar.",
+   "claves": [
+    "La crioterapia congela el tejido a muy baja temperatura; la lesión forma una ampolla o costra y se desprende en días o semanas.",
+    "Se usa sobre todo en verrugas víricas, queratosis seborreicas y algunas queratosis actínicas con diagnóstico claro.",
+    "Una revisión Cochrane sobre verrugas no encontró ventajas claras de la crioterapia frente al ácido salicílico, que tiene la evidencia más consistente.",
+    "Puede doler, formar ampollas y dejar manchas claras u oscuras, sobre todo en pieles oscuras.",
+    "Nunca debe congelarse una lesión con dudas diagnósticas: si puede ser un cáncer de piel, primero hay que estudiarla."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "El nitrógeno líquido está a unos -196 °C. Aplicado con un pulverizador o un bastoncillo durante unos segundos, congela las células de la lesión, que mueren y se desprenden. La piel de alrededor se regenera desde los bordes. El número de segundos y de ciclos de congelación y descongelación depende de la lesión, la zona y la piel de cada persona.",
+      "En atención primaria se emplea, sobre todo, en verrugas comunes y plantares, queratosis seborreicas molestas, acrocordones (pequeños pólipos de piel) y queratosis actínicas aisladas. Forma parte de las técnicas de cirugía menor que muchos centros de salud ofrecen."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Las verrugas y otras lesiones benignas son motivos de consulta frecuentes. Resolverlas en el centro de salud evita derivaciones, pero conviene hacerlo con criterio. La revisión Cochrane sobre tratamientos tópicos de las verrugas cutáneas (2012), con 85 ensayos y más de 8.800 participantes, concluyó que el ácido salicílico aumenta la probabilidad de curación frente a placebo con un efecto modesto, y que los ensayos de crioterapia no mostraron diferencias claras ni frente a placebo ni frente al ácido salicílico. Los efectos adversos, como dolor, ampollas y cicatrices, probablemente son más frecuentes con la crioterapia.",
+      "Un metaanálisis de 2011 encontró que la crioterapia más intensa era más eficaz que la suave, y que combinar ácido salicílico y crioterapia curaba más que cada uno por separado, siempre con ensayos de calidad limitada. Guías locales del NHS, como la del suroeste de Londres de 2024, sitúan el ácido salicílico como primera opción, la crioterapia como siguiente paso y recuerdan que la espera vigilada es razonable, porque muchas verrugas se resuelven solas."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Diagnóstico seguro antes de tratar: ante una lesión pigmentada, que crece, sangra o no encaja, se valora con dermatoscopia y, si hay dudas, se biopsia o se deriva por la vía de sospecha de cáncer en lugar de congelarla.",
+      "Decisión compartida: explicar la opción de esperar, el tratamiento tópico y la crioterapia, con sus molestias, el número probable de sesiones y los posibles cambios de color de la piel.",
+      "Técnica: rebajar antes la verruga gruesa, aplicar el frío durante el tiempo adecuado y repetir, si hace falta, en sesiones separadas por varias semanas.",
+      "Precaución especial en niños pequeños, pieles oscuras, cara, dedos y zonas con mala circulación, y en personas con diabetes o problemas vasculares en los pies.",
+      "Registro de la lesión tratada, el número de ciclos y la respuesta."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Saber que es normal notar escozor durante la aplicación y que en las horas siguientes aparezca una ampolla, a veces con contenido oscuro.",
+      "No reventar la ampolla; si se rompe, lavar con agua y jabón y cubrir con un apósito limpio.",
+      "Mantener la zona limpia y seca hasta que se forme la costra y se caiga sola.",
+      "Si la verruga persiste, seguir con el tratamiento tópico indicado entre sesiones: la combinación suele funcionar mejor.",
+      "No compartir toallas ni calzado, y usar chanclas en duchas comunes para no propagar las verrugas."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia y pediatría establecen el diagnóstico, comentan las alternativas y realizan la técnica; en muchos centros, enfermería con formación específica también aplica la crioterapia en lesiones diagnosticadas y hace el seguimiento de las curas. El equipo comparte protocolos sobre qué lesiones tratar en el centro, cuáles derivar y cómo documentar. La conexión con dermatología, por ejemplo mediante teledermatología, ayuda a resolver dudas antes de destruir una lesión."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si tras la crioterapia aparece enrojecimiento que se extiende, pus, calor intenso o fiebre: puede tratarse de una infección.",
+      "Pida cita si la zona tratada no cicatriza en unas semanas o si la lesión reaparece con aspecto distinto.",
+      "Consulte antes de tratar cualquier lesión que cambia de color, crece rápido o sangra: necesita valoración, no frío.",
+      "Una complicación de la crioterapia rara vez es urgente; llame al 112 solo si hay signos de alarma generales, como mal estado con fiebre alta o dificultad para respirar."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: la crioterapia es el mejor tratamiento para todas las verrugas. Realidad: el ácido salicílico tiene la evidencia más consistente y muchas verrugas desaparecen solas.",
+      "Mito: una sesión basta. Realidad: a menudo hacen falta varias, separadas por semanas.",
+      "Mito: congelar un lunar es una forma rápida de quitarlo. Realidad: una lesión pigmentada debe diagnosticarse antes; congelarla puede impedir estudiarla.",
+      "Mito: no deja marca. Realidad: puede dejar manchas o, raramente, cicatriz, sobre todo en pieles oscuras."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Duele?",
+     "a": "Se nota frío intenso y escozor durante la aplicación y un rato después. En niños pequeños puede resultar difícil de tolerar, y por eso se valoran otras opciones."
+    },
+    {
+     "q": "¿Cuántas sesiones necesitaré?",
+     "a": "Depende de la lesión. Las verrugas suelen requerir varias sesiones separadas por algunas semanas; si no hay respuesta tras varias, se replantea el tratamiento."
+    },
+    {
+     "q": "¿Puedo hacerme crioterapia con productos de farmacia?",
+     "a": "Existen productos de congelación de venta libre, pero alcanzan temperaturas menos bajas. Úselos solo en lesiones ya diagnosticadas como verrugas y nunca en lunares o lesiones dudosas."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Cryotherapy",
+   "resumen": "What liquid nitrogen cryotherapy is, which skin lesions it is used for in primary care, what results to expect and what aftercare to follow.",
+   "lead": "Cryotherapy destroys superficial skin lesions by freezing them, almost always with liquid nitrogen. It is quick, done in the practice and needs no stitches, but it is not harmless or always necessary: many warts clear on their own and there are alternatives with similar evidence.",
+   "claves": [
+    "Cryotherapy freezes tissue at a very low temperature; the lesion blisters or crusts and falls off in days or weeks.",
+    "It is used mainly for viral warts, seborrhoeic keratoses and some clearly diagnosed actinic keratoses.",
+    "A Cochrane review on warts found no clear advantage of cryotherapy over salicylic acid, which has the most consistent evidence.",
+    "It can hurt, blister and leave light or dark patches, especially on darker skin.",
+    "A lesion with diagnostic doubt must never be frozen: if it could be skin cancer, it needs assessment first."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Liquid nitrogen is at about -196 °C. Applied with a spray or cotton bud for a few seconds, it freezes the cells of the lesion, which die and slough off. The surrounding skin regenerates from the edges. The number of seconds and of freeze-thaw cycles depends on the lesion, the site and the person's skin.",
+      "In primary care it is used mainly for common and plantar warts, troublesome seborrhoeic keratoses, skin tags and isolated actinic keratoses. It is one of the minor surgery techniques many health centres offer."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Warts and other benign lesions are common reasons for consultation. Treating them in the practice avoids referrals, but it should be done thoughtfully. The Cochrane review of topical treatments for cutaneous warts (2012), with 85 trials and more than 8,800 participants, concluded that salicylic acid increases the chance of clearance compared with placebo, with a modest effect, and that cryotherapy trials showed no clear difference against either placebo or salicylic acid. Side effects such as pain, blistering and scarring are probably more common with cryotherapy.",
+      "A 2011 meta-analysis found that more aggressive cryotherapy was more effective than gentle cryotherapy, and that combining salicylic acid and cryotherapy cleared more warts than either alone, although trial quality was limited. Local NHS guidance, such as South West London's 2024 guideline, places salicylic acid first, cryotherapy as the next step, and notes that watchful waiting is reasonable because many warts resolve on their own."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "ul": [
+      "Secure diagnosis before treatment: a pigmented lesion, or one that grows, bleeds or does not fit, is assessed with dermoscopy and, if in doubt, biopsied or referred on a suspected cancer pathway rather than frozen.",
+      "Shared decision-making: explaining the options of waiting, topical treatment and cryotherapy, with their discomfort, likely number of sessions and possible skin colour changes.",
+      "Technique: pare thick warts first, apply cold for the right time and repeat if needed at sessions several weeks apart.",
+      "Extra caution in young children, darker skin, the face, fingers and areas with poor circulation, and in people with diabetes or vascular problems in the feet.",
+      "Recording the lesion treated, number of cycles and response."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Know that stinging during application is normal and that a blister, sometimes dark, may appear within hours.",
+      "Do not pop the blister; if it bursts, wash with soap and water and cover with a clean dressing.",
+      "Keep the area clean and dry until a scab forms and falls off on its own.",
+      "If the wart persists, continue any topical treatment advised between sessions: the combination often works better.",
+      "Do not share towels or footwear, and wear flip-flops in shared showers to avoid spreading warts."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors and paediatricians make the diagnosis, discuss alternatives and carry out the procedure; in many centres, specifically trained nurses also apply cryotherapy to diagnosed lesions and follow up wound care. The team shares protocols on which lesions to treat in the practice, which to refer and how to document. Links with dermatology, for example through teledermatology, help resolve doubts before a lesion is destroyed."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "Get in touch if after cryotherapy you notice spreading redness, pus, marked warmth or fever: it may be an infection.",
+      "Book an appointment if the treated area has not healed after a few weeks or the lesion comes back looking different.",
+      "Seek advice before treating any lesion that changes colour, grows quickly or bleeds: it needs assessment, not freezing.",
+      "A complication of cryotherapy is rarely urgent; call your local emergency number (112 in Europe) only for general warning signs, such as feeling very unwell with high fever or difficulty breathing."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: cryotherapy is the best treatment for all warts. Fact: salicylic acid has the most consistent evidence and many warts disappear on their own.",
+      "Myth: one session is enough. Fact: several are often needed, weeks apart.",
+      "Myth: freezing a mole is a quick way to remove it. Fact: a pigmented lesion must be diagnosed first; freezing it can prevent it from being examined.",
+      "Myth: it leaves no mark. Fact: it can leave patches of colour change or, rarely, a scar, especially on darker skin."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does it hurt?",
+     "a": "You feel intense cold and stinging during application and for a while afterwards. Young children may find it hard to tolerate, which is why other options are considered."
+    },
+    {
+     "q": "How many sessions will I need?",
+     "a": "It depends on the lesion. Warts usually need several sessions a few weeks apart; if there is no response after several, treatment is reconsidered."
+    },
+    {
+     "q": "Can I use over-the-counter freezing products?",
+     "a": "Over-the-counter freezing products exist, but they do not reach such low temperatures. Use them only on lesions already diagnosed as warts and never on moles or doubtful lesions."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Topical treatments for cutaneous warts (Cochrane Database of Systematic Reviews)",
+    "org": "Cochrane (Kwok CS et al.) / PubMed",
+    "year": 2012,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22972052/"
+   },
+   {
+    "t": "Efficacy of topical treatments for cutaneous warts: a meta-analysis and pooled analysis of randomized controlled trials",
+    "org": "British Journal of Dermatology (University of East Anglia repository)",
+    "year": 2011,
+    "url": "https://ueaeprints.uea.ac.uk/id/eprint/35618/"
+   },
+   {
+    "t": "Wart Guidelines (SWL guidelines, Final V1)",
+    "org": "NHS South West London Integrated Care Board",
+    "year": 2024,
+    "url": "https://swlimo.southwestlondon.icb.nhs.uk/wp-content/uploads/SWL-guidelines-Wart-Guidelines-Final-V1-Oct24.pdf"
+   },
+   {
+    "t": "Suspected cancer: recognition and referral (NG12)",
+    "org": "NICE",
+    "year": 2026,
+    "url": "https://www.nice.org.uk/guidance/ng12"
+   },
+   {
+    "t": "Cartera de servicios comunes del Sistema Nacional de Salud",
+    "org": "Ministerio de Sanidad",
+    "year": 2022,
+    "url": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "cirugia-menor",
+   "problemas-de-piel",
+   "decisiones-compartidas",
+   "curas-y-heridas"
+  ]
+ },
+ {
+  "slug_es": "analisis-de-sangre-con-contexto",
+  "img_query": "blood test tubes",
+  "foto": {
+   "id": "egT3xtDu9DQ",
+   "raw": "https://images.unsplash.com/photo-1579154341184-22069e4614d2?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8Ymxvb2QlMjB0ZXN0JTIwdHViZXMlMjBsYWJvcmF0b3J5fGVufDF8MHx8fDE3OTY0Mjg5MzZ8Mg&ixlib=rb-4.1.0",
+   "alt_en": "Labelled blood sample tubes in a rack at a clinical centre",
+   "alt_es": "Tubos de muestras de sangre etiquetados en una gradilla de un centro clínico",
+   "author": "National Cancer Institute",
+   "author_url": "https://unsplash.com/@nci",
+   "page": "https://unsplash.com/photos/clear-glass-test-tubes-egT3xtDu9DQ",
+   "w": 4896,
+   "h": 3264
+  },
+  "es": {
+   "titulo": "Análisis de sangre con contexto",
+   "resumen": "Por qué un análisis de sangre se interpreta junto a la persona y no solo con los valores de referencia, y por qué pedir más pruebas no siempre es mejor.",
+   "lead": "La analítica es la prueba más pedida en el centro de salud y también una de las más malinterpretadas. Un valor marcado con asterisco no siempre significa enfermedad, y un resultado «normal» no siempre la descarta. Leer bien un análisis exige saber por qué se pidió y a quién pertenece.",
+   "claves": [
+    "Los intervalos de referencia se construyen con el 95 % central de los resultados de personas sanas: por definición, 1 de cada 20 personas sanas queda fuera.",
+    "Cuantas más determinaciones se piden, más probable es encontrar algún valor fuera de rango sin significado clínico.",
+    "Toda analítica debería responder a una pregunta clínica concreta: qué se busca y qué se hará con el resultado.",
+    "Las sociedades científicas, dentro de iniciativas como el Compromiso por la Calidad y Choosing Wisely, desaconsejan pruebas rutinarias sin indicación.",
+    "Los resultados se valoran con la historia, los síntomas, la medicación y los análisis previos."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Un análisis de sangre mide sustancias en la sangre: células (hemograma), azúcar, grasas, función del riñón y del hígado, hormonas, vitaminas o marcadores de inflamación. Cada resultado se acompaña de un intervalo de referencia, que no es una frontera entre salud y enfermedad sino una referencia estadística.",
+      "Ese intervalo se obtiene midiendo a un grupo amplio de personas sanas y quedándose con el 95 % central de los valores. Es decir, el 2,5 % de las personas sanas tendrá un valor por debajo y otro 2,5 % por encima. Además, los intervalos pueden variar según el laboratorio, la edad, el sexo, el embarazo o la técnica utilizada."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Si cada prueba tiene un 5 % de probabilidad de salir «alterada» en una persona sana, al pedir muchas a la vez esa probabilidad se acumula. Como explica el Bennett Institute de la Universidad de Oxford, con 16 determinaciones independientes la probabilidad de que al menos una salga fuera de rango ronda el 56 %. Cada hallazgo así puede generar repeticiones, derivaciones, ansiedad y, a veces, intervenciones innecesarias.",
+      "Por eso las sociedades científicas españolas, dentro del proyecto Compromiso por la Calidad del Ministerio de Sanidad, y campañas internacionales como Choosing Wisely, recogen recomendaciones de «no hacer» sobre pruebas sin indicación clara, como el cribado sistemático con PSA en hombres sin síntomas ni antecedentes familiares que recoge la semFYC. Una auditoría británica publicada en 2025 analizó qué pruebas piden los médicos de familia ante el cansancio y qué encuentran, comparándolo con las recomendaciones de NICE: la pregunta clínica, y no la costumbre, debería guiar la petición."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "ul": [
+      "Formular la pregunta antes de pedir: qué sospecha clínica se quiere confirmar o descartar y qué cambiaría el resultado.",
+      "Elegir solo las determinaciones útiles para esa pregunta y para el seguimiento de enfermedades crónicas según los protocolos (por ejemplo, glucemia y hemoglobina glicada en diabetes o función renal con ciertos fármacos).",
+      "Comprobar las condiciones de la extracción: ayuno cuando es necesario, hora del día, fármacos o suplementos que interfieren (como la biotina en algunas pruebas hormonales).",
+      "Interpretar con contexto: un valor ligeramente fuera de rango, estable respecto a análisis previos y sin síntomas, suele requerir solo observación.",
+      "Explicar el resultado a la persona y registrar el plan: repetir, ampliar el estudio, tratar o simplemente tranquilizar."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar para qué es la analítica y qué se busca con ella.",
+      "Seguir las instrucciones de preparación (ayuno, horario, medicación) y avisar de suplementos o productos de herbolario.",
+      "No alarmarse por un asterisco: consultar el significado con el profesional antes de buscar en internet.",
+      "Guardar o conocer el acceso a análisis anteriores en la carpeta de salud digital: la evolución dice más que un valor aislado.",
+      "Desconfiar de los paquetes de análisis «completos» sin indicación; más pruebas no equivale a más salud."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia y pediatría deciden qué pedir y cómo interpretarlo. Enfermería realiza la extracción, cuida la calidad de la muestra y detecta problemas de preparación. El personal administrativo gestiona citas y circuitos para que los resultados lleguen a tiempo. El laboratorio de referencia aporta intervalos, comentarios interpretativos y alertas de valores críticos, que se comunican de inmediato. La revisión periódica de perfiles de petición por el equipo ayuda a reducir la variabilidad y las pruebas de bajo valor."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Si el laboratorio o el centro le llama por un valor crítico, siga las indicaciones sin demora.",
+      "Llame al 112 si, mientras espera resultados, aparecen síntomas graves: dolor en el pecho, dificultad para respirar, confusión, desmayo o sangrado abundante.",
+      "Pida cita si sus síntomas empeoran o cambian, aunque la analítica previa fuera normal.",
+      "Consulte si no ha recibido información sobre un resultado que esperaba o si no entiende lo que ve en su carpeta de salud."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: un valor fuera de rango significa enfermedad. Realidad: el 5 % de las personas sanas está fuera del intervalo en cada prueba.",
+      "Mito: una analítica anual completa es la mejor prevención. Realidad: las actividades preventivas recomendadas son concretas y dependen de la edad y el riesgo.",
+      "Mito: si la analítica es normal, no tengo nada. Realidad: muchas enfermedades no alteran los análisis; la historia y la exploración siguen siendo clave.",
+      "Mito: pedir más pruebas da más seguridad. Realidad: aumenta los falsos positivos y las cascadas de pruebas innecesarias."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Por qué no me piden «de todo»?",
+     "a": "Porque cada prueba añadida aumenta la probabilidad de un hallazgo sin importancia que obligue a repetir o a hacer más pruebas. Se piden las que pueden cambiar decisiones."
+    },
+    {
+     "q": "Me sale un valor con asterisco, ¿qué hago?",
+     "a": "Consulte con su profesional. A menudo es una variación sin importancia, sobre todo si es leve y estable respecto a análisis previos."
+    },
+    {
+     "q": "¿Tengo que ir siempre en ayunas?",
+     "a": "No siempre. Depende de las determinaciones solicitadas. Siga las instrucciones que le den en el centro y, si tiene dudas, pregunte antes."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Blood tests in context",
+   "resumen": "Why a blood test is interpreted alongside the person rather than reference values alone, and why ordering more tests is not always better.",
+   "lead": "Blood tests are the most requested investigation in general practice and among the most misunderstood. A value flagged with an asterisk does not always mean disease, and a 'normal' result does not always rule it out. Reading a blood test well requires knowing why it was requested and whose it is.",
+   "claves": [
+    "Reference intervals are built from the central 95% of results in healthy people: by definition, 1 in 20 healthy people falls outside.",
+    "The more tests ordered, the more likely it is to find an out-of-range value with no clinical meaning.",
+    "Every blood test should answer a specific clinical question: what is being looked for and what will be done with the result.",
+    "Professional societies, through initiatives such as Spain's Compromiso por la Calidad and Choosing Wisely, advise against routine tests without an indication.",
+    "Results are interpreted alongside the history, symptoms, medicines and previous tests."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "A blood test measures substances in the blood: cells (full blood count), sugar, fats, kidney and liver function, hormones, vitamins or markers of inflammation. Each result comes with a reference interval, which is not a boundary between health and disease but a statistical reference.",
+      "That interval is obtained by measuring a large group of healthy people and keeping the central 95% of values. In other words, 2.5% of healthy people will have a value below it and another 2.5% above. Intervals can also vary by laboratory, age, sex, pregnancy or method."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "If each test has a 5% chance of being 'abnormal' in a healthy person, ordering many at once makes that chance add up. As the Bennett Institute at the University of Oxford explains, with 16 independent tests the probability that at least one falls outside its range is around 56%. Each such finding can trigger repeats, referrals, anxiety and sometimes unnecessary interventions.",
+      "That is why Spanish professional societies, through the Ministry of Health's Compromiso por la Calidad project, and international campaigns such as Choosing Wisely, list 'do not do' recommendations about tests without a clear indication, such as the semFYC recommendation against systematic PSA screening in men with no symptoms or family history. A UK audit published in 2025 examined which tests GPs request for tiredness and what they find, compared with NICE recommendations: the clinical question, not habit, should guide what is ordered."
+     ]
+    },
+    {
+     "h": "How it is done in the health centre",
+     "ul": [
+      "Ask the question before ordering: what clinical suspicion is being confirmed or ruled out, and what would the result change.",
+      "Choose only the tests that answer that question, plus those needed for chronic disease monitoring according to protocols (for example, glucose and HbA1c in diabetes, or kidney function with certain medicines).",
+      "Check sampling conditions: fasting when needed, time of day, and medicines or supplements that interfere (such as biotin in some hormone tests).",
+      "Interpret in context: a slightly out-of-range value that is stable compared with previous tests and without symptoms usually needs only observation.",
+      "Explain the result to the person and record the plan: repeat, investigate further, treat or simply reassure."
+     ]
+    },
+    {
+     "h": "What the person can do",
+     "ul": [
+      "Ask what the blood test is for and what it is looking for.",
+      "Follow preparation instructions (fasting, timing, medicines) and mention supplements or herbal products.",
+      "Don't panic at an asterisk: ask your clinician what it means before searching online.",
+      "Keep, or know how to access, previous results in your digital health record: the trend says more than a single value.",
+      "Be wary of 'complete' test packages without an indication; more tests do not mean more health."
+     ]
+    },
+    {
+     "h": "The team's role",
+     "p": [
+      "Family doctors and paediatricians decide what to order and how to interpret it. Nurses take the sample, look after its quality and spot preparation problems. Administrative staff manage appointments and pathways so results arrive on time. The reference laboratory provides intervals, interpretive comments and alerts for critical values, which are communicated immediately. Regular team review of test-ordering profiles helps reduce variation and low-value testing."
+     ]
+    },
+    {
+     "h": "When to seek care (and when it is urgent)",
+     "ul": [
+      "If the laboratory or practice calls you about a critical value, follow their advice without delay.",
+      "Call your local emergency number (112 in Europe) if, while awaiting results, you develop severe symptoms: chest pain, difficulty breathing, confusion, fainting or heavy bleeding.",
+      "Book an appointment if your symptoms worsen or change, even if a previous blood test was normal.",
+      "Get in touch if you have not heard about a result you were expecting or do not understand what you see in your health record."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: an out-of-range value means disease. Fact: 5% of healthy people fall outside the interval for each test.",
+      "Myth: a complete yearly blood test is the best prevention. Fact: recommended preventive activities are specific and depend on age and risk.",
+      "Myth: if my blood test is normal, nothing is wrong. Fact: many conditions do not change blood results; history and examination remain key.",
+      "Myth: ordering more tests gives more certainty. Fact: it increases false positives and cascades of unnecessary tests."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why don't they test 'everything'?",
+     "a": "Because each extra test increases the chance of an unimportant finding that leads to repeats or further tests. Tests are chosen when they can change decisions."
+    },
+    {
+     "q": "One of my values has an asterisk. What should I do?",
+     "a": "Ask your clinician. It is often an unimportant variation, especially if it is mild and stable compared with previous results."
+    },
+    {
+     "q": "Do I always need to fast?",
+     "a": "Not always. It depends on the tests requested. Follow the instructions given by your practice and, if in doubt, ask beforehand."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "OpenPathology: Issues with reference ranges — Part 2",
+    "org": "Bennett Institute for Applied Data Science, University of Oxford",
+    "year": 2019,
+    "url": "https://www.bennett.ox.ac.uk/blog/2019/10/openpathology-issues-with-reference-ranges-part-2/"
+   },
+   {
+    "t": "Recomendaciones de las sociedades científicas. Compromiso por la Calidad de las Sociedades Científicas en España",
+    "org": "Ministerio de Sanidad / Portal de Salud de Castilla y León",
+    "year": 2013,
+    "url": "https://www.saludcastillayleon.es/profesionales/en/compromiso-calidad-sociedades-cientificas-espana/recomendaciones-sociedades-cientificas"
+   },
+   {
+    "t": "Recomendaciones NO HACER",
+    "org": "Sociedad Española de Medicina de Familia y Comunitaria (semFYC)",
+    "year": 2014,
+    "url": "https://www.semfyc.es/index.php/publicaciones/download_free_publication/111"
+   },
+   {
+    "t": "Choosing Wisely Canada",
+    "org": "Choosing Wisely Canada (Unity Health Toronto / Canadian Medical Association)",
+    "year": 2014,
+    "url": "https://choosingwiselycanada.org/"
+   },
+   {
+    "t": "Tired all the time? What general practitioners request and find in patients with tiredness/fatigue: an audit against NICE Clinical Knowledge Summary of tiredness/fatigue in adults",
+    "org": "Annals of Clinical Biochemistry (Universidad de Dundee)",
+    "year": 2025,
+    "url": "https://discovery.dundee.ac.uk/en/publications/tired-all-the-time-what-general-practitioners-request-and-find-in/"
+   }
+  ],
+  "relacionadas": [
+   "pruebas-con-una-pregunta",
+   "recomendaciones-no-hacer",
+   "prevencion-de-la-sobremedicalizacion",
+   "muestras-y-pruebas-rapidas",
+   "cansancio-y-malestar"
+  ]
+ }
+]

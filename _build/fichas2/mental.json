@@ -1,0 +1,940 @@
+[
+ {
+  "slug_es": "trastornos-de-la-conducta-alimentaria",
+  "img_query": "family eating together at table",
+  "foto": {
+   "id": "BQPi8F_UON0",
+   "raw": "https://images.unsplash.com/photo-1576089073624-b5751a8f4de9?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8ZmFtaWx5JTIwbWVhbCUyMHRvZ2V0aGVyJTIwdGFibGV8ZW58MXwwfHx8MTc5NjQyODkyNnwy&ixlib=rb-4.1.0",
+   "alt_en": "A family sharing a meal around the kitchen table",
+   "alt_es": "Una familia compartiendo una comida alrededor de la mesa",
+   "author": "National Cancer Institute",
+   "author_url": "https://unsplash.com/@nci",
+   "page": "https://unsplash.com/photos/family-eating-at-the-table-BQPi8F_UON0",
+   "w": 3000,
+   "h": 2400
+  },
+  "es": {
+   "titulo": "Trastornos de la conducta alimentaria",
+   "resumen": "Anorexia, bulimia y atracones: señales de alerta, cómo ayuda el centro de salud, el papel de la familia y cuándo pedir atención urgente.",
+   "lead": "Los trastornos de la conducta alimentaria no son una moda ni una cuestión de fuerza de voluntad: son problemas de salud mental con consecuencias físicas que pueden ser graves. Detectarlos pronto cambia su evolución, y el centro de salud es a menudo el primer lugar donde alguien da la voz de alarma.",
+   "claves": [
+    "Los TCA afectan a personas de cualquier edad, sexo, cuerpo y origen, aunque suelen empezar en la adolescencia y la juventud.",
+    "El peso no basta para valorar la gravedad: una persona con peso «normal» puede estar en riesgo físico serio.",
+    "La guía NICE NG69 sitúa los tratamientos psicológicos específicos (terapia familiar, terapia cognitivo-conductual centrada en el TCA, autoayuda guiada) en el centro del tratamiento.",
+    "Los fármacos no deben ser el único tratamiento de un TCA.",
+    "La familia y las personas cercanas son parte del tratamiento, no espectadoras."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Los trastornos de la conducta alimentaria (TCA) son problemas de salud mental en los que la relación con la comida, el peso y la imagen corporal se altera hasta ocupar gran parte de la vida. Los más conocidos son la anorexia nerviosa (restricción intensa de la alimentación con miedo a ganar peso), la bulimia nerviosa (atracones seguidos de conductas para compensarlos, como vómitos, laxantes o ejercicio excesivo) y el trastorno por atracón (episodios de comer gran cantidad de comida con sensación de pérdida de control, sin conductas compensatorias). Hay también formas mixtas o atípicas que no encajan del todo en ninguna categoría y que son igual de importantes.",
+      "Detrás suele haber una combinación de factores: biológicos, psicológicos (perfeccionismo, baja autoestima, ansiedad), familiares y sociales, como la presión estética o los comentarios sobre el cuerpo. No hay una única causa ni hay culpables."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "Muchas personas con un TCA no consultan por la alimentación, sino por cansancio, mareos, falta de menstruación, estreñimiento, problemas dentales, ansiedad o bajo ánimo. A veces es la familia, el profesorado o la enfermera escolar quien percibe el cambio. El equipo de atención primaria conoce la historia de la persona y de la familia, puede ver la evolución en el tiempo y está en buena posición para detectar señales tempranas sin alarmar.",
+      "La guía NICE NG69, publicada en 2017 y actualizada en 2020, recomienda no usar el índice de masa corporal ni un único cuestionario para decidir si alguien necesita ayuda, y derivar con rapidez a servicios especializados comunitarios. El Plan de Acción de Salud Mental 2025-2027 del Ministerio de Sanidad refuerza la atención a la salud mental de la infancia y la adolescencia y la coordinación entre atención primaria y salud mental."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La primera consulta busca, sobre todo, crear confianza. Se escucha a la persona y, si es menor o lo desea, a la familia; se pregunta por hábitos alimentarios, ejercicio, menstruación, consumo de laxantes o diuréticos y estado de ánimo, siempre sin juicios sobre el cuerpo.",
+      "La valoración física es clave para detectar riesgo: peso y su evolución, tensión arterial y pulso de pie y tumbado, temperatura, exploración general y, según el caso, análisis (iones como el potasio) y electrocardiograma."
+     ],
+     "ul": [
+      "Valorar el riesgo físico y psicológico, incluido el riesgo de autolesiones.",
+      "Derivar sin demora a la unidad de TCA o al equipo de salud mental de referencia; en la infancia y la adolescencia, a salud mental infanto-juvenil.",
+      "Coordinar el seguimiento físico compartido con el equipo especializado mientras dura el tratamiento.",
+      "Ofrecer información a la familia y orientar hacia asociaciones y grupos de apoyo.",
+      "Revisar otros problemas frecuentes asociados: ansiedad, depresión, consumo de sustancias, salud bucodental y salud ósea."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Hablar con alguien de confianza: reconocer que hay un problema es el paso más difícil y el más importante.",
+      "Mantener horarios de comidas regulares acordados con el equipo, sin dietas restrictivas por cuenta propia.",
+      "Evitar pesarse a diario y reducir la exposición a contenidos en redes que promueven dietas extremas o cuerpos idealizados.",
+      "En familia: comer juntos cuando sea posible, hablar de la persona y de cómo se siente, no de su cuerpo ni del peso.",
+      "Evitar los comentarios sobre el físico (también los «elogios» por adelgazar), dentro y fuera de casa.",
+      "Participar activamente en el tratamiento: la NICE NG69 recomienda implicar a la familia, sobre todo en niños y adolescentes."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La medicina de familia y la pediatría detectan, valoran el riesgo físico, derivan y mantienen el seguimiento de la salud general. Enfermería familiar y comunitaria realiza controles, educación para la salud y apoyo continuado a la familia, también en el entorno escolar. La psicología clínica y la psiquiatría, en las unidades especializadas, lideran el tratamiento psicológico. Nutrición, cuando está disponible, colabora en la recuperación de un patrón alimentario sano; el trabajo social apoya cuando hay dificultades familiares, económicas o escolares. La coordinación entre todos evita mensajes contradictorios."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si observa en usted o en alguien cercano pérdida de peso rápida, obsesión por la comida o las calorías, comer a escondidas, vómitos, uso de laxantes, ejercicio compulsivo o falta de menstruación.",
+      "Consulte también si hay atracones repetidos con culpa y malestar intenso, aunque el peso no haya cambiado.",
+      "Llame al 112 si hay desmayos, dolor en el pecho, palpitaciones intensas, confusión, debilidad extrema o vómitos con sangre.",
+      "Si aparecen ideas de hacerse daño o de no querer vivir, llame al 024 (gratuito, confidencial, 24 horas) o al 112 si el peligro es inmediato."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: solo afectan a chicas jóvenes. Realidad: afectan también a chicos, hombres y personas adultas y mayores.",
+      "Mito: si el peso es normal, no es grave. Realidad: puede haber riesgo físico importante con cualquier peso.",
+      "Mito: es un capricho o una forma de llamar la atención. Realidad: es un problema de salud mental que la persona no elige.",
+      "Mito: no se curan. Realidad: con tratamiento adecuado y apoyo, muchas personas se recuperan por completo."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Cómo hablo con mi hija o hijo si sospecho un TCA?",
+     "a": "Elija un momento tranquilo, hable de lo que observa y de su preocupación, no del peso ni del cuerpo, y proponga ir juntos al centro de salud. Es normal que al principio lo niegue."
+    },
+    {
+     "q": "¿Hay que ingresar siempre?",
+     "a": "No. La mayoría de las personas se tratan de forma ambulatoria. El ingreso se reserva para situaciones de riesgo físico o psicológico alto."
+    },
+    {
+     "q": "¿Puede ayudar una dieta pautada por internet?",
+     "a": "No. Las dietas restrictivas pueden empeorar el problema. El plan de alimentación debe acordarse con el equipo que conoce el caso."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Eating disorders",
+   "resumen": "Anorexia, bulimia and binge eating: warning signs, how primary care helps, the role of the family and when to seek urgent care.",
+   "lead": "Eating disorders are not a fad or a matter of willpower: they are mental health conditions with physical consequences that can be serious. Spotting them early changes their course, and primary care is often the first place where someone raises the alarm.",
+   "claves": [
+    "Eating disorders affect people of any age, sex, body size and background, although they usually begin in adolescence and early adulthood.",
+    "Weight alone is not enough to judge severity: someone at a so-called normal weight can be at serious physical risk.",
+    "NICE guideline NG69 places specific psychological treatments (family therapy, eating disorder-focused cognitive behavioural therapy, guided self-help) at the heart of treatment.",
+    "Medicines should not be the only treatment for an eating disorder.",
+    "Family and close friends are part of the treatment, not bystanders."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Eating disorders are mental health conditions in which the relationship with food, weight and body image becomes distorted until it takes over much of life. The best known are anorexia nervosa (severe restriction of eating with fear of gaining weight), bulimia nervosa (binges followed by behaviours to compensate, such as vomiting, laxatives or excessive exercise) and binge eating disorder (episodes of eating large amounts of food with a sense of loss of control, without compensatory behaviours). There are also mixed or atypical forms that do not fit neatly into any category and matter just as much.",
+      "They usually arise from a combination of factors: biological, psychological (perfectionism, low self-esteem, anxiety), family and social, such as pressure about appearance or comments about bodies. There is no single cause and nobody is to blame."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Many people with an eating disorder do not come to the surgery about food, but about tiredness, dizziness, missed periods, constipation, dental problems, anxiety or low mood. Sometimes it is the family, a teacher or the school nurse who notices the change. The primary care team knows the person and the family, can see changes over time and is well placed to pick up early signs without causing alarm.",
+      "NICE guideline NG69, published in 2017 and updated in 2020, advises against using body mass index or a single questionnaire to decide whether someone needs help, and recommends rapid referral to specialist community services. Spain's Mental Health Action Plan 2025-2027 strengthens mental health care for children and adolescents and coordination between primary care and mental health services."
+     ]
+    },
+    {
+     "h": "How it is managed in primary care",
+     "p": [
+      "The first consultation is above all about building trust. The clinician listens to the person and, if they are a minor or wish it, to the family, asking about eating habits, exercise, periods, use of laxatives or diuretics and mood, always without judging their body.",
+      "A physical assessment is key to identifying risk: weight and how it has changed, blood pressure and pulse lying and standing, temperature, a general examination and, depending on the case, blood tests (salts such as potassium) and an electrocardiogram."
+     ],
+     "ul": [
+      "Assess physical and psychological risk, including the risk of self-harm.",
+      "Refer without delay to the eating disorders unit or local mental health team; for children and adolescents, to child and adolescent mental health services.",
+      "Share physical monitoring with the specialist team for as long as treatment lasts.",
+      "Give the family information and point them towards associations and support groups.",
+      "Review other common problems: anxiety, depression, substance use, dental health and bone health."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Talk to someone you trust: admitting there is a problem is the hardest and most important step.",
+      "Keep regular mealtimes agreed with the team, and avoid restrictive diets on your own.",
+      "Avoid weighing yourself every day and cut down on social media content that promotes extreme diets or idealised bodies.",
+      "As a family: eat together when possible, and talk about the person and how they feel, not about their body or weight.",
+      "Avoid comments about appearance (including praise for losing weight), at home and elsewhere.",
+      "Take an active part in treatment: NICE NG69 recommends involving the family, especially for children and young people."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "GPs and paediatricians identify the problem, assess physical risk, refer and keep track of general health. Family and community nurses carry out check-ups, provide health education and offer ongoing support to the family, including in schools. Clinical psychologists and psychiatrists in specialist units lead psychological treatment. Dietitians, where available, help restore a healthy eating pattern, and social workers support families facing difficulties at home, with money or at school. Good coordination avoids mixed messages."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you notice in yourself or someone close rapid weight loss, preoccupation with food or calories, secret eating, vomiting, laxative use, compulsive exercise or missed periods.",
+      "Also seek advice for repeated binges with guilt and intense distress, even if weight has not changed.",
+      "Call your local emergency number (112 in Europe) for fainting, chest pain, severe palpitations, confusion, extreme weakness or vomiting blood.",
+      "If thoughts of self-harm or not wanting to live appear, contact a crisis line (024 in Spain, free, confidential, 24 hours) or call 112 if the danger is immediate."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: they only affect young women. Fact: they also affect boys, men, adults and older people.",
+      "Myth: if weight is normal, it is not serious. Fact: there can be significant physical risk at any weight.",
+      "Myth: it is a whim or attention-seeking. Fact: it is a mental health condition that the person does not choose.",
+      "Myth: people never recover. Fact: with the right treatment and support, many people recover fully."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I talk to my child if I suspect an eating disorder?",
+     "a": "Choose a calm moment, talk about what you have noticed and your concern rather than weight or body shape, and suggest going to the health centre together. Denial at first is common."
+    },
+    {
+     "q": "Is hospital admission always needed?",
+     "a": "No. Most people are treated as outpatients. Admission is kept for situations of high physical or psychological risk."
+    },
+    {
+     "q": "Can a diet from the internet help?",
+     "a": "No. Restrictive diets can make the problem worse. Any eating plan should be agreed with the team that knows the case."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Eating disorders: recognition and treatment (NG69)",
+    "org": "NICE",
+    "year": 2020,
+    "url": "https://nice.org.uk/guidance/ng69/resources"
+   },
+   {
+    "t": "The NICE guideline for the recognition and treatment of eating disorders (Vasey, Besag, Bronowska, Cini, 2024)",
+    "org": "East London NHS Foundation Trust",
+    "year": 2024,
+    "url": "https://www.elft.nhs.uk/research/resource/nice-guideline-recognition-and-treatment-eating-disorders-vasey-besag-bronowska"
+   },
+   {
+    "t": "Mental health of adolescents (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health"
+   },
+   {
+    "t": "El Consejo Interterritorial del Sistema Nacional de Salud aprueba el Plan de Acción de Salud Mental 2025-2027",
+    "org": "La Moncloa – Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2025/040425-interterritorial-plan-salud-mental.aspx"
+   },
+   {
+    "t": "024. Línea de atención a la conducta suicida",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/linea024/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "adolescencia",
+   "bienestar-emocional-en-adolescentes",
+   "obesidad-sin-estigma",
+   "educacion-alimentaria",
+   "ansiedad-y-sintomas-emocionales"
+  ]
+ },
+ {
+  "slug_es": "demencia-y-deterioro-cognitivo",
+  "img_query": "older couple holding hands",
+  "foto": {
+   "id": "wRHbuIa9Pd0",
+   "raw": "https://images.unsplash.com/photo-1542397993-0b48089a1a1e?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NXx8ZWxkZXJseSUyMGNvdXBsZSUyMGhvbGRpbmclMjBoYW5kc3xlbnwxfDB8fHwxNzk2NDI4OTI2fDI&ixlib=rb-4.1.0",
+   "alt_en": "Close-up of two people holding hands",
+   "alt_es": "Primer plano de dos personas cogidas de la mano",
+   "author": "Lucas Cleutjens",
+   "author_url": "https://unsplash.com/@cleutjens",
+   "page": "https://unsplash.com/photos/man-and-woman-holding-hands-close-up-photography-wRHbuIa9Pd0",
+   "w": 5169,
+   "h": 3537
+  },
+  "es": {
+   "titulo": "Demencia y deterioro cognitivo",
+   "resumen": "Olvidos normales y señales de alarma, cómo se valora la memoria en el centro de salud y cómo acompañar a la persona con demencia y a quien cuida.",
+   "lead": "Olvidar un nombre o dónde dejamos las llaves es habitual a cualquier edad. Cuando los fallos de memoria, orientación o razonamiento empiezan a interferir en la vida diaria, conviene consultar. La atención primaria acompaña todo el recorrido: desde la primera duda hasta los cuidados avanzados, junto a la familia.",
+   "claves": [
+    "Según la OMS, en 2021 había 57 millones de personas con demencia en el mundo y cada año se diagnostican casi 10 millones de casos nuevos.",
+    "No todo olvido es demencia: la depresión, algunos fármacos, la falta de vitamina B12, problemas de tiroides o de audición pueden causar síntomas parecidos.",
+    "Un diagnóstico a tiempo permite planificar, adaptar el entorno y tomar decisiones mientras la persona puede participar.",
+    "Las personas cuidadoras necesitan apoyo propio: su salud forma parte del plan de cuidados.",
+    "Mantener la actividad física, social e intelectual y controlar la tensión, la diabetes, la audición y el tabaco ayuda a proteger el cerebro."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La demencia es un síndrome, es decir, un conjunto de síntomas causados por distintas enfermedades que dañan el cerebro de forma progresiva. Afecta a la memoria, el lenguaje, la orientación, la capacidad de planificar y el comportamiento, hasta el punto de limitar la autonomía. La causa más frecuente es la enfermedad de Alzheimer; otras son la demencia vascular, la demencia con cuerpos de Lewy y la frontotemporal.",
+      "El deterioro cognitivo leve es una situación intermedia: hay fallos objetivos de memoria u otras funciones, pero la persona mantiene su independencia en la vida diaria. No siempre evoluciona a demencia, por eso merece seguimiento sin alarmismo."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La OMS señala que en 2021 vivían con demencia 57 millones de personas, más del 60 % en países de ingresos bajos y medios, y que cada año aparecen casi 10 millones de casos nuevos. En España, el Plan Integral de Alzheimer y otras Demencias 2019-2023, aprobado por el Consejo Interterritorial, puso el acento en el diagnóstico precoz, la atención a las familias y en mantener a la persona en su entorno el mayor tiempo posible.",
+      "La medicina de familia y la enfermería conocen a la persona desde hace años, pueden notar cambios sutiles, revisan los medicamentos, coordinan los recursos sociales y sostienen el seguimiento en el domicilio cuando la movilidad se reduce."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "La valoración empieza escuchando a la persona y, con su permiso, a alguien cercano que conozca su día a día. Se exploran los síntomas, desde cuándo, cómo afectan a tareas como manejar el dinero, la medicación o el transporte, y se revisan el ánimo, el sueño, la audición y la visión."
+     ],
+     "ul": [
+      "Test breves validados de cribado cognitivo, que orientan pero no diagnostican por sí solos.",
+      "Análisis para descartar causas tratables (por ejemplo, tiroides o vitamina B12) y revisión de fármacos que pueden empeorar la memoria.",
+      "Derivación a neurología, geriatría o la unidad de memoria de referencia cuando procede.",
+      "Plan de cuidados compartido: seguridad en casa, conducción, gestiones económicas y apoyos sociales.",
+      "Conversaciones de planificación anticipada de decisiones y documento de instrucciones previas, mientras la persona puede expresar sus preferencias."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Mantenerse activo: caminar, bailar, hacer ejercicios de fuerza y equilibrio adaptados.",
+      "Cuidar las relaciones y las aficiones: leer, conversar, cantar, participar en actividades del barrio.",
+      "Controlar la tensión arterial, la diabetes y el colesterol, no fumar y moderar el alcohol.",
+      "Revisar la audición y la vista y usar audífonos o gafas si se necesitan.",
+      "Usar rutinas, agendas, calendarios visibles y pastilleros para facilitar el día a día.",
+      "Las personas cuidadoras: pedir ayuda pronto, compartir tareas y reservar tiempo para descansar."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "Medicina de familia y enfermería coordinan el diagnóstico inicial, el seguimiento y la atención a otros problemas de salud. El trabajo social informa sobre la valoración de la dependencia, centros de día, ayuda a domicilio y respiro familiar. Fisioterapia y terapia ocupacional, cuando están disponibles, ayudan a mantener la movilidad y adaptar la vivienda. La farmacia comunitaria colabora en la revisión de la medicación. Las asociaciones de familiares ofrecen grupos de apoyo y formación práctica."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si los olvidos son cada vez más frecuentes, se repiten preguntas, hay desorientación en lugares conocidos o dificultad para manejar el dinero o la medicación.",
+      "Consulte si quien cuida se siente desbordado, agotado o con síntomas de ansiedad o tristeza.",
+      "Llame al 112 ante confusión que aparece de forma brusca en horas o pocos días, pérdida de fuerza o del habla, caída con golpe en la cabeza o fiebre con desorientación: puede ser un problema urgente distinto de la demencia.",
+      "Si la persona se pierde y no se la localiza, avise al 112."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: perder memoria es normal al envejecer. Realidad: algunos olvidos lo son, pero los que limitan la vida diaria merecen valoración.",
+      "Mito: si no hay curación, no sirve de nada diagnosticar. Realidad: el diagnóstico permite tratar causas reversibles, planificar y recibir apoyos.",
+      "Mito: la persona con demencia ya no siente ni entiende nada. Realidad: conserva emociones, preferencias y capacidad de disfrutar durante mucho tiempo.",
+      "Mito: cuidar es cosa de una sola persona. Realidad: el cuidado sostenible es compartido entre familia, equipo y servicios sociales."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Tengo demencia si se me olvidan los nombres?",
+     "a": "Probablemente no. Los olvidos ocasionales son habituales. Consulte si son frecuentes, empeoran o le impiden hacer actividades que antes hacía sin problema."
+    },
+    {
+     "q": "¿Qué es la planificación anticipada de decisiones?",
+     "a": "Es un proceso de conversación para dejar claras sus preferencias sobre cuidados futuros. Puede plasmarse en el documento de instrucciones previas."
+    },
+    {
+     "q": "¿Qué ayudas existen para quien cuida?",
+     "a": "La valoración de la dependencia, ayuda a domicilio, centros de día, estancias de respiro y grupos de apoyo. El trabajo social del centro de salud puede orientarle."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Dementia and cognitive decline",
+   "resumen": "Normal forgetfulness and warning signs, how memory is assessed in primary care and how to support people with dementia and those who care for them.",
+   "lead": "Forgetting a name or where we left the keys is common at any age. When problems with memory, orientation or reasoning start to interfere with daily life, it is worth seeking advice. Primary care supports the whole journey, from the first doubts to advanced care, alongside the family.",
+   "claves": [
+    "According to WHO, 57 million people were living with dementia worldwide in 2021, with nearly 10 million new cases each year.",
+    "Not all forgetfulness is dementia: depression, some medicines, low vitamin B12, thyroid or hearing problems can cause similar symptoms.",
+    "A timely diagnosis allows people to plan, adapt their surroundings and make decisions while they can still take part.",
+    "Carers need support in their own right: their health is part of the care plan.",
+    "Staying physically, socially and mentally active and managing blood pressure, diabetes, hearing and smoking helps protect the brain."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Dementia is a syndrome, a group of symptoms caused by different diseases that progressively damage the brain. It affects memory, language, orientation, the ability to plan and behaviour, to the point of limiting independence. The most common cause is Alzheimer's disease; others include vascular dementia, dementia with Lewy bodies and frontotemporal dementia.",
+      "Mild cognitive impairment is an in-between state: there are measurable problems with memory or other functions, but the person remains independent in daily life. It does not always progress to dementia, so it deserves follow-up without alarm."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "WHO reports that 57 million people were living with dementia in 2021, over 60% of them in low- and middle-income countries, and that there are nearly 10 million new cases every year. In Spain, the Comprehensive Plan for Alzheimer's and other Dementias 2019-2023, approved by the Interterritorial Council, focused on early diagnosis, support for families and helping people stay in their own surroundings for as long as possible.",
+      "Family doctors and nurses have often known the person for years, can notice subtle changes, review medicines, coordinate social resources and continue care at home when mobility declines."
+     ]
+    },
+    {
+     "h": "How it is managed in primary care",
+     "p": [
+      "The assessment starts by listening to the person and, with their permission, to someone close who knows their daily life. The team explores the symptoms, when they began and how they affect tasks such as handling money, medicines or transport, and checks mood, sleep, hearing and vision."
+     ],
+     "ul": [
+      "Brief validated cognitive screening tests, which guide but do not diagnose on their own.",
+      "Blood tests to rule out treatable causes (for example thyroid problems or low vitamin B12) and a review of medicines that can worsen memory.",
+      "Referral to neurology, geriatrics or the local memory clinic when appropriate.",
+      "A shared care plan: safety at home, driving, finances and social support.",
+      "Advance care planning conversations and an advance directive while the person can still express their wishes."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Stay active: walking, dancing and adapted strength and balance exercises.",
+      "Look after relationships and hobbies: reading, conversation, singing, local activities.",
+      "Manage blood pressure, diabetes and cholesterol, avoid smoking and keep alcohol low.",
+      "Have hearing and eyesight checked and use hearing aids or glasses if needed.",
+      "Use routines, diaries, visible calendars and pill organisers to make daily life easier.",
+      "Carers: ask for help early, share tasks and set aside time to rest."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Family doctors and nurses coordinate the initial assessment, follow-up and care for other health problems. Social workers advise on dependency assessments, day centres, home help and respite care. Physiotherapists and occupational therapists, where available, help maintain mobility and adapt the home. Community pharmacies help review medicines. Family associations offer support groups and practical training."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if forgetfulness is increasingly frequent, questions are repeated, the person gets lost in familiar places or struggles with money or medicines.",
+      "Seek advice if the carer feels overwhelmed, exhausted, anxious or low.",
+      "Call your local emergency number (112 in Europe) for confusion that develops suddenly over hours or a few days, loss of strength or speech, a fall with a head injury or fever with disorientation: this may be an urgent problem other than dementia.",
+      "If the person goes missing and cannot be found, call 112."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: memory loss is a normal part of ageing. Fact: some forgetfulness is, but problems that limit daily life deserve assessment.",
+      "Myth: if there is no cure, diagnosis is pointless. Fact: diagnosis allows reversible causes to be treated, plans to be made and support to be arranged.",
+      "Myth: people with dementia no longer feel or understand anything. Fact: they keep emotions, preferences and the ability to enjoy life for a long time.",
+      "Myth: caring is one person's job. Fact: sustainable care is shared between family, the health team and social services."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I have dementia if I forget names?",
+     "a": "Probably not. Occasional forgetfulness is common. Seek advice if it is frequent, getting worse or stopping you from doing things you used to manage easily."
+    },
+    {
+     "q": "What is advance care planning?",
+     "a": "It is a series of conversations to make your wishes about future care clear. It can be recorded in an advance directive."
+    },
+    {
+     "q": "What help is available for carers?",
+     "a": "Dependency assessment, home help, day centres, respite stays and support groups. The health centre's social worker can guide you."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Dementia",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/mental_health/neurology/dementia/en/"
+   },
+   {
+    "t": "Plan Integral de Alzheimer y otras Demencias (2019-2023)",
+    "org": "Ministerio de Sanidad",
+    "year": 2019,
+    "url": "https://www.sanidad.gob.es/profesionales/saludPublica/docs/Plan_Integral_Alhzeimer_Octubre_2019.pdf"
+   },
+   {
+    "t": "Mental health of older adults (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults"
+   },
+   {
+    "t": "Integrated care for older people approach (ICOPE)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2024,
+    "url": "https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/ageing-and-health/integrated-care-for-older-people-icope"
+   },
+   {
+    "t": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+    "org": "Boletín Oficial del Estado (BOE)",
+    "year": 2002,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188"
+   }
+  ],
+  "relacionadas": [
+   "envejecimiento-y-fragilidad",
+   "personas-cuidadoras",
+   "planificacion-anticipada",
+   "polifarmacia-y-deprescripcion",
+   "dependencia-y-funcion"
+  ]
+ },
+ {
+  "slug_es": "salud-mental-perinatal",
+  "img_query": "mother holding newborn near window",
+  "foto": {
+   "id": "NkNpDBdi6A0",
+   "raw": "https://images.unsplash.com/photo-1773243086577-5a98bc868a2f?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8NHx8bW90aGVyJTIwaG9sZGluZyUyMG5ld2Jvcm4lMjBiYWJ5fGVufDF8MHx8fDE3OTY0Mjg5MjZ8Mg&ixlib=rb-4.1.0",
+   "alt_en": "Mother holding her newborn baby near a window",
+   "alt_es": "Una madre sostiene a su bebé recién nacido junto a una ventana",
+   "author": "Olivia Anne Snyder",
+   "author_url": "https://unsplash.com/@olivialu10",
+   "page": "https://unsplash.com/photos/mother-holding-her-newborn-baby-near-a-window-NkNpDBdi6A0",
+   "w": 4992,
+   "h": 3328
+  },
+  "es": {
+   "titulo": "Salud mental perinatal",
+   "resumen": "Ansiedad y depresión en el embarazo y el posparto: qué es habitual, qué señales vigilar y cómo ayuda el centro de salud a la madre y a la familia.",
+   "lead": "El embarazo y la llegada de un bebé traen alegría, pero también cansancio, dudas y cambios profundos. Sentirse desbordada a veces es normal; sentirse mal casi todo el tiempo no lo es y tiene tratamiento. Preguntar por el estado emocional forma parte del cuidado del embarazo y del posparto.",
+   "claves": [
+    "Según la OMS, casi una de cada cinco mujeres presenta un problema de salud mental durante el embarazo o el año siguiente al parto.",
+    "La «tristeza posparto» de los primeros días es frecuente y pasajera; si dura más de dos semanas o es intensa, hay que consultar.",
+    "Preguntar de forma rutinaria por el bienestar emocional en cada control del embarazo y del posparto es una recomendación de calidad de NICE.",
+    "Existen tratamientos psicológicos eficaces y, cuando hacen falta, fármacos compatibles con el embarazo y la lactancia que valora el equipo.",
+    "Las parejas también pueden sufrir ansiedad o depresión tras el nacimiento."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La salud mental perinatal abarca el bienestar emocional desde el embarazo hasta el primer año después del parto. En este periodo pueden aparecer por primera vez, o empeorar, la depresión, la ansiedad, el trastorno obsesivo-compulsivo, el estrés postraumático tras un parto difícil y, con menos frecuencia, problemas graves como la psicosis posparto.",
+      "Es importante distinguir la llamada tristeza posparto (en inglés, baby blues), que aparece en los primeros días con llanto fácil y cambios de humor y se resuelve sola en unos días, de la depresión perinatal, más intensa y duradera, que necesita ayuda."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La OMS estima que casi una de cada cinco mujeres tendrá un problema de salud mental durante el embarazo o en el año posterior al parto, y que alrededor de un 20 % de ellas tendrá ideas de suicidio o se autolesionará. En 2022 publicó una guía para integrar la salud mental perinatal en los servicios de salud maternoinfantil.",
+      "La matrona, la enfermería, la pediatría y la medicina de familia ven a la madre y al bebé muchas veces en pocos meses: en los controles del embarazo, la visita puerperal, las revisiones del niño sano y las vacunas. Son oportunidades únicas para preguntar «¿cómo estás tú?» y detectar a tiempo."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "En los controles se pregunta por el estado de ánimo, la ansiedad, el sueño, los apoyos y los antecedentes de problemas de salud mental. Para orientar se usan preguntas breves validadas, como las dos preguntas de Whooley sobre ánimo bajo y pérdida de interés, o escalas como la de Edimburgo (EPDS). Una respuesta positiva no es un diagnóstico, sino una señal para valorar con más calma."
+     ],
+     "ul": [
+      "Escucha sin juicio y normalización de las emociones ambivalentes ante la maternidad.",
+      "Intervenciones psicológicas (por ejemplo, terapia cognitivo-conductual o interpersonal), individuales o en grupo.",
+      "Valoración conjunta de riesgos y beneficios de los fármacos en el embarazo y la lactancia cuando son necesarios.",
+      "Derivación a salud mental perinatal o psiquiatría ante síntomas graves, antecedentes de trastorno bipolar o psicosis, o riesgo de suicidio.",
+      "Detección de violencia de pareja, que aumenta el riesgo y requiere protección."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Hablar de cómo se siente con la pareja, la familia o la matrona: no hay que fingir que todo es perfecto.",
+      "Priorizar el descanso: dormir cuando el bebé duerme y repartir las tomas nocturnas cuando sea posible.",
+      "Aceptar ayuda práctica con las comidas, la casa o los hermanos mayores.",
+      "Salir a pasear con el bebé, mantener alguna actividad que le guste y contacto con otras madres y padres.",
+      "Evitar el alcohol y no automedicarse.",
+      "Si toma medicación para la salud mental y desea quedarse embarazada o ya lo está, no la suspenda de golpe: consúltelo antes."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La matrona y la enfermería acompañan el embarazo, el puerperio y la lactancia y suelen ser las primeras en notar cambios. La medicina de familia valora, trata y coordina; la pediatría observa el vínculo y el bienestar familiar en las revisiones del bebé. La psicología clínica, cuando está en atención primaria, y los equipos de salud mental perinatal ofrecen tratamiento especializado. El trabajo social interviene ante dificultades económicas, de vivienda o aislamiento. Los grupos de posparto y de lactancia del centro de salud son un apoyo valioso."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si la tristeza, la ansiedad o la irritabilidad duran más de dos semanas, le impiden descansar aun cuando el bebé duerme o le cuesta cuidar de usted o del bebé.",
+      "Consulte si tiene pensamientos intrusivos que le asustan, aunque sepa que no los va a llevar a cabo.",
+      "Llame al 112 si aparecen confusión, ideas extrañas, oír o ver cosas que otros no perciben o una agitación intensa en los días o semanas tras el parto: la psicosis posparto es una urgencia.",
+      "Si tiene ideas de hacerse daño a usted o al bebé, llame al 024 o al 112 si el peligro es inmediato."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: una buena madre siempre es feliz. Realidad: las emociones contradictorias son normales y pedir ayuda es cuidar del bebé.",
+      "Mito: la depresión posparto se pasa sola. Realidad: la tristeza de los primeros días sí; la depresión necesita tratamiento.",
+      "Mito: si tomo medicación no podré dar el pecho. Realidad: hay opciones compatibles con la lactancia que el equipo valora caso a caso.",
+      "Mito: solo les pasa a las madres. Realidad: las parejas también pueden tener ansiedad o depresión."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "¿Es normal llorar mucho la primera semana?",
+     "a": "Sí, la tristeza posparto es frecuente en los primeros días y mejora sola. Si dura más de dos semanas o es muy intensa, coméntelo con su matrona o su médica."
+    },
+    {
+     "q": "Tengo miedo de que me quiten al bebé si cuento cómo me siento",
+     "a": "El objetivo del equipo es ayudarle a usted y a su familia. Hablar de lo que siente permite recibir apoyo a tiempo; pedir ayuda es una forma de cuidar del bebé y el equipo trabajará con usted, no contra usted."
+    },
+    {
+     "q": "¿Puedo hacer terapia si estoy embarazada?",
+     "a": "Sí. Las terapias psicológicas son seguras durante el embarazo y la lactancia y suelen ser la primera opción en los casos leves y moderados."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Perinatal mental health",
+   "resumen": "Anxiety and depression in pregnancy and after birth: what is common, which signs to watch for and how primary care supports mothers and families.",
+   "lead": "Pregnancy and a new baby bring joy, but also tiredness, doubts and profound change. Feeling overwhelmed at times is normal; feeling low most of the time is not, and it can be treated. Asking about emotional wellbeing is part of good care in pregnancy and after birth.",
+   "claves": [
+    "According to WHO, almost one in five women experience a mental health condition during pregnancy or in the year after giving birth.",
+    "The baby blues in the first few days are common and pass; if low mood lasts more than two weeks or is severe, seek help.",
+    "NICE quality standards say women should be asked about their emotional wellbeing at every routine antenatal and postnatal contact.",
+    "Effective psychological treatments exist and, when needed, medicines compatible with pregnancy and breastfeeding can be considered by the team.",
+    "Partners can also experience anxiety or depression after a birth."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Perinatal mental health covers emotional wellbeing from pregnancy until the end of the first year after birth. During this time depression, anxiety, obsessive-compulsive disorder, post-traumatic stress after a difficult birth and, less often, serious conditions such as postpartum psychosis can appear for the first time or get worse.",
+      "It is important to tell the baby blues, which appear in the first days with tearfulness and mood swings and settle on their own within days, from perinatal depression, which is more intense and lasting and needs help."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "WHO estimates that almost one in five women will experience a mental health condition during pregnancy or in the year after birth, and that around 20% of them will have suicidal thoughts or self-harm. In 2022 it published a guide to integrating perinatal mental health into maternal and child health services.",
+      "Midwives, nurses, paediatricians and GPs see mother and baby many times in a few months: at antenatal checks, the postnatal visit, baby checks and vaccinations. These are unique opportunities to ask how are you? and to pick up problems early."
+     ]
+    },
+    {
+     "h": "How it is managed in primary care",
+     "p": [
+      "At check-ups the team asks about mood, anxiety, sleep, support and any history of mental health problems. Brief validated questions are used as a guide, such as the two Whooley questions on low mood and loss of interest, or scales like the Edinburgh Postnatal Depression Scale (EPDS). A positive answer is not a diagnosis but a signal to explore further."
+     ],
+     "ul": [
+      "Non-judgemental listening and reassurance that mixed feelings about motherhood are normal.",
+      "Psychological interventions (for example cognitive behavioural or interpersonal therapy), individually or in groups.",
+      "A shared discussion of the risks and benefits of medicines in pregnancy and breastfeeding when they are needed.",
+      "Referral to perinatal mental health services or psychiatry for severe symptoms, a history of bipolar disorder or psychosis, or suicide risk.",
+      "Asking about domestic abuse, which increases risk and calls for protection."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Talk about how you feel with your partner, family or midwife: you do not have to pretend everything is perfect.",
+      "Make rest a priority: sleep when the baby sleeps and share night feeds when possible.",
+      "Accept practical help with meals, housework or older children.",
+      "Go for walks with the baby, keep up an activity you enjoy and stay in touch with other parents.",
+      "Avoid alcohol and do not self-medicate.",
+      "If you take medicine for your mental health and want to become pregnant or already are, do not stop it suddenly: talk to your team first."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "Midwives and nurses support pregnancy, the postnatal period and breastfeeding and are often the first to notice changes. GPs assess, treat and coordinate care; paediatric teams observe bonding and family wellbeing at baby checks. Clinical psychologists, where based in primary care, and perinatal mental health teams provide specialist treatment. Social workers help with financial problems, housing or isolation. Postnatal and breastfeeding groups at the health centre are a valuable source of support."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if sadness, anxiety or irritability last more than two weeks, stop you resting even when the baby sleeps, or make it hard to look after yourself or the baby.",
+      "Seek advice if you have intrusive thoughts that frighten you, even if you know you would never act on them.",
+      "Call your local emergency number (112 in Europe) for confusion, strange ideas, hearing or seeing things others do not, or severe agitation in the days or weeks after birth: postpartum psychosis is an emergency.",
+      "If you have thoughts of harming yourself or your baby, contact a crisis line (024 in Spain) or call 112 if the danger is immediate."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: a good mother is always happy. Fact: mixed emotions are normal, and asking for help is a way of caring for the baby.",
+      "Myth: postnatal depression goes away on its own. Fact: the baby blues do; depression needs treatment.",
+      "Myth: if I take medicine I cannot breastfeed. Fact: there are options compatible with breastfeeding that the team assesses case by case.",
+      "Myth: only mothers are affected. Fact: partners can also experience anxiety or depression."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is it normal to cry a lot in the first week?",
+     "a": "Yes, the baby blues are common in the first days and improve on their own. If they last more than two weeks or are very intense, tell your midwife or GP."
+    },
+    {
+     "q": "I am afraid my baby will be taken away if I say how I feel",
+     "a": "The team's aim is to help you and your family. Talking about how you feel opens the door to timely support; asking for help is a way of caring for your baby, and the team will work with you, not against you."
+    },
+    {
+     "q": "Can I have therapy while pregnant?",
+     "a": "Yes. Psychological therapies are safe during pregnancy and breastfeeding and are usually the first option for mild and moderate problems."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "Launch of the WHO guide for integration of perinatal mental health in maternal and child health services",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2022,
+    "url": "https://who.int/news/item/19-09-2022-launch-of-the-who-guide-for-integration-of-perinatal-mental-health"
+   },
+   {
+    "t": "Quality statement 4: Asking about mental health and wellbeing (QS115 Antenatal and postnatal mental health)",
+    "org": "NICE",
+    "year": 2016,
+    "url": "https://www.nice.org.uk/guidance/QS115/chapter/Quality-statement-4-Asking-about-mental-health-and-wellbeing"
+   },
+   {
+    "t": "Depressive disorder (depression) (fact sheet)",
+    "org": "Organización Mundial de la Salud (OMS)",
+    "year": 2025,
+    "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
+   },
+   {
+    "t": "El Consejo Interterritorial del Sistema Nacional de Salud aprueba el Plan de Acción de Salud Mental 2025-2027",
+    "org": "La Moncloa – Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2025/040425-interterritorial-plan-salud-mental.aspx"
+   },
+   {
+    "t": "024. Línea de atención a la conducta suicida",
+    "org": "Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.sanidad.gob.es/linea024/home.htm"
+   }
+  ],
+  "relacionadas": [
+   "embarazo-y-atencion-primaria",
+   "depresion-y-seguimiento",
+   "apoyo-a-la-crianza",
+   "ansiedad-y-sintomas-emocionales",
+   "violencias-y-vulnerabilidad"
+  ]
+ },
+ {
+  "slug_es": "psicofarmacos-con-prudencia",
+  "img_query": "pills on white table",
+  "foto": {
+   "id": "QACp304EIR0",
+   "raw": "https://images.unsplash.com/photo-1631980839613-61a08159d506?ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8bWVkaWNpbmUlMjBwaWxscyUyMGJsaXN0ZXIlMjBwaGFybWFjeXxlbnwxfDB8fHwxNzk2NDI4OTI2fDI&ixlib=rb-4.1.0",
+   "alt_en": "A group of white pills stacked on a table",
+   "alt_es": "Un grupo de comprimidos blancos sobre una mesa",
+   "author": "Melany @ tuinfosalud.com",
+   "author_url": "https://unsplash.com/@melany_tuinfosalud",
+   "page": "https://unsplash.com/photos/a-group-of-pills-sitting-on-top-of-each-other-QACp304EIR0",
+   "w": 6240,
+   "h": 4160
+  },
+  "es": {
+   "titulo": "Psicofármacos con prudencia",
+   "resumen": "Antidepresivos, ansiolíticos e hipnóticos: cuándo ayudan, qué riesgos tienen, por qué no conviene dejarlos de golpe y cómo revisarlos con el equipo.",
+   "lead": "Los psicofármacos ayudan mucho a muchas personas, pero no son la respuesta a todo malestar. Usarlos con prudencia significa indicarlos cuando aportan beneficio, durante el tiempo necesario, revisarlos con regularidad y retirarlos de forma pactada y gradual cuando ya no hacen falta.",
+   "claves": [
+    "El Plan de Acción de Salud Mental 2025-2027 incluye la optimización de la prescripción de psicofármacos, con especial atención a las benzodiacepinas.",
+    "Las benzodiacepinas y los hipnóticos («pastillas para dormir») están pensados para periodos cortos por el riesgo de dependencia, caídas y problemas de memoria.",
+    "Los antidepresivos no crean adicción, pero pueden dar síntomas al retirarlos si se dejan de golpe; la retirada debe ser gradual y acordada.",
+    "La terapia psicológica, el ejercicio y la higiene del sueño son tratamientos de primera línea en muchos problemas frecuentes.",
+    "Revisar la medicación con regularidad es una buena práctica, sobre todo en personas mayores y en quienes toman varios fármacos."
+   ],
+   "secciones": [
+    {
+     "h": "Qué es",
+     "p": [
+      "Los psicofármacos son medicamentos que actúan sobre el sistema nervioso para aliviar síntomas mentales. Los más usados en atención primaria son los antidepresivos, las benzodiacepinas y fármacos similares (ansiolíticos e hipnóticos para dormir) y, en menor medida, antipsicóticos y estabilizadores del ánimo, que suelen iniciarse en salud mental.",
+      "Usarlos con prudencia no es estar en contra de ellos: es elegir bien cuándo aportan más beneficio que riesgo, explicar qué se puede esperar, fijar un plan de seguimiento y revisar si siguen siendo necesarios."
+     ]
+    },
+    {
+     "h": "Por qué importa en atención primaria",
+     "p": [
+      "La mayoría de los psicofármacos se prescriben y renuevan en atención primaria. Muchas personas comienzan un ansiolítico o un hipnótico en un momento difícil y siguen tomándolo años después sin que nadie haya revisado la indicación. Diversos trabajos describen a España como uno de los países con un uso más extendido de benzodiacepinas.",
+      "El Plan de Acción de Salud Mental 2025-2027 del Ministerio de Sanidad incluye la optimización de la prescripción de psicofármacos, y comunidades como Euskadi han puesto en marcha en 2026 estrategias específicas para el uso adecuado de benzodiacepinas, con atención especial a mujeres y personas mayores de 70 años. Guías como la NICE NG215 recomiendan prescribir de forma segura los medicamentos que pueden causar dependencia y planificar su retirada."
+     ]
+    },
+    {
+     "h": "Cómo se aborda en el centro de salud",
+     "p": [
+      "Antes de recetar, el equipo valora el problema de fondo, ofrece alternativas no farmacológicas y comparte la decisión con la persona: beneficios esperados, efectos adversos, duración prevista y qué hacer si no funciona."
+     ],
+     "ul": [
+      "Para el insomnio crónico, la terapia cognitivo-conductual para el insomnio (TCC-I) es el tratamiento de elección.",
+      "En la ansiedad y la depresión leves, intervenciones psicológicas, autoayuda guiada y actividad física antes que fármacos.",
+      "Si se inicia un antidepresivo, revisión en las primeras semanas para ver efectos y respuesta.",
+      "Revisión periódica de la medicación, especialmente en mayores, embarazo, consumo de alcohol o polifarmacia.",
+      "Retirada gradual y pactada (deprescripción) de benzodiacepinas e hipnóticos de uso prolongado, con apoyo y seguimiento."
+     ]
+    },
+    {
+     "h": "Qué puede hacer la persona",
+     "ul": [
+      "Preguntar para qué es cada medicamento, cuánto tiempo hay que tomarlo y cómo se sabrá si funciona.",
+      "Llevar a la consulta la lista de todo lo que toma, incluidos productos de herbolario y medicamentos sin receta.",
+      "No combinar psicofármacos con alcohol: aumenta la somnolencia y el riesgo de caídas y accidentes.",
+      "No suspender ni cambiar la dosis por cuenta propia; si quiere dejarlo, plantéelo y acuerden un plan de reducción.",
+      "Tener precaución al conducir o manejar máquinas, sobre todo al inicio o tras cambios de dosis.",
+      "Combinar el tratamiento con hábitos que ayudan: sueño regular, movimiento diario y apoyo social."
+     ]
+    },
+    {
+     "h": "El papel del equipo",
+     "p": [
+      "La medicina de familia indica, ajusta y revisa los tratamientos y coordina con psiquiatría cuando hace falta. Enfermería acompaña la adherencia, los efectos adversos y los planes de retirada gradual. La farmacia comunitaria detecta interacciones y duplicidades y refuerza la información. La psicología clínica, cuando está disponible en atención primaria, ofrece las alternativas no farmacológicas que hacen posible reducir la medicación."
+     ]
+    },
+    {
+     "h": "Cuándo consultar (y cuándo es urgente)",
+     "ul": [
+      "Consulte si nota efectos adversos molestos, somnolencia diurna, inestabilidad, problemas de memoria o si siente que necesita cada vez más dosis para el mismo efecto.",
+      "Consulte antes de dejar un tratamiento y si aparecen síntomas al reducirlo.",
+      "Llame al 112 ante somnolencia extrema, dificultad para respirar o pérdida de conciencia, sobre todo si se han mezclado fármacos o alcohol, o ante una ingesta accidental por un niño.",
+      "Si tiene ideas de hacerse daño, llame al 024 o al 112 si el peligro es inmediato."
+     ]
+    },
+    {
+     "h": "Mitos y realidades",
+     "ul": [
+      "Mito: si me receta un ansiolítico, es para siempre. Realidad: la mayoría de las indicaciones son temporales y se puede retirar de forma gradual.",
+      "Mito: los antidepresivos crean adicción. Realidad: no producen adicción, aunque pueden dar síntomas al retirarlos bruscamente.",
+      "Mito: las pastillas para dormir son inofensivas. Realidad: aumentan el riesgo de caídas, accidentes y dependencia, sobre todo en mayores.",
+      "Mito: si me encuentro bien, puedo dejarlo de un día para otro. Realidad: hay que planificar la retirada con el equipo."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Llevo años tomando una pastilla para dormir, ¿puedo dejarla?",
+     "a": "Muchas personas pueden reducirla y dejarla con un plan gradual y apoyo. Coméntelo en su centro de salud; no la suspenda de golpe."
+    },
+    {
+     "q": "¿Cuánto tarda en hacer efecto un antidepresivo?",
+     "a": "Suele requerir varias semanas. Por eso es importante la revisión pactada al inicio para valorar la respuesta y los efectos adversos."
+    },
+    {
+     "q": "¿Puedo tomar alcohol con estos medicamentos?",
+     "a": "No es recomendable. El alcohol potencia la sedación y empeora la ansiedad, el sueño y el ánimo."
+    }
+   ]
+  },
+  "en": {
+   "titulo": "Prudent use of psychotropic medicines",
+   "resumen": "Antidepressants, anxiolytics and sleeping pills: when they help, what their risks are, why not to stop suddenly and how to review them with your team.",
+   "lead": "Psychotropic medicines help many people a great deal, but they are not the answer to every kind of distress. Using them prudently means prescribing them when they add benefit, for as long as needed, reviewing them regularly and withdrawing them gradually, by agreement, when they are no longer needed.",
+   "claves": [
+    "Spain's Mental Health Action Plan 2025-2027 includes optimising the prescription of psychotropic medicines, with particular attention to benzodiazepines.",
+    "Benzodiazepines and hypnotics (sleeping pills) are meant for short periods because of the risk of dependence, falls and memory problems.",
+    "Antidepressants are not addictive, but stopping them suddenly can cause withdrawal symptoms; coming off them should be gradual and agreed.",
+    "Psychological therapy, exercise and good sleep habits are first-line treatments for many common problems.",
+    "Regular medication reviews are good practice, especially for older people and those taking several medicines."
+   ],
+   "secciones": [
+    {
+     "h": "What it is",
+     "p": [
+      "Psychotropic medicines act on the nervous system to relieve mental symptoms. Those most used in primary care are antidepressants, benzodiazepines and similar drugs (anxiolytics and hypnotics for sleep) and, less often, antipsychotics and mood stabilisers, which are usually started by mental health services.",
+      "Using them prudently does not mean being against them: it means choosing well when they bring more benefit than harm, explaining what to expect, agreeing a follow-up plan and checking whether they are still needed."
+     ]
+    },
+    {
+     "h": "Why it matters in primary care",
+     "p": [
+      "Most psychotropic medicines are prescribed and renewed in primary care. Many people start an anxiolytic or sleeping pill at a difficult time and are still taking it years later without anyone having reviewed why. Several studies describe Spain as one of the countries where benzodiazepine use is most widespread.",
+      "Spain's Mental Health Action Plan 2025-2027 includes optimising the prescription of psychotropic medicines, and regions such as the Basque Country launched specific strategies in 2026 for appropriate benzodiazepine use, with a focus on women and people over 70. Guidelines such as NICE NG215 recommend safe prescribing of medicines that can cause dependence and planning their withdrawal."
+     ]
+    },
+    {
+     "h": "How it is managed in primary care",
+     "p": [
+      "Before prescribing, the team looks at the underlying problem, offers non-drug alternatives and shares the decision with the person: expected benefits, side effects, likely duration and what to do if it does not work."
+     ],
+     "ul": [
+      "For chronic insomnia, cognitive behavioural therapy for insomnia (CBT-I) is the treatment of choice.",
+      "For mild anxiety and depression, psychological interventions, guided self-help and physical activity before medicines.",
+      "If an antidepressant is started, a review within the first few weeks to check side effects and response.",
+      "Regular medication reviews, especially in older people, pregnancy, alcohol use or polypharmacy.",
+      "Gradual, agreed withdrawal (deprescribing) of long-term benzodiazepines and sleeping pills, with support and follow-up."
+     ]
+    },
+    {
+     "h": "What you can do",
+     "ul": [
+      "Ask what each medicine is for, how long to take it and how you will know if it is working.",
+      "Bring a list of everything you take to appointments, including herbal products and over-the-counter medicines.",
+      "Do not combine psychotropic medicines with alcohol: it increases drowsiness and the risk of falls and accidents.",
+      "Do not stop or change the dose on your own; if you want to stop, raise it and agree a tapering plan.",
+      "Take care when driving or operating machinery, especially at the start or after dose changes.",
+      "Combine treatment with helpful habits: regular sleep, daily movement and social support."
+     ]
+    },
+    {
+     "h": "The role of the team",
+     "p": [
+      "GPs prescribe, adjust and review treatment and coordinate with psychiatry when needed. Nurses support adherence, monitor side effects and accompany gradual withdrawal plans. Community pharmacists spot interactions and duplications and reinforce information. Clinical psychologists, where available in primary care, provide the non-drug alternatives that make it possible to reduce medication."
+     ]
+    },
+    {
+     "h": "When to seek help (and when it is urgent)",
+     "ul": [
+      "Seek advice if you notice troublesome side effects, daytime drowsiness, unsteadiness, memory problems, or feel you need ever higher doses for the same effect.",
+      "Seek advice before stopping a treatment and if symptoms appear when reducing it.",
+      "Call your local emergency number (112 in Europe) for extreme drowsiness, difficulty breathing or loss of consciousness, especially if medicines or alcohol have been mixed, or if a child has swallowed medicines accidentally.",
+      "If you have thoughts of harming yourself, contact a crisis line (024 in Spain) or call 112 if the danger is immediate."
+     ]
+    },
+    {
+     "h": "Myths and facts",
+     "ul": [
+      "Myth: if I am prescribed an anxiolytic, it is for life. Fact: most indications are temporary and the medicine can be withdrawn gradually.",
+      "Myth: antidepressants are addictive. Fact: they do not cause addiction, although stopping suddenly can cause symptoms.",
+      "Myth: sleeping pills are harmless. Fact: they increase the risk of falls, accidents and dependence, especially in older people.",
+      "Myth: if I feel well, I can stop overnight. Fact: withdrawal should be planned with the team."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "I have taken a sleeping pill for years. Can I stop?",
+     "a": "Many people can reduce and stop with a gradual plan and support. Talk to your health centre; do not stop suddenly."
+    },
+    {
+     "q": "How long does an antidepressant take to work?",
+     "a": "It usually takes several weeks. That is why an agreed early review matters to check response and side effects."
+    },
+    {
+     "q": "Can I drink alcohol with these medicines?",
+     "a": "It is not advisable. Alcohol increases sedation and worsens anxiety, sleep and mood."
+    }
+   ]
+  },
+  "fuentes": [
+   {
+    "t": "El Consejo Interterritorial del Sistema Nacional de Salud aprueba el Plan de Acción de Salud Mental 2025-2027",
+    "org": "La Moncloa – Ministerio de Sanidad",
+    "year": 2025,
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2025/040425-interterritorial-plan-salud-mental.aspx"
+   },
+   {
+    "t": "Euskadi lanza una estrategia pionera para optimizar el uso de benzodiacepinas y mejorar la seguridad del paciente",
+    "org": "Gobierno Vasco – Departamento de Salud",
+    "year": 2026,
+    "url": "https://www.euskadi.eus/gobierno-vasco/-/noticia/2026/euskadi-lanza-estrategia-pionera-optimizar-uso-benzodiacepinas-y-mejorar-seguridad-del-paciente/"
+   },
+   {
+    "t": "Medicines associated with dependence or withdrawal symptoms: safe prescribing and withdrawal management for adults (NG215) – research recommendation",
+    "org": "NICE",
+    "year": 2022,
+    "url": "https://www.nice.org.uk/about/what-we-do/research-and-development/research-recommendations/ng215/08"
+   },
+   {
+    "t": "Depression in adults: treatment and management (NG222)",
+    "org": "NICE",
+    "year": 2022,
+    "url": "https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909"
+   },
+   {
+    "t": "Putting NICE guidance on the management of insomnia disorders into practice",
+    "org": "NICE",
+    "year": 2025,
+    "url": "https://www.nice.org.uk/guidance/htg624/resources/putting-nice-guidance-on-the-management-of-insomnia-disorders-into-practice-pdf-20298802607557"
+   }
+  ],
+  "relacionadas": [
+   "polifarmacia-y-deprescripcion",
+   "uso-prudente-de-medicamentos",
+   "insomnio",
+   "ansiedad-y-sintomas-emocionales",
+   "prevencion-de-la-sobremedicalizacion"
+  ]
+ }
+]
