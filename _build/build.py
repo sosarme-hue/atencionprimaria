@@ -11,7 +11,7 @@ import topics as T
 SITE = 'https://atencionprimaria.org'
 NAME = 'AtencionPrimaria.org'
 TODAY = '2026-12-05'
-VER = '3'
+VER = '4'
 AUTHOR_ES = 'Alejandro Rosàs, médico de familia'
 AUTHOR_EN = 'Alejandro Rosàs, family physician'
 
@@ -139,19 +139,19 @@ def mega(lang):
     out += '<div class="mcol"><p class="mh">&nbsp;</p><ul class="mareas">%s</ul></div>' % ''.join('<li><a href="%s">%s</a></li>' % (area_url(a, lang), esc(a[lang])) for a in AREAS[10:])
     return out + '</div></div>'
 
-def header(lang, alt):
+def header(lang, alt, home=False):
     nav = ''.join('<a class="mtop" href="%s">%s</a>' % (u(k, lang), esc(L(lang, es, en))) for k, es, en in NAV)
     other = 'en' if lang == 'es' else 'es'
     return ('<a class="skip" href="#main">%s</a><header class="top"><div class="wrap hbar">'
             '<a class="brand" href="%s">%s<span>AtencionPrimaria<b>.org</b><small>%s</small></span></a>'
             '<nav class="menu" id="menu" aria-label="%s">%s<button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">%s</button>%s</nav>'
-            '<a class="hsearch" href="%s" aria-label="%s" title="%s"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>'
+            '%s'
             '<a class="lang" href="%s" hreflang="%s" lang="%s">%s</a>'
             '<button class="burger" type="button" aria-expanded="false" aria-controls="menu">%s</button>'
             '</div></header>') % (
         L(lang, 'Saltar al contenido', 'Skip to content'), u('home', lang), LOGO,
         L(lang, 'Personas · Equipo · Comunidad', 'People · Team · Community'), L(lang, 'Secciones', 'Sections'), nav,
-        L(lang, 'Explorar', 'Explore'), mega(lang), u('buscar', lang), L(lang, 'Buscar', 'Search'), L(lang, 'Buscar', 'Search'),
+        L(lang, 'Explorar', 'Explore'), mega(lang), '' if home else ('<a class="hsearch" href="%s" aria-label="%s" title="%s"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>' % (u('buscar', lang), L(lang, 'Buscar', 'Search'), L(lang, 'Buscar', 'Search'))),
         alt, other, other, other.upper(), L(lang, 'Menú', 'Menu'))
 
 def footer(lang):
@@ -202,7 +202,7 @@ def page(path, lang, title, desc, body, alt, img=None, kind='WebPage', extra_ld=
     if crumbs and len(crumbs) > 1:
         bc = '<nav class="crumbs wrap" aria-label="%s">%s</nav>' % (L(lang, 'Ruta', 'Breadcrumb'), ' <span aria-hidden="true">›</span> '.join(
             ('<a href="%s">%s</a>' % (h, esc(n))) if i < len(crumbs) - 1 else '<span aria-current="page">%s</span>' % esc(n) for i, (n, h) in enumerate(crumbs)))
-    return head + header(lang, alt) + '<main id="main">' + bc + body + '</main>' + footer(lang) + '<script src="/assets/app.js?v=%s" defer></script>%s</body></html>' % (VER, scripts)
+    return head + header(lang, alt, path == u('home', lang)) + '<main id="main">' + bc + body + '</main>' + footer(lang) + '<script src="/assets/app.js?v=%s" defer></script><script src="/assets/buscar.js?v=%s" defer></script>%s</body></html>' % (VER, VER, scripts)
 
 WRITTEN = []
 def write(path, content):
@@ -724,34 +724,50 @@ def legal_pages(nsrc):
                          crumbs=crumbs_home(lang) + [(L(lang, 'Red Medpedia', 'Medpedia network'), path)]))
 
 # ---------- buscador ----------
+def _txt(o):
+    if isinstance(o, str): return o
+    if isinstance(o, dict): return ' '.join(_txt(v) for v in o.values())
+    if isinstance(o, list): return ' '.join(_txt(v) for v in o)
+    return ''
+
+def _cut(t, n): 
+    t = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', t)).strip()
+    return t[:n]
+
 def build_search():
     for lang in ('es', 'en'):
         other = 'en' if lang == 'es' else 'es'
         idx = []
+        def add(t, url, k, d, h='', n=''):
+            idx.append({'t': t, 'u': url, 'k': k, 'd': _cut(d, 220), 'h': _cut(h, 400), 'n': _cut(n, 2600)})
         for f in FICHA.values():
             d = tx(f, lang)
-            idx.append({'t': d['titulo'], 'u': ficha_url(f, lang), 's': d['resumen'], 'k': L(lang, 'Ficha', 'Topic') + ' · ' + AREA[f['area']][lang],
-                        'x': ' '.join([d['lead']] + d.get('claves', []) + [s.get('h', '') for s in d['secciones']])[:600]})
+            add(d['titulo'], ficha_url(f, lang), L(lang, 'Ficha', 'Topic') + ' · ' + AREA[f['area']][lang], d['resumen'],
+                ' '.join(d.get('claves', []) + [x.get('h', '') for x in d['secciones']] + [AREA[f['area']]['es'], AREA[f['area']]['en']]),
+                ' '.join([d['lead'], _txt(d['secciones']), _txt(d.get('faq', []))]))
         for a in AREAS:
-            idx.append({'t': a[lang], 'u': area_url(a, lang), 's': a['ds'] if lang == 'es' else a['de'], 'k': L(lang, 'Área', 'Area'), 'x': ''})
+            add(a[lang], area_url(a, lang), L(lang, 'Área', 'Area'), a['ds'] if lang == 'es' else a['de'],
+                ' '.join(tx(f, lang)['titulo'] for f in FICHA.values() if f['area'] == a['id']) if 'id' in a else '')
         for b in BLOG:
-            d = tx(b, lang); idx.append({'t': d['titulo'], 'u': blog_url(b, lang), 's': d['resumen'], 'k': 'Blog', 'x': d['lead'][:300]})
+            d = tx(b, lang); add(d['titulo'], blog_url(b, lang), 'Blog · ' + b.get('categoria_' + lang, ''), d['resumen'], ' '.join(d.get('claves', [])), d['lead'] + ' ' + _txt(d.get('secciones', [])))
         for c in CASOS:
-            d = tx(c, lang); idx.append({'t': d['titulo'], 'u': caso_url(c, lang), 's': d['resumen'], 'k': L(lang, 'Caso', 'Case'), 'x': ''})
+            d = tx(c, lang); add(d['titulo'], caso_url(c, lang), L(lang, 'Caso práctico', 'Case study'), d['resumen'], '', _txt({k: v for k, v in d.items() if k not in ('titulo', 'resumen')}))
         for e in EQUIPO:
-            d = tx(e, lang); idx.append({'t': d['titulo'], 'u': eq_url(e, lang), 's': d['resumen'], 'k': L(lang, 'Equipo', 'Team'), 'x': ''})
+            d = tx(e, lang); add(d['titulo'], eq_url(e, lang), L(lang, 'Equipo', 'Team'), d['resumen'], '', _txt({k: v for k, v in d.items() if k not in ('titulo', 'resumen')}))
         for g in GUIAS:
-            d = tx(g, lang); idx.append({'t': g['titulo'], 'u': u('guias', lang) + '#' + g['slug'], 's': d['resumen'], 'k': L(lang, 'Guía', 'Guideline') + ' · ' + g['org'], 'x': ''})
+            d = tx(g, lang); add(g['titulo'], u('guias', lang) + '#' + g['slug'], L(lang, 'Guía', 'Guideline') + ' · ' + g['org'] + ' · ' + str(g.get('year', '')), d['resumen'],
+                                 g['org'] + ' ' + g.get('tipo_' + lang, ''), _txt(d.get('mensajes', [])) + ' ' + _txt(d.get('para_quien', '')))
         for g in GLOS:
-            d = tx(g, lang); idx.append({'t': d['t'], 'u': u('glosario', lang) + '#' + T.slug(d['t']), 's': d['d'], 'k': L(lang, 'Glosario', 'Glossary'), 'x': ''})
-        for k, es, en in [('preparar', 'Preparar la visita', 'Prepare your visit'), ('formacion', 'Formación: cuestionario', 'Learning: quiz'), ('mejora', 'Mejora de servicios', 'Service improvement'),
-                          ('historia', 'Historia de la atención primaria', 'History of primary care'), ('derechos', 'Derechos', 'Rights'), ('faq', 'Preguntas frecuentes', 'FAQ')]:
-            idx.append({'t': L(lang, es, en), 'u': u(k, lang), 's': '', 'k': L(lang, 'Sección', 'Section'), 'x': ''})
+            d = tx(g, lang); add(d['t'], u('glosario', lang) + '#' + T.slug(d['t']), L(lang, 'Glosario', 'Glossary'), d['d'], '', d['d'])
+        for k, es, en in [('temas', 'Todos los temas', 'All topics'), ('guias', 'Guías clínicas y de práctica', 'Clinical guidelines'), ('casos', 'Casos prácticos', 'Case studies'),
+                          ('equipo', 'El equipo de atención primaria', 'The primary care team'), ('blog', 'Blog', 'Blog'), ('glosario', 'Glosario', 'Glossary'),
+                          ('preparar', 'Preparar la visita', 'Prepare your visit'), ('formacion', 'Formación: cuestionario', 'Learning: quiz'), ('mejora', 'Mejora de servicios', 'Service improvement'),
+                          ('historia', 'Historia de la atención primaria', 'History of primary care'), ('derechos', 'Derechos', 'Rights'), ('faq', 'Preguntas frecuentes', 'FAQ'), ('fuentes', 'Fuentes', 'Sources'), ('red', 'Red Medpedia', 'Medpedia network')]:
+            add(L(lang, es, en), u(k, lang), L(lang, 'Sección', 'Section'), '')
         os.makedirs(os.path.join(ROOT, 'assets'), exist_ok=True)
         json.dump(idx, open(os.path.join(ROOT, 'assets', 'search-%s.json' % lang), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         body = phead(L(lang, 'Buscar', 'Search'), L(lang, 'Buscar en AtencionPrimaria.org', 'Search AtencionPrimaria.org'), '')
-        body += '<div class="wrap narrow"><form class="search" role="search" onsubmit="return false"><label class="sr" for="q">%s</label><input id="q" type="search" placeholder="%s" autocomplete="off" autofocus><button class="btn primary" type="submit">%s</button></form><p class="count" id="qcount" aria-live="polite"></p><ol class="results" id="results"></ol></div>' % (
-            L(lang, 'Buscar', 'Search'), L(lang, 'Diabetes, vacunas, duelo, espirometría…', 'Diabetes, vaccines, grief, spirometry…'), L(lang, 'Buscar', 'Search'))
+        body += '<div class="wrap narrow"><div id="srch-page" class="srch-page" role="search"><noscript>%s</noscript></div></div>' % L(lang, 'El buscador necesita JavaScript.', 'Search needs JavaScript.')
         path = u('buscar', lang)
         write(path, page(path, lang, L(lang, 'Buscar', 'Search'), L(lang, 'Buscador de AtencionPrimaria.org.', 'AtencionPrimaria.org search.'), body, u('buscar', other),
                          crumbs=crumbs_home(lang) + [(L(lang, 'Buscar', 'Search'), path)], scripts='<script>window.LANG="%s";</script>' % lang))
@@ -764,7 +780,7 @@ def build_home():
         i = 0 if lang == 'es' else 1
         nf = len(FICHA)
         hero = ('<section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">%s</p><h1>%s</h1><p class="lead">%s</p>'
-                '<form class="search" role="search" action="%s"><label class="sr" for="hq">%s</label><input id="hq" name="q" type="search" placeholder="%s"><button class="btn primary">%s</button></form>'
+                '<form class="search" role="search" action="%s"><label class="sr" for="hero-q">%s</label><input id="hero-q" name="q" type="search" autocomplete="off" placeholder="%s"><button class="btn primary">%s</button></form>'
                 '<div class="chips">%s</div><div class="actions"><a class="btn primary" href="%s">%s</a><a class="btn" href="%s">%s</a></div></div>'
                 '<figure class="fig hero-fig"><img src="/assets/img/the-doctor-fildes.jpg" alt="%s" width="703" height="481" fetchpriority="high"><figcaption><strong>%s</strong>%s<span class="credit">«The Doctor» · Luke Fildes, 1891 · Tate · %s</span></figcaption></figure></div>'
                 '<div class="wrap stats"><div><strong>%d</strong><span>%s</span></div><div><strong>20</strong><span>%s</span></div><div><strong>%d</strong><span>%s</span></div><div><strong>%d</strong><span>%s</span></div><div><strong>%d</strong><span>%s</span></div><div><strong>2</strong><span>%s</span></div></div></section>') % (
