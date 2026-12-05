@@ -11,7 +11,7 @@ import topics as T
 SITE = 'https://atencionprimaria.org'
 NAME = 'AtencionPrimaria.org'
 TODAY = '2026-12-05'
-VER = '4'
+VER = '5'
 AUTHOR_ES = 'Alejandro Rosàs, médico de familia'
 AUTHOR_EN = 'Alejandro Rosàs, family physician'
 
@@ -511,7 +511,7 @@ def build_historia():
             src = h.get('fuente') or {}
             items += '<li><span class="year">%s</span><div><h2>%s</h2><p>%s</p>%s</div></li>' % (esc(h['year']), esc(d['titulo']), esc(d['texto']),
                 ('<p class="smeta">%s <a href="%s" rel="noopener">%s</a></p>' % (L(lang, 'Fuente:', 'Source:'), esc(src.get('url', '#')), esc(src.get('t', '')))) if src else '')
-        hero = '<figure class="fig side-fig"><img src="/assets/img/the-doctor-fildes.jpg" alt="%s" width="703" height="481"><figcaption><span class="capt">%s</span><span class="credit">Luke Fildes, 1891 · Tate · %s</span></figcaption></figure>' % (
+        hero = '<figure class="fig side-fig"><img src="/assets/img/the-doctor-fildes.jpg?v=luz1" alt="%s" width="703" height="481"><figcaption><span class="capt">%s</span><span class="credit">Luke Fildes, 1891 · Tate · %s</span></figcaption></figure>' % (
             L(lang, 'Cuadro «The Doctor»: un médico vela a una niña enferma en una casa humilde', 'The Doctor painting: a doctor watches over a sick child in a humble home'),
             L(lang, '«The Doctor», 1891.', 'The Doctor, 1891.'), L(lang, 'Dominio público', 'Public domain'))
         body = '<header class="phead wrap split"><div><p class="eyebrow">%s</p><h1>%s</h1><p class="lead">%s</p></div>%s</header>' % (
@@ -786,7 +786,7 @@ def build_home():
         hero = ('<section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">%s</p><h1>%s</h1><p class="lead">%s</p>'
                 '<form class="search" role="search" action="%s"><label class="sr" for="hero-q">%s</label><input id="hero-q" name="q" type="search" autocomplete="off" placeholder="%s"><button class="btn primary">%s</button></form>'
                 '<div class="chips">%s</div><div class="actions"><a class="btn primary" href="%s">%s</a><a class="btn" href="%s">%s</a></div></div>'
-                '<figure class="fig hero-fig"><img src="/assets/img/the-doctor-fildes.jpg" alt="%s" width="703" height="481" fetchpriority="high"><figcaption><strong>%s</strong>%s<span class="credit">«The Doctor» · Luke Fildes, 1891 · Tate · %s</span></figcaption></figure></div>'
+                '<figure class="fig hero-fig"><img src="/assets/img/the-doctor-fildes.jpg?v=luz1" alt="%s" width="703" height="481" fetchpriority="high"><figcaption><strong>%s</strong>%s<span class="credit">«The Doctor» · Luke Fildes, 1891 · Tate · %s</span></figcaption></figure></div>'
                 '<div class="wrap stats"><div><strong>%d</strong><span>%s</span></div><div><strong>20</strong><span>%s</span></div><div><strong>%d</strong><span>%s</span></div><div><strong>%d</strong><span>%s</span></div><div><strong>%d</strong><span>%s</span></div><div><strong>2</strong><span>%s</span></div></div></section>') % (
             L(lang, 'Atención primaria de salud · Personas y comunidad', 'Primary health care · People and community'),
             L(lang, 'Cerca de las personas. <em>Conectados con su salud.</em>', 'Close to people. <em>Connected to their health.</em>'),
