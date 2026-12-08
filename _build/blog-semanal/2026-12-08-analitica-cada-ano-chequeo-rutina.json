@@ -1,0 +1,168 @@
+{
+ "slug_es": "analitica-cada-ano-chequeo-rutina",
+ "slug_en": "yearly-blood-test-routine-check-up",
+ "fecha": "2026-12-08",
+ "categoria_es": "Prevención",
+ "categoria_en": "Prevention",
+ "img_query": "blood test tubes laboratory",
+ "foto": {
+  "id": "KWb_41kG0GE",
+  "raw": "https://images.unsplash.com/photo-1599556147783-7edf67c327e0?ixlib=rb-4.1.0",
+  "alt_es": "Tubos para extracción y transporte de muestras de sangre",
+  "alt_en": "Tubes used to collect and transport blood samples",
+  "author": "Testalize.me",
+  "author_url": "https://unsplash.com/@testalizeme",
+  "page": "https://unsplash.com/photos/white-and-orange-plastic-tube-KWb_41kG0GE",
+  "w": 4000,
+  "h": 3000
+ },
+ "es": {
+  "titulo": "¿Hace falta una analítica cada año? Lo que aporta (y lo que no) el chequeo de rutina",
+  "resumen": "Pedir «un análisis completo» cada año es una de las peticiones más frecuentes en la consulta. Explicamos qué dice la evidencia sobre los chequeos generales y qué pruebas preventivas sí merecen la pena.",
+  "lead": "Llega diciembre y con él una petición clásica en el centro de salud: «hágame un análisis de todo, que hace un año que no me miro». Es una petición comprensible: queremos asegurarnos de que estamos bien. Pero la evidencia dice algo que sorprende a mucha gente: en personas sanas y sin síntomas, repetir cada año una analítica general no alarga la vida ni reduce enfermedades graves, y en cambio puede traer pruebas, preocupaciones y tratamientos que no hacían falta. Eso no significa renunciar a la prevención, sino hacerla con criterio.",
+  "claves": [
+   "En adultos sanos y sin síntomas, los chequeos generales periódicos no reducen la mortalidad total, cardiovascular ni por cáncer, según la revisión Cochrane de 2019.",
+   "Una analítica tiene sentido cuando responde a una pregunta: síntomas, una enfermedad crónica, un medicamento que vigilar o el cálculo del riesgo cardiovascular a la edad indicada.",
+   "Lo que sí funciona es una prevención selectiva: cribados poblacionales de cáncer, tensión arterial, vacunas y hablar de tabaco, alcohol, alimentación y actividad física."
+  ],
+  "secciones": [
+   {
+    "h": "Qué dicen los estudios sobre los chequeos generales",
+    "p": [
+     "La pregunta se ha estudiado con ensayos clínicos en los que a un grupo de personas se le ofrecían revisiones de salud generales (con exploración, analíticas y otras pruebas) y a otro no. La revisión Cochrane publicada en 2019 por Krogsbøll, Jørgensen y Gøtzsche reunió 17 de estos ensayos. Su conclusión fue clara: los chequeos generales tienen poco o ningún efecto sobre la mortalidad total (riesgo relativo 1,00; 11 ensayos con más de 233.000 participantes, evidencia de certeza alta), sobre la mortalidad por cáncer (riesgo relativo 1,01) ni, probablemente, sobre la mortalidad cardiovascular (riesgo relativo 1,05).",
+     "Dicho de otra forma: las personas a las que se ofrecía un chequeo periódico vivían lo mismo que las que no lo recibían. Los autores señalan que estos programas pueden aumentar el número de diagnósticos y de tratamientos, sin que eso se traduzca en más salud. Por eso varias sociedades científicas, como la Sociedad de Medicina Interna General de Estados Unidos (SGIM) dentro de la campaña Choosing Wisely, desaconsejan los chequeos generales rutinarios en adultos sin síntomas.",
+     "Hay matices: muchos de los ensayos son antiguos y la medicina ha cambiado. Pero los estudios más recientes no han mostrado un beneficio claro, y el mensaje de fondo se mantiene: hacer muchas pruebas a todo el mundo no es lo mismo que hacer prevención."
+    ]
+   },
+   {
+    "h": "Por qué «mirar de todo» puede salir caro",
+    "p": [
+     "Los valores de referencia de un análisis se definen, en general, para que incluyan al 95 % de las personas sanas. Eso implica que alrededor de una de cada veinte personas sanas tendrá un resultado «fuera de rango» en cada parámetro sin que le pase nada. Si se piden veinte parámetros, la probabilidad de que al menos uno salga alterado en una persona sana es alta: con un cálculo sencillo, que supone que las pruebas son independientes, es de casi dos de cada tres (alrededor del 64 %).",
+     "Cada resultado alterado suele llevar a repetir la prueba, pedir otras, a veces una ecografía o una derivación. Es lo que se conoce como efecto cascada. En el mejor de los casos supone ansiedad, tiempo y desplazamientos; en el peor, procedimientos con riesgos o el sobrediagnóstico: detectar alteraciones que nunca habrían causado problemas y que acaban tratándose."
+    ]
+   },
+   {
+    "h": "Cuándo sí tiene sentido una analítica",
+    "p": [
+     "Una analítica es útil cuando responde a una pregunta concreta. Por ejemplo, cuando hay síntomas que estudiar (cansancio persistente, pérdida de peso sin explicación, sed excesiva…), para el seguimiento de una enfermedad crónica como la diabetes, la enfermedad renal o la hipertensión, para vigilar ciertos medicamentos, o para estimar el riesgo cardiovascular a partir de la edad que marcan las guías o antes si hay factores de riesgo.",
+     "La frecuencia también depende de cada caso: no es lo mismo una persona de 30 años sin antecedentes que alguien de 60 con diabetes. Por eso la decisión se toma en la consulta, con tu médica o tu enfermera, teniendo en cuenta tu historia y tus antecedentes familiares. Este artículo no sustituye esa valoración individual."
+    ]
+   },
+   {
+    "h": "La prevención que sí funciona",
+    "p": [
+     "En lugar de un «análisis de todo», la atención primaria ofrece actividades preventivas que han demostrado beneficio en grupos de edad concretos:"
+    ],
+    "ul": [
+     "Cribado de cáncer colorrectal con la prueba de sangre oculta en heces cada dos años. El Ministerio de Sanidad lo ha ampliado en 2026 a las personas de 50 a 74 años; las comunidades lo irán incorporando de forma progresiva.",
+     "Cribado de cáncer de mama con mamografía cada dos años, que se está ampliando a las mujeres de 45 a 74 años.",
+     "Cribado de cáncer de cuello de útero entre los 25 y los 65 años, con citología en las más jóvenes y prueba del virus del papiloma humano (VPH) a partir de los 30, según los criterios actualizados en 2025.",
+     "Medición periódica de la tensión arterial y valoración del riesgo cardiovascular cuando corresponde por edad o factores de riesgo.",
+     "Vacunas según la edad y la situación de salud: gripe, COVID-19, neumococo, tétanos, herpes zóster…",
+     "Consejo sobre tabaco, alcohol, alimentación y actividad física, que el programa PAPPS de la semFYC actualizó en 2024."
+    ]
+   },
+   {
+    "h": "Cómo aprovechar la próxima visita",
+    "p": [
+     "Si te preocupa tu salud, la consulta es el lugar para hablarlo. Más que pedir «un análisis de todo», puede ser útil llevar preparadas algunas preguntas: ¿tengo pendiente algún cribado?, ¿estoy al día con las vacunas?, ¿cuál es mi riesgo cardiovascular?, ¿tiene sentido algún control por mis antecedentes familiares?",
+     "Y si notas algún síntoma nuevo o persistente, no esperes a un chequeo anual: pide cita. Ante un síntoma grave o repentino, como dolor intenso en el pecho, dificultad para respirar o pérdida de fuerza o del habla, llama al 112."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "titulo": "Do you need a blood test every year? What a routine check-up offers (and what it doesn't)",
+  "resumen": "Asking for a 'full blood test' every year is one of the most common requests in general practice. We explain what the evidence says about general health checks and which preventive tests are worth having.",
+  "lead": "December arrives and with it a familiar request at the health centre: 'Can you test me for everything? It's been a year since my last check.' It is an understandable wish: we want to be reassured that all is well. But the evidence says something that surprises many people: in healthy adults without symptoms, repeating a general blood test every year does not lengthen life or reduce serious illness, and it can lead to tests, worry and treatment that were not needed. That does not mean giving up on prevention; it means doing it wisely.",
+  "claves": [
+   "In healthy adults without symptoms, routine general health checks do not reduce overall, cardiovascular or cancer mortality, according to the 2019 Cochrane review.",
+   "A blood test makes sense when it answers a question: symptoms, a long-term condition, a medicine that needs monitoring, or estimating cardiovascular risk at the recommended age.",
+   "What does work is targeted prevention: population cancer screening, blood pressure checks, vaccines and talking about smoking, alcohol, diet and physical activity."
+  ],
+  "secciones": [
+   {
+    "h": "What studies say about general health checks",
+    "p": [
+     "The question has been tested in clinical trials in which one group of people was offered general health checks (examination, blood tests and other investigations) and another was not. The Cochrane review published in 2019 by Krogsbøll, Jørgensen and Gøtzsche pooled 17 of these trials. Its conclusion was clear: general health checks have little or no effect on overall mortality (risk ratio 1.00; 11 trials with more than 233,000 participants, high-certainty evidence), on cancer mortality (risk ratio 1.01) and probably on cardiovascular mortality (risk ratio 1.05).",
+     "In other words, people offered regular check-ups lived just as long as those who were not. The authors note that these programmes may increase the number of diagnoses and treatments without translating into better health. That is why several professional bodies, such as the US Society of General Internal Medicine (SGIM) as part of the Choosing Wisely campaign, advise against routine general health checks in adults without symptoms.",
+     "There are caveats: many of the trials are old and medicine has changed. But more recent studies have not shown a clear benefit either, and the underlying message stands: doing lots of tests on everyone is not the same as prevention."
+    ]
+   },
+   {
+    "h": "Why 'testing for everything' can backfire",
+    "p": [
+     "Laboratory reference ranges are generally defined to include 95% of healthy people. This means that roughly one in twenty healthy people will have an 'out of range' result for any given test without anything being wrong. If twenty tests are ordered, the chance that at least one comes back abnormal in a healthy person is high: a simple calculation, assuming the tests are independent, puts it at almost two in three (around 64%).",
+     "Each abnormal result usually leads to a repeat test, further tests, sometimes a scan or a referral. This is known as the cascade effect. At best it means anxiety, time and travel; at worst, procedures with risks of their own, or overdiagnosis: finding abnormalities that would never have caused harm and that end up being treated."
+    ]
+   },
+   {
+    "h": "When a blood test does make sense",
+    "p": [
+     "A blood test is useful when it answers a specific question: for example, when there are symptoms to investigate (persistent tiredness, unexplained weight loss, excessive thirst…), to monitor a long-term condition such as diabetes, kidney disease or high blood pressure, to keep an eye on certain medicines, or to estimate cardiovascular risk from the age set out in guidelines, or earlier if there are risk factors.",
+     "How often also depends on the person: a 30-year-old with no medical history is not the same as a 60-year-old with diabetes. That is why the decision is made in the consultation, with your GP or practice nurse, taking your history and family history into account. This article does not replace that individual assessment."
+    ]
+   },
+   {
+    "h": "Prevention that works",
+    "p": [
+     "Instead of 'testing for everything', primary care offers preventive activities that have shown benefit in specific age groups. The examples below follow the Spanish national health system:"
+    ],
+    "ul": [
+     "Bowel cancer screening with a faecal occult blood test every two years. Spain's Ministry of Health extended it in 2026 to people aged 50 to 74; regions will roll this out gradually.",
+     "Breast cancer screening with a mammogram every two years, which is being extended to women aged 45 to 74.",
+     "Cervical screening between the ages of 25 and 65, with cytology for younger women and human papillomavirus (HPV) testing from age 30, under the criteria updated in 2025.",
+     "Regular blood pressure checks and cardiovascular risk assessment when age or risk factors call for it.",
+     "Vaccines according to age and health: flu, COVID-19, pneumococcal, tetanus, shingles…",
+     "Advice on smoking, alcohol, diet and physical activity, updated in 2024 by semFYC's PAPPS preventive programme."
+    ]
+   },
+   {
+    "h": "Making the most of your next appointment",
+    "p": [
+     "If you are worried about your health, the consultation is the place to talk about it. Rather than asking for 'a test for everything', it can help to bring a few questions: Am I due any screening? Are my vaccines up to date? What is my cardiovascular risk? Does my family history call for any checks?",
+     "And if you notice a new or persistent symptom, don't wait for a yearly check-up: book an appointment. For a sudden or serious symptom, such as severe chest pain, difficulty breathing, or loss of strength or speech, call 112 (the emergency number in Spain and across the EU)."
+    ]
+   }
+  ]
+ },
+ "fuentes": [
+  {
+   "t": "General health checks in adults for reducing morbidity and mortality from disease (Krogsbøll LT, Jørgensen KJ, Gøtzsche PC)",
+   "org": "Cochrane Database of Systematic Reviews",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30699470/"
+  },
+  {
+   "t": "SGIM releases Choosing Wisely recommendations",
+   "org": "Society of General Internal Medicine (SGIM)",
+   "year": 2013,
+   "url": "https://connect.sgim.org/blogs/laurence-mcmahon/2013/09/12/sgim-releases-choosing-wisely-recommendations"
+  },
+  {
+   "t": "Cribado de cáncer colorrectal: información general",
+   "org": "Ministerio de Sanidad",
+   "year": 2026,
+   "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoCancer/cancerColon/infoGeneral.htm"
+  },
+  {
+   "t": "Cribado de cáncer de cérvix: información general",
+   "org": "Ministerio de Sanidad",
+   "year": 2025,
+   "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoCancer/cancerCervix/infoGeneral.htm"
+  },
+  {
+   "t": "Recomendaciones sobre el estilo de vida. Actualización PAPPS 2024",
+   "org": "Atención Primaria (semFYC)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39613361/"
+  }
+ ],
+ "relacionadas": [
+  "cribados-con-criterio",
+  "prevencion-de-la-sobremedicalizacion",
+  "riesgo-cardiovascular",
+  "explicar-riesgos-y-probabilidades",
+  "hipertension-arterial"
+ ]
+}
