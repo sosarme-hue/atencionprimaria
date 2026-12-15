@@ -1,0 +1,156 @@
+{
+ "slug_es": "viajar-en-navidad-con-medicacion-cronica",
+ "slug_en": "travelling-at-christmas-with-regular-medication",
+ "fecha": "2026-12-15",
+ "categoria_es": "Seguridad del paciente",
+ "categoria_en": "Patient safety",
+ "img_query": "packing suitcase travel",
+ "foto": {
+  "id": "UGydbuGHTK0",
+  "raw": "https://images.unsplash.com/photo-1779364815233-84ec09c6d6d5?ixlib=rb-4.1.0",
+  "alt_es": "Maleta negra abierta con ropa y artículos de viaje",
+  "alt_en": "Open black suitcase packed with clothes and travel essentials",
+  "author": "Jens Riesenberg",
+  "author_url": "https://unsplash.com/@infernisvox",
+  "page": "https://unsplash.com/photos/an-open-black-suitcase-packed-with-clothes-and-travel-essentials-UGydbuGHTK0",
+  "w": 7912,
+  "h": 5277
+ },
+ "es": {
+  "titulo": "Viajar en Navidad con tratamiento crónico: medicación, receta y atención fuera de casa",
+  "resumen": "Si tomas medicación a diario y vas a pasar las fiestas fuera, unos pocos preparativos evitan quedarte sin tratamiento. Qué llevar, cómo recoger tus recetas en otra comunidad y qué hacer si viajas al extranjero.",
+  "lead": "En diciembre muchas personas cambian de casa durante unos días: a la de los padres, a la de los hijos o a otro país. Para quien vive con una enfermedad crónica, ese cambio de rutina tiene un riesgo poco visible: olvidar una caja, quedarse sin pastillas a mitad de viaje o no saber dónde pedir ayuda. Casi todo se evita con unos minutos de preparación y conociendo tres herramientas que ya existen: la receta electrónica interoperable, la Tarjeta Sanitaria Europea y los certificados para viajar con ciertos medicamentos.",
+  "claves": [
+   "Lleva la medicación de todo el viaje y algo de margen, en el equipaje de mano, en su envase original y con una lista actualizada de lo que tomas.",
+   "Dentro de España puedes recoger en cualquier farmacia los medicamentos prescritos en tu comunidad presentando tu tarjeta sanitaria, gracias a la receta electrónica del Sistema Nacional de Salud.",
+   "Si viajas a Europa, pide la Tarjeta Sanitaria Europea; si tu tratamiento incluye estupefacientes o psicótropos, consulta antes en la AEMPS qué certificado necesitas."
+  ],
+  "secciones": [
+   {
+    "h": "Antes de salir: revisa el plan, no solo la maleta",
+    "p": [
+     "Lo primero es mirar tu plan de tratamiento (la hoja de medicación que puedes consultar en la app o la web de tu servicio de salud, o en la farmacia) y comprobar que cubre todos los días que vas a estar fuera. Si alguna prescripción caduca durante el viaje, pide la renovación con tiempo: en las semanas previas a las fiestas los centros de salud tienen mucha demanda y las consultas se llenan antes.",
+     "Calcula la cantidad que necesitas para todo el viaje y añade unos días de margen por si hay retrasos. Si usas inhaladores, insulina, tiras reactivas, agujas o material para el cuidado de una ostomía, inclúyelos en la cuenta. Y si tu tratamiento es complejo, pregunta a tu médica o a tu enfermera si conviene llevar un informe clínico reciente; en caso de tener que acudir a otro centro, ahorra tiempo y errores."
+    ]
+   },
+   {
+    "h": "Qué llevar y cómo",
+    "p": [
+     "El Ministerio de Sanidad recomienda llevar los medicamentos en el equipaje de mano y acompañados de la receta o la prescripción correspondiente. Así no se pierden con la maleta facturada y los tienes a mano si el viaje se alarga. Algunos medicamentos, como la insulina, no deben ir en la bodega del avión, donde la temperatura puede bajar mucho; sigue las condiciones de conservación que indica el prospecto.",
+     "Mantén los envases originales: identifican el medicamento, la dosis y el lote, y facilitan cualquier control. Lleva también una lista escrita o en el móvil con el nombre del principio activo (no solo la marca, que cambia entre países), la dosis, el horario y tus alergias.",
+     "En los aeropuertos españoles, según Aena, los medicamentos líquidos quedan fuera del límite general de líquidos, pero deben presentarse aparte en el control de seguridad; para objetos como jeringuillas se necesita un justificante médico. Si viajas fuera de la Unión Europea, consulta con la aerolínea y con el país de destino las condiciones de entrada de medicamentos."
+    ]
+   },
+   {
+    "h": "Si te quedas sin medicación en otra comunidad",
+    "p": [
+     "La receta electrónica del Sistema Nacional de Salud es interoperable: con tu tarjeta sanitaria individual puedes recoger en cualquier farmacia de otra comunidad autónoma los medicamentos que te han prescrito en la tuya. La farmacia accede a tu lista de prescripciones a través del nodo central del Ministerio. Según las preguntas frecuentes del propio Ministerio, algunas mutualidades tienen acceso limitado a este servicio, así que, si eres mutualista, compruébalo antes de salir.",
+     "Si necesitas que te vean, puedes acudir al centro de salud de la zona donde estés como persona desplazada, o al punto de atención continuada fuera de horario. Para recetas o dudas sobre cómo tomar un medicamento, la farmacia es un buen primer paso. Ante una urgencia, llama al 112."
+    ]
+   },
+   {
+    "h": "Si viajas al extranjero",
+    "p": [
+     "Para estancias temporales en países de la Unión Europea, el Espacio Económico Europeo, Suiza y el Reino Unido, la Tarjeta Sanitaria Europea da acceso a la atención que se vuelva necesaria durante el viaje, en las mismas condiciones que las personas aseguradas del país, lo que puede incluir copagos. Es gratuita y se solicita en la Sede Electrónica de la Seguridad Social o en un centro de atención (CAISS). Si no llega a tiempo, puede pedirse un certificado provisional sustitutorio. No sirve para viajar a recibir un tratamiento programado ni sustituye a un seguro de viaje, y tratamientos como la diálisis o la oxigenoterapia requieren acordarlos antes con el centro de destino.",
+     "Si tomas medicamentos que contienen estupefacientes o psicótropos (algunos analgésicos opioides, ciertos ansiolíticos o tratamientos para el TDAH, por ejemplo), la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) indica que necesitas un certificado o permiso para entrar o salir de España con ellos, y que el trámite requiere al menos diez días. Para viajes dentro del espacio Schengen existe un certificado específico con validez máxima de 30 días. Infórmate con antelación en la web de la AEMPS.",
+     "Para viajes a otros continentes, revisa también vacunas y profilaxis en un centro de vacunación internacional con varias semanas de antelación."
+    ]
+   },
+   {
+    "h": "Durante las fiestas: la rutina que protege",
+    "p": [
+     "Las comidas largas, los horarios cambiados, el alcohol y las noches cortas hacen que sea fácil saltarse una dosis o tomarla dos veces. Un pastillero semanal y una alarma en el móvil ayudan mucho. Si viajas con cambio de huso horario y tomas medicamentos de horario estricto, como la insulina, los anticoagulantes o los anticonceptivos orales, pregunta antes a tu equipo cómo ajustar las tomas.",
+     "Si olvidas una dosis, no la dupliques por tu cuenta: consulta el prospecto o pregunta en la farmacia. Y si notas que algo no va bien (más ahogo, glucemias muy altas o muy bajas, mareo, dolor en el pecho), no esperes a volver a casa para pedir ayuda."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "titulo": "Travelling at Christmas with a long-term condition: medicines, prescriptions and care away from home",
+  "resumen": "If you take daily medication and are spending the holidays away, a little preparation stops you running out. What to pack, how to collect your prescriptions in another Spanish region and what to do if you travel abroad.",
+  "lead": "In December many people move house for a few days: to their parents', to their children's or to another country. For anyone living with a long-term condition, that change of routine carries a hidden risk: forgetting a box, running out of tablets halfway through the trip or not knowing where to get help. Almost all of it can be avoided with a few minutes of planning and by knowing three tools that already exist in Spain: the interoperable e-prescription, the European Health Insurance Card and the certificates for travelling with certain medicines.",
+  "claves": [
+   "Take enough medication for the whole trip plus a few spare days, in your hand luggage, in the original packaging and with an up-to-date list of what you take.",
+   "Within Spain, the National Health System e-prescription lets you collect medicines prescribed in your own region at any pharmacy by showing your health card.",
+   "If you travel within Europe, get a European Health Insurance Card; if your treatment includes narcotic or psychotropic medicines, check with the Spanish medicines agency (AEMPS) which certificate you need."
+  ],
+  "secciones": [
+   {
+    "h": "Before you leave: check the plan, not just the suitcase",
+    "p": [
+     "Start by looking at your treatment plan (the medication sheet available in your regional health service's app or website, or at the pharmacy) and make sure it covers every day you will be away. If a prescription expires during the trip, ask for it to be renewed in good time: in the weeks before the holidays health centres are very busy and appointments fill up early.",
+     "Work out how much you need for the whole trip and add a few spare days in case of delays. If you use inhalers, insulin, test strips, needles or stoma supplies, include them in the count. If your treatment is complex, ask your doctor or nurse whether you should carry a recent clinical summary; if you need to visit another health centre, it saves time and mistakes."
+    ]
+   },
+   {
+    "h": "What to pack and how",
+    "p": [
+     "Spain's Ministry of Health recommends carrying medicines in your hand luggage together with the relevant prescription. That way they are not lost with checked baggage and you have them to hand if the trip runs longer. Some medicines, such as insulin, should not go in the aircraft hold, where temperatures can drop sharply; follow the storage conditions in the patient leaflet.",
+     "Keep the original packaging: it identifies the medicine, dose and batch and makes any checks easier. Also carry a written or phone list with the name of the active ingredient (not just the brand, which changes between countries), the dose, the timing and any allergies.",
+     "At Spanish airports, according to Aena, liquid medicines are exempt from the general liquids limit but must be shown separately at the security check; items such as syringes require a medical note. If you are travelling outside the European Union, check with the airline and the destination country about the rules for bringing in medicines."
+    ]
+   },
+   {
+    "h": "If you run out of medication in another Spanish region",
+    "p": [
+     "The National Health System e-prescription is interoperable: with your individual health card you can collect, at any pharmacy in another autonomous community, the medicines prescribed for you in your own. The pharmacy reaches your prescription list through the Ministry's central node. According to the Ministry's own FAQ, some civil service insurance schemes have limited access to this service, so if you belong to one, check before you go.",
+     "If you need to be seen, you can go to the local health centre as a temporary visitor, or to the out-of-hours service. For prescriptions or questions about how to take a medicine, the pharmacy is a good first step. In an emergency, call 112."
+    ]
+   },
+   {
+    "h": "If you travel abroad",
+    "p": [
+     "For temporary stays in the European Union, the European Economic Area, Switzerland and the United Kingdom, the European Health Insurance Card gives access to care that becomes necessary during the trip, on the same terms as people insured in that country, which may include co-payments. It is free and can be requested from the Social Security online office or at a CAISS service centre. If it does not arrive in time, a provisional replacement certificate can be issued. It does not cover travelling for planned treatment, it is not a substitute for travel insurance, and treatments such as dialysis or home oxygen must be arranged in advance with the centre at your destination.",
+     "If you take medicines containing narcotic or psychotropic substances (some opioid painkillers, certain anxiety medicines or ADHD treatments, for example), the Spanish Agency of Medicines and Medical Devices (AEMPS) states that you need a certificate or permit to enter or leave Spain with them, and that the process takes at least ten days. For travel within the Schengen area there is a specific certificate valid for up to 30 days. Look into it early on the AEMPS website.",
+     "For trips to other continents, also review vaccines and preventive medication at an international vaccination centre several weeks beforehand."
+    ]
+   },
+   {
+    "h": "During the holidays: the routine that protects you",
+    "p": [
+     "Long meals, changed timetables, alcohol and late nights make it easy to skip a dose or take it twice. A weekly pill organiser and a phone alarm help a great deal. If you cross time zones and take medicines with strict timing, such as insulin, anticoagulants or the oral contraceptive pill, ask your care team beforehand how to adjust the doses.",
+     "If you miss a dose, do not double up on your own: check the leaflet or ask at the pharmacy. And if you notice something is wrong (more breathlessness, very high or very low blood glucose, dizziness, chest pain), do not wait until you are home to seek help."
+    ]
+   }
+  ]
+ },
+ "fuentes": [
+  {
+   "t": "Certificados y permisos para el transporte de medicamentos estupefacientes y psicótropos por viajeros en tratamiento médico",
+   "org": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS)",
+   "year": 2026,
+   "url": "https://www.aemps.gob.es/medicamentos-de-uso-humano/estupefacientes-y-psicotropos/certificados-y-permisos-para-el-transporte-de-medicamentos-estupefacientes-y-psicotropos-por-viajeros-en-tratamiento-medico/"
+  },
+  {
+   "t": "Receta Electrónica del Sistema Nacional de Salud",
+   "org": "Ministerio de Sanidad",
+   "year": 2026,
+   "url": "https://www.sanidad.gob.es/profesionales/recetaElectronicaSNS/sns/home.htm"
+  },
+  {
+   "t": "Tarjeta sanitaria europea: ¿cómo puedo solicitarla?",
+   "org": "La Moncloa / Ministerio de Inclusión, Seguridad Social y Migraciones",
+   "year": 2024,
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2024/como-solicitar-tarjeta-sanitaria-europea.aspx"
+  },
+  {
+   "t": "Apuntes para tu botiquín de viaje (La salud también viaja)",
+   "org": "Ministerio de Sanidad",
+   "year": 2025,
+   "url": "https://www.sanidad.gob.es/ca/areas/sanidadExterior/laSaludTambienViaja/infografia/docs/Diptico_Apuntes_para_Botiquin_2025.pdf"
+  },
+  {
+   "t": "Medicamentos: ¿qué está permitido llevar en el avión?",
+   "org": "Aena",
+   "year": 2026,
+   "url": "https://www.aena.es/es/pasajeros/medicamentos.html"
+  }
+ ],
+ "relacionadas": [
+  "viajes-y-salud",
+  "receta-y-plan-de-medicacion",
+  "conciliacion-de-la-medicacion",
+  "errores-de-medicacion",
+  "historia-clinica-compartida"
+ ]
+}
