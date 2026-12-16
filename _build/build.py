@@ -676,7 +676,7 @@ def build_fuentes():
 
 # ---------- páginas de proyecto ----------
 def legal_pages(nsrc):
-    titular = 'Alejandro Rosàs Navarro · NIF 35056148P · Calle Blaumar 19, bajos 1.ª, Sant Pere de Ribes (Barcelona) · <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a>'
+    titular = 'Alejandro Rosàs Navarro · NIF 35056148P · Calle Blaumar 19, bajos 1.ª, Sant Pere de Ribes (Barcelona) · <a href="mailto:info@medpedia.net">info@medpedia.net</a>'
     pages = {
      'quien': (('Quién está detrás', 'About'), (
         '<p>AtencionPrimaria.org es un proyecto de <strong>Alejandro Rosàs Navarro</strong>, médico de familia y especialista en Medicina Preventiva y Salud Pública, con más de 38 años de experiencia en atención primaria y colegiado en el Col·legi Oficial de Metges de Barcelona con el número 28574.</p>'
