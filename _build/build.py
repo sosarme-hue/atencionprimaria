@@ -911,3 +911,4 @@ if __name__ == '__main__':
     build_fichas(); build_areas(); build_blog(); build_casos(); build_equipo(); build_guias(); build_historia(); build_glosario()
     build_formacion(); build_people(); n = build_fuentes(); legal_pages(n); build_search(); build_home(); build_404()
     print('páginas', build_sitemap(), 'fuentes', n)
+    import red_prevenir; red_prevenir.apply('atencionprimaria.org', ROOT)  # bloque de enlaces a prevenir.si
